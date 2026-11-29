@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39003270",
+  "root": "23e0bf7a0a1b8e64010ffd44099af5e684793562721fe76631215f849bdd3a0b",
+  "receipt": {
+    "success": true,
+    "transaction": "23e0bf7a0a1b8e64010ffd44099af5e684793562721fe76631215f849bdd3a0b",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6b39684e97854822ebb97248bfb6b48b8c17090c037fcd0506d1de89ec99d6d7",
+            "id": "pmid:39003270",
+            "root": "23e0bf7a0a1b8e64010ffd44099af5e684793562721fe76631215f849bdd3a0b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:10:40.027Z"
+          },
+          "sig": "wN4HETWMx6OQWDXhu2NbZOslKk0SZiF2UdV-Nf1x11M0DvBmX_eXRCQtKFVgacLfSNhUtKN6B2nHKqSXniqOBw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "An extended interaction site determines binding between AP180 and AP2 in clathrin mediated endocytosis."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39003270%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:fd3d8954c7902b1e3a825104274dc56de0ef6eb30c2253601a31852752da2e38"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39003270"
+    }
+  ]
+}
