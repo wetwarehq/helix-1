@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "PAQR3",
+    "partner_kind": "protein",
+    "partner": "SEC31A",
+    "sentence": "The seven-transmembrane protein PAQR3, localized to the Golgi, interacts with the WD domains of Sec13 and Sec31a, mediating tethering of COPII vesicles to the Golgi membrane\u2014an essential step for cargo release and subsequent processing."
+  },
+  {
+    "receptor_gene": "PAQR3",
+    "partner_kind": "protein",
+    "partner": "SEC13",
+    "sentence": "The seven-transmembrane protein PAQR3, localized to the Golgi, interacts with the WD domains of Sec13 and Sec31a, mediating tethering of COPII vesicles to the Golgi membrane\u2014an essential step for cargo release and subsequent processing."
+  },
+  {
+    "receptor_gene": "SEC23IP",
+    "partner_kind": "protein",
+    "partner": "SEC31A",
+    "sentence": "Additionally, mammalian p125A, an ERES-associated protein, binds the C-terminal fragment of Sec31a to coordinate Sec23-Sec24 and Sec13-Sec31 complexes, ensuring efficient assembly and budding."
+  },
+  {
+    "receptor_gene": "PDCD6",
+    "partner_kind": "protein",
+    "partner": "SEC31A",
+    "sentence": "The calcium-binding protein ALG2 interacts with the proline-rich region of Sec31A, inhibiting COPII vesicle budding in a calcium-dependent manner."
+  }
+]

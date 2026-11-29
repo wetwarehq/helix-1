@@ -1,0 +1,38 @@
+[
+  {
+    "receptor_gene": "STING1",
+    "partner_kind": "protein",
+    "partner": "SEC24A",
+    "sentence": "Secondly, we employed the GST pull-down experiments to directly examine the association between the GST-tagged phosphorylated STING cytosolic domain and Sec24a, showing that the phosphorylation on STING evidently increased its Sec24a interaction (Figure S1L, Supporting Information)."
+  },
+  {
+    "receptor_gene": "STING1",
+    "partner_kind": "protein",
+    "partner": "SEC24A",
+    "sentence": "In the pSGME-Sec24 complex structure, the phosphate group of phosphorylated STING S366 forms ionic bonds with the guanidinium groups of Sec24 residues R752 and R750."
+  },
+  {
+    "receptor_gene": "STING1",
+    "partner_kind": "protein",
+    "partner": "SEC24A",
+    "sentence": "Similarly, in the pFS-Sec24 complex structure, the phosphate group of phosphorylated S379 is recognized by the guanidinium groups of Sec24 residues R752 and R430, while the side chain of STING F378 docks into a hydrophobic cleft formed by Sec24 residues L498 and V748 (Figure 1N,O)."
+  },
+  {
+    "receptor_gene": "STING1",
+    "partner_kind": "protein",
+    "partner": "SEC24A",
+    "sentence": "The side chain of STING M368 engages in hydrophobic interactions with Sec24 residue Y436."
+  },
+  {
+    "receptor_gene": "STING1",
+    "partner_kind": "protein",
+    "partner": "SEC24A",
+    "sentence": "And the STING E369 interacts with Sec24 residue R750."
+  },
+  {
+    "receptor_gene": "STING1",
+    "partner_kind": "protein",
+    "partner": "SEC24A",
+    "sentence": "Using the crystal soaking strategy for structure determination, the Fourier difference electron density maps clearly identified two phosphorylated peptides bound to Sec24 B site, including the pSGME and pFS motifs (Figure 1L,N; Table S1, Supporting Information)."
+  }
+]

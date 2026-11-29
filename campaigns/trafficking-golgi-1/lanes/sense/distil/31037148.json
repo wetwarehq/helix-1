@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "KCNH2",
+    "partner_kind": "chemical",
+    "partner": "Berberine",
+    "sentence": "BBR can also block hERG channel directly via interacting with residues V625, Y652, and F656, respectively, in the central cavity of the channel 209 ."
+  },
+  {
+    "receptor_gene": "ALB",
+    "partner_kind": "chemical",
+    "partner": "Berberine",
+    "sentence": "BBR replaces bilirubin in binding to albumin (in nearly 10 times greater effect compared to phenylbutazone), so any BBR containing herbs should be avoided in jaundice in pregnant women and infants 35 ."
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "GLTP",
+    "partner_kind": "protein",
+    "partner": "VAPA",
+    "sentence": "The inability of \u0394FFAT-GLTP to interact with both VAPA and VAPB was validated using a pull-down assay using a truncated form of VAP lacking the short C-terminal transmembrane domain, expressed as a Glutathione-S-Transferase (GST) fusion protein called GST-MSP VAPA (44 kD) or GST-MSP VAPB (40 kD), Fig. 2 E)."
+  },
+  {
+    "receptor_gene": "GLTP",
+    "partner_kind": "protein",
+    "partner": "VAPB",
+    "sentence": "The inability of \u0394FFAT-GLTP to interact with both VAPA and VAPB was validated using a pull-down assay using a truncated form of VAP lacking the short C-terminal transmembrane domain, expressed as a Glutathione-S-Transferase (GST) fusion protein called GST-MSP VAPA (44 kD) or GST-MSP VAPB (40 kD), Fig. 2 E)."
+  }
+]

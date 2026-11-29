@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "MET",
+    "partner_kind": "protein",
+    "partner": "HGF",
+    "sentence": "During angiogenesis, MSCs release hepatocyte growth factor (HGF), which stimulates the c-Met receptor tyrosine kinase in endothelial cells to prompt the cells to release vascular endothelial growth factor (VEGF) and MMP-1 to drive proliferation and migration into the ECM [ 172 , 173 , 174 ]."
+  }
+]

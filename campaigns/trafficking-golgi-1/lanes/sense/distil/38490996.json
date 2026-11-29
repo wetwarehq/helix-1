@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "TANGO6",
+    "partner_kind": "protein",
+    "partner": "LRRC59",
+    "sentence": "Co-IP results indicated considerable interaction between TANGO6 and LRRC59 (Supplementary Fig. 4g)."
+  },
+  {
+    "receptor_gene": "TANGO6",
+    "partner_kind": "protein",
+    "partner": "NSF",
+    "sentence": "Co-IP results indicated that TANGO6 interacted with N-ethylmaleimide-sensitive fusion protein (NSF) (Supplementary Fig. 4c ), a key ATP enzyme involved in SNARE complex-mediated membrane fusion 38 ."
+  },
+  {
+    "receptor_gene": "TANGO6",
+    "partner_kind": "protein",
+    "partner": "KPNB1",
+    "sentence": "TANGO6 interacted and partly co-localized with karyopherin subunit beta-1 (KPNB1, an importin \u03b2 44 ) (Fig. 3l and Supplementary Fig. 4k ), and ablation of the TANGO6 NLS disrupted this interaction (Fig. 3m )."
+  },
+  {
+    "receptor_gene": "TANGO6",
+    "partner_kind": "protein",
+    "partner": "POLR2B",
+    "sentence": "Subsequent Co-IP experiments confirmed the strong interaction between TANGO6 and RPB2 (or vice versa) in HeLa and U251 cells (Fig. 4b and Supplementary Fig. 5e, f )."
+  }
+]

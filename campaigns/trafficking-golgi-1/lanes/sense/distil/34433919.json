@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "ACE2",
+    "partner_kind": "protein",
+    "partner": "spike protein",
+    "sentence": "The spike protein binds to its receptor on the host cell surface, angiotensin-converting enzyme 2 (ref. 118 )."
+  },
+  {
+    "receptor_gene": "STING1",
+    "partner_kind": "chemical",
+    "partner": "lipid A18-Iso5-2DC18",
+    "sentence": "Furthermore, the cyclic amine head group of the lipid A18-Iso5-2DC18 has been shown to strongly bind to the stimulator of interferon genes (STING) protein, resulting in dendritic cell maturation and potent antitumour immunity 60 ."
+  },
+  {
+    "receptor_gene": "TLR7",
+    "partner_kind": "chemical",
+    "partner": "mRNA",
+    "sentence": "TLR7 and TLR8 receptors bind to guanosine- or uridine-rich regions in mRNA and trigger the production of type I interferons, such as IFN\u03b1, that can block mRNA translation 24 ."
+  },
+  {
+    "receptor_gene": "TLR8",
+    "partner_kind": "chemical",
+    "partner": "mRNA",
+    "sentence": "TLR7 and TLR8 receptors bind to guanosine- or uridine-rich regions in mRNA and trigger the production of type I interferons, such as IFN\u03b1, that can block mRNA translation 24 ."
+  }
+]

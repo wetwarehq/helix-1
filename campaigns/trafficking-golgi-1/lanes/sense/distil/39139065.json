@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "SEC31A",
+    "partner_kind": "protein",
+    "partner": "SEC13",
+    "sentence": "Co-immunoprecipitation analysis also revealed that the Sec31a\u0394C352-GFP fusion protein partially retained the ability to form homodimers and bind with both wild-type Sec31a and Sec13 ( Fig. S4 )."
+  },
+  {
+    "receptor_gene": "SEC31A",
+    "partner_kind": "protein",
+    "partner": "SEC31A",
+    "sentence": "Co-immunoprecipitation analysis also revealed that the Sec31a\u0394C352-GFP fusion protein partially retained the ability to form homodimers and bind with both wild-type Sec31a and Sec13 ( Fig. S4 )."
+  }
+]

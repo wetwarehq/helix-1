@@ -1,0 +1,32 @@
+{
+  "rna": {
+    "id": "pmid:40117306",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Structural elucidation of how ARF small GTPases induce membrane tubulation for vesicle fission."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40117306%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:a2df3e66104acd1c165967f4692f9ec502b351058177e43923fc30b7b7c990a1"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:40117306"
+      }
+    ],
+    "key": "5f1bf442ec7e4fd887119ed873dcdc26",
+    "nonce": "0c362dfb0a535740ce5c3f17c90584a83c8cafa6b1e8aeb0e827f7170f9c0b9c",
+    "expires": "2026-11-29T06:42:59.355Z"
+  },
+  "status": 503,
+  "root": null,
+  "receipt": null,
+  "body": "{\"code\":\"unavailable\",\"id\":\"pmid:40117306\"}"
+}

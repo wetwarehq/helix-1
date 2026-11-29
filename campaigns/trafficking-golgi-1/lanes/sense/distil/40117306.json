@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "ARF6",
+    "partner_kind": "chemical",
+    "partner": "GTP",
+    "sentence": "The lattice structure was further verified by the detection of densities that correspond to GTP binding by ARF6 ( Fig. 1 C )."
+  },
+  {
+    "receptor_gene": "ARF1",
+    "partner_kind": "protein",
+    "partner": "ARFGAP1",
+    "sentence": "Interrogating the interaction between ARF1 and ARFGAP1, we found that it also was not affected by the ARF1 mutations ( SI Appendix , Fig. S9 D )."
+  }
+]

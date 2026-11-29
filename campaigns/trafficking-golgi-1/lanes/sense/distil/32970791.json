@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "RILP",
+    "partner_kind": "protein",
+    "partner": "FMR1",
+    "sentence": "While both cleaved and uncleaved RILP interact with FMR1, cRILP does so with more affinity ( Fig. 3 D )."
+  },
+  {
+    "receptor_gene": "RILP",
+    "partner_kind": "protein",
+    "partner": "HGS",
+    "sentence": "Interestingly, cRILP also interacts with hepatocyte growth factor\u2013regulated tyrosine kinase substrate (Hrs), a component of the ESCRT-0 complex."
+  },
+  {
+    "receptor_gene": "HGS",
+    "partner_kind": "protein",
+    "partner": "FMR1",
+    "sentence": "Under basal conditions, the interaction between FMR1 and Hrs was just barely detectible by immunoprecipitation ( Fig. 3 E )."
+  }
+]

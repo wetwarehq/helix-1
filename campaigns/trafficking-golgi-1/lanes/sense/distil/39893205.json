@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "EGFR",
+    "partner_kind": "protein",
+    "partner": "GPN3",
+    "sentence": "Our findings demonstrated an interaction between EGFR and GPN3 (Fig. 2B, C ), which was enhanced upon EGF stimulation (Fig. 2D )."
+  },
+  {
+    "receptor_gene": "EGFR",
+    "partner_kind": "protein",
+    "partner": "GPN3",
+    "sentence": "Additionally, an immunoprecipitation assay using endogenous proteins confirmed the interaction between GPN3 and EGFR (Fig. 2E )."
+  }
+]
