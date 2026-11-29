@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Internalization of Muscle-Specific Kinase Is Increased by Agrin and Independent of Kinase-Activity, Lrp4 and Dynamin."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35370548%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:fc7edf4c62c7fba93844a20ead488612fd83746db4d5a2beb26189e2eb046a31"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35370548"
+    }
+  ],
+  "root": "c2bb8e6c202b289a76b7e60bcd7825489dc06e9fd6ca58764ea555e4585c3af2"
+}

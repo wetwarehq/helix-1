@@ -1,0 +1,44 @@
+{
+  "page": "pmid:35370548",
+  "root": "c2bb8e6c202b289a76b7e60bcd7825489dc06e9fd6ca58764ea555e4585c3af2",
+  "receipt": {
+    "success": true,
+    "transaction": "c2bb8e6c202b289a76b7e60bcd7825489dc06e9fd6ca58764ea555e4585c3af2",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b75fdc7a8144c0e58db2c81e63f4ac5f3ea69899115a27d05bfeafc4f7188221",
+            "id": "pmid:35370548",
+            "root": "c2bb8e6c202b289a76b7e60bcd7825489dc06e9fd6ca58764ea555e4585c3af2",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T08:26:21.008Z"
+          },
+          "sig": "ePBNfZ5g_YKabdsLNzw8plvtDot6Pht208I4Q-O3EQBmXOGP8NjbgUBB0A4W1pMBmyT4XvRzpVVVX2AaCbGoBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Internalization of Muscle-Specific Kinase Is Increased by Agrin and Independent of Kinase-Activity, Lrp4 and Dynamin."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35370548%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:fc7edf4c62c7fba93844a20ead488612fd83746db4d5a2beb26189e2eb046a31"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35370548"
+    }
+  ]
+}
