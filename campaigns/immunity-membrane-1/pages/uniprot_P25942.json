@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Tumor necrosis factor receptor superfamily member 5"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P25942.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:755e56dc256f9ae1b33e4d6276c70490dd8418cb7dea787eb10e881b20ce78ae"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P25942"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "277"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P25942.json",
+        "field": "/sequence/length",
+        "digest": "sha256:27d719c754aacd492a6dc8a1b76619355abcf5ef473cbec02018d3c57ebbf0d5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P25942"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P29965"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40584901%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:99eab82ea8336267c830dca58476e0f7bc0905ae47ba4f0fbb85875dff7bd7b7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P25942",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "WkDCbot_hEpmbOoRB95QUjl5AyWD2EmA5-wjB3Uck9VQKmSOYD0vA90WCAJOnzcsw_rxk27C5uzBjslZz6nvBQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:40584901"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40584901%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:99eab82ea8336267c830dca58476e0f7bc0905ae47ba4f0fbb85875dff7bd7b7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P25942",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "PJ1RB6Eatq5QkXl_baDeoqeR9eoQIGkQ65tKBwzJ_uFxmQfk1ubbTpA2HfSvYmCAxjA2nT_tWTZsoPTtnwElDA"
+        }
+      ]
+    }
+  ],
+  "root": "c87f6a8e1637b0573217a9159f3f4154f2d0bef62a5f2d8dfa64fcb270cbc119"
+}
