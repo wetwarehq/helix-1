@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Systematic discovery of UFM1 receptors reveals a regulatory module in DNA repair directing non-homologous end-joining."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42297806%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:34501454f7235717ca3b8ae5d6fdb94a508e23117926506311c945b6675042ef"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42297806"
+    }
+  ],
+  "root": "d7abef7c9347ef792d0d22aeca6702569e7bb26f1fa57a2ed5e361883b8c4909"
+}
