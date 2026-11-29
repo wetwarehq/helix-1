@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Astrocytic phosphoprotein PEA-15"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q15121.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:c3e3c3b2c3f675d8d9ee82d5ed2e9ddcf705b6dc2d5a0d74c6db883d26027be6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q15121"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "130"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q15121.json",
+        "field": "/sequence/length",
+        "digest": "sha256:38d66d9692ac590000a91b03a88da1c88d51fab2b78f63171f553ecc551a0c6f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q15121"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P40337"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41958708%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:148ad70e2d50e7cb098549f3629e4d8fdd09269511304e8d545b8f2147af4410"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q15121",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "B10f66En2b5tfocapiavqRBugqZVWlKcfRGw5pmhUOb8uaIMpKv4aftM4Y2_cqqdrtd5xeDsCZ5ZrP_hxsJJBA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41958708"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41958708%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:148ad70e2d50e7cb098549f3629e4d8fdd09269511304e8d545b8f2147af4410"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q15121",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "kKn8-5nLOQRrq2zm2OxpCVfF2ZTYT93wf_bq1UBxrEpsbDbbrDqNNXLByn9r-5AcPop7Ut0qNFWuiVAaMqQCBQ"
+        }
+      ]
+    }
+  ],
+  "root": "4f8833150e4f3c4ada209cf1d8b9645940cd0ac4e7b6241d9c89de984cb8c59b"
+}
