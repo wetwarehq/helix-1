@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Muscarinic acetylcholine receptor M3"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P20309.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:8fa9c83f8cbc5ede41d644828417ebbb5256f458e71c81a450b1a11784073c2f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P20309"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "590"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P20309.json",
+        "field": "/sequence/length",
+        "digest": "sha256:e6fcc0253ed7a328a10eb6e2e1ad6abcad60c374c64dbac4b76da610085b43d8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P20309"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:28197"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36267287%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:93acfe5794793eec736ad8b3af0609f773ac440958a7ceedb087ef1ea1bf3ca3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P20309",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "GKmv6fgxwvxWzkqXsOfNSY7DeZMtvhAilFdtYNL0kbM5vV4hrpiJMwcCQItelG6LryMsshxm6jE6mzy7SHEyAA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:36267287"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36267287%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:93acfe5794793eec736ad8b3af0609f773ac440958a7ceedb087ef1ea1bf3ca3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P20309",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Wbx1iTCMdx2miw2_7bL3sc60PV_XBLXTs51LZ4Qzu1JpwOerXrfZ9f5ltL_D_12TT7mY6zpEFRR-1ug4C3_gDw"
+        }
+      ]
+    }
+  ],
+  "root": "f58799ae326967ff4465e19cee05fd22e847532ff4184d0f0a17f38a3d1c751c"
+}

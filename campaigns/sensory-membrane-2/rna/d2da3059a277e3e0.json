@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:P20309",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Muscarinic acetylcholine receptor M3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P20309.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:8fa9c83f8cbc5ede41d644828417ebbb5256f458e71c81a450b1a11784073c2f"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P20309"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "590"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P20309.json",
+          "field": "/sequence/length",
+          "digest": "sha256:e6fcc0253ed7a328a10eb6e2e1ad6abcad60c374c64dbac4b76da610085b43d8"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P20309"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "chebi:28197"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36267287%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:93acfe5794793eec736ad8b3af0609f773ac440958a7ceedb087ef1ea1bf3ca3"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P20309",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "GKmv6fgxwvxWzkqXsOfNSY7DeZMtvhAilFdtYNL0kbM5vV4hrpiJMwcCQItelG6LryMsshxm6jE6mzy7SHEyAA"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:36267287"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36267287%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:93acfe5794793eec736ad8b3af0609f773ac440958a7ceedb087ef1ea1bf3ca3"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P20309",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "Wbx1iTCMdx2miw2_7bL3sc60PV_XBLXTs51LZ4Qzu1JpwOerXrfZ9f5ltL_D_12TT7mY6zpEFRR-1ug4C3_gDw"
+          }
+        ]
+      }
+    ],
+    "key": "a78620f8aefe4eb6986aa43ee8a77d13",
+    "nonce": "65e56104c2eff684dcc268c61802cbc8fd9ea3baefafc88e247325b4f9a584f8",
+    "expires": "2026-11-29T08:25:21.089Z"
+  },
+  "status": 200,
+  "root": "f58799ae326967ff4465e19cee05fd22e847532ff4184d0f0a17f38a3d1c751c",
+  "receipt": {
+    "success": true,
+    "transaction": "f58799ae326967ff4465e19cee05fd22e847532ff4184d0f0a17f38a3d1c751c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5808302ce9c6aecc8b7fac14c66a0053e4a79828915557d04897c8dbde9ec441",
+            "id": "uniprot:P20309",
+            "root": "f58799ae326967ff4465e19cee05fd22e847532ff4184d0f0a17f38a3d1c751c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T08:20:24.087Z"
+          },
+          "sig": "OZhYGmyN8F8qsQxobJADWuLodYRV65Azxh38PNzKSlY3eue8SftCRs3tu8YPsDBiv8MHSS1FqjKMjwPzIdZKDA"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:P20309`\nname: `Muscarinic acetylcholine receptor M3`\nroot: `f58799ae326967ff4465e19cee05fd22e847532ff4184d0f0a17f38a3d1c751c`\n\n## Facts\n- `uniprot:P20309` is named `Muscarinic acetylcholine receptor M3`\n- `uniprot:P20309` has length `590`\n- `uniprot:P20309` binds [`chebi:28197`](/wiki/chebi:28197)\n- `uniprot:P20309` cites [`pmid:36267287`](/wiki/pmid:36267287)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: f58799ae326967ff4465e19cee05fd22e847532ff4184d0f0a17f38a3d1c751c\nlicence: MIT\n"
+}
