@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:O75150",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "E3 ubiquitin-protein ligase BRE1B"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/O75150.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:4ec2bd20e9f91aca9ef0ae056f06500ee56ba303be0ce626460851e7167207eb"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:O75150"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "1001"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/O75150.json",
+          "field": "/sequence/length",
+          "digest": "sha256:fe675fe7aaee830b6fed09b64e034f84dcbdaeb429d9cccd4ebb90e15af8dd71"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:O75150"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:Q9BTA9"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41533567%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:dbd193610e38de9d69d22edc4c5647286c7126e97fb504890115ef784cfbcea5"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:O75150",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "Cz2kM4ZxxPhP7wYnNBkXK2XEPSC6yyZFXl7DaYuCYwXUf_KcqGs0KpqJFuxGLriEkEi0HYOfutkAEoimjcYECA"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:41533567"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41533567%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:dbd193610e38de9d69d22edc4c5647286c7126e97fb504890115ef784cfbcea5"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:O75150",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "mGVQg_m3SOv0oOARRUMHAsef9HOd-CknDwB0VfdF1QZmpnl9v4UpH9JGVIwi-2qHDNL-CwOlppblXj58ZOhhDQ"
+          }
+        ]
+      }
+    ],
+    "key": "d3b99263ff9e424c99742f300e8ead61",
+    "nonce": "e16c32352da4079fb6aa6a322efae37a3eb8037d03f2ea6988a5ab924f0d4dd8",
+    "expires": "2026-11-29T05:52:52.428Z"
+  },
+  "status": 200,
+  "root": "083cd518af0ec3d62a695b563165252b72436a542105d33b8f0d68e511c6232f",
+  "receipt": {
+    "success": true,
+    "transaction": "083cd518af0ec3d62a695b563165252b72436a542105d33b8f0d68e511c6232f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "29fa4484ca9c140c8c6ecfb03de840fc6c6d52e06bb16bc534c0e7367b2fc50f",
+            "id": "uniprot:O75150",
+            "root": "083cd518af0ec3d62a695b563165252b72436a542105d33b8f0d68e511c6232f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:47:55.564Z"
+          },
+          "sig": "v2p5eUjP5mhFMVXaLX7XXmFOChJiRGT_on-_nVbqK16ONsm_PLACrFrAZuqLsWkg1nA85PnKz2nMUIiVbiGwBg"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:O75150`\nname: `E3 ubiquitin-protein ligase BRE1B`\nroot: `083cd518af0ec3d62a695b563165252b72436a542105d33b8f0d68e511c6232f`\n\n## Facts\n- `uniprot:O75150` is named `E3 ubiquitin-protein ligase BRE1B`\n- `uniprot:O75150` has length `1001`\n- `uniprot:O75150` binds [`uniprot:Q9BTA9`](/wiki/uniprot:Q9BTA9)\n- `uniprot:O75150` cites [`pmid:41533567`](/wiki/pmid:41533567)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 083cd518af0ec3d62a695b563165252b72436a542105d33b8f0d68e511c6232f\nlicence: MIT\n"
+}
