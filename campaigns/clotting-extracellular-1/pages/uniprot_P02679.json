@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Fibrinogen gamma chain"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P02679.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:8d93c8029718eaf98262f71f698b0777a254abce43bd22f00e2208c10e93291d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P02679"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "453"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P02679.json",
+        "field": "/sequence/length",
+        "digest": "sha256:d83c7ee736be931d85b78a4a60881ced3ff9a31bb417804e45b1d30de40f94f2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P02679"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P11215"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41408289%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:392ad83b67e9ef4616522f4a86f9a68b14a6fcd704b6bde627a6b3fd58586eef"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P02679",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "DOqTW6VkOPKTEcbvIoslAfBRDvF_zwLfifLGPjrrprPakHoyAOL55vjlY84J_nnodfBUi2Sv0swtcweU-6R8Aw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41408289"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41408289%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:392ad83b67e9ef4616522f4a86f9a68b14a6fcd704b6bde627a6b3fd58586eef"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P02679",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "u1ELd5Dv0RyXZo99LhE8SL_G5v5DTRw-OQEB01mNJdbQRYp7worYHeFt2XUil8Tt_UV3VCQEtN3kpgQP8ZUGDw"
+        }
+      ]
+    }
+  ],
+  "root": "b68ab7697bf4a3309779f00e328fb8e0c75cfdf99380471930853c9db3f2f38e"
+}

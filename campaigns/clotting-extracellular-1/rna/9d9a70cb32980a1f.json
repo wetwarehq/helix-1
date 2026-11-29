@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:P02679",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Fibrinogen gamma chain"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P02679.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:8d93c8029718eaf98262f71f698b0777a254abce43bd22f00e2208c10e93291d"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P02679"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "453"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P02679.json",
+          "field": "/sequence/length",
+          "digest": "sha256:d83c7ee736be931d85b78a4a60881ced3ff9a31bb417804e45b1d30de40f94f2"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P02679"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:P11215"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41408289%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:392ad83b67e9ef4616522f4a86f9a68b14a6fcd704b6bde627a6b3fd58586eef"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P02679",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "DOqTW6VkOPKTEcbvIoslAfBRDvF_zwLfifLGPjrrprPakHoyAOL55vjlY84J_nnodfBUi2Sv0swtcweU-6R8Aw"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:41408289"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41408289%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:392ad83b67e9ef4616522f4a86f9a68b14a6fcd704b6bde627a6b3fd58586eef"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P02679",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "u1ELd5Dv0RyXZo99LhE8SL_G5v5DTRw-OQEB01mNJdbQRYp7worYHeFt2XUil8Tt_UV3VCQEtN3kpgQP8ZUGDw"
+          }
+        ]
+      }
+    ],
+    "key": "4eebca7cac924d708b5f53403274019d",
+    "nonce": "b376b688a6a54ac38a98135a61a3b10275b5a8f7273ef0de01c60b767fc41d8b",
+    "expires": "2026-11-29T07:23:28.799Z"
+  },
+  "status": 200,
+  "root": "b68ab7697bf4a3309779f00e328fb8e0c75cfdf99380471930853c9db3f2f38e",
+  "receipt": {
+    "success": true,
+    "transaction": "b68ab7697bf4a3309779f00e328fb8e0c75cfdf99380471930853c9db3f2f38e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "3cc1867593117e48dec31c98482b7c1d4483157d8929dfbc86c84f017960b88b",
+            "id": "uniprot:P02679",
+            "root": "b68ab7697bf4a3309779f00e328fb8e0c75cfdf99380471930853c9db3f2f38e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T07:18:29.985Z"
+          },
+          "sig": "ayd4b1sex4zzfTMnykgebvtt4WfpUfW_hIINuoEL2Qd5IfDl0yVRRhOvcePQWLX5rburYZwvEZpvKnS8G_JaCA"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:P02679`\nname: `Fibrinogen gamma chain`\nroot: `b68ab7697bf4a3309779f00e328fb8e0c75cfdf99380471930853c9db3f2f38e`\n\n## Facts\n- `uniprot:P02679` is named `Fibrinogen gamma chain`\n- `uniprot:P02679` has length `453`\n- `uniprot:P02679` binds [`uniprot:P11215`](/wiki/uniprot:P11215)\n- `uniprot:P02679` cites [`pmid:41408289`](/wiki/pmid:41408289)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: b68ab7697bf4a3309779f00e328fb8e0c75cfdf99380471930853c9db3f2f38e\nlicence: MIT\n"
+}
