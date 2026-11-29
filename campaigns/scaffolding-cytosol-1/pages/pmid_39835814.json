@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "RNASEK interacting with PEDV structural proteins facilitates virus entry via clathrin-mediated endocytosis."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39835814%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:6b2ca82ec612bfe0295b52febdcb4dcf94ba5ed6a72befa330e1ed76f1f826d6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39835814"
+    }
+  ],
+  "root": "491b40beb04eb4b008be2adb018ebf7305178e26d5a5e5c19c3a74e5ce97430b"
+}

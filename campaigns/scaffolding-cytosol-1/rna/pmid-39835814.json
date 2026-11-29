@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:39835814",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "RNASEK interacting with PEDV structural proteins facilitates virus entry via clathrin-mediated endocytosis."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39835814%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:6b2ca82ec612bfe0295b52febdcb4dcf94ba5ed6a72befa330e1ed76f1f826d6"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:39835814"
+      }
+    ],
+    "key": "9144fd5b026a44f9838f7491a686594b",
+    "nonce": "919aa1bdda9789710b5a54e4dce9026bd4406a79930f5a770a4d7f75354c19cc",
+    "expires": "2026-11-29T05:17:02.547Z"
+  },
+  "status": 200,
+  "root": "491b40beb04eb4b008be2adb018ebf7305178e26d5a5e5c19c3a74e5ce97430b",
+  "receipt": {
+    "success": true,
+    "transaction": "491b40beb04eb4b008be2adb018ebf7305178e26d5a5e5c19c3a74e5ce97430b",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c39f6a232e2e871ef4883e0c354acff3980d0e970e20a43879c3acf33b3b993b",
+            "id": "pmid:39835814",
+            "root": "491b40beb04eb4b008be2adb018ebf7305178e26d5a5e5c19c3a74e5ce97430b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:12:03.583Z"
+          },
+          "sig": "fZQ3j4RlARgRTK5Bp11L5PWEe6YVayhAoghfnG6zf9Xb741GoNKfUZHzy3Ysz4F1Mg-WusHXohMlZbD10x6-BQ"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:39835814`\nname: `RNASEK interacting with PEDV structural proteins facilitates virus entry via clathrin-mediated endocytosis.`\nroot: `491b40beb04eb4b008be2adb018ebf7305178e26d5a5e5c19c3a74e5ce97430b`\n\n## Facts\n- `pmid:39835814` is named `RNASEK interacting with PEDV structural proteins facilitates virus entry via clathrin-mediated endocytosis.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 491b40beb04eb4b008be2adb018ebf7305178e26d5a5e5c19c3a74e5ce97430b\nlicence: MIT\n"
+}
