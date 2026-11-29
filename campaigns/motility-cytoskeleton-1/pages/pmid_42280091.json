@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Effects of Cardiomyopathic Mutations on the Cytoplasmic Tropomyosin Isoform Tpm1.7."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42280091%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:ecf03bc4a733fd68803de280e4239c29502137bb97f171e77557a33dadeaa592"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42280091"
+    }
+  ],
+  "root": "eae29c29a55c3ea5260b700ce5e541cdb4e8ebd87b52e1e6031a4b88102555cc"
+}
