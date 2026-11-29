@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:35677775",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Insight into the nucleoside transport and inhibition of human ENT1."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35677775%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:a739fb61714c71852c05f3d5873905ca4a8d1c1cad8ccc9d8c891f0f13a74904"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:35677775"
+      }
+    ],
+    "key": "2a9f0bcb70c649d68d008b6dca0c2f66",
+    "nonce": "c52d2d91ca1514069fd6bd964a884089989549d1d5218e5b13bda633bb62689d",
+    "expires": "2026-11-29T08:50:47.629Z"
+  },
+  "status": 200,
+  "root": "43286b695d39e2a66df7bc48eaec0fdf6618c316e750fb4db85e546b4f011bb7",
+  "receipt": {
+    "success": true,
+    "transaction": "43286b695d39e2a66df7bc48eaec0fdf6618c316e750fb4db85e546b4f011bb7",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5f5a2856df74740e2fff51bae012aa500e7fb5f2d47225ce4d565dc135a54b20",
+            "id": "pmid:35677775",
+            "root": "43286b695d39e2a66df7bc48eaec0fdf6618c316e750fb4db85e546b4f011bb7",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T08:45:51.729Z"
+          },
+          "sig": "KaVWJ0uuFzIO-zbx0tm2jS6X32D_OhmgxoBcUuWN6Vv68z1WORLlvAYtv6BOaNcxOBujfqEtZqIVNzEzSQWZBg"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:35677775`\nname: `Insight into the nucleoside transport and inhibition of human ENT1.`\nroot: `43286b695d39e2a66df7bc48eaec0fdf6618c316e750fb4db85e546b4f011bb7`\n\n## Facts\n- `pmid:35677775` is named `Insight into the nucleoside transport and inhibition of human ENT1.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 43286b695d39e2a66df7bc48eaec0fdf6618c316e750fb4db85e546b4f011bb7\nlicence: MIT\n"
+}
