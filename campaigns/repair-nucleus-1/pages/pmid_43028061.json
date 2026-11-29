@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "DNA Repair Pathways as Determinants of PARP Inhibitor Resistance and Therapeutic Targets in Cancer."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:43028061%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:5faada0fad0085fd8d2e982ff9cc3bc0c4020012b8d300c71f4887caaf77d1a4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:43028061"
+    }
+  ],
+  "root": "760dd0dca5b6c75a3acf97227280a311d17999ca902f423e853b633fd58dfba0"
+}

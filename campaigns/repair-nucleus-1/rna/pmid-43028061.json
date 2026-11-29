@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:43028061",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "DNA Repair Pathways as Determinants of PARP Inhibitor Resistance and Therapeutic Targets in Cancer."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:43028061%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:5faada0fad0085fd8d2e982ff9cc3bc0c4020012b8d300c71f4887caaf77d1a4"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:43028061"
+      }
+    ],
+    "key": "18e2125bb0914c6d97df630fe22813bd",
+    "nonce": "f10d72d18d363cb1e0a128a3b1f19ae8f3202232512967f95968cc98a4b9cbdb",
+    "expires": "2026-11-29T06:02:12.301Z"
+  },
+  "status": 200,
+  "root": "760dd0dca5b6c75a3acf97227280a311d17999ca902f423e853b633fd58dfba0",
+  "receipt": {
+    "success": true,
+    "transaction": "760dd0dca5b6c75a3acf97227280a311d17999ca902f423e853b633fd58dfba0",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5f9bf013493d1df285f36f6bd8df0ba9ba97ec3af41d0024bc573dfcb41dcee2",
+            "id": "pmid:43028061",
+            "root": "760dd0dca5b6c75a3acf97227280a311d17999ca902f423e853b633fd58dfba0",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:57:13.226Z"
+          },
+          "sig": "BjQQwSnDtyLYIYfh0dD9em9Ie_LXFobvktko94uKt7DTTb1xVSoiuxPn1mhuuLCXFa2q9PMwsyo4v2ZHhMmTAQ"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:43028061`\nname: `DNA Repair Pathways as Determinants of PARP Inhibitor Resistance and Therapeutic Targets in Cancer.`\nroot: `760dd0dca5b6c75a3acf97227280a311d17999ca902f423e853b633fd58dfba0`\n\n## Facts\n- `pmid:43028061` is named `DNA Repair Pathways as Determinants of PARP Inhibitor Resistance and Therapeutic Targets in Cancer.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 760dd0dca5b6c75a3acf97227280a311d17999ca902f423e853b633fd58dfba0\nlicence: MIT\n"
+}
