@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Fibrin-bound thrombin determines clot structure and blood thrombogenicity in normofibrinogenemia and dysfibrinogenemia."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41641643%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:8e49a63cf0fa32f25224443093eb12435e7d1b9c8738663b6f0419590dbbf1ed"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41641643"
+    }
+  ],
+  "root": "9b8c0c9af6f743150b6350f63eef37b09c05af66b940609a9421fe6801d0b1c2"
+}

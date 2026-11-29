@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41641643",
+  "root": "9b8c0c9af6f743150b6350f63eef37b09c05af66b940609a9421fe6801d0b1c2",
+  "receipt": {
+    "success": true,
+    "transaction": "9b8c0c9af6f743150b6350f63eef37b09c05af66b940609a9421fe6801d0b1c2",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1e337ae709311b5f6a41c546dc673d46de855008e2575dd79f4af7a8694509d6",
+            "id": "pmid:41641643",
+            "root": "9b8c0c9af6f743150b6350f63eef37b09c05af66b940609a9421fe6801d0b1c2",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T07:20:18.351Z"
+          },
+          "sig": "6PSyAE2enygZfRXx4pIN6aRjKsax0I70n2lHBPk_ixZggPao-b-6pHigwER6rTOQQX7Qmnf0M8-NrpYMDvXvCA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Fibrin-bound thrombin determines clot structure and blood thrombogenicity in normofibrinogenemia and dysfibrinogenemia."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41641643%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:8e49a63cf0fa32f25224443093eb12435e7d1b9c8738663b6f0419590dbbf1ed"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41641643"
+    }
+  ]
+}
