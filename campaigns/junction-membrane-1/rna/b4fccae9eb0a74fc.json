@@ -1,0 +1,161 @@
+{
+  "rna": {
+    "id": "uniprot:Q07157",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Tight junction protein 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q07157.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:7d132e7443011cd8225ff6eb180709949c89a18486e0a0d7adf892594fc049e3"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q07157"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "1748"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q07157.json",
+          "field": "/sequence/length",
+          "digest": "sha256:03d0925ac4f53b4b02d68e21baf79305bf3f65ee4c01d3111a6aa04f704efaeb"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q07157"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:Q9GZQ8"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:43054077%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:96875cdace3d566d590c707b2afde08264facc370ed3995ee78cf25e2fa85631"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q07157",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "v5r31vAQOApkT4vn1nHv8hjAAlb-Wkf7_cnZtl6Kmntpo6HdicW0P9FS75A2-GLeXIn_EO5icJYzX1jUqPhuAQ"
+          }
+        ]
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:Q9H792"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:43011332%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:60bb6ed5f705ec824fd224afdb168ed280d2e40d4f52b5afbb037cd8a7428fbf"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q07157",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "WfI7BJsNQImgXoydEIHjCP1ZODfakI6roZrdk2Uyiomx2YckRtjd_x7JcsTP184N1e_8hUqvhxR_AX9jsp2mDA"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:43011332"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:43011332%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:60bb6ed5f705ec824fd224afdb168ed280d2e40d4f52b5afbb037cd8a7428fbf"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q07157",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "rWCXn71_wqXz9W9t6LAEclJOuTsLE_oFbhm3iJ_BOBctRQb5za2ze6FFXZ5Ys0oKyg6gaMzBEWwASW1T_kC5CA"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:43054077"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:43054077%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:96875cdace3d566d590c707b2afde08264facc370ed3995ee78cf25e2fa85631"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q07157",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "5UOPbDZgxFOKjISbnn7jsrKOncrLeOarTThvd-U3ZKlE54DG9TRzy_ie_sorq6_Ky-O8JLU8QGsS4LmfrrWsAw"
+          }
+        ]
+      }
+    ],
+    "key": "f0da57d59bd542fdae1bb7749d64139e",
+    "nonce": "a07732c12c7e5fb1912d229509c66083c2e183bdbb4039a38343ca6be75fedef",
+    "expires": "2026-11-29T07:58:27.262Z"
+  },
+  "status": 200,
+  "root": "f54ba75881c4bf45e5bac6604f08ae23d33de46f015bbd1436aa2d793b1e2f38",
+  "receipt": {
+    "success": true,
+    "transaction": "f54ba75881c4bf45e5bac6604f08ae23d33de46f015bbd1436aa2d793b1e2f38",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "549efefb01496709a708d02b664bc13ae3c7363933ef11469412bae809c7204b",
+            "id": "uniprot:Q07157",
+            "root": "f54ba75881c4bf45e5bac6604f08ae23d33de46f015bbd1436aa2d793b1e2f38",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T07:53:38.297Z"
+          },
+          "sig": "x6jO2AvGgAZOv6l28RUsWEgMpArdnFlJ4Zk63osb0Juuey_aGTJpucH9Miyprwpd8CyL_yn9ixWl-KmDeneuCQ"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:Q07157`\nname: `Tight junction protein 1`\nroot: `f54ba75881c4bf45e5bac6604f08ae23d33de46f015bbd1436aa2d793b1e2f38`\n\n## Facts\n- `uniprot:Q07157` is named `Tight junction protein 1`\n- `uniprot:Q07157` has length `1748`\n- `uniprot:Q07157` binds [`uniprot:Q9GZQ8`](/wiki/uniprot:Q9GZQ8)\n- `uniprot:Q07157` binds [`uniprot:Q9H792`](/wiki/uniprot:Q9H792)\n- `uniprot:Q07157` cites [`pmid:43011332`](/wiki/pmid:43011332)\n- `uniprot:Q07157` cites [`pmid:43054077`](/wiki/pmid:43054077)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: f54ba75881c4bf45e5bac6604f08ae23d33de46f015bbd1436aa2d793b1e2f38\nlicence: MIT\n"
+}
