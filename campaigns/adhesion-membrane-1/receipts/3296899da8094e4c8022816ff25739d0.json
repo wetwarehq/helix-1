@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P48960",
+  "root": "873fbd2093df071de794cdf9541d62453cb86aa33f0b0c4e6443dc3b15346004",
+  "receipt": {
+    "success": true,
+    "transaction": "873fbd2093df071de794cdf9541d62453cb86aa33f0b0c4e6443dc3b15346004",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "86ecd49ec2465d552665c7049f24368c67ec865193799656de7c02930e6ec0e6",
+            "id": "uniprot:P48960",
+            "root": "873fbd2093df071de794cdf9541d62453cb86aa33f0b0c4e6443dc3b15346004",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:48:59.555Z"
+          },
+          "sig": "renaL5woN-1BsqK0bWRoS-nnG0ykBAxEwWN0rTcR_xRZiOFU-OeUvpKVn0yP2luV9cMXih12thwYgFhoPZx9Dg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Adhesion G protein-coupled receptor E5"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P48960.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:98e0ae691e4b1dea775b88a2590ca4f505d0842d757ba23de909346ce5f7f1a2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P48960"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "835"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P48960.json",
+        "field": "/sequence/length",
+        "digest": "sha256:a5af16fb4a4856cc3f8530b5214830a85103fb5a515b39b93e652c0a142363ee"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P48960"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P08174"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41895071%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:f8555c2ee282883db5b36aca5b636d8a2ba7b96fe2eca50a747d3832ac266239"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P48960",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "yS-85UMj2H3n8v_jCAkOwK-Lwfgxh9izqZPrITL_3xzwkK6cApOLvmeKCOx8Ut7Sc3-Xv1egFXWq90uLF8-lAw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41895071"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41895071%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:f8555c2ee282883db5b36aca5b636d8a2ba7b96fe2eca50a747d3832ac266239"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P48960",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "enyPpZKqM8HEc0Pq7xkP1JugGDAFgU96V92vEqnl3RU38JLVA0FHU10u7He6WBykFoPkJLaeA0dHSQryC7oDDw"
+        }
+      ]
+    }
+  ]
+}
