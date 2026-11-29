@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Deletion of a YEDL sequence in SLC35D3 perturbs its targeting to platelet dense granule precursors."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42463053%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:6f7e4e5cebc21fa42f11bb611bf38197c3698899638ae6e1177b5e2746be2330"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42463053"
+    }
+  ],
+  "root": "22a82698a294020c52d0775e966e1c488178e6b1a6479464b8f2f4e2f5f037d3"
+}

@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:42463053",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Deletion of a YEDL sequence in SLC35D3 perturbs its targeting to platelet dense granule precursors."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42463053%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:6f7e4e5cebc21fa42f11bb611bf38197c3698899638ae6e1177b5e2746be2330"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:42463053"
+      }
+    ],
+    "key": "7a47f1c16017402cb9c9e5df1854e81c",
+    "nonce": "4c1c76dfd4f2e7f0ca9fab4319fdfc90132d546287449a68f8db76eb2359a9bf",
+    "expires": "2026-11-29T05:19:57.031Z"
+  },
+  "status": 200,
+  "root": "22a82698a294020c52d0775e966e1c488178e6b1a6479464b8f2f4e2f5f037d3",
+  "receipt": {
+    "success": true,
+    "transaction": "22a82698a294020c52d0775e966e1c488178e6b1a6479464b8f2f4e2f5f037d3",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "14bd1a0c87cd56afba52281414ce1b020aacfb3608b99e97fda9686851c57066",
+            "id": "pmid:42463053",
+            "root": "22a82698a294020c52d0775e966e1c488178e6b1a6479464b8f2f4e2f5f037d3",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:14:57.708Z"
+          },
+          "sig": "dRyZCZvM_yJpO-RZFWz_-TiLTdOOCy0p180NSnxc1dNdfVBoiPA2xyYoHgJcR-UwT0LKEeS3_-u5n2R5u9O2Cw"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:42463053`\nname: `Deletion of a YEDL sequence in SLC35D3 perturbs its targeting to platelet dense granule precursors.`\nroot: `22a82698a294020c52d0775e966e1c488178e6b1a6479464b8f2f4e2f5f037d3`\n\n## Facts\n- `pmid:42463053` is named `Deletion of a YEDL sequence in SLC35D3 perturbs its targeting to platelet dense granule precursors.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 22a82698a294020c52d0775e966e1c488178e6b1a6479464b8f2f4e2f5f037d3\nlicence: MIT\n"
+}
