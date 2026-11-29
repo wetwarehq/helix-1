@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P63244",
+  "root": "37070bf337f78ae16b841d8da7d0375b0ef46e84971394851ccd293da03baa58",
+  "receipt": {
+    "success": true,
+    "transaction": "37070bf337f78ae16b841d8da7d0375b0ef46e84971394851ccd293da03baa58",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e73fe3a46be328aaf53e666354d9df03e9fc5e013deb5ffa46f6a2841fe4f635",
+            "id": "uniprot:P63244",
+            "root": "37070bf337f78ae16b841d8da7d0375b0ef46e84971394851ccd293da03baa58",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T04:59:52.048Z"
+          },
+          "sig": "UAAaVyjqBc_iJllcpezHNi3Oy6uXuCChNl5T5Pql8E4Difc_hBczSNRsVlsmmuwffO8SVKqPDkzVG704qu-TAQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Small ribosomal subunit protein RACK1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P63244.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:ce7aee4fa30b9bc0bf110a46f9e0c84abf8944fef87ec4b944c685e84a038456"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P63244"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "317"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P63244.json",
+        "field": "/sequence/length",
+        "digest": "sha256:8d1ede4f889e0ed6f0823d8c1821905b9de37a0f851dc270df0dbf72b3c93641"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P63244"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P40763"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39024388%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:da7e2911fee60597cda97ac9273d67f40acd229a30721d3985399a7c65435115"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P63244",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "1BdT76Imdym-woINffVRTRcL8XrkA-90ofHiqGEABt8V9uc80H9t9oPUAR4FeXpBSJ0H-Q737X6DDYyp3OwWBw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:39024388"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39024388%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:da7e2911fee60597cda97ac9273d67f40acd229a30721d3985399a7c65435115"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P63244",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "YYWFejDAs4JEkWGuoZLXnIbctos4vIwdn-8NFajZ3iFZmcPNKBvWZH2cCMAly8j7B4RVxRfBTrQBxznFD1eXBg"
+        }
+      ]
+    }
+  ]
+}
