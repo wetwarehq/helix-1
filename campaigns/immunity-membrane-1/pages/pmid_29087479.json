@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "STCRDab: the structural T-cell receptor database."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:29087479%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:388bf1e980813c0cf98cc74cfe11197864d34aa87922e88bdc27b3fda791cef4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:29087479"
+    }
+  ],
+  "root": "2006147f637a2270a44d9d82855beb5ba2d6bd8db46a8496da405ff2179f637b"
+}

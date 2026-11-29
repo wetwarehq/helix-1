@@ -1,0 +1,44 @@
+{
+  "page": "pmid:29087479",
+  "root": "2006147f637a2270a44d9d82855beb5ba2d6bd8db46a8496da405ff2179f637b",
+  "receipt": {
+    "success": true,
+    "transaction": "2006147f637a2270a44d9d82855beb5ba2d6bd8db46a8496da405ff2179f637b",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "25f64f2265ab4b8231c7b69968db2045f90358fbc6c2a0539d41c7f4a1fdbed3",
+            "id": "pmid:29087479",
+            "root": "2006147f637a2270a44d9d82855beb5ba2d6bd8db46a8496da405ff2179f637b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T04:05:55.738Z"
+          },
+          "sig": "iHDIoZrsWCotVSGoW9UKPVYyZHhC-GoH6VBJMDBoFqZQ_K3hcZu0VFJyc0TO33I6iF7pFwrJ2To_Z736HNdhDw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "STCRDab: the structural T-cell receptor database."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:29087479%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:388bf1e980813c0cf98cc74cfe11197864d34aa87922e88bdc27b3fda791cef4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:29087479"
+    }
+  ]
+}
