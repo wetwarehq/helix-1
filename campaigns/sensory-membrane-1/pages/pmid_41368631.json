@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Recent advances in gut microbiota metabolite regulation of hepatic pregnane X receptor."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41368631%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:1cfadb08d2e046433afb02c877317f7cde02d98f63092a548a56ac4a690633bc"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41368631"
+    }
+  ],
+  "root": "de17a7f5ad995499ec9c858f89e4cd14ead170d7b382a8b794d54e906d4850b3"
+}
