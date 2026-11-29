@@ -1,0 +1,44 @@
+{
+  "page": "pmid:42525956",
+  "root": "c497ddd2e28715023375c9284ed7bdb31bc1b3ef1c5a1a1f61538e139e351b4e",
+  "receipt": {
+    "success": true,
+    "transaction": "c497ddd2e28715023375c9284ed7bdb31bc1b3ef1c5a1a1f61538e139e351b4e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d48d906bd73bddccbeb48b39c213de1518218aef177835f734ff19082f7e68d9",
+            "id": "pmid:42525956",
+            "root": "c497ddd2e28715023375c9284ed7bdb31bc1b3ef1c5a1a1f61538e139e351b4e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:56:30.546Z"
+          },
+          "sig": "oBTuTg2Y5b1QtTs-tuLcxORpdgG-oknklWHRKgCv8l5HxIvGT2tth-Npa_WDffw-UdsPqJE9Mh8BtEJ1-4RCDw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Mechanosensors Collaborate to Regulate DNA Damage Repair in Hepatocellular Carcinoma."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42525956%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:846a0e10a2a409d1b9b74fc20059eab201b49e5ef7c374eb67e7c94602148e65"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42525956"
+    }
+  ]
+}

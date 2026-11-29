@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Mechanosensors Collaborate to Regulate DNA Damage Repair in Hepatocellular Carcinoma."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42525956%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:846a0e10a2a409d1b9b74fc20059eab201b49e5ef7c374eb67e7c94602148e65"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42525956"
+    }
+  ],
+  "root": "c497ddd2e28715023375c9284ed7bdb31bc1b3ef1c5a1a1f61538e139e351b4e"
+}

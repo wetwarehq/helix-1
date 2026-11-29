@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:42525956",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Mechanosensors Collaborate to Regulate DNA Damage Repair in Hepatocellular Carcinoma."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42525956%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:846a0e10a2a409d1b9b74fc20059eab201b49e5ef7c374eb67e7c94602148e65"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:42525956"
+      }
+    ],
+    "key": "0acd78841de34355a129772ebebd4390",
+    "nonce": "316fcd55514e8c699df19df35fcf956691f266feb9087b64220237109c141c75",
+    "expires": "2026-11-29T06:01:25.453Z"
+  },
+  "status": 200,
+  "root": "c497ddd2e28715023375c9284ed7bdb31bc1b3ef1c5a1a1f61538e139e351b4e",
+  "receipt": {
+    "success": true,
+    "transaction": "c497ddd2e28715023375c9284ed7bdb31bc1b3ef1c5a1a1f61538e139e351b4e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d48d906bd73bddccbeb48b39c213de1518218aef177835f734ff19082f7e68d9",
+            "id": "pmid:42525956",
+            "root": "c497ddd2e28715023375c9284ed7bdb31bc1b3ef1c5a1a1f61538e139e351b4e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:56:30.546Z"
+          },
+          "sig": "oBTuTg2Y5b1QtTs-tuLcxORpdgG-oknklWHRKgCv8l5HxIvGT2tth-Npa_WDffw-UdsPqJE9Mh8BtEJ1-4RCDw"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:42525956`\nname: `Mechanosensors Collaborate to Regulate DNA Damage Repair in Hepatocellular Carcinoma.`\nroot: `c497ddd2e28715023375c9284ed7bdb31bc1b3ef1c5a1a1f61538e139e351b4e`\n\n## Facts\n- `pmid:42525956` is named `Mechanosensors Collaborate to Regulate DNA Damage Repair in Hepatocellular Carcinoma.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: c497ddd2e28715023375c9284ed7bdb31bc1b3ef1c5a1a1f61538e139e351b4e\nlicence: MIT\n"
+}
