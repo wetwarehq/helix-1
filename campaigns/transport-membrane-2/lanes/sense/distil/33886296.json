@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "SLC40A1",
+    "partner_kind": "protein",
+    "partner": "HAMP",
+    "sentence": "The peptide hormone hepcidin, secreted by the liver, binds to FPN1 and directs it to intracellular lysosomes, leading to its degradation, thus hepcidin regulates iron absorption and utilization by regulating the expression of ferroportin, 42 indicating FPN1 and its modulation by hepcidin has been an attractive therapeutic target for treating ferroportin diseases."
+  }
+]

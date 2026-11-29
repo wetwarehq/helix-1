@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "ABCG5",
+    "partner_kind": "protein",
+    "partner": "ABCG8",
+    "sentence": "ABCG5 and ABCG8 are complexed as obligate heterodimers (ABCG5/G8) and predominantly expressed at the apical membrane of enterocytes of brush border villi on the small intestine, gall bladder epithelial cells, and canalicular membranes of hepatocytes."
+  },
+  {
+    "receptor_gene": "ABCG2",
+    "partner_kind": "protein",
+    "partner": "ABCG2",
+    "sentence": "The cysteine residues C603 in the putative third extracellular loop 3 (ECL3) of each ABCG2 monomer form a disulfide bond, covalently linking and stabilizing the ABCG2 homodimer [84, 85]."
+  },
+  {
+    "receptor_gene": "ABCG2",
+    "partner_kind": "chemical",
+    "partner": "cholesterol",
+    "sentence": "Cholesterol interaction is also evident in the cryo-EM structures of ABCG2, with one residing at the substrate-binding pocket."
+  }
+]

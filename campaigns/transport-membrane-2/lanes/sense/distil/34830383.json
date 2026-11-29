@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "ABCG2",
+    "partner_kind": "chemical",
+    "partner": "PFC",
+    "sentence": "This indicates that PFC enhances the cytotoxicity of SN-38 in ABCG2-expressing cells by interacting with ABCG2."
+  }
+]

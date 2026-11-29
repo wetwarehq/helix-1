@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "ABCB1",
+    "partner_kind": "chemical",
+    "partner": "MRTX849",
+    "sentence": "Our experimental results showed that MRTX849 was the substrate of ABCB1, and could competitively bind to the substrate binding site of ABCB1, thereby inhibiting the binding of other chemotherapeutic drugs with ABCB1, reducing drug efflux, promoting intracellular drug concentration and enhancing chemotherapy effect."
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "SLC1A5",
+    "partner_kind": "chemical",
+    "partner": "L-cis hydroxyproline biphenyl ester",
+    "sentence": "We determined the cryo-EM structure of hASCT2 in complex with a potent inhibitor: L - cis hydroxyproline biphenyl ester ( Lc -BPE) to reveal a mechanism of stereospecific inhibition."
+  },
+  {
+    "receptor_gene": "SLC1A5",
+    "partner_kind": "chemical",
+    "partner": "ERA-21",
+    "sentence": "The three-dimensional cryo-EM density maps of the outward-open ASCT2 in presence of Lc -BPE and the outward-open ASCT2 in presence of ERA-21 have been deposited in the Electron Microscopy Data Bank under accession nos. EMD-12142 and EMD-12143 , respectively."
+  }
+]

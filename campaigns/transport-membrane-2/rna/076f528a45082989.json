@@ -1,0 +1,94 @@
+{
+  "rna": {
+    "id": "uniprot:Q15758",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Neutral amino acid transporter B(0)"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q15758.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:f6d7cecbbb84d7020b29854cc32fcdd01cf9e9f3c9fbd282686fb437b6468697"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q15758"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "541"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q15758.json",
+          "field": "/sequence/length",
+          "digest": "sha256:5de664ef205f95d4a68b69b148eecb04f110ac95ef77f4e5158ae315a76ddd8a"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q15758"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "chebi:138742"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31580259%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:24c86292060ff9e87dcc4102e72ebd9a2c9c88c53eecbf19eac283890e2583df"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q15758",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "jjZNg18sFsFCns3BBfYG3T_P70DZSGssMul1PrW41vj4ncQFoC8HzNieCFCnrfBALUFxcPkFpjKnu-zVA0CtBw"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:31580259"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31580259%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:24c86292060ff9e87dcc4102e72ebd9a2c9c88c53eecbf19eac283890e2583df"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q15758",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "OScZpksrpeP_MuVHX5WPEwfhZHuZ6N9ZpKN6jHZPnUA4MgeYVDABJCRwedpRQgybvHPqHCi93bUxwBIOTyHLBQ"
+          }
+        ]
+      }
+    ],
+    "key": "a5c67ccebfb349d7b32717a6cec86ce0",
+    "nonce": "2c6dcdb6e5f1b9e83f667e79d52cc517a31716f982d6b7876f3c89b6a0bb4bc8",
+    "expires": "2026-11-29T08:48:02.168Z"
+  },
+  "status": 503,
+  "root": null,
+  "receipt": null,
+  "body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q15758\"}"
+}

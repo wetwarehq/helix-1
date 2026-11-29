@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "ABCB1",
+    "partner_kind": "chemical",
+    "partner": "ATP",
+    "sentence": "The two NBD domains in P-gp, which are largely conserved in many ABC proteins, dimerize to bind and hydrolyze ATP at the interface."
+  },
+  {
+    "receptor_gene": "ABCB1",
+    "partner_kind": "protein",
+    "partner": "tubulin",
+    "sentence": "While two phosphorylation residues were shown to bind with tubulin, it has not been shown to be important in inducing downstream signaling and protein functionality ( 37 , 38 )."
+  }
+]

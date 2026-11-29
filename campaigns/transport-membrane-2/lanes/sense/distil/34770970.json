@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "SLC7A5",
+    "partner_kind": "chemical",
+    "partner": "cholesterol",
+    "sentence": "The stimulation of transport activity is due to the physical interaction between cholesterol and LAT1, in line with the recently solved 3D structure of hLAT1-CD98 that showed the presence of lipid densities linked to the heterodimeric complex [ 37 , 38 ]."
+  },
+  {
+    "receptor_gene": "SLC7A5",
+    "partner_kind": "chemical",
+    "partner": "BCH",
+    "sentence": "Later on, these results have been confirmed by the 3D structures obtained both in the presence of substrate and of the competitive inhibitor BCH interacting with the residue F252."
+  },
+  {
+    "receptor_gene": "SLC7A5",
+    "partner_kind": "protein",
+    "partner": "SLC3A2",
+    "sentence": "The interaction between the two chains occurs through a disulfide bridge at the level of two conserved cysteine residues ( Figure 1 ); in the case of LAT1 (a SLC7A5-light chain), the link occurs with CD98 (a SLC3A2\u2013heavy chain) that seems to be responsible for the trafficking to the plasma membrane of the entire LAT1/CD98 complex [ 14 , 16 ], as demonstrated in studies conducted in cell-free systems."
+  }
+]

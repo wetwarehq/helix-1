@@ -1,0 +1,32 @@
+[
+  {
+    "receptor_gene": "SLC5A1",
+    "partner_kind": "protein",
+    "partner": "PDZK1IP1",
+    "sentence": "Indeed, our in vitro pull-down assay shows that hSGLT1 has strong interaction with MAP17 (Fig. 1a )."
+  },
+  {
+    "receptor_gene": "SLC5A1",
+    "partner_kind": "chemical",
+    "partner": "LX2761",
+    "sentence": "The glucose ring of LX2761 binds at the sugar substrate site of hSGLT1 and the aglycon group extends into the extracellular vestibule (Fig. 2a\u2013c )."
+  },
+  {
+    "receptor_gene": "SLC5A1",
+    "partner_kind": "protein",
+    "partner": "PDZK1IP1",
+    "sentence": "MAP17 binds at the peripheral and interacts with M13 of hSGLT1 (Fig. 1g, h and Supplementary Fig. 4a\u2013c )."
+  },
+  {
+    "receptor_gene": "SLC5A1",
+    "partner_kind": "chemical",
+    "partner": "LX2761",
+    "sentence": "LX2761 interacts extensively with hSGLT1 (Fig. 2 ), in agreement with its high affinity."
+  },
+  {
+    "receptor_gene": "SLC5A1",
+    "partner_kind": "chemical",
+    "partner": "LX2761",
+    "sentence": "LX2761 locks the transporter in an outward-open conformation by wedging inside the substrate-binding site and the extracellular vestibule of hSGLT1."
+  }
+]

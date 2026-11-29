@@ -1,0 +1,38 @@
+[
+  {
+    "receptor_gene": "ABCB1",
+    "partner_kind": "chemical",
+    "partner": "WYE-354",
+    "sentence": "The ester group of WYE-354 formed a hydrogen bond (-C = O\u22c5NH2-) with the Gln725 of the ABCB1 protein."
+  },
+  {
+    "receptor_gene": "ABCB1",
+    "partner_kind": "chemical",
+    "partner": "WYE-354",
+    "sentence": "The phenyl group of WYE-354 has a \u03c0\u2013\u03c0 stacking with a Phe732 of ABCB1, while the pyrimidine group has \u03c0\u2013\u03c0 interactions with both Phe336 and Phe983."
+  },
+  {
+    "receptor_gene": "ABCB1",
+    "partner_kind": "chemical",
+    "partner": "doxorubicin",
+    "sentence": "The carbonyl and hydroxyl groups in the hydroxyacetyl group form hydrogen bonds with Gln946 (Figure 7E)."
+  },
+  {
+    "receptor_gene": "ABCB1",
+    "partner_kind": "chemical",
+    "partner": "doxorubicin",
+    "sentence": "The amino group in the tetrahydropyran ring forms a hydrogen bond with Gln990, while the oxygen in the tetrahydropyran ring has hydrogen bonding with Gln347."
+  },
+  {
+    "receptor_gene": "ABCB1",
+    "partner_kind": "chemical",
+    "partner": "doxorubicin",
+    "sentence": "One of the carbonyl groups of anthraquinone interacts with Tyr953 through a hydrogen bond."
+  },
+  {
+    "receptor_gene": "ABCB1",
+    "partner_kind": "chemical",
+    "partner": "doxorubicin",
+    "sentence": "8-hydroxyl group of 7,8,9,10-tetrahydrotetracene-5,12-dione heterocyclic ring forms hydrogen bond with Glu875."
+  }
+]

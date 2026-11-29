@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "SLC25A20",
+    "partner_kind": "chemical",
+    "partner": "copper",
+    "sentence": "We demonstrate that copper interacts with the CAC and strongly inhibits its function."
+  },
+  {
+    "receptor_gene": "SLC25A20",
+    "partner_kind": "chemical",
+    "partner": "Cu2+",
+    "sentence": "The data indicate that the inhibition of the CAC was not due to oxidation of thiol groups of the C136 and C155 by Cu2+ but by interaction with two Cys residues, namely C136 and C155 forming a sulfur\u2013metal bond."
+  }
+]

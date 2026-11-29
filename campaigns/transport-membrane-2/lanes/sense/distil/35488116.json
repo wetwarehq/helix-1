@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "SLC22A6",
+    "partner_kind": "chemical",
+    "partner": "phosphatidylethanolamine",
+    "sentence": "Regarding PE lipids, a binding site was observed involving residues located on the extracellular site of TMH2 and TMH11, in agreement with observations made for XylE and LacY transporters 31."
+  },
+  {
+    "receptor_gene": "SLC22A6",
+    "partner_kind": "chemical",
+    "partner": "cholesterol",
+    "sentence": "Present analyses exhibited that cholesterol might have strong binding in the TMH1 region of the inner leaflet, as well as in the TMH8 and TMH10 regions of the upper leaflet."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "receptor_gene": "SLC6A4",
+    "partner_kind": "chemical",
+    "partner": "cocaine",
+    "sentence": "Consistently, binding of the inhibitors cocaine or paroxetine stabilizes the hSERT in a conformation where the N-terminus and the C-terminus are in close proximity."
+  },
+  {
+    "receptor_gene": "SLC6A4",
+    "partner_kind": "chemical",
+    "partner": "paroxetine",
+    "sentence": "Consistently, binding of the inhibitors cocaine or paroxetine stabilizes the hSERT in a conformation where the N-terminus and the C-terminus are in close proximity."
+  },
+  {
+    "receptor_gene": "SLC6A4",
+    "partner_kind": "chemical",
+    "partner": "NaCl",
+    "sentence": "We showed through molecular dynamics simulations that the binding of NaCl stabilized the hSERT in the substrate-binding competent conformation, which was characterized by an open access path to the substrate-binding site through the outer vestibule."
+  },
+  {
+    "receptor_gene": "SLC6A4",
+    "partner_kind": "chemical",
+    "partner": "potassium ion",
+    "sentence": "The hSERT returns to the outward-facing state with either a bound potassium ion or a proton [5,6]."
+  },
+  {
+    "receptor_gene": "SLC6A4",
+    "partner_kind": "chemical",
+    "partner": "proton",
+    "sentence": "The hSERT returns to the outward-facing state with either a bound potassium ion or a proton [5,6]."
+  }
+]

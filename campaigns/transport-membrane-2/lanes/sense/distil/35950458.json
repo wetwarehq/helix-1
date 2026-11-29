@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "ABCB6",
+    "partner_kind": "chemical",
+    "partner": "coproporphyrin III",
+    "sentence": "Metal-free porphyrin CPIII binds to ABCB6 within the central cavity, where its propionic acids form hydrogen bonds with the highly conserved Y550."
+  },
+  {
+    "receptor_gene": "ABCB6",
+    "partner_kind": "chemical",
+    "partner": "hemin",
+    "sentence": "In contrast, when ABCB6 binds a metal-centered porphyrin hemin in complex with two glutathione molecules (1 hemin: 2 glutathione), the two NBDs end up much closer together, aligning them to bind and hydrolyze ATP more efficiently."
+  },
+  {
+    "receptor_gene": "ABCB6",
+    "partner_kind": "chemical",
+    "partner": "glutathione",
+    "sentence": "In addition, the GSHs help to stabilize the structure via additional interactions with ABCB6-\u2206TMD0."
+  }
+]

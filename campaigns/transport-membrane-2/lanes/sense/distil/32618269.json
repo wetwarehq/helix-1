@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "SLC6A4",
+    "partner_kind": "chemical",
+    "partner": "paroxetine",
+    "sentence": "Next, we measured the binding of paroxetine, Br-paroxetine, and I-paroxetine to ts2-active and ts2-inactive SERT using S-citalopram competition binding assays, finding that the SERT variants employed in this study exhibited high-affinity for paroxetine and its derivatives (Table 3)."
+  },
+  {
+    "receptor_gene": "SLC6A4",
+    "partner_kind": "chemical",
+    "partner": "Br-paroxetine",
+    "sentence": "Next, we measured the binding of paroxetine, Br-paroxetine, and I-paroxetine to ts2-active and ts2-inactive SERT using S-citalopram competition binding assays, finding that the SERT variants employed in this study exhibited high-affinity for paroxetine and its derivatives (Table 3)."
+  },
+  {
+    "receptor_gene": "SLC6A4",
+    "partner_kind": "chemical",
+    "partner": "I-paroxetine",
+    "sentence": "Next, we measured the binding of paroxetine, Br-paroxetine, and I-paroxetine to ts2-active and ts2-inactive SERT using S-citalopram competition binding assays, finding that the SERT variants employed in this study exhibited high-affinity for paroxetine and its derivatives (Table 3)."
+  }
+]

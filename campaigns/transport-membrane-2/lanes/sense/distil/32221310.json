@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "CHRNA4",
+    "partner_kind": "chemical",
+    "partner": "varenicline",
+    "sentence": "Additionally, the EM density corresponding to varenicline was clear in the classical neurotransmitter site at the \u03b1\u2013\u03b2 interface as seen in acetylcholine-binding proteins from Capitella teleta and Aplysia californica and 5-HT binding protein 27 \u2013 29 ."
+  },
+  {
+    "receptor_gene": "CHRNB2",
+    "partner_kind": "chemical",
+    "partner": "varenicline",
+    "sentence": "Additionally, the EM density corresponding to varenicline was clear in the classical neurotransmitter site at the \u03b1\u2013\u03b2 interface as seen in acetylcholine-binding proteins from Capitella teleta and Aplysia californica and 5-HT binding protein 27 \u2013 29 ."
+  }
+]

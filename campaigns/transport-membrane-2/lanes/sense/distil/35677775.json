@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "SLC29A1",
+    "partner_kind": "chemical",
+    "partner": "dilazep",
+    "sentence": "One of the trimethoxyphenyl rings in dilazep serves as the adenosyl moiety of the endogenous adenosine substrate to competitively occupy the orthosteric site of hENT1."
+  },
+  {
+    "receptor_gene": "SLC29A1",
+    "partner_kind": "chemical",
+    "partner": "dilazep",
+    "sentence": "In Fig. 10 D, extensive VDW interactions are formed between dilazep and the identified hot residues in the opportunistic site of hENT1."
+  },
+  {
+    "receptor_gene": "SLC29A1",
+    "partner_kind": "chemical",
+    "partner": "adenosine",
+    "sentence": "Three polar residues D341, R345 and N407 are involved in ribose recognition."
+  },
+  {
+    "receptor_gene": "SLC29A1",
+    "partner_kind": "chemical",
+    "partner": "adenosine",
+    "sentence": "R345 not only participates in this extensive isosurface, but also forms an additional medium H-bond with the ribose hydroxyl of adenosine (see Fig. S10B )."
+  }
+]

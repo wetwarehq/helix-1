@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "SLC6A4",
+    "partner_kind": "chemical",
+    "partner": "IDT785",
+    "sentence": "We demonstrated that IDT785 enabled quantum dot (QD) labeling of membrane SERT in transfected HEK-293 cultures that could be blocked using the high affinity serotonin reuptake inhibitor paroxetine."
+  },
+  {
+    "receptor_gene": "SLC6A4",
+    "partner_kind": "chemical",
+    "partner": "paroxetine",
+    "sentence": "We demonstrated that IDT785 enabled quantum dot (QD) labeling of membrane SERT in transfected HEK-293 cultures that could be blocked using the high affinity serotonin reuptake inhibitor paroxetine."
+  }
+]

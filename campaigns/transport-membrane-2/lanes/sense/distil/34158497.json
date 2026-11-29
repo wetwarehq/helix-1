@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "ABCA4",
+    "partner_kind": "chemical",
+    "partner": "N-retinylidene-phosphatidylethanolamine",
+    "sentence": "The N-retinylidene-phosphatidylethanolamine (NRPE), the physiological lipid substrate of ABCA4, is sandwiched between the two TMDs in the luminal leaflet and is further stabilized by an extended loop from extracellular domain 1."
+  },
+  {
+    "receptor_gene": "ABCA4",
+    "partner_kind": "chemical",
+    "partner": "ATP",
+    "sentence": "Two strong and well-defined EM densities were observed for two bound ATP-Mg 2+ molecules that were sandwiched between the two NBDs (Fig. 4b)."
+  }
+]

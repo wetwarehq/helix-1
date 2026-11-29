@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "SLC39A2",
+    "partner_kind": "chemical",
+    "partner": "divalent metal ion",
+    "sentence": "Based on our results, it seems evident that Glu-179, His-175, His-202, and Glu-276 directly bind the divalent metal ion substrate, which is in line with previous studies on SLC39 proteins ( 5 ), as well as our modeling efforts ( Figs. 1 A and 8 , A and B )."
+  },
+  {
+    "receptor_gene": "SLC39A2",
+    "partner_kind": "chemical",
+    "partner": "cadmium",
+    "sentence": "Interestingly, while still active, the E179A variant displayed a lower apparent affinity for Cd 2+ of \u223c6.78 \u03bc m , indicating that the titratable side chain of Glu-179 is directly mediating the binding of the substrate to ZIP2."
+  }
+]

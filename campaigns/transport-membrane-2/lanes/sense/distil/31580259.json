@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "SLC1A5",
+    "partner_kind": "chemical",
+    "partner": "L-glutamine",
+    "sentence": "Here, we present cryo-EM structures of human SLC1A5 and its complex with the substrate, L-glutamine in an outward-facing conformation."
+  },
+  {
+    "receptor_gene": "SLC1A5",
+    "partner_kind": "chemical",
+    "partner": "cholesteryl hemisuccinate",
+    "sentence": "The cryo-EM density supports a specific binding site for CHS in the outward-facing SLC1A5 conformation."
+  }
+]
