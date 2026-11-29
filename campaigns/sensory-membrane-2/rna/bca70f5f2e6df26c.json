@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:Q9Y6Q6",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Tumor necrosis factor receptor superfamily member 11A"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9Y6Q6.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:6941b4faebbe6384eaed9b831039ff48a98f4eae305b6aa38704d019a0738e8b"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9Y6Q6"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "616"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9Y6Q6.json",
+          "field": "/sequence/length",
+          "digest": "sha256:683d098205b11550f2d71016c82c4377a96c9f808e132f83f15ba9bd058c7b20"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9Y6Q6"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:O14788"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36407312%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:c38743ced68ffc82beaa3d99c92ca8f5394a0618edaea7e598cc6b7e8540d8b9"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9Y6Q6",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "ttc2Q4hPTn-EGCR7kPxjHXdzhCbwmcQXDnJlVpyZ0jl6jWwyqwhgBurS6Uq2397OM7c_2ptgOiW7f3PiJyQZCw"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:36407312"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36407312%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:c38743ced68ffc82beaa3d99c92ca8f5394a0618edaea7e598cc6b7e8540d8b9"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9Y6Q6",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "uCQ-PujQn0whGKybAwKFv5ba66au1GYDn0E1rky8xUOBFXgytLhi66lCl3Io9HVF9OZOX80VVNeVIeLaKMH2DA"
+          }
+        ]
+      }
+    ],
+    "key": "fa694fc053c04f4083f1963233717f9f",
+    "nonce": "41718c2d7a6d3a902da9c13e73094c539e0a46cf35f05ef100063077c2cadde7",
+    "expires": "2026-11-29T08:30:12.199Z"
+  },
+  "status": 200,
+  "root": "339f95164963c3677119e520227534ee425c3476891cea8865eb657f5a278276",
+  "receipt": {
+    "success": true,
+    "transaction": "339f95164963c3677119e520227534ee425c3476891cea8865eb657f5a278276",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "eb5cc8e9da14bb8d7510cdb4c85a5aaa7d6728eef4f0b1a05efac6c8cfc0f7f6",
+            "id": "uniprot:Q9Y6Q6",
+            "root": "339f95164963c3677119e520227534ee425c3476891cea8865eb657f5a278276",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T08:25:13.215Z"
+          },
+          "sig": "jffKQlEkVvWflTcDK-U7cjIExrKVL8aeF3K77f6yKOVYjRbFjYy0HFr6-JwO2UtfvAoePxiZzrTvwv_2VokGDQ"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:Q9Y6Q6`\nname: `Tumor necrosis factor receptor superfamily member 11A`\nroot: `339f95164963c3677119e520227534ee425c3476891cea8865eb657f5a278276`\n\n## Facts\n- `uniprot:Q9Y6Q6` is named `Tumor necrosis factor receptor superfamily member 11A`\n- `uniprot:Q9Y6Q6` has length `616`\n- `uniprot:Q9Y6Q6` binds [`uniprot:O14788`](/wiki/uniprot:O14788)\n- `uniprot:Q9Y6Q6` cites [`pmid:36407312`](/wiki/pmid:36407312)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 339f95164963c3677119e520227534ee425c3476891cea8865eb657f5a278276\nlicence: MIT\n"
+}

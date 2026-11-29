@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Tumor necrosis factor receptor superfamily member 11A"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9Y6Q6.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:6941b4faebbe6384eaed9b831039ff48a98f4eae305b6aa38704d019a0738e8b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9Y6Q6"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "616"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9Y6Q6.json",
+        "field": "/sequence/length",
+        "digest": "sha256:683d098205b11550f2d71016c82c4377a96c9f808e132f83f15ba9bd058c7b20"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9Y6Q6"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:O14788"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36407312%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:c38743ced68ffc82beaa3d99c92ca8f5394a0618edaea7e598cc6b7e8540d8b9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9Y6Q6",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "ttc2Q4hPTn-EGCR7kPxjHXdzhCbwmcQXDnJlVpyZ0jl6jWwyqwhgBurS6Uq2397OM7c_2ptgOiW7f3PiJyQZCw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:36407312"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36407312%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:c38743ced68ffc82beaa3d99c92ca8f5394a0618edaea7e598cc6b7e8540d8b9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9Y6Q6",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "uCQ-PujQn0whGKybAwKFv5ba66au1GYDn0E1rky8xUOBFXgytLhi66lCl3Io9HVF9OZOX80VVNeVIeLaKMH2DA"
+        }
+      ]
+    }
+  ],
+  "root": "339f95164963c3677119e520227534ee425c3476891cea8865eb657f5a278276"
+}
