@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P52333",
+  "root": "257cda4e42fe0cff1d225e041e55bd26dd2987881bcefb0c14299a5c45531a52",
+  "receipt": {
+    "success": true,
+    "transaction": "257cda4e42fe0cff1d225e041e55bd26dd2987881bcefb0c14299a5c45531a52",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9db17ace9fb9b7d2b836829d6347d318e534077aa21b008957e9398a311e3de8",
+            "id": "uniprot:P52333",
+            "root": "257cda4e42fe0cff1d225e041e55bd26dd2987881bcefb0c14299a5c45531a52",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T04:23:51.252Z"
+          },
+          "sig": "wL5o0xkwDy0Eu-h2tPQ4ADTs04QByo5ahHL_pJZM-JbmMbzpO1LMsCDwknoE-DeoK27C-V6eZeyeUW8FIDz1Bg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Tyrosine-protein kinase JAK3"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P52333.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:a9d658c5f6982cd7235a19f68a5ee512e58791d422635318cbfaa89b07680ef4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P52333"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1124"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P52333.json",
+        "field": "/sequence/length",
+        "digest": "sha256:736e537f0f664a3d8208e88c114f2c5a16fff5800e5c146b0b83b1c43213d003"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P52333"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:91407"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40612269%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:698366eb4530d07f66d0cd299fd0f376a0f3a297293ca93daeb79ea399aeca6d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P52333",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "J1uUIdZtFGOCW2UUboRVl7JDGb4xiAzd0afEWV74K2ARqT023wG05YwuPIjEzbz-4eKYv5xCKs0nWv5EfvRaAg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:40612269"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40612269%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:698366eb4530d07f66d0cd299fd0f376a0f3a297293ca93daeb79ea399aeca6d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P52333",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "9zOcfi2-pyTtu8HI0EaxmW7yB0VsPHM5rsCmu9GG2sUdLWC24jj6U9vztiCZZPUUcfdKL7P32RQLqhVjAEBWBg"
+        }
+      ]
+    }
+  ]
+}
