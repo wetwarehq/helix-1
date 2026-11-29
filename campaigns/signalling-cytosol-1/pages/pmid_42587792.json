@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Targeting Bruton's Tyrosine Kinase in CLL: Selectivity, Resistance Mechanisms, and Emerging Therapeutic Strategies."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42587792%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:9e3f835b5f2747ba17261c3322b9cb49aa423eaeda59b60e6620419c265a7b04"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42587792"
+    }
+  ],
+  "root": "ea2dcc449421bfcb87bb09df13d74c5c7e99c3e82f4b0c831c41c6b3c19faa4a"
+}

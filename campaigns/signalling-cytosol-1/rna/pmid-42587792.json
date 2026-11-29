@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:42587792",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Targeting Bruton's Tyrosine Kinase in CLL: Selectivity, Resistance Mechanisms, and Emerging Therapeutic Strategies."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42587792%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:9e3f835b5f2747ba17261c3322b9cb49aa423eaeda59b60e6620419c265a7b04"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:42587792"
+      }
+    ],
+    "key": "07b8606fb7bc4a2a839b6dd8e9aada49",
+    "nonce": "f0b796e20294c6ea7cbd2ec80123aef4801a56b753e75939caa37c1484ec98cf",
+    "expires": "2026-11-29T04:37:18.840Z"
+  },
+  "status": 200,
+  "root": "ea2dcc449421bfcb87bb09df13d74c5c7e99c3e82f4b0c831c41c6b3c19faa4a",
+  "receipt": {
+    "success": true,
+    "transaction": "ea2dcc449421bfcb87bb09df13d74c5c7e99c3e82f4b0c831c41c6b3c19faa4a",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "55cdc309e63453d663a25de304167d8ef5dbe4b301ec1926f5c29b283e58c59c",
+            "id": "pmid:42587792",
+            "root": "ea2dcc449421bfcb87bb09df13d74c5c7e99c3e82f4b0c831c41c6b3c19faa4a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T04:32:19.733Z"
+          },
+          "sig": "AzZBC1rXfdkT4rFP1klvX3H30x_B3aNmoA1iDsSV5xvskE9W4xmQrr3lLO8iy0CZ606CWmYlY24OWhwT2QRFDg"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:42587792`\nname: `Targeting Bruton's Tyrosine Kinase in CLL: Selectivity, Resistance Mechanisms, and Emerging Therapeutic Strategies.`\nroot: `ea2dcc449421bfcb87bb09df13d74c5c7e99c3e82f4b0c831c41c6b3c19faa4a`\n\n## Facts\n- `pmid:42587792` is named `Targeting Bruton's Tyrosine Kinase in CLL: Selectivity, Resistance Mechanisms, and Emerging Therapeutic Strategies.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: ea2dcc449421bfcb87bb09df13d74c5c7e99c3e82f4b0c831c41c6b3c19faa4a\nlicence: MIT\n"
+}
