@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Clathrin light chain A"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P09496.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:ac76172a46899f34b26b1a8d5116560f47863fc1b96649543285acea5ede075b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P09496"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "248"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P09496.json",
+        "field": "/sequence/length",
+        "digest": "sha256:766cb53c753baedac5dc782593e04694b3bae3aed057ac2ff98cc1aef6413137"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P09496"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q6P5S7"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39835814%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:1b36e19e6b9a575a693218385037375e057353751ba7786432b177c73ace5344"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P09496",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "a0V7EqR7mD0PZ5lFJihHBc51smimdnrgVATCZxXuo_647td0_kbsq1VQ4md81bvtQpeZXli63js2g4v4C6JoBg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:39835814"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39835814%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:1b36e19e6b9a575a693218385037375e057353751ba7786432b177c73ace5344"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P09496",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "dBAmL4mk7QX_gaGzrQOQNIaA64hEgqLG1H4MewB26cltXykTPWxvL4O0wYwc8Va7SsjR0qbzLbNWOLFWJo-JBg"
+        }
+      ]
+    }
+  ],
+  "root": "2be044ab0cb6206d6345463024a9e58730b04babc89fcb6a3f9d08db85e76ea2"
+}

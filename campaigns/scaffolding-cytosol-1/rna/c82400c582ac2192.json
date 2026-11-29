@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:P09496",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Clathrin light chain A"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P09496.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:ac76172a46899f34b26b1a8d5116560f47863fc1b96649543285acea5ede075b"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P09496"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "248"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P09496.json",
+          "field": "/sequence/length",
+          "digest": "sha256:766cb53c753baedac5dc782593e04694b3bae3aed057ac2ff98cc1aef6413137"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P09496"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:Q6P5S7"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39835814%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:1b36e19e6b9a575a693218385037375e057353751ba7786432b177c73ace5344"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P09496",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "a0V7EqR7mD0PZ5lFJihHBc51smimdnrgVATCZxXuo_647td0_kbsq1VQ4md81bvtQpeZXli63js2g4v4C6JoBg"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:39835814"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39835814%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:1b36e19e6b9a575a693218385037375e057353751ba7786432b177c73ace5344"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P09496",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "dBAmL4mk7QX_gaGzrQOQNIaA64hEgqLG1H4MewB26cltXykTPWxvL4O0wYwc8Va7SsjR0qbzLbNWOLFWJo-JBg"
+          }
+        ]
+      }
+    ],
+    "key": "510ec0182b034c5bbc324d85fafd4670",
+    "nonce": "cd1ca1f9bc9c1fb618d0e2c6f7d8996f2ac4de457d359d9cc72f25caf5fcb916",
+    "expires": "2026-11-29T05:00:53.971Z"
+  },
+  "status": 200,
+  "root": "2be044ab0cb6206d6345463024a9e58730b04babc89fcb6a3f9d08db85e76ea2",
+  "receipt": {
+    "success": true,
+    "transaction": "2be044ab0cb6206d6345463024a9e58730b04babc89fcb6a3f9d08db85e76ea2",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "217ad90c8ef70a3d529f19124b6a84e57985d8381b5f9c1f5db26a20d27eee81",
+            "id": "uniprot:P09496",
+            "root": "2be044ab0cb6206d6345463024a9e58730b04babc89fcb6a3f9d08db85e76ea2",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T04:56:02.973Z"
+          },
+          "sig": "Lon_PdfUKWHSVJaD_Q_aqV4HCJ1fDx0c7lgtj04gwqtJtTKdEVfkr75hip5ZIkAH84a3m4SaqVA8yJLhfSpBDQ"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:P09496`\nname: `Clathrin light chain A`\nroot: `2be044ab0cb6206d6345463024a9e58730b04babc89fcb6a3f9d08db85e76ea2`\n\n## Facts\n- `uniprot:P09496` is named `Clathrin light chain A`\n- `uniprot:P09496` has length `248`\n- `uniprot:P09496` binds [`uniprot:Q6P5S7`](/wiki/uniprot:Q6P5S7)\n- `uniprot:P09496` cites [`pmid:39835814`](/wiki/pmid:39835814)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 2be044ab0cb6206d6345463024a9e58730b04babc89fcb6a3f9d08db85e76ea2\nlicence: MIT\n"
+}
