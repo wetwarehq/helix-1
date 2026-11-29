@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Stratifin-mediated activation of AKT signaling and therapeutic targetability in hepatocellular carcinoma progression."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39027058%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:77249e047fd23a204a46c8fa4e885b2e9fddb982eb01777b007cc60763a914db"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39027058"
+    }
+  ],
+  "root": "a727d34524cfb04a389196bd458296264b4c36d3ffd36582addf2de97f5ddcdf"
+}
