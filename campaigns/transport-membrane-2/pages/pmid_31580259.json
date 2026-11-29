@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cryo-EM structures of the human glutamine transporter SLC1A5 (ASCT2) in the outward-facing conformation."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31580259%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:9de724a95efe921ea67126b2b7a306de0068b5656e4eec96f3c83d7dbd06859d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:31580259"
+    }
+  ],
+  "root": "2ffd6ca370e93faf845e18c764041beb2821f5fddded43034aa5a8ce62b84bce"
+}
