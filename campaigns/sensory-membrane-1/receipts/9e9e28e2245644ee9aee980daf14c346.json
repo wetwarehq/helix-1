@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P21554",
+  "root": "8ecd3839cb571757eedac08c9e931f6ead2422d5d89453aa1172b92dbebdbbe8",
+  "receipt": {
+    "success": true,
+    "transaction": "8ecd3839cb571757eedac08c9e931f6ead2422d5d89453aa1172b92dbebdbbe8",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7049cd859759a817af7018455ecea292469c3790f1103b66924488d9d9247209",
+            "id": "uniprot:P21554",
+            "root": "8ecd3839cb571757eedac08c9e931f6ead2422d5d89453aa1172b92dbebdbbe8",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T02:59:34.163Z"
+          },
+          "sig": "xHdXukJRHf1t8ToY-Tm13zYb3BbTBDJngwxtzFzaV62FihhP5JLLzojqzLuf8dyOEm8Hz8Sa-Y0O0Tmwt32DBw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cannabinoid receptor 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P21554.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:208854c1bf6ab1f92b0d67b5abff8c12ecae0a4f40acdc6f7d56a8001d9931d5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P21554"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "472"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P21554.json",
+        "field": "/sequence/length",
+        "digest": "sha256:b6cb293891dd62748d85aa2e00eb97e267870905edefdfe53a2ea0f3da49e88d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P21554"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:2700"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41962866%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:46e1f3f24f79a82c21903826b97c48190899d7745417788e412a8f492aa8f644"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P21554",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "DbLprFaMo8GINUE9-yfkVdeNLE00MolYw1giz56qBOB1nCs01v2sPoBDVQrZSn_xXVL1xTnSgOcXrkuQyCYnBA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41962866"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41962866%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:46e1f3f24f79a82c21903826b97c48190899d7745417788e412a8f492aa8f644"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P21554",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "licQyAoaaa5X9q4ne0BRJBSl4v4_c1jAdI8WLXSUMRvxpGYxDOWvdnH92cXvLgm802w7Y2QFoig5peFMMndkAw"
+        }
+      ]
+    }
+  ]
+}
