@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:P10244",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Myb-related protein B"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P10244.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:292e62398230b9e8a84baf0ce1fd2d3f82a4039fcc3ba43083abccb0110b8e66"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P10244"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "700"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P10244.json",
+          "field": "/sequence/length",
+          "digest": "sha256:99ee50221221864d50c60baea6f14d8ac2e235cc6e78be6088cd40cc97fca394"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P10244"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:P46937"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42230547%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:5749ebf5e5d613534ca44d111f8e969d5cf6c147ba0f81dffae47258c1c82f64"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P10244",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "R0_kaPrfHhkjk4ct0-NLaGOzZsgjkxAnMnrkMEsb8ycgjByJFhh0jjvVhU7jzxDMX-TenpaTOBraCe86PYDOBw"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:42230547"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42230547%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:5749ebf5e5d613534ca44d111f8e969d5cf6c147ba0f81dffae47258c1c82f64"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P10244",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "0g5TIuEDOoPMLWAqsw4wzyt8mUX3Dgkrwi-4jAhaD4tFtvla7dbnz1eCcPvTN_-hHNrArcp-3HXwDGjpEvJpAA"
+          }
+        ]
+      }
+    ],
+    "key": "db46231d57044e7983e847251170a689",
+    "nonce": "e14f14638a4a5d1bae89eb2c1880563fc12ece824a810c5008507d3296dae1c4",
+    "expires": "2026-11-29T05:32:33.754Z"
+  },
+  "status": 200,
+  "root": "c5aacd80f02134a4f5e242a8dd6eb80bd6e8ee98d1bf36e5060a04e8ad39d6d8",
+  "receipt": {
+    "success": true,
+    "transaction": "c5aacd80f02134a4f5e242a8dd6eb80bd6e8ee98d1bf36e5060a04e8ad39d6d8",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "21959e2f2b3fbe2d5e6537f77871344b8c0db6f0388cc9fad84cfe29c8357ba7",
+            "id": "uniprot:P10244",
+            "root": "c5aacd80f02134a4f5e242a8dd6eb80bd6e8ee98d1bf36e5060a04e8ad39d6d8",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:27:34.783Z"
+          },
+          "sig": "wlE-CUcL1GmXzbKO4Q8hXznxBtTrw8R2SGXzCGJVuVhPccHpOQbJa3aeYh1OLU7-PLtf_Jl_0xBkY9TFgDAyBA"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:P10244`\nname: `Myb-related protein B`\nroot: `c5aacd80f02134a4f5e242a8dd6eb80bd6e8ee98d1bf36e5060a04e8ad39d6d8`\n\n## Facts\n- `uniprot:P10244` is named `Myb-related protein B`\n- `uniprot:P10244` has length `700`\n- `uniprot:P10244` binds [`uniprot:P46937`](/wiki/uniprot:P46937)\n- `uniprot:P10244` cites [`pmid:42230547`](/wiki/pmid:42230547)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: c5aacd80f02134a4f5e242a8dd6eb80bd6e8ee98d1bf36e5060a04e8ad39d6d8\nlicence: MIT\n"
+}
