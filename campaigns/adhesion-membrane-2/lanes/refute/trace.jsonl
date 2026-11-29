@@ -1,0 +1,1 @@
+{"claim": ["uniprot:Q9NZ94", "binds", "uniprot:P23468"], "kind": "predict", "pmid": "33758193", "rule": "all 3 candidate reads stated, no baseline read stated, gap >= 0.5", "t": "2026-11-29T09:11:03Z"}

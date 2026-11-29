@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "NLGN3",
+    "partner_kind": "protein",
+    "partner": "PTPRD",
+    "sentence": "We confirmed the direct interaction between PTP\u03b4 splice variants and NLGN3 using a cell surface binding (CSB) assay and a cell aggregation assay."
+  },
+  {
+    "receptor_gene": "NLGN3",
+    "partner_kind": "protein",
+    "partner": "NRXN1",
+    "sentence": "Consistently, isothermal titration calorimetric (ITC) analyses showed the binding affinity between NLGN3 and PTP\u03b4A3B \u2013 ( K D = 4.4 \u00b5M) is comparable to that between NLGN3 and NRXN1\u03b2 ( K D = 1.8 \u00b5M in the presence of 1 mM Ca 2+ ) (Fig. 2i )."
+  }
+]

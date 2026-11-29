@@ -1,0 +1,38 @@
+[
+  {
+    "receptor_gene": "ADGRB1",
+    "partner_kind": "protein",
+    "partner": "ELMO2",
+    "sentence": "We confirmed the binding by showing that GST-tagged BAI1 1431-1582 bound robustly to Flag-tagged RBD-ARR-ELMO tandem of ELMO2 (aa 1-520, referred to as ELMO2-RAE) (Fig. 1c)."
+  },
+  {
+    "receptor_gene": "ADGRG7",
+    "partner_kind": "protein",
+    "partner": "ELMO2",
+    "sentence": "Satisfyingly, ELMO2-RAE, but not RBD-ARR tandem, bound to the intact cytoplasmic tail of GPR128 (GPR128-CT, aa 717-785) effectively in a GST-pull down-based assay (Fig. 6c), suggesting that the binding mode of ELMO2/GPR128 complex is most likely the same as that of ELMO2/BAI1 interaction."
+  },
+  {
+    "receptor_gene": "ADGRG7",
+    "partner_kind": "protein",
+    "partner": "ELMO1",
+    "sentence": "Moreover, the RAE tandem of ELMO1 and ELMO3 both bound to GPR128-CT as effectively as ELMO2-RAE did (Supplementary Fig. 8)."
+  },
+  {
+    "receptor_gene": "ADGRG7",
+    "partner_kind": "protein",
+    "partner": "ELMO3",
+    "sentence": "Moreover, the RAE tandem of ELMO1 and ELMO3 both bound to GPR128-CT as effectively as ELMO2-RAE did (Supplementary Fig. 8)."
+  },
+  {
+    "receptor_gene": "ADGRB3",
+    "partner_kind": "protein",
+    "partner": "ELMO2",
+    "sentence": "In line with the previous report, the EBD domains of BAI1-3 all bound to ELMO2-RAE effectively (Fig. 1e)."
+  },
+  {
+    "receptor_gene": "ADGRB2",
+    "partner_kind": "protein",
+    "partner": "ELMO2",
+    "sentence": "In line with the previous report, the EBD domains of BAI1-3 all bound to ELMO2-RAE effectively (Fig. 1e)."
+  }
+]

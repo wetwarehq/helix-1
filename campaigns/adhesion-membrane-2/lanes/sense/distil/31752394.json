@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "CEACAM1",
+    "partner_kind": "protein",
+    "partner": "HopQ",
+    "sentence": "H. pylori HopQ contributes to bacterial adherence to epithelial cells interacting with various members of the carcinoembryonic antigen-related cell adhesion molecules (CEACAM) family expressed on the gastric epithelium specifically during gastritis and gastric cancer development [114,115,116]."
+  },
+  {
+    "receptor_gene": "ITGB1",
+    "partner_kind": "protein",
+    "partner": "CagL",
+    "sentence": "This RGD-dependent binding of CagL to integrins was also shown to trigger intracellular signaling pathways inducing cell pro-inflammatory responses that are CagA translocation-independent [46,137,138]."
+  }
+]
