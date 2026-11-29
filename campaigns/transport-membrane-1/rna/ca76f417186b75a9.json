@@ -1,0 +1,161 @@
+{
+  "rna": {
+    "id": "uniprot:Q9NP58",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "ATP-binding cassette sub-family B member 6"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9NP58.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:aa3da0b893e67cba962f858d78f395118a82157a6f2fba6f5e023af6d81c1d10"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9NP58"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "842"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9NP58.json",
+          "field": "/sequence/length",
+          "digest": "sha256:ac93f3a0fee5afa2d9399d5d0f257dc92bbde89b1e48452e1bfac3c5c1dc99db"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9NP58"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "chebi:27609"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37735522%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:23196cf128974d496e1ba993b0563d72700ff705e91522cfdc944d5e60e03bbc"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9NP58",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "2J8P9Sff4fe_EDwGxATWD-ebk_u2GuT0XDhbFkY0WzWP8gkLl3r0LEa8FI4uZkyb-yhAP6ISWqNJE702Km9lBQ"
+          }
+        ]
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "chebi:16856"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37735522%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:23196cf128974d496e1ba993b0563d72700ff705e91522cfdc944d5e60e03bbc"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9NP58",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "YRINVIZ_qvXed75GjCerVot2LkwuIIioraUp9MV6Vtd_DQso-Lo0nvCMUK857QDaXNuPnZ0Ij6l4ZOnqJsHOBg"
+          }
+        ]
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "chebi:16247"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37735522%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:23196cf128974d496e1ba993b0563d72700ff705e91522cfdc944d5e60e03bbc"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9NP58",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "VOdoJCN1wSSNbnA9hZkDU6sWO1mmEbhwmaCjQpOQAh0O_OU2Wngp9KQv1UZOkZrC3awYZoKvpQzdeHRsOQ4hBw"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:37735522"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37735522%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:23196cf128974d496e1ba993b0563d72700ff705e91522cfdc944d5e60e03bbc"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9NP58",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "xMFF6v_hog1_iDpOUT55MwrRXhjXz7sY5koxFFoIQLq-fWyEtvimqvwkDMyC7szUt4oVBv3rjGr2mnHXCCn2AQ"
+          }
+        ]
+      }
+    ],
+    "key": "105fb0a9eddf4727abce79ca1fca902b",
+    "nonce": "e1083a5efd7c0607508352e0f90c88c874567ac10183e3006d1da7272238b534",
+    "expires": "2026-11-29T03:26:15.671Z"
+  },
+  "status": 200,
+  "root": "97267cb5177ac0a141df177be7b4fb92f184d635c3d2af64a57c75aad5028c18",
+  "receipt": {
+    "success": true,
+    "transaction": "97267cb5177ac0a141df177be7b4fb92f184d635c3d2af64a57c75aad5028c18",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e913c78a65098fa2d95615e5cb34d6d2158e31a0530a0cd67478f97b318d915f",
+            "id": "uniprot:Q9NP58",
+            "root": "97267cb5177ac0a141df177be7b4fb92f184d635c3d2af64a57c75aad5028c18",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:21:16.752Z"
+          },
+          "sig": "5HtUy_KaRNN4ngYV9RdmcRFf-vyoVBLBv_dY78kQDzfk8qfR2TC4T4t24ffGR7oS5823B3z8ScqaP-pjAPnvBg"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:Q9NP58`\nname: `ATP-binding cassette sub-family B member 6`\nroot: `97267cb5177ac0a141df177be7b4fb92f184d635c3d2af64a57c75aad5028c18`\n\n## Facts\n- `uniprot:Q9NP58` is named `ATP-binding cassette sub-family B member 6`\n- `uniprot:Q9NP58` has length `842`\n- `uniprot:Q9NP58` binds [`chebi:27609`](/wiki/chebi:27609)\n- `uniprot:Q9NP58` binds [`chebi:16856`](/wiki/chebi:16856)\n- `uniprot:Q9NP58` binds [`chebi:16247`](/wiki/chebi:16247)\n- `uniprot:Q9NP58` cites [`pmid:37735522`](/wiki/pmid:37735522)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 97267cb5177ac0a141df177be7b4fb92f184d635c3d2af64a57c75aad5028c18\nlicence: MIT\n"
+}
