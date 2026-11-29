@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:Q969H0",
+  "root": "3c638f12c910178c6ab8fa1cecb8c21338a3f8f977fd847ce756d4c374a0f374",
+  "receipt": {
+    "success": true,
+    "transaction": "3c638f12c910178c6ab8fa1cecb8c21338a3f8f977fd847ce756d4c374a0f374",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "339cbc6f3f16795e1c44cb2afb5fab26e810e7790eebf1f0d81bfb77494a7d2f",
+            "id": "uniprot:Q969H0",
+            "root": "3c638f12c910178c6ab8fa1cecb8c21338a3f8f977fd847ce756d4c374a0f374",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:53:09.443Z"
+          },
+          "sig": "i7IAt0pVxKSn7kpT34xcWUWGRWCn-oP0e-vePEqQaeD6PJ0VOX5C-0i1q5EX7v9IeKz2UBl5Tr_JGuuit3OWBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "F-box/WD repeat-containing protein 7"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q969H0.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:5056c238648d54d81a526f10e6fc8b064acc347c020c7d2871db3dfd1c92e5d6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q969H0"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "707"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q969H0.json",
+        "field": "/sequence/length",
+        "digest": "sha256:5b60f221d4a1852afd0194ad0857fae9c558608e35621dce43301e8c771b7877"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q969H0"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q13426"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41861660%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:e1698434046e8fe7b255f6c5e876721e453e3670e132a0545a8dde53def8dcc3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q969H0",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "UBW8ZKg2HQ7UXkQ9iDw86prk0AWhC_hnC95pp0PvUzsHeultAFMoXjMv-rQEYebX7uB_f9-6aoWQzELTjhwOCA"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P49917"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41861660%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:e1698434046e8fe7b255f6c5e876721e453e3670e132a0545a8dde53def8dcc3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q969H0",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "5XJf_yZeMP2EHHocnFCCUZLJs7LLI3eBI9C3IdTIGzOTAb-MPOh7ZREDRYSCmTMugRCRWm7zp9OjTzUbKqK_BA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41861660"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41861660%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:e1698434046e8fe7b255f6c5e876721e453e3670e132a0545a8dde53def8dcc3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q969H0",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "dyWtFSjQ_IyICb0pwKcpoOpiT0scdVD7qE0jALk1Ab1nHckLX2DYDCERjsGXYZ1WAWPMCdjXZ4zwXjT8rl_bCQ"
+        }
+      ]
+    }
+  ]
+}
