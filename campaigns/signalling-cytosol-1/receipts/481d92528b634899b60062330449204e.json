@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39728925",
+  "root": "f4806ba50d12310e394ccdc5d0fcad0d98b8f13338ef578ca85892ddde51d994",
+  "receipt": {
+    "success": true,
+    "transaction": "f4806ba50d12310e394ccdc5d0fcad0d98b8f13338ef578ca85892ddde51d994",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d099677f79eb80d3da6cf7e946728af999d0589d1be60cb1725dc85dc3a53609",
+            "id": "pmid:39728925",
+            "root": "f4806ba50d12310e394ccdc5d0fcad0d98b8f13338ef578ca85892ddde51d994",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T04:29:34.005Z"
+          },
+          "sig": "oIchtR0UA084yeNnQoukQDH5FZXx4y9DsoxyxtI6EOW-4zcE-dEKmmFNDA1ukdVM_que1JXuZo7sGEFKUm1HCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Impact of the clinically approved BTK inhibitors on the conformation of full-length BTK and analysis of the development of BTK resistance mutations in chronic lymphocytic leukemia."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39728925%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:1272e5c733ccdeda681200e0a1f418143fc17200362344935fd2aa132db4fe46"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39728925"
+    }
+  ]
+}
