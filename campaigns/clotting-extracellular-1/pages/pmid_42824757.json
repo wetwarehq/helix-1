@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Extravascular factor IX: a semicentennial narrative review."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42824757%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:ea2808bfd6e4be9edc6b2dd8c56dd262f483c9b79e591000ecfd4a0b22ffcff1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42824757"
+    }
+  ],
+  "root": "2ced9a5308ed11d2f4bb027c7cc59921ba8503b483c940f28eb69a6e7dc34521"
+}

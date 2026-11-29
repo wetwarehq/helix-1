@@ -1,0 +1,44 @@
+{
+  "page": "pmid:42824757",
+  "root": "2ced9a5308ed11d2f4bb027c7cc59921ba8503b483c940f28eb69a6e7dc34521",
+  "receipt": {
+    "success": true,
+    "transaction": "2ced9a5308ed11d2f4bb027c7cc59921ba8503b483c940f28eb69a6e7dc34521",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "53cda80a0c5aee90946d6503df090dfb029aef87bf53a1840b909f833df61f1b",
+            "id": "pmid:42824757",
+            "root": "2ced9a5308ed11d2f4bb027c7cc59921ba8503b483c940f28eb69a6e7dc34521",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T07:20:38.084Z"
+          },
+          "sig": "yuz4UdfuXp-_HtmkPO3swqmPRKF9JlWbHE9_dg9IYAxLnOVjTDujKrxpdyujFrJawtK9Rk3_G8h_hVcIxtLECw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Extravascular factor IX: a semicentennial narrative review."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42824757%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:ea2808bfd6e4be9edc6b2dd8c56dd262f483c9b79e591000ecfd4a0b22ffcff1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42824757"
+    }
+  ]
+}
