@@ -1,0 +1,83 @@
+{
+  "rna": {
+    "id": "uniprot:Q99572",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "694b619723ae3f72fcf7ba01732ee4af13509f2ea97672eaabce077005fc0ba5",
+    "append": [
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:P0DP23"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36115462%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:0f1a30ed92055985afec0a311e42b1961878fa6772029b4fc024c65080a13dff"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q99572",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "_o77_VFBX8Z90lCnWF9XkUrYhuo_Wvz1QS2-qbo_GGW8PxGYkQMnH3xyyjx2zs9gvzRamYBaRGuehqedWyW0BQ"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:36115462"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36115462%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:0f1a30ed92055985afec0a311e42b1961878fa6772029b4fc024c65080a13dff"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q99572",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "tP8l9hjC8rxDCZMawuwJs1VFzDnVf9x671KpVYz5vJ6tFAgMK6alH1xePgjZQ5JvkqTthuc48NuxjR4Jk-R9CA"
+          }
+        ]
+      }
+    ],
+    "key": "1e83d069964247d98abe0af8f4160377",
+    "nonce": "ea2d159be7902a98681f5a4f011c6b3b05a1285324ee9d64c430931ad2c94071",
+    "expires": "2026-11-29T08:29:31.339Z"
+  },
+  "status": 200,
+  "root": "b7de731724890711b110509e4860e329b274c8e581bb215ceff3097aae416188",
+  "receipt": {
+    "success": true,
+    "transaction": "b7de731724890711b110509e4860e329b274c8e581bb215ceff3097aae416188",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "15f884a97920e31f09603aa499860075a3c80f769fdbfd928aa71767e61835b5",
+            "id": "uniprot:Q99572",
+            "root": "b7de731724890711b110509e4860e329b274c8e581bb215ceff3097aae416188",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T08:24:32.193Z"
+          },
+          "sig": "q-02XcaZ5_EEgO2nKPFeyX-cPBNVyhjpFq9nUSIfjA6TuNzvHVsXzRSupvbltUSE5PDInkaafoSpY2GmPuICDw"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:Q99572`\nname: `P2X purinoceptor 7`\nroot: `b7de731724890711b110509e4860e329b274c8e581bb215ceff3097aae416188`\n\n## Facts\n- `uniprot:Q99572` is named `P2X purinoceptor 7`\n- `uniprot:Q99572` has length `595`\n- `uniprot:Q99572` binds [`chebi:15422`](/wiki/chebi:15422)\n- `uniprot:Q99572` binds [`chebi:15422`](/wiki/chebi:15422)\n- `uniprot:Q99572` cites [`pmid:40606846`](/wiki/pmid:40606846)\n- `uniprot:Q99572` cites [`pmid:40954149`](/wiki/pmid:40954149)\n- `uniprot:Q99572` binds [`uniprot:P0DP23`](/wiki/uniprot:P0DP23)\n- `uniprot:Q99572` cites [`pmid:36115462`](/wiki/pmid:36115462)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: b7de731724890711b110509e4860e329b274c8e581bb215ceff3097aae416188\nlicence: MIT\n"
+}
