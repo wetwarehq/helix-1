@@ -1,0 +1,161 @@
+{
+  "rna": {
+    "id": "uniprot:P09493",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Tropomyosin alpha-1 chain"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P09493.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:0a8e013ad68cd5e95152ffec9249df24aafb67d5a95e3d91d9e860e554d84fe7"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P09493"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "284"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P09493.json",
+          "field": "/sequence/length",
+          "digest": "sha256:1e68ed4e3d58a51096a7feea3947f40debf1fd9246ec977eb62ab93c81823ad9"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P09493"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:Q92769"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42975690%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:5bfa5344258a2ca8ccde01553a565ca36d37eafd05b31a4b0de186157da4c0e5"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P09493",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "RwboNuZyLYtsTapc9Bo7Sn-k5FDBaxgPtKUj9f9t4n45h7FYN07nF9KaAkxzxqP_RHeXA6jKnFfAbxsfdMy8BQ"
+          }
+        ]
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:Q86TM6"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42975690%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:5bfa5344258a2ca8ccde01553a565ca36d37eafd05b31a4b0de186157da4c0e5"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P09493",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "nNGXb7jo5xPqOvy7kzqc9tZ1bYfmIr4Ki_5__Brh5elns3ag2miTcdGE6TGFWNnccqdlKYWE4sUKTtPLThzCAQ"
+          }
+        ]
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "chebi:59756"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42975690%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:5bfa5344258a2ca8ccde01553a565ca36d37eafd05b31a4b0de186157da4c0e5"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P09493",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "iAhFUvMKXkZGywMAzItMY5xt6xnqslXB-nK9tlQPQzRPSsclJQw4ywClUnXPgoUwRgxX7zw3qAjvUiKYxmvgAw"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:42975690"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42975690%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:5bfa5344258a2ca8ccde01553a565ca36d37eafd05b31a4b0de186157da4c0e5"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P09493",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "EqGm07XlpFedyLo2NoUOYyXtv3alUSZ40jWwMLuf4XjO642iEEir9-tP-4HwdqmUIEpYtCIGbCUp-bGmHMc5CQ"
+          }
+        ]
+      }
+    ],
+    "key": "bcdf89084c67491ab5a83e56e10a0ad5",
+    "nonce": "dec08e1a67a7b805e520f7be152fba14f6eec26a6abf461b196c29aa2e084a79",
+    "expires": "2026-11-29T06:29:22.477Z"
+  },
+  "status": 200,
+  "root": "0c6368bf731436fdb2e4cbe08a9513d3c16bbcfaf28a2641a7d73334863936b0",
+  "receipt": {
+    "success": true,
+    "transaction": "0c6368bf731436fdb2e4cbe08a9513d3c16bbcfaf28a2641a7d73334863936b0",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "711a3688ddfec26da5f18b8587ed77ad89942c68d7567b7b0b89b89e2a11b66c",
+            "id": "uniprot:P09493",
+            "root": "0c6368bf731436fdb2e4cbe08a9513d3c16bbcfaf28a2641a7d73334863936b0",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T06:24:23.356Z"
+          },
+          "sig": "GkMbO5ofhOUPL0xDZY4jmYzTyg3u_qNvvqQiZnrhEzP8tsS3w6MYisRwmQ_FJlj1rgCzy4Twof6ePcNylm0bBw"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:P09493`\nname: `Tropomyosin alpha-1 chain`\nroot: `0c6368bf731436fdb2e4cbe08a9513d3c16bbcfaf28a2641a7d73334863936b0`\n\n## Facts\n- `uniprot:P09493` is named `Tropomyosin alpha-1 chain`\n- `uniprot:P09493` has length `284`\n- `uniprot:P09493` binds [`uniprot:Q92769`](/wiki/uniprot:Q92769)\n- `uniprot:P09493` binds [`uniprot:Q86TM6`](/wiki/uniprot:Q86TM6)\n- `uniprot:P09493` binds [`chebi:59756`](/wiki/chebi:59756)\n- `uniprot:P09493` cites [`pmid:42975690`](/wiki/pmid:42975690)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 0c6368bf731436fdb2e4cbe08a9513d3c16bbcfaf28a2641a7d73334863936b0\nlicence: MIT\n"
+}

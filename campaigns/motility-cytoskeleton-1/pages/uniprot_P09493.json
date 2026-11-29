@@ -1,0 +1,129 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Tropomyosin alpha-1 chain"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P09493.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:0a8e013ad68cd5e95152ffec9249df24aafb67d5a95e3d91d9e860e554d84fe7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P09493"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "284"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P09493.json",
+        "field": "/sequence/length",
+        "digest": "sha256:1e68ed4e3d58a51096a7feea3947f40debf1fd9246ec977eb62ab93c81823ad9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P09493"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q92769"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42975690%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:5bfa5344258a2ca8ccde01553a565ca36d37eafd05b31a4b0de186157da4c0e5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P09493",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "RwboNuZyLYtsTapc9Bo7Sn-k5FDBaxgPtKUj9f9t4n45h7FYN07nF9KaAkxzxqP_RHeXA6jKnFfAbxsfdMy8BQ"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q86TM6"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42975690%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:5bfa5344258a2ca8ccde01553a565ca36d37eafd05b31a4b0de186157da4c0e5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P09493",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "nNGXb7jo5xPqOvy7kzqc9tZ1bYfmIr4Ki_5__Brh5elns3ag2miTcdGE6TGFWNnccqdlKYWE4sUKTtPLThzCAQ"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:59756"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42975690%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:5bfa5344258a2ca8ccde01553a565ca36d37eafd05b31a4b0de186157da4c0e5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P09493",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "iAhFUvMKXkZGywMAzItMY5xt6xnqslXB-nK9tlQPQzRPSsclJQw4ywClUnXPgoUwRgxX7zw3qAjvUiKYxmvgAw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:42975690"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42975690%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:5bfa5344258a2ca8ccde01553a565ca36d37eafd05b31a4b0de186157da4c0e5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P09493",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "EqGm07XlpFedyLo2NoUOYyXtv3alUSZ40jWwMLuf4XjO642iEEir9-tP-4HwdqmUIEpYtCIGbCUp-bGmHMc5CQ"
+        }
+      ]
+    }
+  ],
+  "root": "0c6368bf731436fdb2e4cbe08a9513d3c16bbcfaf28a2641a7d73334863936b0"
+}
