@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:38908751",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "14-3-3ζ suppresses RANKL signaling by destabilizing TRAF6."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38908751%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:cb03981fadb62261049ac92cfa58b8a3ab1b1afcf0ff7066d7da913644fc3ef8"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:38908751"
+      }
+    ],
+    "key": "64cdf735bcae48b383170bf394d81c67",
+    "nonce": "a373852fff9368afd35caccd22c31d7247f322decd662d3a3cc46fb62fd6b869",
+    "expires": "2026-11-29T05:15:02.628Z"
+  },
+  "status": 200,
+  "root": "c3464e060398dc329d378945a7b7d7a5d8378d56df2888f43779aa437b88d852",
+  "receipt": {
+    "success": true,
+    "transaction": "c3464e060398dc329d378945a7b7d7a5d8378d56df2888f43779aa437b88d852",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "79ec95f8dabf070f2f3fa79ce418a1d2ec5cc09f7aae9804a06f1712e76b5de5",
+            "id": "pmid:38908751",
+            "root": "c3464e060398dc329d378945a7b7d7a5d8378d56df2888f43779aa437b88d852",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:10:05.162Z"
+          },
+          "sig": "CZhxSwrPc2dvnGeRvXGCYe3Lj13a57QZLLQxmIWxNJpdLUXAQTfIbVRf7AgbMXpjeLWtXDm_3SabQ__z9us7CQ"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:38908751`\nname: `14-3-3ζ suppresses RANKL signaling by destabilizing TRAF6.`\nroot: `c3464e060398dc329d378945a7b7d7a5d8378d56df2888f43779aa437b88d852`\n\n## Facts\n- `pmid:38908751` is named `14-3-3ζ suppresses RANKL signaling by destabilizing TRAF6.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: c3464e060398dc329d378945a7b7d7a5d8378d56df2888f43779aa437b88d852\nlicence: MIT\n"
+}

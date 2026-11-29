@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "14-3-3\u03b6 suppresses RANKL signaling by destabilizing TRAF6."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38908751%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:cb03981fadb62261049ac92cfa58b8a3ab1b1afcf0ff7066d7da913644fc3ef8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38908751"
+    }
+  ],
+  "root": "c3464e060398dc329d378945a7b7d7a5d8378d56df2888f43779aa437b88d852"
+}
