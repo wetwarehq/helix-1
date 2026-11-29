@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:Q494V2",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Cilia- and flagella-associated protein 100"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q494V2.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:75d3f67e11707ccd157d0d5b15c3275a8308f6a50bb1307493eed1d8d70f0ce1"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q494V2"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "611"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q494V2.json",
+          "field": "/sequence/length",
+          "digest": "sha256:97623535a9ed79620c0c749a7c0a785de0f8a895807195daf2b0e58893db160e"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q494V2"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:Q7Z494"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42764307%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:88322ab66b18ea5c731482a9798a346ef7e271a7391f21bd07086285fc3928bf"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q494V2",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "zVzs3gpUF11ZcLdTbw5itU4vOrkpkZZZJFMYu9pAGJZDTKtPq-0a16n4d0YQRWxbg-YNk3VIiGHv8jlnZUuQDQ"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:42764307"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42764307%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:88322ab66b18ea5c731482a9798a346ef7e271a7391f21bd07086285fc3928bf"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q494V2",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "aofhUsu1VVwAVKh6sBpXQ0xP9FmYtVcrmHwo_M3ixK8BzOsfcQQJ5UoiBAgXYqgawuysDDAGmfL5piagTJpeCQ"
+          }
+        ]
+      }
+    ],
+    "key": "3bf22040f79d4e99be15ba1a2e595318",
+    "nonce": "1dabe3c604ff8c46d234b34b308f0232da18cbcdab1a38c1126f48d697bbe863",
+    "expires": "2026-11-29T07:45:26.304Z"
+  },
+  "status": 200,
+  "root": "28b50dde1493acb7909ef4401b808290fd237241d3da2eb4640534a8c63c4cc1",
+  "receipt": {
+    "success": true,
+    "transaction": "28b50dde1493acb7909ef4401b808290fd237241d3da2eb4640534a8c63c4cc1",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "825840421fadc0a343d90bf02061a211514c9b136e3531c1a63261526a3fc8ae",
+            "id": "uniprot:Q494V2",
+            "root": "28b50dde1493acb7909ef4401b808290fd237241d3da2eb4640534a8c63c4cc1",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T07:40:31.562Z"
+          },
+          "sig": "QmXhhITimZL7ujVG_l_589jiky2HQe8aKeB49P5gxCgwMgHJJOKu4T-i0_GXiVEcGJiEPZTPy7SvOiNhLNOXDA"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:Q494V2`\nname: `Cilia- and flagella-associated protein 100`\nroot: `28b50dde1493acb7909ef4401b808290fd237241d3da2eb4640534a8c63c4cc1`\n\n## Facts\n- `uniprot:Q494V2` is named `Cilia- and flagella-associated protein 100`\n- `uniprot:Q494V2` has length `611`\n- `uniprot:Q494V2` binds [`uniprot:Q7Z494`](/wiki/uniprot:Q7Z494)\n- `uniprot:Q494V2` cites [`pmid:42764307`](/wiki/pmid:42764307)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 28b50dde1493acb7909ef4401b808290fd237241d3da2eb4640534a8c63c4cc1\nlicence: MIT\n"
+}

@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cilia- and flagella-associated protein 100"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q494V2.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:75d3f67e11707ccd157d0d5b15c3275a8308f6a50bb1307493eed1d8d70f0ce1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q494V2"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "611"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q494V2.json",
+        "field": "/sequence/length",
+        "digest": "sha256:97623535a9ed79620c0c749a7c0a785de0f8a895807195daf2b0e58893db160e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q494V2"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q7Z494"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42764307%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:88322ab66b18ea5c731482a9798a346ef7e271a7391f21bd07086285fc3928bf"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q494V2",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "zVzs3gpUF11ZcLdTbw5itU4vOrkpkZZZJFMYu9pAGJZDTKtPq-0a16n4d0YQRWxbg-YNk3VIiGHv8jlnZUuQDQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:42764307"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42764307%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:88322ab66b18ea5c731482a9798a346ef7e271a7391f21bd07086285fc3928bf"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q494V2",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "aofhUsu1VVwAVKh6sBpXQ0xP9FmYtVcrmHwo_M3ixK8BzOsfcQQJ5UoiBAgXYqgawuysDDAGmfL5piagTJpeCQ"
+        }
+      ]
+    }
+  ],
+  "root": "28b50dde1493acb7909ef4401b808290fd237241d3da2eb4640534a8c63c4cc1"
+}
