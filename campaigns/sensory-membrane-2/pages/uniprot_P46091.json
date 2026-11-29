@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Chemerin-like receptor 2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P46091.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:bd1f8292e1f375a95f252adaf8477ea5fddb075a39fb515c4516f87ef6bf2bc0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P46091"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "355"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P46091.json",
+        "field": "/sequence/length",
+        "digest": "sha256:355d8c0ee4e5698eaed38b96aab64dbf0ad72eca3e352183be6e957e9d9230a7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P46091"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q99969"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36178206%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:73b6ba92c72df92fb120bb095e2e4a4ebc9a091d54545eb377da8f95bbedb258"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P46091",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "oHKRzA0y4EUhuZLPS2H7oby_34RLG-0ve5GG2w_xGkjeCmQjCmWp09W-7mmGMbCyktN-QWYOoaGp21FfIf3HDQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:36178206"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36178206%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:73b6ba92c72df92fb120bb095e2e4a4ebc9a091d54545eb377da8f95bbedb258"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P46091",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "vaBXSxYjOK2c2oyfHnTpH6ywxK2xdxkV8UhXmR2k1pyhIh6H-Oelzukh0ffpuLdBruh0nvHtViEXVKdTAI67Dg"
+        }
+      ]
+    }
+  ],
+  "root": "856c49ec89499d67722e9bf9644711265523afbc2fc5ff142e8eca653b3bcee1"
+}
