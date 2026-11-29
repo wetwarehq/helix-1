@@ -1,0 +1,106 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "AP-4 complex accessory subunit Tepsin"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q96N21.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:4a063591fbbbbcf2632dd339ef9cb4fbd7db66bedb92774b599260fc7c73ea99"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96N21"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "525"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q96N21.json",
+        "field": "/sequence/length",
+        "digest": "sha256:c32ffef1ae0cabc0576614cb4d2064cea5bd9c0fa13c7b8bb9fb9b4e8ba950a9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96N21"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9GZQ8"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38381558%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:0bf53a9e3e83661a9314ad9389368d13c217740d2786f86f56d366f0dd1a3371"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96N21",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "raxGFw_84UNzlAWT8JJC4qBcJgg1X1YFSs5gTbwEOVJLdrUvtQNtzqgmg6G-Xba2wthKQn8FVLi0qj4nZ5ACAQ"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:O95166"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38381558%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:0bf53a9e3e83661a9314ad9389368d13c217740d2786f86f56d366f0dd1a3371"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96N21",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "essY7Qj32aWOQvOFes9qlhRYvZT3aFgDlcVv2OYz2bwBpli6ZiNjONabVsl8LAuaVySzI99AEZyRYVsg1LTnDA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:38381558"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38381558%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:0bf53a9e3e83661a9314ad9389368d13c217740d2786f86f56d366f0dd1a3371"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96N21",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "5cFEse_FlxpfoPccMpdiQxuAi-h536JkKj18kNrX6t4W5UB16sAWe6e3YlkhcljLkMst07O4YKPXeTA-lXb1DQ"
+        }
+      ]
+    }
+  ],
+  "root": "ad280a79ea0c58579cd4ab96abdf65ba3333c79b4e115d14e57493b52d22b767"
+}
