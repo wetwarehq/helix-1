@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q92547",
+  "root": "3f9bb257059b3dfe0fe10a164c15e7b4d04b840170db7d655e7427ffa36eb439",
+  "receipt": {
+    "success": true,
+    "transaction": "3f9bb257059b3dfe0fe10a164c15e7b4d04b840170db7d655e7427ffa36eb439",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "0ce5e5d6b33bb99a2faeaf9d07745fb0eeaecf5426fc403843d8c2811a236942",
+            "id": "uniprot:Q92547",
+            "root": "3f9bb257059b3dfe0fe10a164c15e7b4d04b840170db7d655e7427ffa36eb439",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:52:55.342Z"
+          },
+          "sig": "A2yTVZcFfdNraZQKxipD38R3KqUQlkyP8pm9gHC6QToUXiKhcXu4Tpw2Uaj2_cAD1eaHk4aJ8WbH-wH8eQqCDA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "DNA topoisomerase 2-binding protein 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q92547.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:a9b867c86441dc24f0e952e722b05667560d31e7a0c55408520ad54dd06941fa"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q92547"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1522"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q92547.json",
+        "field": "/sequence/length",
+        "digest": "sha256:ff231d4dee9c91e9ead0253639c25479b934a352b052aa23ad05f6b79efa137b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q92547"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q8IY92"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41309571%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:19c55d25902b62e1cd0f2912c2ca01013e17df664dd9b76cbd4641923a7362ea"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q92547",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "vuLirzPYQE-TvYPYBV_Rg34rao31mL1_URb5MP0XSTm6Ukc1-1QTgpuwU_NAKeVQ7MDm7qvJUMxTiOe_b_28BQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41309571"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41309571%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:19c55d25902b62e1cd0f2912c2ca01013e17df664dd9b76cbd4641923a7362ea"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q92547",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "UH8Xnbg1Pwb0SNqYeqoMa_859tLygvrivri5maSshyej-WGcJDbDM2AG4DM_YqL3eA6jRGz0Z7HSPiCRfqyXAg"
+        }
+      ]
+    }
+  ]
+}
