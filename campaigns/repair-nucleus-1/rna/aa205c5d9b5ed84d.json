@@ -1,0 +1,161 @@
+{
+  "rna": {
+    "id": "uniprot:P78527",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "DNA-dependent protein kinase catalytic subunit"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P78527.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:635358de435f84cc29d62cd297795ee7d86a1ecaa6963fc660e0e7fb68fbfe70"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P78527"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "4128"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P78527.json",
+          "field": "/sequence/length",
+          "digest": "sha256:133806ca086fa756e78e210c0aca10be245bd2f8ad9544cb599e355020bbd59b"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P78527"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:Q9H7Z6"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42472105%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:388513945d5f877acbd17eb7a6da695f7f6fc2b6a5ee1e864a70f3aa0f6a8a77"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P78527",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "vDyjBiC-a8b4xPcQSc1WA-R6oBZdLPOUngN5qMQ-r6mPihNL2eio7TCR9lmsqOi4YTqk0eBa-AWS-0xxmtpRBg"
+          }
+        ]
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:P61960"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42297806%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:3a3a0d74baca8603f2c8460693246a019ca5789914017ee32860b042ba8b953d"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P78527",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "iiscal3gfKPcx-TJdt0-1z27lC2plWqPxl1E1u3_H-If_UIphLnVU6fISwsb5-64g7qt--kQ-Nzhz5EEzfDACA"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:42297806"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42297806%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:3a3a0d74baca8603f2c8460693246a019ca5789914017ee32860b042ba8b953d"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P78527",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "T5bXDlDxZCGV2cyJhZkZ-BGubvW1VO_7_X3eZ-hGE1UizXTnX7VhnCtOIHnPtSMMwI43pxyew95A-RxooYiyCA"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:42472105"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42472105%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:388513945d5f877acbd17eb7a6da695f7f6fc2b6a5ee1e864a70f3aa0f6a8a77"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P78527",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "8ri4paphmcHJGKjWw0BlJOCteV8P9K0y2iFZflPd3dV_MzVmUa5uk4i2_SLhQt8oRXgoiQajlP8NUPPyWiePCg"
+          }
+        ]
+      }
+    ],
+    "key": "b8818bfa966e476b926bb37a3aae3ceb",
+    "nonce": "2c8c0341b067641dbcc630010c33221678567b2b4c77fc6b2883e1b86fa7a632",
+    "expires": "2026-11-29T05:55:00.135Z"
+  },
+  "status": 200,
+  "root": "01ee5c772de6f7c32081e467fa78e93a9432b4aa03002dc980cc060e86a9e2a7",
+  "receipt": {
+    "success": true,
+    "transaction": "01ee5c772de6f7c32081e467fa78e93a9432b4aa03002dc980cc060e86a9e2a7",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "0290d32665ce0dd83d44958867dcb9ba247bfaf20b714ec1fc0bd46fba60205a",
+            "id": "uniprot:P78527",
+            "root": "01ee5c772de6f7c32081e467fa78e93a9432b4aa03002dc980cc060e86a9e2a7",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:50:09.004Z"
+          },
+          "sig": "WLpSB_AFfz2lxdtigUlT4yPeG2cwvxd-iu0alYdRuk41Y-aBpIU3UT6yF_mpP6OG6umT3feMuYx3a_K1bEREAw"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:P78527`\nname: `DNA-dependent protein kinase catalytic subunit`\nroot: `01ee5c772de6f7c32081e467fa78e93a9432b4aa03002dc980cc060e86a9e2a7`\n\n## Facts\n- `uniprot:P78527` is named `DNA-dependent protein kinase catalytic subunit`\n- `uniprot:P78527` has length `4128`\n- `uniprot:P78527` binds [`uniprot:Q9H7Z6`](/wiki/uniprot:Q9H7Z6)\n- `uniprot:P78527` binds [`uniprot:P61960`](/wiki/uniprot:P61960)\n- `uniprot:P78527` cites [`pmid:42297806`](/wiki/pmid:42297806)\n- `uniprot:P78527` cites [`pmid:42472105`](/wiki/pmid:42472105)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 01ee5c772de6f7c32081e467fa78e93a9432b4aa03002dc980cc060e86a9e2a7\nlicence: MIT\n"
+}
