@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:P46777",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Large ribosomal subunit protein uL18"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P46777.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:aa254c070098b6a42ecac5204ee20d6b1e485c313d72eaad6b5b819b329a368f"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P46777"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "297"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P46777.json",
+          "field": "/sequence/length",
+          "digest": "sha256:4c15f47afe7f817fd559e12ddbc276f4930c5822f2049088d6f6605bec7cea56"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P46777"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:Q00987"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42929860%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:70ac3d9c934ff145cfe684ddaa6e1094cfdc1dab61839c85c13bb7491140ace8"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P46777",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "p9Cavaccd1gxqxs2JhLra3ZZsXIUgFTm0zLtPVV-PKUmoG8f264A7mGM_DqwVEK22Jz3HURAWyQ_5_3Vd3EFBg"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:42929860"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42929860%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:70ac3d9c934ff145cfe684ddaa6e1094cfdc1dab61839c85c13bb7491140ace8"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P46777",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "TryqNED-HRmq6IgnhB0M4SU_Gnd_phc6UuXslO7MknEe1jpRXpRcLGvn-9zjnzN8bcdwKXeS6TGm8_IW0VMYAA"
+          }
+        ]
+      }
+    ],
+    "key": "868fd201f74b4019933a157556590c52",
+    "nonce": "464cfdfa8e952e31e9efe1b699c83c1a6edc0909d6b0e6e3d88959ec265787c4",
+    "expires": "2026-11-29T06:11:17.759Z"
+  },
+  "status": 200,
+  "root": "b373d6f47ee3987e7a71778d670ab72745f687f4c0fb3de6f8418fab73451a02",
+  "receipt": {
+    "success": true,
+    "transaction": "b373d6f47ee3987e7a71778d670ab72745f687f4c0fb3de6f8418fab73451a02",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1397cd1f95b014d7be8e08172dfa27757cef81aab10b6d207195db591be6fde1",
+            "id": "uniprot:P46777",
+            "root": "b373d6f47ee3987e7a71778d670ab72745f687f4c0fb3de6f8418fab73451a02",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T06:06:22.942Z"
+          },
+          "sig": "H1cXWIInkuMnaI61cZ0QC_RE18H1lgFyQliJ_SY72bSBnd5iWV_moWXpX_KoxCLof5RvGiwsUf9WXPi9ICPbCA"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:P46777`\nname: `Large ribosomal subunit protein uL18`\nroot: `b373d6f47ee3987e7a71778d670ab72745f687f4c0fb3de6f8418fab73451a02`\n\n## Facts\n- `uniprot:P46777` is named `Large ribosomal subunit protein uL18`\n- `uniprot:P46777` has length `297`\n- `uniprot:P46777` binds [`uniprot:Q00987`](/wiki/uniprot:Q00987)\n- `uniprot:P46777` cites [`pmid:42929860`](/wiki/pmid:42929860)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: b373d6f47ee3987e7a71778d670ab72745f687f4c0fb3de6f8418fab73451a02\nlicence: MIT\n"
+}

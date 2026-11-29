@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Large ribosomal subunit protein uL18"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P46777.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:aa254c070098b6a42ecac5204ee20d6b1e485c313d72eaad6b5b819b329a368f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P46777"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "297"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P46777.json",
+        "field": "/sequence/length",
+        "digest": "sha256:4c15f47afe7f817fd559e12ddbc276f4930c5822f2049088d6f6605bec7cea56"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P46777"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q00987"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42929860%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:70ac3d9c934ff145cfe684ddaa6e1094cfdc1dab61839c85c13bb7491140ace8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P46777",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "p9Cavaccd1gxqxs2JhLra3ZZsXIUgFTm0zLtPVV-PKUmoG8f264A7mGM_DqwVEK22Jz3HURAWyQ_5_3Vd3EFBg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:42929860"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42929860%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:70ac3d9c934ff145cfe684ddaa6e1094cfdc1dab61839c85c13bb7491140ace8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P46777",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "TryqNED-HRmq6IgnhB0M4SU_Gnd_phc6UuXslO7MknEe1jpRXpRcLGvn-9zjnzN8bcdwKXeS6TGm8_IW0VMYAA"
+        }
+      ]
+    }
+  ],
+  "root": "b373d6f47ee3987e7a71778d670ab72745f687f4c0fb3de6f8418fab73451a02"
+}
