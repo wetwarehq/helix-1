@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38381558",
+  "root": "de5da16738097041d80d9f64cd7e100c4db5ceeb4216ed548dc47a4be19029c3",
+  "receipt": {
+    "success": true,
+    "transaction": "de5da16738097041d80d9f64cd7e100c4db5ceeb4216ed548dc47a4be19029c3",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f9ece8d8775729a912c6a68c1f029db1dd326b7c1fdf89387fadb4efd2f95a94",
+            "id": "pmid:38381558",
+            "root": "de5da16738097041d80d9f64cd7e100c4db5ceeb4216ed548dc47a4be19029c3",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:09:42.573Z"
+          },
+          "sig": "TXagL39gS_A5cyV0qUTth8FanhxknYC_8LaHAjG0u4Yg57bneEuAmR2acCFkvqpIIY068zj_vOMKRoNrgdJYBw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Tepsin binds LC3B to promote ATG9A trafficking and delivery."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38381558%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:9cf3f779ec311afc19e87922229994230f5a7d8ae4513d38c5c0a3ce564221cb"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38381558"
+    }
+  ]
+}
