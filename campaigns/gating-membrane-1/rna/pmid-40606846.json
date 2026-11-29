@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:40606846",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Electric currents in disc health: The role of ion channels in intervertebral disc pathophysiology."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40606846%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:a7f76a4c7a82cc89386bc5fc264d0cb4ed9cd2802743a1db76a2f8726b2e81cb"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:40606846"
+      }
+    ],
+    "key": "067e7ac27ea548cba2f2b2aa989862d6",
+    "nonce": "ea9358e66f3ac8b19359374f9bb13fdf72ff63b8de822cd72a7d4bce0a8ef2f3",
+    "expires": "2026-11-29T03:44:58.450Z"
+  },
+  "status": 200,
+  "root": "94ff057266b1b8f592001a248bed8796fd6c22bb043c59e5f7acceba19828a0f",
+  "receipt": {
+    "success": true,
+    "transaction": "94ff057266b1b8f592001a248bed8796fd6c22bb043c59e5f7acceba19828a0f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "3afc0f77128d20317254bf18ec4ccf90b997916fc53a80c1721a5619d9167fe4",
+            "id": "pmid:40606846",
+            "root": "94ff057266b1b8f592001a248bed8796fd6c22bb043c59e5f7acceba19828a0f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:40:01.403Z"
+          },
+          "sig": "rLvxTFl1IWAt1yQhE_n3Pw6eW_rjGNMTV8ljuUKu74Jz2u6BOMrS667akYvznG1JyR_UAuUz75UxJSoeE2-fCQ"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:40606846`\nname: `Electric currents in disc health: The role of ion channels in intervertebral disc pathophysiology.`\nroot: `94ff057266b1b8f592001a248bed8796fd6c22bb043c59e5f7acceba19828a0f`\n\n## Facts\n- `pmid:40606846` is named `Electric currents in disc health: The role of ion channels in intervertebral disc pathophysiology.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 94ff057266b1b8f592001a248bed8796fd6c22bb043c59e5f7acceba19828a0f\nlicence: MIT\n"
+}

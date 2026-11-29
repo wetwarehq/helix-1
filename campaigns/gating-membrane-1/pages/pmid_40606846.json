@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Electric currents in disc health: The role of ion channels in intervertebral disc pathophysiology."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40606846%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:a7f76a4c7a82cc89386bc5fc264d0cb4ed9cd2802743a1db76a2f8726b2e81cb"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40606846"
+    }
+  ],
+  "root": "94ff057266b1b8f592001a248bed8796fd6c22bb043c59e5f7acceba19828a0f"
+}
