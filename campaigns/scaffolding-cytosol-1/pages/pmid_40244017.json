@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Mdm2-Mediated Ubiquitination Plays a Pivotal Role in Differentiating the Endocytic Roles of GRK2 and Arrestin3."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40244017%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:657fe3f64e5cd2753efcc2fed01384892fa2c76cd130078609584df39dac2d18"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40244017"
+    }
+  ],
+  "root": "25d4397ff8d2ae876846b1bdcf2f8215064209b542a7632e74378d2b2d9c9ffe"
+}
