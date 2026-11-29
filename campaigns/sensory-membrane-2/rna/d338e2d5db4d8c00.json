@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:O15146",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Muscle, skeletal receptor tyrosine-protein kinase"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/O15146.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:926c6b076b1011b3c5e96342198fc9be15a17598aebe7cdec33cb6e4134bafa8"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:O15146"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "869"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/O15146.json",
+          "field": "/sequence/length",
+          "digest": "sha256:5b7c4e75c9485e2e988dce7c57bd9e9915a74217914e7d7a1f13955367db0899"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:O15146"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:O75096"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35370548%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:7e26bf56d7b76e36201f395a6006349abcf362e0052848651541277faba9f1f1"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:O15146",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "DLOx1Zm5KNv4_LdOzQ8m-4rIdKypSGpL-HDLJ3GJ3kRQffISYM_FbVL98g6nFcuExe3ffhY9Yr3i5ibJt5IcCg"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:35370548"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35370548%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:7e26bf56d7b76e36201f395a6006349abcf362e0052848651541277faba9f1f1"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:O15146",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "HDC5F1ZolFvDD4R5i5vcco_7xjqya2Z1LUJvPFMpJXSddUMFzWOUyx7nkMMzEogXkR3fb2UB8sVXEnxIhrEHCw"
+          }
+        ]
+      }
+    ],
+    "key": "960a7aff66c34ad2a798ba2eefcbda84",
+    "nonce": "d94870a9c364016493b75136ea94df6bd8cf4674a4bf6e6c005f5475fe0a5b89",
+    "expires": "2026-11-29T08:24:13.880Z"
+  },
+  "status": 200,
+  "root": "81540b8a4dfb97f26e388eed425d96b22f00b51b625d2cd9049bd97d5994987b",
+  "receipt": {
+    "success": true,
+    "transaction": "81540b8a4dfb97f26e388eed425d96b22f00b51b625d2cd9049bd97d5994987b",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "47331e11307383bcb9986288d4bdf3224b2e5f86017c894ce5f67330ed6784ee",
+            "id": "uniprot:O15146",
+            "root": "81540b8a4dfb97f26e388eed425d96b22f00b51b625d2cd9049bd97d5994987b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T08:19:16.272Z"
+          },
+          "sig": "gAIuy26rozANIcAStPdJb-6avmSRq871V2ao9aWnwcBaVFmwwtKTWMN4bIZIJHIms1js6jFCMcnshYbBnBD_AQ"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:O15146`\nname: `Muscle, skeletal receptor tyrosine-protein kinase`\nroot: `81540b8a4dfb97f26e388eed425d96b22f00b51b625d2cd9049bd97d5994987b`\n\n## Facts\n- `uniprot:O15146` is named `Muscle, skeletal receptor tyrosine-protein kinase`\n- `uniprot:O15146` has length `869`\n- `uniprot:O15146` binds [`uniprot:O75096`](/wiki/uniprot:O75096)\n- `uniprot:O15146` cites [`pmid:35370548`](/wiki/pmid:35370548)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 81540b8a4dfb97f26e388eed425d96b22f00b51b625d2cd9049bd97d5994987b\nlicence: MIT\n"
+}

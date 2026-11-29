@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Muscle, skeletal receptor tyrosine-protein kinase"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O15146.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:926c6b076b1011b3c5e96342198fc9be15a17598aebe7cdec33cb6e4134bafa8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O15146"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "869"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O15146.json",
+        "field": "/sequence/length",
+        "digest": "sha256:5b7c4e75c9485e2e988dce7c57bd9e9915a74217914e7d7a1f13955367db0899"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O15146"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:O75096"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35370548%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:7e26bf56d7b76e36201f395a6006349abcf362e0052848651541277faba9f1f1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O15146",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "DLOx1Zm5KNv4_LdOzQ8m-4rIdKypSGpL-HDLJ3GJ3kRQffISYM_FbVL98g6nFcuExe3ffhY9Yr3i5ibJt5IcCg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:35370548"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35370548%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:7e26bf56d7b76e36201f395a6006349abcf362e0052848651541277faba9f1f1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O15146",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "HDC5F1ZolFvDD4R5i5vcco_7xjqya2Z1LUJvPFMpJXSddUMFzWOUyx7nkMMzEogXkR3fb2UB8sVXEnxIhrEHCw"
+        }
+      ]
+    }
+  ],
+  "root": "81540b8a4dfb97f26e388eed425d96b22f00b51b625d2cd9049bd97d5994987b"
+}
