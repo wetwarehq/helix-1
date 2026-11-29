@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The Structural Biology of T-Cell Antigen Detection at Close Contacts."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40181535%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:c005011f46f6de039e0a548fe4bcd0d07fe24e2092aca28b67fd3c37feb65155"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40181535"
+    }
+  ],
+  "root": "4a79400768159d32bfb24123817f192d276d093daeac7e8a0568bb5b8b51d8d6"
+}

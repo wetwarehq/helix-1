@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:40181535",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "The Structural Biology of T-Cell Antigen Detection at Close Contacts."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40181535%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:c005011f46f6de039e0a548fe4bcd0d07fe24e2092aca28b67fd3c37feb65155"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:40181535"
+      }
+    ],
+    "key": "45d5fad2272f45018d9448b00a7d1060",
+    "nonce": "75cf500486e46f2c1aa899eb9aeece00269796442f9c60bc48add3f3d43d439f",
+    "expires": "2026-11-29T04:11:32.713Z"
+  },
+  "status": 200,
+  "root": "4a79400768159d32bfb24123817f192d276d093daeac7e8a0568bb5b8b51d8d6",
+  "receipt": {
+    "success": true,
+    "transaction": "4a79400768159d32bfb24123817f192d276d093daeac7e8a0568bb5b8b51d8d6",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "4db4901bb8e078117c7d0f1bcbf97260b7025eafe27f15798edd46ada2df1a8c",
+            "id": "pmid:40181535",
+            "root": "4a79400768159d32bfb24123817f192d276d093daeac7e8a0568bb5b8b51d8d6",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T04:06:33.410Z"
+          },
+          "sig": "KVeGTRUdEU_NE3EO4v-PaFgnzIP7nHdzUpWpz72yBO5Z4Kww7fnk0bdEbpb5itWbHsFQAJ2eGHwTPV6hFcauBg"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:40181535`\nname: `The Structural Biology of T-Cell Antigen Detection at Close Contacts.`\nroot: `4a79400768159d32bfb24123817f192d276d093daeac7e8a0568bb5b8b51d8d6`\n\n## Facts\n- `pmid:40181535` is named `The Structural Biology of T-Cell Antigen Detection at Close Contacts.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 4a79400768159d32bfb24123817f192d276d093daeac7e8a0568bb5b8b51d8d6\nlicence: MIT\n"
+}
