@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Dynamic mechanism for subtype selectivity of endocannabinoids."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41962866%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:3bbeaf36e0c24a6d93e3fa72c30b602ef0938eb13e440e36d589ae2073adbe15"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41962866"
+    }
+  ],
+  "root": "8a3202a8ef411ba88be047045757ad8d72259e9c31fe7cd79f8d0b448bd8f835"
+}
