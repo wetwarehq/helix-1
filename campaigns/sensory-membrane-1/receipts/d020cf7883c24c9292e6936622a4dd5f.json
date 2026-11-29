@@ -1,0 +1,44 @@
+{
+  "page": "pmid:42538433",
+  "root": "ad2597423b401fc3ce4ef166da5e3248a65aad25998836c33aa380d0fe65a221",
+  "receipt": {
+    "success": true,
+    "transaction": "ad2597423b401fc3ce4ef166da5e3248a65aad25998836c33aa380d0fe65a221",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "aeb7a61f47655784c2a4dada6546ef25763adac788bba2d614cc03668df7c359",
+            "id": "pmid:42538433",
+            "root": "ad2597423b401fc3ce4ef166da5e3248a65aad25998836c33aa380d0fe65a221",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:04:07.232Z"
+          },
+          "sig": "z-HQYPZ1HoEXV26WQpcCdh9eWIoYGjiXGten4L7dt1Wef8dKlCo-wbVmZ-FAjwSyFeI4lJYXXL5pv_ZqfWaJAg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Factors modulating the assembly of human \u03b2&lt;sub&gt;2&lt;/sub&gt;-adrenergic receptor-\u03b2-arrestin complexes."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42538433%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:31f55da90a4fa1caf9fd03e8d5c34eb1985ab75d44026e8468279cba6f229b92"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42538433"
+    }
+  ]
+}

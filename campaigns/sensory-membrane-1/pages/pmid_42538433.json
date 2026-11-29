@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Factors modulating the assembly of human \u03b2&lt;sub&gt;2&lt;/sub&gt;-adrenergic receptor-\u03b2-arrestin complexes."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42538433%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:31f55da90a4fa1caf9fd03e8d5c34eb1985ab75d44026e8468279cba6f229b92"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42538433"
+    }
+  ],
+  "root": "ad2597423b401fc3ce4ef166da5e3248a65aad25998836c33aa380d0fe65a221"
+}

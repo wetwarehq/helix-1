@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:42538433",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Factors modulating the assembly of human β&lt;sub&gt;2&lt;/sub&gt;-adrenergic receptor-β-arrestin complexes."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42538433%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:31f55da90a4fa1caf9fd03e8d5c34eb1985ab75d44026e8468279cba6f229b92"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:42538433"
+      }
+    ],
+    "key": "d020cf7883c24c9292e6936622a4dd5f",
+    "nonce": "44dfd16f212d4b966685d4c786728e6fa7ce264d6cd1897c6eff1f53d6575779",
+    "expires": "2026-11-29T03:09:01.382Z"
+  },
+  "status": 200,
+  "root": "ad2597423b401fc3ce4ef166da5e3248a65aad25998836c33aa380d0fe65a221",
+  "receipt": {
+    "success": true,
+    "transaction": "ad2597423b401fc3ce4ef166da5e3248a65aad25998836c33aa380d0fe65a221",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "aeb7a61f47655784c2a4dada6546ef25763adac788bba2d614cc03668df7c359",
+            "id": "pmid:42538433",
+            "root": "ad2597423b401fc3ce4ef166da5e3248a65aad25998836c33aa380d0fe65a221",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:04:07.232Z"
+          },
+          "sig": "z-HQYPZ1HoEXV26WQpcCdh9eWIoYGjiXGten4L7dt1Wef8dKlCo-wbVmZ-FAjwSyFeI4lJYXXL5pv_ZqfWaJAg"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:42538433`\nname: `Factors modulating the assembly of human β&lt;sub&gt;2&lt;/sub&gt;-adrenergic receptor-β-arrestin complexes.`\nroot: `ad2597423b401fc3ce4ef166da5e3248a65aad25998836c33aa380d0fe65a221`\n\n## Facts\n- `pmid:42538433` is named `Factors modulating the assembly of human β&lt;sub&gt;2&lt;/sub&gt;-adrenergic receptor-β-arrestin complexes.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: ad2597423b401fc3ce4ef166da5e3248a65aad25998836c33aa380d0fe65a221\nlicence: MIT\n"
+}
