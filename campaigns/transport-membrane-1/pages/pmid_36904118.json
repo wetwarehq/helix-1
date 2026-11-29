@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Non-Nutritive Sweeteners Acesulfame Potassium and Sucralose Are Competitive Inhibitors of the Human P-glycoprotein/Multidrug Resistance Protein 1 (PGP/MDR1)."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36904118%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:f848bf29ca9a0aaeba07921cfd30f19f8ef6841a9e2a2ddb423ad2349186dc2b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36904118"
+    }
+  ],
+  "root": "7abab40d03a3d0f7da7c216a8a417c3843135cd2ed118a9fbdbeda8cd5187499"
+}
