@@ -1,0 +1,138 @@
+{
+  "rna": {
+    "id": "uniprot:Q6QNK2",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Adhesion G protein-coupled receptor D1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q6QNK2.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:b7b911d03e3386ab579c7570ed4663ec5fb165e4fef4b295c4453a8ecf4726f8"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q6QNK2"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "874"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q6QNK2.json",
+          "field": "/sequence/length",
+          "digest": "sha256:3d734d729009b74c011651eb24b06a74151fb99b8da5110295da8bb77ec3f92d"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q6QNK2"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:Q13308"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42030458%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:c150748d3c936dabf6a609dcfce8bd63064e826c738da98acd19148b096b7979"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q6QNK2",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "3RRdpIIHKi-JcRlELjSO6F1kGbIZewzDUwOUSOdjd5_iq_UZc20aiP9OwNOqhnJLZuAgk_AfI4l1AgBbG9qTDg"
+          }
+        ]
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:Q9BSJ8"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42030458%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:c150748d3c936dabf6a609dcfce8bd63064e826c738da98acd19148b096b7979"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q6QNK2",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "f7aAxdFGXC37fn1b84TR0MQtmtQcWlnkKcGkJdq5sgtAOrKOn2wc0qFfu4xw6QIMl4TVwmWjG2MCCggfI5PtDw"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:42030458"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42030458%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:c150748d3c936dabf6a609dcfce8bd63064e826c738da98acd19148b096b7979"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q6QNK2",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "J1zrDddoChCrU1_1NaP9-1IdGjOeT_U42lV6-sShyQB7bjcN0Bdl5KQQ3A5gh4eIqqjlSlrZAZacSZkPSu1OAQ"
+          }
+        ]
+      }
+    ],
+    "key": "d719dd010da640ebbe3ca1b2f3834f5d",
+    "nonce": "3a6dd5ee24f47b912a3bd58a9b97c38f6055561f7fa0ea5fad1fd30171c03966",
+    "expires": "2026-11-29T03:54:16.933Z"
+  },
+  "status": 200,
+  "root": "aeebbf59b833ed763b8011dc27dd9830a3c19a1af4a269261560b54bbbab86bf",
+  "receipt": {
+    "success": true,
+    "transaction": "aeebbf59b833ed763b8011dc27dd9830a3c19a1af4a269261560b54bbbab86bf",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7e5e07e5a37fbd16551b2c71e2b99c2d4209aa12b079165d3d96b10782af9d8f",
+            "id": "uniprot:Q6QNK2",
+            "root": "aeebbf59b833ed763b8011dc27dd9830a3c19a1af4a269261560b54bbbab86bf",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:49:17.769Z"
+          },
+          "sig": "UCeks2LKw4G49aoR7r4rVGIsfS0GQiRDMs132Lutcf8CAcradU-NR_Q-4hrwwa6R-YwAJx9jl-O1DXgVOZJ9Ag"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:Q6QNK2`\nname: `Adhesion G protein-coupled receptor D1`\nroot: `aeebbf59b833ed763b8011dc27dd9830a3c19a1af4a269261560b54bbbab86bf`\n\n## Facts\n- `uniprot:Q6QNK2` is named `Adhesion G protein-coupled receptor D1`\n- `uniprot:Q6QNK2` has length `874`\n- `uniprot:Q6QNK2` binds [`uniprot:Q13308`](/wiki/uniprot:Q13308)\n- `uniprot:Q6QNK2` binds [`uniprot:Q9BSJ8`](/wiki/uniprot:Q9BSJ8)\n- `uniprot:Q6QNK2` cites [`pmid:42030458`](/wiki/pmid:42030458)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: aeebbf59b833ed763b8011dc27dd9830a3c19a1af4a269261560b54bbbab86bf\nlicence: MIT\n"
+}
