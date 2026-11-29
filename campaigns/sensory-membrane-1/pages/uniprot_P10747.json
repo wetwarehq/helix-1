@@ -1,0 +1,106 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "T-cell-specific surface glycoprotein CD28"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P10747.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:f27d09f1667c8ca80a0e9357141e3aa02b6d56bbf0388ac6fd231adbea6ae58a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P10747"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "220"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P10747.json",
+        "field": "/sequence/length",
+        "digest": "sha256:36790ecd55c2030dc553685bef719df653f413a20cdad1bfd1dc934c76686ddd"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P10747"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P33681"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41865294%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:ad2332bd0376c4596275216c90080f1bb82a173731705122864b4564b3ec9c01"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P10747",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "9ecrnT0fbYOZu9a5n8doq-bfhyzvyuADQLLt51A19LQsEzKo35ut8GKVBMDcdzjoLJFIevV8iXIe9L1C0WdaBQ"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P42081"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41865294%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:ad2332bd0376c4596275216c90080f1bb82a173731705122864b4564b3ec9c01"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P10747",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Os7XegwxsiVXCC-ZcXg7rLBeTwFfiPw7V0O-EHgOmOgTWTOn9c7oPmE0C8P8hbxmMI1ZdGDVzIaID5tTym_EAg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41865294"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41865294%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:ad2332bd0376c4596275216c90080f1bb82a173731705122864b4564b3ec9c01"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P10747",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "UFIDm1_3ZfHAvFzX6-qZL-4-d6amGemDWi_Q4rBwchMlkMFOd-eNYZcB-X5yzWHttOdT2N3vN7lDdJzTBPx1Cg"
+        }
+      ]
+    }
+  ],
+  "root": "bbc83cf05c7867ab84b298f45780c3afdd33a05b14e7faacc3bc648852dde2ca"
+}
