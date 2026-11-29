@@ -1,0 +1,44 @@
+{
+  "page": "pmid:31569344",
+  "root": "9c909693be2478fcc5dbd17d2d42a53922b77eb18256485de68d5cef2198b8b3",
+  "receipt": {
+    "success": true,
+    "transaction": "9c909693be2478fcc5dbd17d2d42a53922b77eb18256485de68d5cef2198b8b3",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ec598879746a57d0dcd6a6aec6ba1b64759c7b3f2477c5d123570071ed4962a2",
+            "id": "pmid:31569344",
+            "root": "9c909693be2478fcc5dbd17d2d42a53922b77eb18256485de68d5cef2198b8b3",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T09:02:39.412Z"
+          },
+          "sig": "gCUy3zKfbv1zeMzKtxhYDbZ569XIycontd6AGzWzT13ByByGorHmE2fgCzzQFaR2-UYjTvtzM6CYv-2lKhQwAQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "NMDA Receptor Opening and Closing-Transitions of a Molecular Machine Revealed by Molecular Dynamics."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31569344%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:80e81dc50182a23d3a1c8ef8a55b21a4373c0ed1fae24d0f188ca16c336f563b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:31569344"
+    }
+  ]
+}
