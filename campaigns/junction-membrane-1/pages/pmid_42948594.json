@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Ginsenoside Rh2, a putative functional modulator of Annexin A2, attenuates post-hemorrhagic stroke cerebral edema via inhibiting vesicular transcytosis."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42948594%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:765095cf6bfbd17cdfac828f95123999807a7872b8594051262a8947c5ca415a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42948594"
+    }
+  ],
+  "root": "a0369db02de002d340533fc4c5e22c5e2cafb18697187b8f3401c403e880c508"
+}
