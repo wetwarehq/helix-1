@@ -1,0 +1,44 @@
+{
+  "page": "pmid:42905107",
+  "root": "3466aaa7388d7f319a4672c840be9586f7ecc46100fca6e3154d3295912ab983",
+  "receipt": {
+    "success": true,
+    "transaction": "3466aaa7388d7f319a4672c840be9586f7ecc46100fca6e3154d3295912ab983",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1d4d4454a8d00d9f8cdb5431bf8f629270417a0250864294284e62ef99ad8419",
+            "id": "pmid:42905107",
+            "root": "3466aaa7388d7f319a4672c840be9586f7ecc46100fca6e3154d3295912ab983",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:57:04.412Z"
+          },
+          "sig": "ccgOK-KNaHh6h_Wf2CC3L4yMDW-MAPU0EtNST5xECUdycezBXmZbmcDeZhfC635wd3tUg_f2p4KL2JfUFDL9AQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Taming Mre11-Rad50 at Telomeres: Convergent Strategies for Chromosome-End Protection Across Evolution."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42905107%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:6da48b3f722fe689296c77a63bb47cdc578b3b85a8d491273b57eb915a5bbef1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42905107"
+    }
+  ]
+}

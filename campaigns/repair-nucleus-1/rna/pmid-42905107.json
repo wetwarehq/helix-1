@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:42905107",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Taming Mre11-Rad50 at Telomeres: Convergent Strategies for Chromosome-End Protection Across Evolution."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42905107%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:6da48b3f722fe689296c77a63bb47cdc578b3b85a8d491273b57eb915a5bbef1"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:42905107"
+      }
+    ],
+    "key": "c99339ef40ec4303bf21e700c48fa491",
+    "nonce": "1277bcdd754b8c026d52a4f0d2089ab67c3246db6ccb5a3597b8cb3e2eb20d93",
+    "expires": "2026-11-29T06:01:59.591Z"
+  },
+  "status": 200,
+  "root": "3466aaa7388d7f319a4672c840be9586f7ecc46100fca6e3154d3295912ab983",
+  "receipt": {
+    "success": true,
+    "transaction": "3466aaa7388d7f319a4672c840be9586f7ecc46100fca6e3154d3295912ab983",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1d4d4454a8d00d9f8cdb5431bf8f629270417a0250864294284e62ef99ad8419",
+            "id": "pmid:42905107",
+            "root": "3466aaa7388d7f319a4672c840be9586f7ecc46100fca6e3154d3295912ab983",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:57:04.412Z"
+          },
+          "sig": "ccgOK-KNaHh6h_Wf2CC3L4yMDW-MAPU0EtNST5xECUdycezBXmZbmcDeZhfC635wd3tUg_f2p4KL2JfUFDL9AQ"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:42905107`\nname: `Taming Mre11-Rad50 at Telomeres: Convergent Strategies for Chromosome-End Protection Across Evolution.`\nroot: `3466aaa7388d7f319a4672c840be9586f7ecc46100fca6e3154d3295912ab983`\n\n## Facts\n- `pmid:42905107` is named `Taming Mre11-Rad50 at Telomeres: Convergent Strategies for Chromosome-End Protection Across Evolution.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 3466aaa7388d7f319a4672c840be9586f7ecc46100fca6e3154d3295912ab983\nlicence: MIT\n"
+}

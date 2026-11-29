@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Taming Mre11-Rad50 at Telomeres: Convergent Strategies for Chromosome-End Protection Across Evolution."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42905107%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:6da48b3f722fe689296c77a63bb47cdc578b3b85a8d491273b57eb915a5bbef1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42905107"
+    }
+  ],
+  "root": "3466aaa7388d7f319a4672c840be9586f7ecc46100fca6e3154d3295912ab983"
+}
