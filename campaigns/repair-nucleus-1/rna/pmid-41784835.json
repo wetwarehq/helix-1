@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:41784835",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "K63-linked ubiquitylation of RMI1 by RNF8 is essential to its recruitment to stalled forks."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41784835%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:a609b9035409dab55264b6944f7e81db767ee6fc041455d5a040fbe0a5f65265"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:41784835"
+      }
+    ],
+    "key": "8b9c9bb5b0374cd3b2894dfe48dd0861",
+    "nonce": "23061f936364df19bc574b9616f2b5d1c74271f36bcf5e0c5dcf883007b9bb30",
+    "expires": "2026-11-29T06:00:47.432Z"
+  },
+  "status": 200,
+  "root": "efe532ef25b94f77024587bccafdf75f1204e16a602ea8657002990da1d2743e",
+  "receipt": {
+    "success": true,
+    "transaction": "efe532ef25b94f77024587bccafdf75f1204e16a602ea8657002990da1d2743e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "528026bcb69eb8e2ba45cd0b7de5fcea23620dd7f64cdeac980b98c0a048e9d1",
+            "id": "pmid:41784835",
+            "root": "efe532ef25b94f77024587bccafdf75f1204e16a602ea8657002990da1d2743e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:55:48.297Z"
+          },
+          "sig": "Km0JHBx11ti1tmA4y-UheAU6c28TcsBFg3SSSV41xD4Ufsx2G9hrLBTqOKexADwALCReOXv8N3cZxFZW-nx-Bg"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:41784835`\nname: `K63-linked ubiquitylation of RMI1 by RNF8 is essential to its recruitment to stalled forks.`\nroot: `efe532ef25b94f77024587bccafdf75f1204e16a602ea8657002990da1d2743e`\n\n## Facts\n- `pmid:41784835` is named `K63-linked ubiquitylation of RMI1 by RNF8 is essential to its recruitment to stalled forks.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: efe532ef25b94f77024587bccafdf75f1204e16a602ea8657002990da1d2743e\nlicence: MIT\n"
+}

@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41784835",
+  "root": "efe532ef25b94f77024587bccafdf75f1204e16a602ea8657002990da1d2743e",
+  "receipt": {
+    "success": true,
+    "transaction": "efe532ef25b94f77024587bccafdf75f1204e16a602ea8657002990da1d2743e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "528026bcb69eb8e2ba45cd0b7de5fcea23620dd7f64cdeac980b98c0a048e9d1",
+            "id": "pmid:41784835",
+            "root": "efe532ef25b94f77024587bccafdf75f1204e16a602ea8657002990da1d2743e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:55:48.297Z"
+          },
+          "sig": "Km0JHBx11ti1tmA4y-UheAU6c28TcsBFg3SSSV41xD4Ufsx2G9hrLBTqOKexADwALCReOXv8N3cZxFZW-nx-Bg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "K63-linked ubiquitylation of RMI1 by RNF8 is essential to its recruitment to stalled forks."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41784835%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:a609b9035409dab55264b6944f7e81db767ee6fc041455d5a040fbe0a5f65265"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41784835"
+    }
+  ]
+}
