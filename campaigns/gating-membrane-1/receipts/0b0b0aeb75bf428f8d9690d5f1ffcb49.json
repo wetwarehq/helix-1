@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q99571",
+  "root": "a859f9274ffa86252facd227b289fc7fe9fc255b44eef31f92d326febf669614",
+  "receipt": {
+    "success": true,
+    "transaction": "a859f9274ffa86252facd227b289fc7fe9fc255b44eef31f92d326febf669614",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "37fd49159d30cacddad14fdb516f0e2927eca0a83bb7396efbbcc0189d33c670",
+            "id": "uniprot:Q99571",
+            "root": "a859f9274ffa86252facd227b289fc7fe9fc255b44eef31f92d326febf669614",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:38:58.425Z"
+          },
+          "sig": "i0-yFw1Gu2e6ZkyyDhTggOJ3uSWkFWC93IbnJhMOe3CjfsG0tWUyxD9L0zHjPgFFeXTAgGxQ31Ayiz4lGtiqCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "P2X purinoceptor 4"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q99571.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:adb7bebb153ff34e6e33109f28aa5878a3b2e6f17b9004ef2dbeb8b8372afd39"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99571"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "388"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q99571.json",
+        "field": "/sequence/length",
+        "digest": "sha256:ab5e292db6495899871d889aaab28308f7da8dfc3693a477ee73de9ad894ce44"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99571"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:15422"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42539828%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:cd35ea071be5a23bf096e103120cc0e4559d2811565ce65d404520b4d5250e4a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99571",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "ARX5SSSQJjQ2Vc3-6xUobS2FEp4atv95u632JedIzt4_MnqbvB25U7jpYME43R8BEXGNW3oUOU6Y56CiGJ6GCg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:42539828"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42539828%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:cd35ea071be5a23bf096e103120cc0e4559d2811565ce65d404520b4d5250e4a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99571",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "jV4aKrAZgHwd8qvQc6U7IPwuoIfXIvclnAAGXZMdsVsdDq6nclQd0rn7ib9OWCOX3kwYzsbiw7uK7T7XQneZCA"
+        }
+      ]
+    }
+  ]
+}
