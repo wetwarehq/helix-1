@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:42364996",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Structural basis for multivitamin recognition and transport by human SMVT."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42364996%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:e1a3a153e4149a3d490286d2699201334bd0485c4b928a524f96a1c6b8de0c8b"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:42364996"
+      }
+    ],
+    "key": "3793d6923629402ca5e4fa747e88fed4",
+    "nonce": "230825d28b69115bbc215a56e02c924139cefe87c1d0edbbc115657edede5a50",
+    "expires": "2026-11-29T03:29:52.143Z"
+  },
+  "status": 200,
+  "root": "7fd8fbed3d55d4911582a3b64fe1340487095d71dcd64e2f9df1278bfd2bfb47",
+  "receipt": {
+    "success": true,
+    "transaction": "7fd8fbed3d55d4911582a3b64fe1340487095d71dcd64e2f9df1278bfd2bfb47",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f0e678441d62a4886a807270d9b9e6c9760468ac300963f657d03651b1d4a5f5",
+            "id": "pmid:42364996",
+            "root": "7fd8fbed3d55d4911582a3b64fe1340487095d71dcd64e2f9df1278bfd2bfb47",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:24:58.494Z"
+          },
+          "sig": "RyCIVDyygedRQrctnUa9PJ-SBm-LjytSXX_zDdcEgDxTYAeLX8h6TIUGXeGr-nOsVaS292vNurncLisz705MCQ"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:42364996`\nname: `Structural basis for multivitamin recognition and transport by human SMVT.`\nroot: `7fd8fbed3d55d4911582a3b64fe1340487095d71dcd64e2f9df1278bfd2bfb47`\n\n## Facts\n- `pmid:42364996` is named `Structural basis for multivitamin recognition and transport by human SMVT.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 7fd8fbed3d55d4911582a3b64fe1340487095d71dcd64e2f9df1278bfd2bfb47\nlicence: MIT\n"
+}

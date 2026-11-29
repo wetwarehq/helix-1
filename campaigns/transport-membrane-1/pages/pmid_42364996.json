@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural basis for multivitamin recognition and transport by human SMVT."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42364996%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:e1a3a153e4149a3d490286d2699201334bd0485c4b928a524f96a1c6b8de0c8b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42364996"
+    }
+  ],
+  "root": "7fd8fbed3d55d4911582a3b64fe1340487095d71dcd64e2f9df1278bfd2bfb47"
+}
