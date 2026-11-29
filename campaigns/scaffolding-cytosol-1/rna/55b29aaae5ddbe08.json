@@ -1,0 +1,138 @@
+{
+  "rna": {
+    "id": "uniprot:Q9C0C7",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Activating molecule in BECN1-regulated autophagy protein 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9C0C7.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:5a0a46f75ed476cacb7a31369d55f22fa28a91ad092c67af14e168277e5ae843"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9C0C7"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "1298"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9C0C7.json",
+          "field": "/sequence/length",
+          "digest": "sha256:d59a23c3feff6c21bbd651244d14c5639d3aa704751d4ce7aaa481712a18456d"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9C0C7"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:P63167"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39469809%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:6a75f227c16164fcfc78a251ceb7c837bb578ee57abf403e04ef7d5d39658b65"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9C0C7",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "dPjcCQfyNHNVRrW_seKVxfrInK4DIaVTxEQ8d6wajpt-V-cJCTbGDniz3hUu_1VR3uAK5WCuA-omDOeDX07mCw"
+          }
+        ]
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:Q16531"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39469809%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:6a75f227c16164fcfc78a251ceb7c837bb578ee57abf403e04ef7d5d39658b65"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9C0C7",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "dn5ugt5XCJveDUb8wAdYymAvrJFvi9YmB0oLYNr_iAKutoLisvcJJo5KQ4Yzwu7022ThcckYCwaA1-M_8tFbAg"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:39469809"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39469809%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:6a75f227c16164fcfc78a251ceb7c837bb578ee57abf403e04ef7d5d39658b65"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9C0C7",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "HvqJ82AOIreBJpLIwOPkfbO5XKwsIQOPImYgz0NL3CpoGSDYJwlMFr5FkMiR8cEkDAiodXbHW-filUXyZ1SlAg"
+          }
+        ]
+      }
+    ],
+    "key": "5ac1a40ca1ce430a8be73b017e9c9117",
+    "nonce": "3d8e3423db38ee5cfada546960a5ba8e954b3fd5a1611fee34598f300844ce9e",
+    "expires": "2026-11-29T05:11:17.222Z"
+  },
+  "status": 200,
+  "root": "82bc2d96ae9ea35ad74d30081796898cf33677d4b2419fd79bd229463fd0b579",
+  "receipt": {
+    "success": true,
+    "transaction": "82bc2d96ae9ea35ad74d30081796898cf33677d4b2419fd79bd229463fd0b579",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "3e3ac97d2d965a3092575fb722b8b4b5ec828824ba3d67f47a3a5a639b03f85d",
+            "id": "uniprot:Q9C0C7",
+            "root": "82bc2d96ae9ea35ad74d30081796898cf33677d4b2419fd79bd229463fd0b579",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:06:27.572Z"
+          },
+          "sig": "0URaB6YBc8Pl0xvGO1KRj0QCKXJjz0vlE2zq2yB1ZHcYBQI9bYm1j2gZud2Gu_mNi9wan1vF6zm1GKgWWvFmDQ"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:Q9C0C7`\nname: `Activating molecule in BECN1-regulated autophagy protein 1`\nroot: `82bc2d96ae9ea35ad74d30081796898cf33677d4b2419fd79bd229463fd0b579`\n\n## Facts\n- `uniprot:Q9C0C7` is named `Activating molecule in BECN1-regulated autophagy protein 1`\n- `uniprot:Q9C0C7` has length `1298`\n- `uniprot:Q9C0C7` binds [`uniprot:P63167`](/wiki/uniprot:P63167)\n- `uniprot:Q9C0C7` binds [`uniprot:Q16531`](/wiki/uniprot:Q16531)\n- `uniprot:Q9C0C7` cites [`pmid:39469809`](/wiki/pmid:39469809)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 82bc2d96ae9ea35ad74d30081796898cf33677d4b2419fd79bd229463fd0b579\nlicence: MIT\n"
+}
