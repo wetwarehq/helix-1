@@ -1,0 +1,106 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "General transcription and DNA repair factor IIH helicase subunit XPD"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P18074.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:d584af6ac03e8e29ad99c36cb804fd5e2e0239aeef3397d0740fa3a590b6353d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P18074"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "760"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P18074.json",
+        "field": "/sequence/length",
+        "digest": "sha256:afccd937e6ac2d1b6d6e9f318bc5e8a179c977c7413b33b3e4d902ff8cec501e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P18074"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P32780"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42490432%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:3c659cb698ff2741de14cb883d2523a57cc21d1b5364d84d07ac579077ebb773"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P18074",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "U4cnfrg_g36-hTDA6Whdudc52dcSdJ8P-YdSzKASCdn9ne9z3Y4EClHE3_onsMl1W7L-7n1CCQi5J4b-KA_RDg"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P51948"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42490432%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:3c659cb698ff2741de14cb883d2523a57cc21d1b5364d84d07ac579077ebb773"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P18074",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "URCQDl9GD1N2zIZk4wueYh0yRAZ4qpJNPPsNoCFHlBFTluYmzvQYZdg3yMU_NkYPqBg7f-egs_UtwsnavsLqCw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:42490432"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42490432%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:3c659cb698ff2741de14cb883d2523a57cc21d1b5364d84d07ac579077ebb773"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P18074",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "vjRYnzSDtMRWD12PW0F2KnIPycC3soID4IMghxcqmrEOYus3_gQ9rAzcGfYG_pBGt5Okj37B_ARmDUsPNeR6Bw"
+        }
+      ]
+    }
+  ],
+  "root": "e6af52d067a69f7a3aacf1045ff4b979ef4cd6b0d1869d876e13dae28ab90435"
+}

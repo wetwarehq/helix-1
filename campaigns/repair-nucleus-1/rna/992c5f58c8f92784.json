@@ -1,0 +1,138 @@
+{
+  "rna": {
+    "id": "uniprot:P18074",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "General transcription and DNA repair factor IIH helicase subunit XPD"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P18074.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:d584af6ac03e8e29ad99c36cb804fd5e2e0239aeef3397d0740fa3a590b6353d"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P18074"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "760"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P18074.json",
+          "field": "/sequence/length",
+          "digest": "sha256:afccd937e6ac2d1b6d6e9f318bc5e8a179c977c7413b33b3e4d902ff8cec501e"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P18074"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:P32780"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42490432%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:3c659cb698ff2741de14cb883d2523a57cc21d1b5364d84d07ac579077ebb773"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P18074",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "U4cnfrg_g36-hTDA6Whdudc52dcSdJ8P-YdSzKASCdn9ne9z3Y4EClHE3_onsMl1W7L-7n1CCQi5J4b-KA_RDg"
+          }
+        ]
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:P51948"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42490432%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:3c659cb698ff2741de14cb883d2523a57cc21d1b5364d84d07ac579077ebb773"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P18074",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "URCQDl9GD1N2zIZk4wueYh0yRAZ4qpJNPPsNoCFHlBFTluYmzvQYZdg3yMU_NkYPqBg7f-egs_UtwsnavsLqCw"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:42490432"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42490432%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:3c659cb698ff2741de14cb883d2523a57cc21d1b5364d84d07ac579077ebb773"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P18074",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "vjRYnzSDtMRWD12PW0F2KnIPycC3soID4IMghxcqmrEOYus3_gQ9rAzcGfYG_pBGt5Okj37B_ARmDUsPNeR6Bw"
+          }
+        ]
+      }
+    ],
+    "key": "5613e3f76cf2407eb0e2e18078bd0fce",
+    "nonce": "d7d766bf5e140ad90af26845a3be5ef5d3a95bf8b942a190822e189b5434e21f",
+    "expires": "2026-11-29T05:53:38.200Z"
+  },
+  "status": 200,
+  "root": "e6af52d067a69f7a3aacf1045ff4b979ef4cd6b0d1869d876e13dae28ab90435",
+  "receipt": {
+    "success": true,
+    "transaction": "e6af52d067a69f7a3aacf1045ff4b979ef4cd6b0d1869d876e13dae28ab90435",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c7c49e09cc282f02eba74bdca423efeb1f27b4f4245b8a5dad1328bc3a93a204",
+            "id": "uniprot:P18074",
+            "root": "e6af52d067a69f7a3aacf1045ff4b979ef4cd6b0d1869d876e13dae28ab90435",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:48:39.343Z"
+          },
+          "sig": "YSnQveQXMyoWzyeYUIUc0hMSGiTA4WaLCbifPf8Ws-H-WqDZln6f4wRUYc4Es6FSfX_hBir8CDTSP_XY4dRNBw"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:P18074`\nname: `General transcription and DNA repair factor IIH helicase subunit XPD`\nroot: `e6af52d067a69f7a3aacf1045ff4b979ef4cd6b0d1869d876e13dae28ab90435`\n\n## Facts\n- `uniprot:P18074` is named `General transcription and DNA repair factor IIH helicase subunit XPD`\n- `uniprot:P18074` has length `760`\n- `uniprot:P18074` binds [`uniprot:P32780`](/wiki/uniprot:P32780)\n- `uniprot:P18074` binds [`uniprot:P51948`](/wiki/uniprot:P51948)\n- `uniprot:P18074` cites [`pmid:42490432`](/wiki/pmid:42490432)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: e6af52d067a69f7a3aacf1045ff4b979ef4cd6b0d1869d876e13dae28ab90435\nlicence: MIT\n"
+}
