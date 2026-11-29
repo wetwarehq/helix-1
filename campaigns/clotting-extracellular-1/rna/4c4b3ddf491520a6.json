@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:P22891",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Vitamin K-dependent protein Z"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P22891.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:c0a4183f6639b6ff77bd5ec9fa333d371916d0dc2cd01f18c110f87076f2f304"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P22891"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "400"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P22891.json",
+          "field": "/sequence/length",
+          "digest": "sha256:26d228663f13a88592a12d16cf9587caab0388b262d6d9f126ed62f9333aca94"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P22891"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "chebi:30413"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41311055%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:0c10cf42bff32959bf94951bcdfad50775515ffbab3e05506bb3691ebcb29814"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P22891",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "r7NNfQo0JeQI9bDvbvqrMeP65wRxIJoqP_vWmYJ7piPDUTLcIl1kyRG_ekrRmwQzo3-xZFCpVsUHPcJTRs0AAA"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:41311055"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41311055%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:0c10cf42bff32959bf94951bcdfad50775515ffbab3e05506bb3691ebcb29814"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P22891",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "EDMFp03mlwsPliYqv-s9qHkxoLQ8K0WiLSa0d-g9aKaaRzh85WQnVLqEBofM3aOOhah_aOZyQc-wu5iL6ZU9BA"
+          }
+        ]
+      }
+    ],
+    "key": "c8e0a715b1a24f888e31a2675e28571f",
+    "nonce": "01f49f9c3e20027c0ef650cd527097c39adbd86854a7d404f079df2c3f85663b",
+    "expires": "2026-11-29T07:24:48.943Z"
+  },
+  "status": 200,
+  "root": "aa61dbec71d3ba6af025661b084010fd7d44bf3a07314e05a25e75b9a46bd08b",
+  "receipt": {
+    "success": true,
+    "transaction": "aa61dbec71d3ba6af025661b084010fd7d44bf3a07314e05a25e75b9a46bd08b",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2ff1ba6601d576e5416e99df2d6e58b79c778c60d8e0c162d238840f0c1b4622",
+            "id": "uniprot:P22891",
+            "root": "aa61dbec71d3ba6af025661b084010fd7d44bf3a07314e05a25e75b9a46bd08b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T07:19:53.272Z"
+          },
+          "sig": "8_gQrXcMH_Ib0LY4YcWv5IwvlucWrDBoNvbAXyI2170Ms7N-td0UxVyhKhBW6mFHp2ZRW3n9aVa3KtZByvVLCw"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:P22891`\nname: `Vitamin K-dependent protein Z`\nroot: `aa61dbec71d3ba6af025661b084010fd7d44bf3a07314e05a25e75b9a46bd08b`\n\n## Facts\n- `uniprot:P22891` is named `Vitamin K-dependent protein Z`\n- `uniprot:P22891` has length `400`\n- `uniprot:P22891` binds [`chebi:30413`](/wiki/chebi:30413)\n- `uniprot:P22891` cites [`pmid:41311055`](/wiki/pmid:41311055)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: aa61dbec71d3ba6af025661b084010fd7d44bf3a07314e05a25e75b9a46bd08b\nlicence: MIT\n"
+}
