@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:P05412",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Transcription factor Jun"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P05412.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:dacc562526946b6d20d11dba329b868f0081da12db4848f84055c983c7bbb7c7"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P05412"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "331"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P05412.json",
+          "field": "/sequence/length",
+          "digest": "sha256:0bba869d7f392cbcaca6b8935ddc7fc3a8c50846d884959333fb7da475957511"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P05412"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:P84022"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42121345%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:8e63d43c36725a502ede7e7fd9808d51271e305f755db93994ee30686fe889eb"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P05412",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "w3wU8QZICMpkLe1L0f-DXhkPQHRSp2av8h9lZNc9GX9Sryz2_34QKnChL6e_kx1Oh-nISViJ8RT8MJ8Ha3ldAQ"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:42121345"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42121345%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:8e63d43c36725a502ede7e7fd9808d51271e305f755db93994ee30686fe889eb"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P05412",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "nv455IGn-TGBoZq5rvJbghmxl15lLFTlxYy250ynreHwAEweOlUCRPY-CXmfttK4wC1XwcIQB3S1kRx1kx2nCA"
+          }
+        ]
+      }
+    ],
+    "key": "545c4980113941f3b7906913f2c11d38",
+    "nonce": "c2150746735de2185ae3dff83b9e53cda7dcb58aeec6e03e8f6d1c8a9315a8ac",
+    "expires": "2026-11-29T05:32:24.807Z"
+  },
+  "status": 200,
+  "root": "616f3c053768817bb7d3c7b00e9a90779ffa68c542ed4712faad4decd5e000a1",
+  "receipt": {
+    "success": true,
+    "transaction": "616f3c053768817bb7d3c7b00e9a90779ffa68c542ed4712faad4decd5e000a1",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8eaa2b7be5335b38e5c28aaef43a4f8462273607079bbcef70acc3898a82bcda",
+            "id": "uniprot:P05412",
+            "root": "616f3c053768817bb7d3c7b00e9a90779ffa68c542ed4712faad4decd5e000a1",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:27:28.498Z"
+          },
+          "sig": "zNtwH6OyzQGCrQ9SOaC0aYCcETY5AA7WlTaR4Qgg5BGt-Ix7zejvR5j3lDpZRabr3_lvqXp06JwCVO7dmPSiAA"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:P05412`\nname: `Transcription factor Jun`\nroot: `616f3c053768817bb7d3c7b00e9a90779ffa68c542ed4712faad4decd5e000a1`\n\n## Facts\n- `uniprot:P05412` is named `Transcription factor Jun`\n- `uniprot:P05412` has length `331`\n- `uniprot:P05412` binds [`uniprot:P84022`](/wiki/uniprot:P84022)\n- `uniprot:P05412` cites [`pmid:42121345`](/wiki/pmid:42121345)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 616f3c053768817bb7d3c7b00e9a90779ffa68c542ed4712faad4decd5e000a1\nlicence: MIT\n"
+}
