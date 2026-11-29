@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Composition of receptor tyrosine kinase-mediated lipid micro-domains controlled by adaptor protein interaction."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33731760%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:3b836574a2c7f15691efc88b1f67846c21d0671056e1cb02747e795052f029d6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:33731760"
+    }
+  ],
+  "root": "375401ce7421f93c088e6d04746a07e19d84f7c91739f1270e9703991304bab5"
+}
