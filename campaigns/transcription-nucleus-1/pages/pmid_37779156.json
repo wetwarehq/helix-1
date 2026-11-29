@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Multifaceted role of mTOR (mammalian target of rapamycin) signaling pathway in human health and disease."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37779156%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:38e59b68ffc9a3e387d058c6c167042e841bf9e9136e5249dde3b15c67dd5fff"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37779156"
+    }
+  ],
+  "root": "e1b12c4db34512130e85e003b0d1d36ef9dece2602e71326f9f21bde5a8d47f6"
+}

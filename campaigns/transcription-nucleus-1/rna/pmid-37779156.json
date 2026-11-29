@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:37779156",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Multifaceted role of mTOR (mammalian target of rapamycin) signaling pathway in human health and disease."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37779156%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:38e59b68ffc9a3e387d058c6c167042e841bf9e9136e5249dde3b15c67dd5fff"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:37779156"
+      }
+    ],
+    "key": "85f5c6861df248acbeab1bb9cb784339",
+    "nonce": "c8d063604e5b57de1fedb74870e2d8fe8f6d5f28bf395b34f90636f6fad22d8d",
+    "expires": "2026-11-29T05:33:49.803Z"
+  },
+  "status": 200,
+  "root": "e1b12c4db34512130e85e003b0d1d36ef9dece2602e71326f9f21bde5a8d47f6",
+  "receipt": {
+    "success": true,
+    "transaction": "e1b12c4db34512130e85e003b0d1d36ef9dece2602e71326f9f21bde5a8d47f6",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "3f6c5d3f319ecb179b943b4837408faf94e40f613984d16ffd2443d668f8f8f4",
+            "id": "pmid:37779156",
+            "root": "e1b12c4db34512130e85e003b0d1d36ef9dece2602e71326f9f21bde5a8d47f6",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:28:50.737Z"
+          },
+          "sig": "2PDbZ4BFIjbi7aLk4mkcrJsBkyFUztXZAQf6rP_bDtY_EfwfZc1yXjbFud46HhLlQSpKBSir7q1cSY2wobKbCA"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:37779156`\nname: `Multifaceted role of mTOR (mammalian target of rapamycin) signaling pathway in human health and disease.`\nroot: `e1b12c4db34512130e85e003b0d1d36ef9dece2602e71326f9f21bde5a8d47f6`\n\n## Facts\n- `pmid:37779156` is named `Multifaceted role of mTOR (mammalian target of rapamycin) signaling pathway in human health and disease.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: e1b12c4db34512130e85e003b0d1d36ef9dece2602e71326f9f21bde5a8d47f6\nlicence: MIT\n"
+}
