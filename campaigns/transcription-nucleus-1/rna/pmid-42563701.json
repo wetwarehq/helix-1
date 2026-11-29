@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:42563701",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Histone deacetylase 3‑mediated histone deacetylation combined with activating transcription factor 3 promotes renal fibrosis by inhibiting Klotho."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42563701%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:cd2df7acaf3c4148bed0027c56e30d5a87406d1e0698666f4f2fa8fc0b3d0482"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:42563701"
+      }
+    ],
+    "key": "123d0171cfac4a369d172a9f4ca3245a",
+    "nonce": "083a27abd922dee0d5dbb5855f60c3bf7fcb59cac07cd53d576474c57a14d1d0",
+    "expires": "2026-11-29T05:34:14.642Z"
+  },
+  "status": 200,
+  "root": "2468c68943634cace4fd67044de683392f7115e7c9235a5dc6a499dfa1afdeb4",
+  "receipt": {
+    "success": true,
+    "transaction": "2468c68943634cace4fd67044de683392f7115e7c9235a5dc6a499dfa1afdeb4",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ff9ffb675836f49d5116fe83a7f67cdc2f5b9e574c637fcad6ee3c9dce3ebf62",
+            "id": "pmid:42563701",
+            "root": "2468c68943634cace4fd67044de683392f7115e7c9235a5dc6a499dfa1afdeb4",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:29:15.317Z"
+          },
+          "sig": "0SxDW1Q39AVR6VVfJeJaXvYGifzRE8RdNUbFKLpj8NXteX779eQ0QQYiSJqZn-SSgfX7-8Wf1ATigxaL1ktABg"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:42563701`\nname: `Histone deacetylase 3‑mediated histone deacetylation combined with activating transcription factor 3 promotes renal fibrosis by inhibiting Klotho.`\nroot: `2468c68943634cace4fd67044de683392f7115e7c9235a5dc6a499dfa1afdeb4`\n\n## Facts\n- `pmid:42563701` is named `Histone deacetylase 3‑mediated histone deacetylation combined with activating transcription factor 3 promotes renal fibrosis by inhibiting Klotho.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 2468c68943634cace4fd67044de683392f7115e7c9235a5dc6a499dfa1afdeb4\nlicence: MIT\n"
+}
