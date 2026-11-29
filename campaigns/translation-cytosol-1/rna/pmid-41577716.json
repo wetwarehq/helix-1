@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:41577716",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Structural basis of co-translational N-myristoylation in humans."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41577716%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:ef4746d8e0c5cab04f85b7f138e46762cb00ea2a9b19670f645a1a18021a5636"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:41577716"
+      }
+    ],
+    "key": "cc501a90deef4a24bcf25127c08228cc",
+    "nonce": "56e3dae218b6f63c473dfc957f5c72af0a6e27effbd1a0e1d01b30b5d7bac29d",
+    "expires": "2026-11-29T06:12:17.574Z"
+  },
+  "status": 200,
+  "root": "4e012b9557b2e64e0d494e75095e064690c96486f0945db700c3e416903fdd34",
+  "receipt": {
+    "success": true,
+    "transaction": "4e012b9557b2e64e0d494e75095e064690c96486f0945db700c3e416903fdd34",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c7af02947da977e8ccdf7d91dccf163557db41d0e44c700beb9e3209114756a8",
+            "id": "pmid:41577716",
+            "root": "4e012b9557b2e64e0d494e75095e064690c96486f0945db700c3e416903fdd34",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T06:07:18.388Z"
+          },
+          "sig": "Y6MzI3Pz-L8BeRZrbaStkjGzqiRf-zYizlp1jrgvxTRpaf_Sqi0M0ZAGNcryAMrCgfpX0ZOPvgebZp7EcdAuCg"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:41577716`\nname: `Structural basis of co-translational N-myristoylation in humans.`\nroot: `4e012b9557b2e64e0d494e75095e064690c96486f0945db700c3e416903fdd34`\n\n## Facts\n- `pmid:41577716` is named `Structural basis of co-translational N-myristoylation in humans.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 4e012b9557b2e64e0d494e75095e064690c96486f0945db700c3e416903fdd34\nlicence: MIT\n"
+}

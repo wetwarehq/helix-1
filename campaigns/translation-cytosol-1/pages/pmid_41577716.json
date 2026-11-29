@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural basis of co-translational N-myristoylation in humans."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41577716%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:ef4746d8e0c5cab04f85b7f138e46762cb00ea2a9b19670f645a1a18021a5636"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41577716"
+    }
+  ],
+  "root": "4e012b9557b2e64e0d494e75095e064690c96486f0945db700c3e416903fdd34"
+}
