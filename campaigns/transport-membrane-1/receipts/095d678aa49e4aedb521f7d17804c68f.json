@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41282418",
+  "root": "b4c7eacc822959447a2da8d229f167b6bcced7508d63a367c2ed182cd772c3ee",
+  "receipt": {
+    "success": true,
+    "transaction": "b4c7eacc822959447a2da8d229f167b6bcced7508d63a367c2ed182cd772c3ee",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "cbd330057f549f765e9a8cfa4e25a15b101427be74b2b18e373370737f647aef",
+            "id": "pmid:41282418",
+            "root": "b4c7eacc822959447a2da8d229f167b6bcced7508d63a367c2ed182cd772c3ee",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:23:47.486Z"
+          },
+          "sig": "OTBHrbeJ5h1cgFGXh76YQX8oOIe7f7fnnHo8rxUzDSzjBQO_m3Ny9NeiKw7B6pyzGf3JyyPjlv6SPqY64-cXCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Nucleotide asymmetry and flexible linker dynamics modulate drug efflux cycle of P-glycoprotein, A computational study."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41282418%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:7b49748385bed81651a5dfd9eb3dc7eb6b348f560465381c888ac9d14ad318f6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41282418"
+    }
+  ]
+}

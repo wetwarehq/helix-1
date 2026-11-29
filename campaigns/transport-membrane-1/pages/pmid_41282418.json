@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Nucleotide asymmetry and flexible linker dynamics modulate drug efflux cycle of P-glycoprotein, A computational study."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41282418%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:7b49748385bed81651a5dfd9eb3dc7eb6b348f560465381c888ac9d14ad318f6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41282418"
+    }
+  ],
+  "root": "b4c7eacc822959447a2da8d229f167b6bcced7508d63a367c2ed182cd772c3ee"
+}
