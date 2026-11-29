@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Kinesin-like protein KIF27"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q86VH2.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:ba810c7c383d4081f116be49035378b7cc013357e51d94434033990f5709a8ec"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q86VH2"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1401"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q86VH2.json",
+        "field": "/sequence/length",
+        "digest": "sha256:afd679cd3f9a81fd9ce02e6434a24f848937f09909fabcc3b3781e06036e284c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q86VH2"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q5TB80"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41400996%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:d2805182547093854ae0940b92cfaef445947d3767852497d585f6491df9d956"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q86VH2",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "DroejU916YsU3qTS1COYrbB0Wq1BCFODhRKaxDcKX2TYOrFNdTRBwsuMAmKanCeKkLVZUyp0Z0zeIe6I8Y6CCw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41400996"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41400996%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:d2805182547093854ae0940b92cfaef445947d3767852497d585f6491df9d956"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q86VH2",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "g6dgmjXWnBY_PKULLa_WvYlz8DbyJPVK_C6zAdQwMLBA_dMoVdm8S0q-wQuzhJjMO-bhCuPCl-8RBnYqOHXRCA"
+        }
+      ]
+    }
+  ],
+  "root": "a49223f467ca6efa6988fa73c3f41a15a9efbc1b439eacd7e522fc16fa39c139"
+}
