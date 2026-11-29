@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:41514273",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Nexilin promotes calcium-dependent endo-lysosomal fission required for retrograde transport."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41514273%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:bf266082fb19bbcd76a8f252ab80ab9187d05737e9ad6b804a8ac72cd5445538"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:41514273"
+      }
+    ],
+    "key": "8354ca33792046d884a3da7ebcd0f35b",
+    "nonce": "30e3eb89edc92e189aabc43341fd42919cffcdc834074f1078853e12154ccc68",
+    "expires": "2026-11-29T06:32:40.352Z"
+  },
+  "status": 200,
+  "root": "9dff898ac811316c1d33774be2e646ce3057e82535e20f2b37ab17487c0f0e3e",
+  "receipt": {
+    "success": true,
+    "transaction": "9dff898ac811316c1d33774be2e646ce3057e82535e20f2b37ab17487c0f0e3e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2f5ca6882c873c913e1e50eb30d841fea46a7725153dbe8bfc41ca33d33c730c",
+            "id": "pmid:41514273",
+            "root": "9dff898ac811316c1d33774be2e646ce3057e82535e20f2b37ab17487c0f0e3e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T06:27:42.671Z"
+          },
+          "sig": "DqrRVT14Zs8IkkhNLoqCYZ-WV64T5jjxKj_R7Vp0EjsejA3lNt6F3L0sjfSMiiMuI23HpILckYw2d6q_WgdVCQ"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:41514273`\nname: `Nexilin promotes calcium-dependent endo-lysosomal fission required for retrograde transport.`\nroot: `9dff898ac811316c1d33774be2e646ce3057e82535e20f2b37ab17487c0f0e3e`\n\n## Facts\n- `pmid:41514273` is named `Nexilin promotes calcium-dependent endo-lysosomal fission required for retrograde transport.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 9dff898ac811316c1d33774be2e646ce3057e82535e20f2b37ab17487c0f0e3e\nlicence: MIT\n"
+}
