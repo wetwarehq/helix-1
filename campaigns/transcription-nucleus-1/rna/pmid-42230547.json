@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:42230547",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "MYBL2 impedes cisplatin sensitivity through suppressing GSDME-mediated pyroptosis in lung adenocarcinoma."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42230547%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:c455c5ba2a6598cc8f30620cb905dc27400b82affea031719791209202f27190"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:42230547"
+      }
+    ],
+    "key": "75899d0ac95f428f988df1d591fe2a8b",
+    "nonce": "7d1367f21c0e115d3a2ee01075cdbffef51eadd336715baf2a0d08bca0fa5712",
+    "expires": "2026-11-29T05:34:08.236Z"
+  },
+  "status": 200,
+  "root": "908ab5c97d2337dd052b459734a06eb9677fbfce0031e5bd856b5bc7e97d254f",
+  "receipt": {
+    "success": true,
+    "transaction": "908ab5c97d2337dd052b459734a06eb9677fbfce0031e5bd856b5bc7e97d254f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "55106a6ffa2bb755252411991b9a2a4b91d5690a40124b89763d340b67020af6",
+            "id": "pmid:42230547",
+            "root": "908ab5c97d2337dd052b459734a06eb9677fbfce0031e5bd856b5bc7e97d254f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:29:10.221Z"
+          },
+          "sig": "-g4i0c-W5AtIw2TymR6pCkDSgX9760oCP58fpeXScLRaV7Yp2f0102Ohce-5h7MCZys7MO31tyFBlpYq1RslDA"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:42230547`\nname: `MYBL2 impedes cisplatin sensitivity through suppressing GSDME-mediated pyroptosis in lung adenocarcinoma.`\nroot: `908ab5c97d2337dd052b459734a06eb9677fbfce0031e5bd856b5bc7e97d254f`\n\n## Facts\n- `pmid:42230547` is named `MYBL2 impedes cisplatin sensitivity through suppressing GSDME-mediated pyroptosis in lung adenocarcinoma.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 908ab5c97d2337dd052b459734a06eb9677fbfce0031e5bd856b5bc7e97d254f\nlicence: MIT\n"
+}

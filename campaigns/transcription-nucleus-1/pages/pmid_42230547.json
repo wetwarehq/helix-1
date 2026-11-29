@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "MYBL2 impedes cisplatin sensitivity through suppressing GSDME-mediated pyroptosis in lung adenocarcinoma."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42230547%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:c455c5ba2a6598cc8f30620cb905dc27400b82affea031719791209202f27190"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42230547"
+    }
+  ],
+  "root": "908ab5c97d2337dd052b459734a06eb9677fbfce0031e5bd856b5bc7e97d254f"
+}
