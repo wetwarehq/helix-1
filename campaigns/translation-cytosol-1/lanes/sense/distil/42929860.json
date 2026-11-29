@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "RPL5",
+    "partner_kind": "protein",
+    "partner": "MDM2",
+    "sentence": "CX5461 markedly enhanced the binding of RPL5 and RPL11 to HDM2, whereas etoposide did not ( Figure 6 I, Figure S3E,F ), suggesting that DNA damage does not activate the IRBC under our experimental conditions."
+  },
+  {
+    "receptor_gene": "RPL11",
+    "partner_kind": "protein",
+    "partner": "MDM2",
+    "sentence": "CX5461 markedly enhanced the binding of RPL5 and RPL11 to HDM2, whereas etoposide did not ( Figure 6 I, Figure S3E,F ), suggesting that DNA damage does not activate the IRBC under our experimental conditions."
+  }
+]

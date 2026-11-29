@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "RPL23",
+    "partner_kind": "protein",
+    "partner": "NMT1",
+    "sentence": "Thus, we identified some key molecular interactions, for instance, R322 of NMT1 is in close contact with two glutamates of uL23 (E84, E91) (Fig. 2b , left), and the NMT1 loop residue R316 mediating interactions with both uL23 and uL29 via the backbone oxygens of I155, I156 and T37, respectively (Fig. 2b , middle)."
+  },
+  {
+    "receptor_gene": "RPL29",
+    "partner_kind": "protein",
+    "partner": "NMT1",
+    "sentence": "Thus, we identified some key molecular interactions, for instance, R322 of NMT1 is in close contact with two glutamates of uL23 (E84, E91) (Fig. 2b , left), and the NMT1 loop residue R316 mediating interactions with both uL23 and uL29 via the backbone oxygens of I155, I156 and T37, respectively (Fig. 2b , middle)."
+  },
+  {
+    "receptor_gene": "BTF3",
+    "partner_kind": "protein",
+    "partner": "NMT1",
+    "sentence": "Thus, in agreement with the AF2 prediction and our binding assays, we concluded that in our complex the NACB C-terminus is indeed interacting with the crevice of NMT1 and that it contributes to the stabilization of the NMT1-NAC-ribosome complex."
+  }
+]

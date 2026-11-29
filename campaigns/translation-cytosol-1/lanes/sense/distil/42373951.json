@@ -1,0 +1,32 @@
+[
+  {
+    "receptor_gene": "EIF2B2",
+    "partner_kind": "protein",
+    "partner": "EIF2B1",
+    "sentence": "In the A-state, this short \u03b1-helix, henceforth referred to as the \u2018latch-helix\u2019, bridges eIF2B\u03b2 to eIF2B\u03b1 (Fig. 1a,c and Supplementary Video 1 )."
+  },
+  {
+    "receptor_gene": "EIF2B2",
+    "partner_kind": "chemical",
+    "partner": "FAM-ISRIB",
+    "sentence": "FAM\u2013ISRIB bound to eIF2B \u0394\u2013latch with an approximate fourfold lower affinity than eIF2B WT (eIF2B WT K d = 26 nM \u00b1 0.5 nM; eIF2B \u0394\u2013latch K d = 95 nM \u00b1 4.7 nM; Fig. 5b )."
+  },
+  {
+    "receptor_gene": "EIF2B2",
+    "partner_kind": "chemical",
+    "partner": "FAM-ISRACT-02",
+    "sentence": "FAM\u2013ISRACT-02 bound eIF2B WT ( K d = 174 nM \u00b1 32.2 nM) with a twofold higher affinity than eIF2B \u0394\u2013latch ( K d = 385 nM \u00b1 7.8 nM)."
+  },
+  {
+    "receptor_gene": "EIF2B2",
+    "partner_kind": "chemical",
+    "partner": "FAM-ISRACT-01",
+    "sentence": "FAM\u2013ISRACT-01 bound eIF2B WT very weakly ( K d not measurable with confidence), whereas it bound eIF2B \u0394\u2013latch with high nanomolar affinity ( K d = 557 nM \u00b1 97nM)."
+  },
+  {
+    "receptor_gene": "EIF2B1",
+    "partner_kind": "protein",
+    "partner": "EIF2S1",
+    "sentence": "In reaction mixtures containing only eIF2B and eIF2\u03b1-P, eIF2B bound efficiently to eIF2\u03b1-P (Extended Data Fig. 7d , lane 4)."
+  }
+]

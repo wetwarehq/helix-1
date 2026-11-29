@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "EIF2S1",
+    "partner_kind": "chemical",
+    "partner": "GTP",
+    "sentence": "The 40S subunit is then joined by the ternary complex, which consists of eIF2 coupled to GTP and Met-tRNAi (initiator methionyl-tRNA)."
+  },
+  {
+    "receptor_gene": "EIF2S1",
+    "partner_kind": "chemical",
+    "partner": "Met-tRNAi",
+    "sentence": "The 40S subunit is then joined by the ternary complex, which consists of eIF2 coupled to GTP and Met-tRNAi (initiator methionyl-tRNA)."
+  }
+]

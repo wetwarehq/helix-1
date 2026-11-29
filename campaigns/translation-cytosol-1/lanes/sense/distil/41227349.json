@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "SERBP1",
+    "partner_kind": "protein",
+    "partner": "RPS2",
+    "sentence": "It can interact with rRNA (ribosomal RNA) and ribosomal proteins (such as 40S subunit protein RPS2 and 60S subunit protein RPL13a) to promote the assembly of ribosomal subunits."
+  },
+  {
+    "receptor_gene": "SERBP1",
+    "partner_kind": "protein",
+    "partner": "RPL13A",
+    "sentence": "In vitro reconstitution experiments show that when mTORC1 (Mammalian Target of Rapamycin Complex 1) is inhibited due to nutrient deprivation, SERBP1 can bind to the mRNA entry channel of the 40S ribosomal subunit through its C-terminal \u03b1-helical structure, and at the same time interact with the L13a protein of the 60S subunit, stabilizing free 40S/60S subunits into non-translational dormant 80S ribosomes."
+  },
+  {
+    "receptor_gene": "SERBP1",
+    "partner_kind": "protein",
+    "partner": "EIF2S1",
+    "sentence": "dormant 80S ribosomes can avoid being recognized and degraded by the autophagic pathway through the interaction between SERBP1 and EIF2\u03b1."
+  }
+]

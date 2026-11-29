@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "NACA",
+    "partner_kind": "protein",
+    "partner": "METAP1",
+    "sentence": "MAP1 and NAC formed a high affinity complex on the biosensor ( k a = 697,000 M \u22121 s \u22121 , k dis = 0.137 s \u22121 , K d = 196 nM) (Fig. 1a and Supplementary Fig. 4 )."
+  },
+  {
+    "receptor_gene": "NACA",
+    "partner_kind": "protein",
+    "partner": "NAA15",
+    "sentence": "NatA binding to the NAC-loaded biosensors revealed a ~2-fold slower binding rate but also a ~3.6-fold decrease in the dissociation rate, resulting in an overall higher affinity interaction ( k a = 363,000 M \u22121 s \u22121 , k dis = 0.0379 s \u22121 , K d = 104 nM) (Fig. 1a and Supplementary Fig. 4 )."
+  },
+  {
+    "receptor_gene": "PA2G4",
+    "partner_kind": "protein",
+    "partner": "NAA15",
+    "sentence": "Strikingly, a helical segment of the Ebp1 C-terminus binds in exactly the same position on Naa15 as observed for the NAC\u03b1 and HypK contact helices (cH) 17 , 21 , 22 , 29 , 32 (Fig. 2c )."
+  }
+]

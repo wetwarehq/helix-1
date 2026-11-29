@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "PABPC1",
+    "partner_kind": "protein",
+    "partner": "PUM1",
+    "sentence": "Co-IP confirmed that PUM1/2 physically interact with DAZL and PABPC1 in an RNA-independent manner ( Fig. 5B ), and immunofluorescence revealed cytoplasmic colocalization in spermatocytes, especially in pachytene spermatocytes, consistent with a functional interaction in meiotic germ cells ( Fig. 5C )."
+  },
+  {
+    "receptor_gene": "PABPC1",
+    "partner_kind": "protein",
+    "partner": "PUM2",
+    "sentence": "Co-IP confirmed that PUM1/2 physically interact with DAZL and PABPC1 in an RNA-independent manner ( Fig. 5B ), and immunofluorescence revealed cytoplasmic colocalization in spermatocytes, especially in pachytene spermatocytes, consistent with a functional interaction in meiotic germ cells ( Fig. 5C )."
+  }
+]

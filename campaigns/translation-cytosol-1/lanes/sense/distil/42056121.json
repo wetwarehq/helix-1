@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "RPS26",
+    "partner_kind": "chemical",
+    "partner": "Kozak mRNA",
+    "sentence": "Beyond the C-terminal tail, a loop of RPS26/eS26, particularly the Histidine residue at position 80 (H80), also interacts with the backbone of mRNA at positions -5 and \u22126 relative to the start codon of Kozak mRNA (Fig. 1E)."
+  },
+  {
+    "receptor_gene": "RPS26",
+    "partner_kind": "chemical",
+    "partner": "TISU mRNA",
+    "sentence": "However, with TISU mRNA, the H80 interacts with the -4 mRNA base (Fig. 1I), further highlighting the context-dependent differential mRNA binding."
+  },
+  {
+    "receptor_gene": "RPS26",
+    "partner_kind": "chemical",
+    "partner": "H2B mRNA",
+    "sentence": "RPS26/eS26 H80 flipped from a phosphate-backbone contact seen with Kozak mRNA to a base-stacking interaction with nucleotide -4 in the H2B mRNA (Fig. 5C)."
+  },
+  {
+    "receptor_gene": "RPS26",
+    "partner_kind": "chemical",
+    "partner": "Kozak mRNA",
+    "sentence": "Analysis of WT ribosomes in complex with Kozak or TISU mRNA showed that the unstructured C-terminal tail of RPS26/eS26 up to A107 is stabilized in the presence of Kozak mRNA, contacting nucleotides -8 to -11, indicating a more stable interaction (Fig. 1C, D)."
+  }
+]

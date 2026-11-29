@@ -1,0 +1,38 @@
+[
+  {
+    "receptor_gene": "EIF3C",
+    "partner_kind": "protein",
+    "partner": "RPL19",
+    "sentence": "Additionally, residues R65-K78 interact with 28S rRNA and eL27 (shown in the right part of Fig. 6 D ), and K129 and N133 form hydrogen bonds with G2681 of 28S rRNA and E111 of eL19, respectively."
+  },
+  {
+    "receptor_gene": "EIF3C",
+    "partner_kind": "protein",
+    "partner": "RPL27",
+    "sentence": "Additionally, residues R65-K78 interact with 28S rRNA and eL27 (shown in the right part of Fig. 6 D ), and K129 and N133 form hydrogen bonds with G2681 of 28S rRNA and E111 of eL19, respectively."
+  },
+  {
+    "receptor_gene": "EIF3B",
+    "partner_kind": "protein",
+    "partner": "RPS9",
+    "sentence": "Notably, cross-links of uS4-K139\u00b7eIF3b-K552 and uS4-K155\u00b7eIF3b-K599 were identified."
+  },
+  {
+    "receptor_gene": "EIF3A",
+    "partner_kind": "protein",
+    "partner": "EIF3I",
+    "sentence": "Additionally, the intersubunit cross-links of eIF3a-K632\u00b7eIF3i-K264, eIF3a-K742\u00b7eIF3b-K271, and eIF3a-K775\u00b7eIF3b-K216, containing the C-terminal region of eIF3a, were detected."
+  },
+  {
+    "receptor_gene": "EIF3A",
+    "partner_kind": "protein",
+    "partner": "EIF3B",
+    "sentence": "Additionally, the intersubunit cross-links of eIF3a-K632\u00b7eIF3i-K264, eIF3a-K742\u00b7eIF3b-K271, and eIF3a-K775\u00b7eIF3b-K216, containing the C-terminal region of eIF3a, were detected."
+  },
+  {
+    "receptor_gene": "EIF3B",
+    "partner_kind": "protein",
+    "partner": "RPL27",
+    "sentence": "Conversely, two cross-links, eL27-K93\u00b7eIF3b-K729 and eL38-K9\u00b7eIF3j-K76, were also observed; however, these cross-links are not simply explained by the superimposition with the cap-mediated 48S complex (shown by black dashed lines in Fig. 7 C )."
+  }
+]

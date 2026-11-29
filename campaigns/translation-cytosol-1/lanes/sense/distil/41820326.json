@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "BTF3",
+    "partner_kind": "protein",
+    "partner": "RPL22",
+    "sentence": "It is anchored to the ribosome via the NACB N-terminus, which is attached to ribosomal protein eL22 (Fig. 2d , Supplementary Fig. 4e , f)."
+  },
+  {
+    "receptor_gene": "NACA",
+    "partner_kind": "protein",
+    "partner": "NAA40",
+    "sentence": "Lastly, the NACA UBA-domain was found interacting with the ribosome distal side of the NAA40 catalytic domain, as predicted by AF2 (Fig. 2g , Supplementary Fig. 3a\u2013d )."
+  },
+  {
+    "receptor_gene": "RPL26",
+    "partner_kind": "protein",
+    "partner": "NAA40",
+    "sentence": "The N-terminal \u03b10 helix on the other hand is well resolved (Supplementary Fig 4c ), anchoring NAA40 to the ribosome via interactions with uL24 as well as rRNA helices H19, H24 and H46 (Fig. 2b right, Supplementary Fig. 4b )."
+  }
+]

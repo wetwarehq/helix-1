@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "RPS6KB2",
+    "partner_kind": "protein",
+    "partner": "SND1",
+    "sentence": "Mechanistically, we identify S6 kinase 2 (S6K2) as a direct SND1-binding partner and demonstrate that this interaction requires SDMA-modified arginine residues within the C-terminal GAR motif of S6K2."
+  }
+]

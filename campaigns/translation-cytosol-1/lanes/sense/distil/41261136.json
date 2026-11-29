@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "RACK1",
+    "partner_kind": "protein",
+    "partner": "ZAK",
+    "sentence": "We find that upon induction of ribosome collisions, interactions between ZAK and the ribosomal protein RACK1 enable its activation by dimerization of its SAM domains at the collision interface."
+  },
+  {
+    "receptor_gene": "RPS27",
+    "partner_kind": "protein",
+    "partner": "ZAK",
+    "sentence": "The pin is anchored to eS27 via W768, which intercalates between R80 and K36 of eS27 with further contacts contributed by adjacent residues (T769, K770 and V771) of ZAK (Fig. 2b and Extended Data Figs. 5d and 6a )."
+  },
+  {
+    "receptor_gene": "RACK1",
+    "partner_kind": "protein",
+    "partner": "SERBP1",
+    "sentence": "The RACK1-interacting patch of SERBP1 shows remarkable structural similarity to the ZAK\u2013RIM and contains a consensus FPxL sequence where F404 and L407 of SERBP1 contact RACK1 (Fig. 4h )."
+  },
+  {
+    "receptor_gene": "RPS26",
+    "partner_kind": "protein",
+    "partner": "EDF1",
+    "sentence": "EDF1 was positioned on the collided ribosome as described 21 , with the N-terminal domain now resolved and reaching over to the stalled ribosome (similar to its homologue Mbf1 in yeast) to interact with ribosomal protein eS26 (ref. 35 ) (Fig. 1b and Extended Data Fig. 5f,g )."
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "RACK1",
+    "partner_kind": "protein",
+    "partner": "MAP3K20",
+    "sentence": "This is accomplished by ZAK\u03b1 via direct interactions with the ribosomal proteins RACK1 and RPS27 as well as 18S rRNA helix-26."
+  },
+  {
+    "receptor_gene": "RPS27",
+    "partner_kind": "protein",
+    "partner": "MAP3K20",
+    "sentence": "This is accomplished by ZAK\u03b1 via direct interactions with the ribosomal proteins RACK1 and RPS27 as well as 18S rRNA helix-26."
+  }
+]

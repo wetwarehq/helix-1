@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "WARS1",
+    "partner_kind": "chemical",
+    "partner": "tryptophan",
+    "sentence": "Tryptophan bound WARS1 with much higher affinity than phenylalanine, although both interacted at amino acid concentrations \u226510 mM (Fig. 6b)."
+  },
+  {
+    "receptor_gene": "WARS1",
+    "partner_kind": "chemical",
+    "partner": "phenylalanine",
+    "sentence": "Tryptophan bound WARS1 with much higher affinity than phenylalanine, although both interacted at amino acid concentrations \u226510 mM (Fig. 6b)."
+  }
+]

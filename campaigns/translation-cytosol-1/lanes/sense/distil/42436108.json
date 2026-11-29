@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "NACA",
+    "partner_kind": "protein",
+    "partner": "NAA25",
+    "sentence": "NatB is recruited by the nascent polypeptide-associated complex (NAC) through a high-affinity interaction between the NAC\u03b1 UBA domain and the auxiliary subunit NAA25, while both NatB subunits form additional contacts with the ribosomal surface near the tunnel exit."
+  },
+  {
+    "receptor_gene": "NACA",
+    "partner_kind": "protein",
+    "partner": "NAA25",
+    "sentence": "We show that NatB is recruited to translating ribosomes by NAC, primarily through interactions between the UBA domain of NAC\u03b1 and the auxiliary NatB subunit NAA25."
+  },
+  {
+    "receptor_gene": "RPL24",
+    "partner_kind": "protein",
+    "partner": "NAA20",
+    "sentence": "Conserved residues in the C-terminal region of NAA20 (Supplementary Fig. 3) contacted 5.8S rRNA and uL24, adjacent to the NAA25 TPR interface (Fig. 3e)."
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "GSPT1",
+    "partner_kind": "chemical",
+    "partner": "GT19630",
+    "sentence": "Cryo-electron microscopy resolved a DDB1\u2013CRBN\u2013GSPT1\u2013GT19630 complex, providing structural evidence for GSPT1 recruitment."
+  },
+  {
+    "receptor_gene": "GSPT1",
+    "partner_kind": "protein",
+    "partner": "CRBN",
+    "sentence": "Cryo-electron microscopy resolved a DDB1\u2013CRBN\u2013GSPT1\u2013GT19630 complex, providing structural evidence for GSPT1 recruitment."
+  },
+  {
+    "receptor_gene": "GSPT1",
+    "partner_kind": "protein",
+    "partner": "DDB1",
+    "sentence": "Cryo-electron microscopy resolved a DDB1\u2013CRBN\u2013GSPT1\u2013GT19630 complex, providing structural evidence for GSPT1 recruitment."
+  }
+]

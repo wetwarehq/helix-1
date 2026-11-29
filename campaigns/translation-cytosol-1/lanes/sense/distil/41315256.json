@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "RPL42",
+    "partner_kind": "chemical",
+    "partner": "Z-tRNA",
+    "sentence": "The acceptor arm of the Z-tRNA interacts with eL42 and H68 of the 28S rRNA, while the anticodon loop is held by eS25 (Supplementary Fig. 6c)."
+  },
+  {
+    "receptor_gene": "RPS25",
+    "partner_kind": "chemical",
+    "partner": "Z-tRNA",
+    "sentence": "The acceptor arm of the Z-tRNA interacts with eL42 and H68 of the 28S rRNA, while the anticodon loop is held by eS25 (Supplementary Fig. 6c)."
+  }
+]
