@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "GABRB2",
+    "partner_kind": "chemical",
+    "partner": "GABA",
+    "sentence": "As anticipated, point mutations at the orthosteric binding sites reduced GABA binding affinity, with the magnitude of this effect diminishing progressively with increasing distance from the binding site."
+  },
+  {
+    "receptor_gene": "GABRA1",
+    "partner_kind": "chemical",
+    "partner": "GABA",
+    "sentence": "As expected, mutations at the orthosteric binding sites weakened GABA binding but this effect decreased with the distance from the binding site."
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "PKD2",
+    "partner_kind": "protein",
+    "partner": "PKD1",
+    "sentence": "TRPP2 and PKD1 bind directly through their C-termini to form a complex containing three TRPP2 and one PKD1."
+  },
+  {
+    "receptor_gene": "MCOLN1",
+    "partner_kind": "chemical",
+    "partner": "Phosphatidylinositol-3,5-bisphosphate",
+    "sentence": "Phosphatidylinositol-3,5-bisphosphate binds to the N-terminal end of TRPML1, that is away from the pore, and a helix-turn-helix extension between the S2 and S3 segments may link ligand binding to pore opening."
+  },
+  {
+    "receptor_gene": "TRPA1",
+    "partner_kind": "chemical",
+    "partner": "Dinitrobenzene sulfonic acid (DNBS)",
+    "sentence": "Dinitrobenzene sulfonic acid (DNBS) binds to the intracytoplasmic N-terminal cysteine residue of the TRPA1 protein; thus, effective treatment of DNBS-induced colitis is achieved by antagonizing TRPA1 or genetic deletion of TRPA1, and therefore, TRPA1 is considered a direct target of DNBS-induced IBD."
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "KCNJ13",
+    "partner_kind": "chemical",
+    "partner": "ML418",
+    "sentence": "The compound binds in the central cavity below the selectivity filter, interacting with pore-lining residues L146, E149 and T153."
+  },
+  {
+    "receptor_gene": "KCNJ13",
+    "partner_kind": "chemical",
+    "partner": "ML418",
+    "sentence": "When ML418 binds within the central cavity and directly engages Glu149 and Leu146, this contact is disrupted and the associated interaction network is reorganized (Fig. S10A\u2013C)."
+  }
+]

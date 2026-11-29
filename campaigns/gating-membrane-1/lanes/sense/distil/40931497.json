@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "PIEZO1",
+    "partner_kind": "chemical",
+    "partner": "Yoda1",
+    "sentence": "Structural analysis indicates that Yoda1 binds to Piezo1, likely through its extracellular domains, to induce conformational changes that stabilize the open state of the channel [ 134 ]."
+  },
+  {
+    "receptor_gene": "PIEZO1",
+    "partner_kind": "chemical",
+    "partner": "Ruthenium red",
+    "sentence": "These residues serve as critical binding sites for RR, accessible through the extracellular vestibule and transmembrane vestibule of the pore, which allows RR to block Piezo1 channels only when applied from the extracellular side [ 49 ]."
+  }
+]

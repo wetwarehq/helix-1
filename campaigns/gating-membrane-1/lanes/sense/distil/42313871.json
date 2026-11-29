@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "KCNH2",
+    "partner_kind": "chemical",
+    "partner": "astemizole",
+    "sentence": "More recently, the cryo-EM structures of hERG in complex with three different hERG blockers, astemizole, E4031, and pimozide, became available, allowing comparison of intermolecular interactions between hERG channel and different inhibitors."
+  },
+  {
+    "receptor_gene": "KCNH2",
+    "partner_kind": "chemical",
+    "partner": "E4031",
+    "sentence": "More recently, the cryo-EM structures of hERG in complex with three different hERG blockers, astemizole, E4031, and pimozide, became available, allowing comparison of intermolecular interactions between hERG channel and different inhibitors."
+  },
+  {
+    "receptor_gene": "KCNH2",
+    "partner_kind": "chemical",
+    "partner": "pimozide",
+    "sentence": "More recently, the cryo-EM structures of hERG in complex with three different hERG blockers, astemizole, E4031, and pimozide, became available, allowing comparison of intermolecular interactions between hERG channel and different inhibitors."
+  }
+]

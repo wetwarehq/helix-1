@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "P2RX7",
+    "partner_kind": "chemical",
+    "partner": "UB-ALT-P30",
+    "sentence": "UB-ALT-P30 binds to the classical allosteric ligand-binding site, at the interface of upper body domains from neighboring protomers, in a shallow binding pose (Fig. 1A and Supplementary Fig. 2 ) 34 ."
+  },
+  {
+    "receptor_gene": "P2RX7",
+    "partner_kind": "chemical",
+    "partner": "UB-MBX-46",
+    "sentence": "Similar to the adamantane derivative, UB-MBX-46 binds to the classical allosteric ligand-binding site in a shallow binding pose (Fig. 1A and Supplementary Fig. 2 ) 34 ."
+  },
+  {
+    "receptor_gene": "P2RX7",
+    "partner_kind": "chemical",
+    "partner": "ATP",
+    "sentence": "In the ATP-bound open state of the hP2X7R, ATP is coordinated by the seven residues that are conserved in the orthosteric pocket of all P2XR subtypes: K64, K66, T189, K193, N292, R294, and K311 (Fig. 2E and Supplementary Fig. 6 )."
+  },
+  {
+    "receptor_gene": "P2RX7",
+    "partner_kind": "chemical",
+    "partner": "cholesterol hemisuccinate",
+    "sentence": "However, we also identified ortholog-specific features in the hP2X7R, including two cholesterol hemisuccinate (CHS) binding sites per protomer at the interface between transmembrane helix 1 (TM1) and transmembrane helix 2 (TM2) on what would be the extracellular leaflet of the membrane bilayer (Fig. 1B\u2013D )."
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "KCNJ3",
+    "partner_kind": "chemical",
+    "partner": "GAT1508",
+    "sentence": "GAT1508 is a urea-based small molecule that preferentially binds GIRK1 subunits and activates GIRK1/2 channels."
+  },
+  {
+    "receptor_gene": "KCNJ3",
+    "partner_kind": "chemical",
+    "partner": "GAT1508-PA",
+    "sentence": "However, GAT1508-PA (extending from the pyrazole ring) showed partial inhibition of GIRK1/2-mediated K+ currents in transfected oocytes and HEK293 cells and strong binding with the GIRK1 channels, as shown by three methods: TEVC, MPC, and the TFA."
+  }
+]

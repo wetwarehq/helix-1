@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "P2RX7",
+    "partner_kind": "chemical",
+    "partner": "ATP",
+    "sentence": "Under pathophysiological conditions, extracellular ATP accumulation triggers P2X7R activation through high-affinity binding, prompting its assembly into a macropore-forming cation channel."
+  }
+]

@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "ASIC5",
+    "partner_kind": "chemical",
+    "partner": "calcium",
+    "sentence": "Ca 2+ inhibits channel activity by directly binding to the carboxyl ring at the top of the pore, stabilizing the closed conformation of the TMD, which in turn locks the \u03b21-\u03b22 linker in a conformation that sterically prevents reorientation of the \u03b211-\u03b212 linkers that underlie channel activation."
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "SCN10A",
+    "partner_kind": "chemical",
+    "partner": "suzetrigine",
+    "sentence": "Vertex Pharmaceuticals developed suzetrigine (VX-548), a highly potent and selective small molecule that binds to the Na V 1.8 voltage-sensing domain II (VSD-II) in a deactivated state to stabilize a closed state of the channel."
+  },
+  {
+    "receptor_gene": "SCN9A",
+    "partner_kind": "chemical",
+    "partner": "Protoxin-II",
+    "sentence": "Protoxin-II and Huwentoxin-IV are peptide toxins that potently and moderately selectively bind to the Na V 1.7 VSD-II in a deactivated state, inspiring the development of more potent and selective peptide-based modulators."
+  },
+  {
+    "receptor_gene": "KCNC1",
+    "partner_kind": "chemical",
+    "partner": "AUT5",
+    "sentence": "The cryo-EM structure of K V 3.1 bound to the more potent derivative AUT5, showed that 4 AUT5 molecules bind in the interface between the membrane-spanning S4 segments from the voltage-sensor domains and the loops on top of the S5 segment of the neighboring pore domains (PDs), where ligand binding induces quite a substantial conformational change."
+  }
+]

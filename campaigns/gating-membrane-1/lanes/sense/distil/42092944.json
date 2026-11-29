@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "ANO6",
+    "partner_kind": "chemical",
+    "partner": "niclosamide",
+    "sentence": "Cryo-EM structures have revealed that pharmacological agents like niclosamide and 1PBC bind to a conserved pocket located along the lipid scrambling groove, modulating TMEM16F\u2019s ion and lipid transport functions [ 7 , 14 ]."
+  },
+  {
+    "receptor_gene": "ANO6",
+    "partner_kind": "chemical",
+    "partner": "1PBC",
+    "sentence": "Cryo-EM structures have revealed that pharmacological agents like niclosamide and 1PBC bind to a conserved pocket located along the lipid scrambling groove, modulating TMEM16F\u2019s ion and lipid transport functions [ 7 , 14 ]."
+  }
+]

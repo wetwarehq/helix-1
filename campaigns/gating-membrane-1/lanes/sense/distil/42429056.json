@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "KCNH1",
+    "partner_kind": "protein",
+    "partner": "APETx4",
+    "sentence": "APETx4 inhibits its current by binding to Kv10.1 channel and the inhibitory effect is concentration dependent."
+  },
+  {
+    "receptor_gene": "KCNH1",
+    "partner_kind": "chemical",
+    "partner": "procyanidin B1",
+    "sentence": "Procyanidin B1 directly inhibits channel activity and blocks tumor cell proliferation by hydrogen bonding to i550, t552 and q557 amino acids in the filter."
+  }
+]

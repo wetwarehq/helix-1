@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "SCN5A",
+    "partner_kind": "chemical",
+    "partner": "dapagliflozin",
+    "sentence": "For instance, dapagliflozin formed hydrogen bonds with residues S1759, S1710, and S1458."
+  },
+  {
+    "receptor_gene": "SCN5A",
+    "partner_kind": "chemical",
+    "partner": "ertugliflozin",
+    "sentence": "In the current simulations, the additional oxygen atom present in the glucose moiety of ertugliflozin establishes a stabilizing hydrogen bond interaction with the side chain of residue Y1767 within the Nav1.5 channel (see Fig. 6 C)."
+  },
+  {
+    "receptor_gene": "SCN5A",
+    "partner_kind": "chemical",
+    "partner": "ertugliflozin",
+    "sentence": "Furthermore, S1458 established a hydrogen bond with ertugliflozin, similar to its interaction with dapagliflozin."
+  }
+]

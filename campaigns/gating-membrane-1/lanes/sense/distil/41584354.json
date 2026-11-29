@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "TRPC5",
+    "partner_kind": "chemical",
+    "partner": "JDIC-127",
+    "sentence": "To validate the macrocyclic-based design of JDIC-127, we determined the cryo-EM structure of TRPC5 in complex with JDIC-127."
+  },
+  {
+    "receptor_gene": "TRPC5",
+    "partner_kind": "chemical",
+    "partner": "JDIC-127",
+    "sentence": "Similar to HC-070, JDIC-127 binds to the canonical binding site, formed by the S5 helix of one subunit and the pore helix and S6 of the adjacent subunit (Fig. 5B and C)."
+  }
+]

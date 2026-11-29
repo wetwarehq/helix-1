@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "PIEZO1",
+    "partner_kind": "chemical",
+    "partner": "Yoda1",
+    "sentence": "Through separate methods of action, Yoda1 and Jedi1/2 can both directly bind to Piezo1, sensitizing its mechanosensitivity and delaying its inactivation ( 34 )."
+  },
+  {
+    "receptor_gene": "PIEZO1",
+    "partner_kind": "chemical",
+    "partner": "Jedi1",
+    "sentence": "Through separate methods of action, Yoda1 and Jedi1/2 can both directly bind to Piezo1, sensitizing its mechanosensitivity and delaying its inactivation ( 34 )."
+  },
+  {
+    "receptor_gene": "PIEZO1",
+    "partner_kind": "chemical",
+    "partner": "Jedi2",
+    "sentence": "Through separate methods of action, Yoda1 and Jedi1/2 can both directly bind to Piezo1, sensitizing its mechanosensitivity and delaying its inactivation ( 34 )."
+  }
+]

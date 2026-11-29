@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "KCNQ2",
+    "partner_kind": "chemical",
+    "partner": "ztz240",
+    "sentence": "Novel activators such as ztz240, identified via molecular docking, target new binding sites on KCNQ2 ( Li et al., 2013 ), marking a shift toward precision therapies."
+  }
+]

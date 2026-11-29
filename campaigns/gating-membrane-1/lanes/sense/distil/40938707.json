@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "P2RX2",
+    "partner_kind": "chemical",
+    "partner": "ATP",
+    "sentence": "In conformation I, S296 interacts with the \u03b1-phosphate of ATP via a hydrogen bond at a distance of 2.8 \u00c5 ( Fig. 3 A and SI Appendix , Fig. S15 A )."
+  },
+  {
+    "receptor_gene": "P2RX2",
+    "partner_kind": "chemical",
+    "partner": "ATP",
+    "sentence": "Further, the 3\u2019-hydroxy-group of the ribose moiety interacts with K224 via hydrogen bonding, an interaction unique to hP2X2R ( Fig. 2 B )."
+  }
+]

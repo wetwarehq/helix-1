@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "RYR2",
+    "partner_kind": "protein",
+    "partner": "FKBP1B",
+    "sentence": "These alterations reduce the binding of RyR2 to its stabilizing subunit calstabin 2 (FKBP12.6), resulting in a persistent diastolic Ca 2+ leak during diastole."
+  }
+]

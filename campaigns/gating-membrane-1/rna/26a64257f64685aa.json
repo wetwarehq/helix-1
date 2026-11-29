@@ -1,0 +1,140 @@
+{
+  "rna": {
+    "id": "uniprot:Q92736",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Ryanodine receptor 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q92736.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:586976009514d532f568fad6cb1383db81d7ccbb9f853f33003be7f1eff863ce"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q92736"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "4967"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q92736.json",
+          "field": "/sequence/length",
+          "digest": "sha256:e560f3c5ee3df5df0e5786829c8ca92930f8c14f7f5e10a7fb2b9d4ec1f8196d"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q92736"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:P68106"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42058912%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:975534e9f4bef08fc4284f74d60a93d4904ad0caff2b5b806c57aedf78a232c2"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q92736",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "-WyPg3dyTA0QLPAghZDRicF-7ZfsSAr8Q11oyn_KSU2WepXwCUAYatjYs0o5WBUA2z0hByU6F6bk4d3Hm6N7DQ"
+          }
+        ]
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:Q9BR39"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39838659%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:2bda9203e2d58230c55f895fd8e0f5590afc326189fd64c00bf694b063552706"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q92736",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "6EOhgTq5bvojPuVe-Ib1qV3osd5jGPMSnndEfkVy_Wnk8ArOy6PB5r-2TDUHIrUTKMKyL1iEiMfEHfqhV3nkAA"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:39838659"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39838659%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:2bda9203e2d58230c55f895fd8e0f5590afc326189fd64c00bf694b063552706"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q92736",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "chD8LR3fTW8XQ72q0PVpJMT1iTgvmRvIy2oSybP5Pu6PzTLTp_S85mhlRdNm4wv4FotP2a6doU85kJnNKdF5Cg"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:42058912"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42058912%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:975534e9f4bef08fc4284f74d60a93d4904ad0caff2b5b806c57aedf78a232c2"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q92736",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "Od9w2994kZiBiEwhWepxavPNV8RQhROUvjoHBZj_4o4lY0ga6Q1GEIn_PrkgKZw4LAQqVNnr1IoRt-2oxfOICA"
+          }
+        ]
+      }
+    ],
+    "key": "7188fac6a7ec428ca14b91f74f2421e3",
+    "nonce": "5243b08b891cfbe2b81eb50ec5181d428d50f0d852a8e611ccd8df0617a77e1d",
+    "expires": "2026-11-29T03:43:41.853Z"
+  },
+  "status": 503,
+  "root": null,
+  "receipt": null,
+  "body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q92736\"}"
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "TRPV3",
+    "partner_kind": "chemical",
+    "partner": "vanilloid site lipid",
+    "sentence": "In hTRPV3-WT Closed, the bulky indole group of tryptophan W521 fills the void between S3 and S6 and makes hydrophobic interactions with the vanilloid site lipid."
+  },
+  {
+    "receptor_gene": "TRPV3",
+    "partner_kind": "chemical",
+    "partner": "annular lipid",
+    "sentence": "The rearrangement of the side chains in hTRPV3-G568D Inactivated also eliminates the binding site of the adjacent annular lipid contributed by F441, F442, and F569."
+  }
+]

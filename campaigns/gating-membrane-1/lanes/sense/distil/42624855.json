@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "TRPV2",
+    "partner_kind": "chemical",
+    "partner": "cholesterol",
+    "sentence": "The hTRPV2 WT-Apo VSLD pocket unambiguously contains a cholesterol forming an extended contact with Trp676, with a smaller cavity volume of 454 \u00c52 (Fig. 2G)."
+  },
+  {
+    "receptor_gene": "TRPV2",
+    "partner_kind": "chemical",
+    "partner": "2-aminoethoxydiphenyl borate",
+    "sentence": "In the presence of 2-APB, the hTRPV2 triple mutant binds 2-APB at the previously identified site towards the end of the S4-S5 linker, but the structure we resolve also reveals an additional 2-APB-shaped density near the mutation site."
+  }
+]

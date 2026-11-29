@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "CACNA1B",
+    "partner_kind": "protein",
+    "partner": "DPYSL2",
+    "sentence": "CRMP2 can directly bind to the cytoplasmic domain of N-type voltage-gated calcium channels (Cav2.2), and this interaction is crucial for the trafficking of Cav2.2 channels to the neuronal plasma membrane [ 10 , 17 , 29 ]."
+  },
+  {
+    "receptor_gene": "SCN9A",
+    "partner_kind": "protein",
+    "partner": "DPYSL2",
+    "sentence": "Notably, in chronic pain models, the binding of CRMP2 to the CRS domain of Nav1.7 is enhanced [ 31 , 33 ]."
+  }
+]

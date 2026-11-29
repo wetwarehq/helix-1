@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "KCNB1",
+    "partner_kind": "protein",
+    "partner": "STX1A",
+    "sentence": "In addition, STX1A binds to Kv2.1 (a voltage-gated potassium channel) to regulate cellular excitability ( 45 )."
+  }
+]

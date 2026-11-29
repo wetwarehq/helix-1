@@ -1,0 +1,52 @@
+{"claim": ["uniprot:Q13563", "binds", "uniprot:P98161"], "kind": "predict", "pmid": "37402746", "rule": "all 3 candidate reads stated, no baseline read stated, gap >= 0.5", "t": "2026-11-29T03:33:31Z"}
+{"baseline": [false, false, false], "candidate": [true, true, true], "decoy": "pimozide", "kind": "verdict", "metric": 1.0, "object": "uniprot:P98161", "pmid": "37402746", "subject": "uniprot:Q13563", "t": "2026-11-29T03:33:38Z", "verdict": "Corroborated"}
+{"claim": ["uniprot:O95259", "binds", "chebi:75633"], "kind": "predict", "pmid": "42429056", "rule": "all 3 candidate reads stated, no baseline read stated, gap >= 0.5", "t": "2026-11-29T03:33:38Z"}
+{"baseline": [false, false, false], "candidate": [true, true, true], "decoy": "cholesterol", "kind": "verdict", "metric": 1.0, "object": "chebi:75633", "pmid": "42429056", "subject": "uniprot:O95259", "t": "2026-11-29T03:33:47Z", "verdict": "Corroborated"}
+{"claim": ["uniprot:Q00975", "binds", "uniprot:Q16555"], "kind": "predict", "pmid": "42511986", "rule": "all 3 candidate reads stated, no baseline read stated, gap >= 0.5", "t": "2026-11-29T03:33:47Z"}
+{"baseline": [false, false, false], "candidate": [true, true, true], "decoy": "STX1A", "kind": "verdict", "metric": 1.0, "object": "uniprot:Q16555", "pmid": "42511986", "subject": "uniprot:Q00975", "t": "2026-11-29T03:33:55Z", "verdict": "Corroborated"}
+{"claim": ["uniprot:Q15858", "binds", "uniprot:Q16555"], "kind": "predict", "pmid": "42511986", "rule": "all 3 candidate reads stated, no baseline read stated, gap >= 0.5", "t": "2026-11-29T03:33:55Z"}
+{"baseline": [false, false, false], "candidate": [true, true, true], "decoy": "CALM1", "kind": "verdict", "metric": 1.0, "object": "uniprot:Q16555", "pmid": "42511986", "subject": "uniprot:Q15858", "t": "2026-11-29T03:34:01Z", "verdict": "Corroborated"}
+{"claim": ["uniprot:O43526", "binds", "uniprot:P0DP23"], "kind": "predict", "pmid": "41949262", "rule": "all 3 candidate reads stated, no baseline read stated, gap >= 0.5", "t": "2026-11-29T03:34:01Z"}
+{"baseline": [false, false, false], "candidate": [false, false, false], "decoy": "glucagon", "kind": "verdict", "metric": 0.0, "object": "uniprot:P0DP23", "pmid": "41949262", "subject": "uniprot:O43526", "t": "2026-11-29T03:34:09Z", "verdict": "Refuted"}
+{"claim": ["uniprot:Q4KMQ2", "binds", "chebi:7553"], "kind": "predict", "pmid": "42092944", "rule": "all 3 candidate reads stated, no baseline read stated, gap >= 0.5", "t": "2026-11-29T03:34:09Z"}
+{"baseline": [false, false, false], "candidate": [true, true, true], "decoy": "glucose", "kind": "verdict", "metric": 1.0, "object": "chebi:7553", "pmid": "42092944", "subject": "uniprot:Q4KMQ2", "t": "2026-11-29T03:34:18Z", "verdict": "Corroborated"}
+{"claim": ["uniprot:Q14721", "binds", "uniprot:Q16623"], "kind": "predict", "pmid": "41993970", "rule": "all 3 candidate reads stated, no baseline read stated, gap >= 0.5", "t": "2026-11-29T03:34:18Z"}
+{"baseline": [false, false, false], "candidate": [true, true, true], "decoy": "DPYSL2", "kind": "verdict", "metric": 1.0, "object": "uniprot:Q16623", "pmid": "41993970", "subject": "uniprot:Q14721", "t": "2026-11-29T03:34:26Z", "verdict": "Corroborated"}
+{"claim": ["uniprot:Q99571", "binds", "chebi:15422"], "kind": "predict", "pmid": "42539828", "rule": "all 3 candidate reads stated, no baseline read stated, gap >= 0.5", "t": "2026-11-29T03:34:26Z"}
+{"baseline": [false, false, false], "candidate": [true, true, true], "decoy": "dopamine", "kind": "verdict", "metric": 1.0, "object": "chebi:15422", "pmid": "42539828", "subject": "uniprot:Q99571", "t": "2026-11-29T03:34:33Z", "verdict": "Corroborated"}
+{"claim": ["uniprot:Q12809", "binds", "chebi:2896"], "kind": "predict", "pmid": "42313871", "rule": "all 3 candidate reads stated, no baseline read stated, gap >= 0.5", "t": "2026-11-29T03:34:33Z"}
+{"baseline": [false, false, false], "candidate": [true, true, true], "decoy": "thrombin", "kind": "verdict", "metric": 1.0, "object": "chebi:2896", "pmid": "42313871", "subject": "uniprot:Q12809", "t": "2026-11-29T03:34:41Z", "verdict": "Corroborated"}
+{"claim": ["uniprot:Q12809", "binds", "chebi:8212"], "kind": "predict", "pmid": "42313871", "rule": "all 3 candidate reads stated, no baseline read stated, gap >= 0.5", "t": "2026-11-29T03:34:41Z"}
+{"baseline": [false, false, false], "candidate": [true, true, true], "decoy": "STX1A", "kind": "verdict", "metric": 1.0, "object": "chebi:8212", "pmid": "42313871", "subject": "uniprot:Q12809", "t": "2026-11-29T03:34:48Z", "verdict": "Corroborated"}
+{"claim": ["uniprot:Q99572", "binds", "chebi:15422"], "kind": "predict", "pmid": "40606846", "rule": "all 3 candidate reads stated, no baseline read stated, gap >= 0.5", "t": "2026-11-29T03:34:48Z"}
+{"baseline": [false, false, false], "candidate": [true, true, true], "decoy": "CALM1", "kind": "verdict", "metric": 1.0, "object": "chebi:15422", "pmid": "40606846", "subject": "uniprot:Q99572", "t": "2026-11-29T03:34:57Z", "verdict": "Corroborated"}
+{"claim": ["uniprot:Q92508", "binds", "chebi:34956"], "kind": "predict", "pmid": "40931497", "rule": "all 3 candidate reads stated, no baseline read stated, gap >= 0.5", "t": "2026-11-29T03:34:57Z"}
+{"baseline": [false, false, false], "candidate": [true, true, true], "decoy": "histamine", "kind": "verdict", "metric": 1.0, "object": "chebi:34956", "pmid": "40931497", "subject": "uniprot:Q92508", "t": "2026-11-29T03:35:03Z", "verdict": "Corroborated"}
+{"claim": ["uniprot:Q13936", "binds", "uniprot:Q8N766"], "kind": "predict", "pmid": "39912874", "rule": "all 3 candidate reads stated, no baseline read stated, gap >= 0.5", "t": "2026-11-29T03:35:03Z"}
+{"baseline": [false, false, false], "candidate": [true, true, true], "decoy": "glucagon", "kind": "verdict", "metric": 1.0, "object": "uniprot:Q8N766", "pmid": "39912874", "subject": "uniprot:Q13936", "t": "2026-11-29T03:35:09Z", "verdict": "Corroborated"}
+{"claim": ["uniprot:Q9Y5Y9", "binds", "chebi:233446"], "kind": "predict", "pmid": "41092810", "rule": "all 3 candidate reads stated, no baseline read stated, gap >= 0.5", "t": "2026-11-29T03:35:09Z"}
+{"baseline": [false, false, false], "candidate": [false, false, false], "decoy": "FKBP1B", "kind": "verdict", "metric": 0.0, "object": "chebi:233446", "pmid": "41092810", "subject": "uniprot:Q9Y5Y9", "t": "2026-11-29T03:35:18Z", "verdict": "Refuted"}
+{"claim": ["uniprot:Q92736", "binds", "uniprot:P68106"], "kind": "predict", "pmid": "42058912", "rule": "all 3 candidate reads stated, no baseline read stated, gap >= 0.5", "t": "2026-11-29T03:35:18Z"}
+{"baseline": [false, false, false], "candidate": [true, true, true], "decoy": "leptin", "kind": "verdict", "metric": 1.0, "object": "uniprot:P68106", "pmid": "42058912", "subject": "uniprot:Q92736", "t": "2026-11-29T03:35:27Z", "verdict": "Corroborated"}
+{"claim": ["uniprot:Q9UBL9", "binds", "chebi:15422"], "kind": "predict", "pmid": "40938707", "rule": "all 3 candidate reads stated, no baseline read stated, gap >= 0.5", "t": "2026-11-29T03:35:27Z"}
+{"baseline": [false, false, false], "candidate": [true, true, true], "decoy": "niclosamide", "kind": "verdict", "metric": 1.0, "object": "chebi:15422", "pmid": "40938707", "subject": "uniprot:Q9UBL9", "t": "2026-11-29T03:35:34Z", "verdict": "Corroborated"}
+{"claim": ["uniprot:Q99572", "binds", "chebi:15422"], "kind": "predict", "pmid": "40954149", "rule": "all 3 candidate reads stated, no baseline read stated, gap >= 0.5", "t": "2026-11-29T03:35:34Z"}
+{"baseline": [false, false, false], "candidate": [true, true, true], "decoy": "PKD1", "kind": "verdict", "metric": 1.0, "object": "chebi:15422", "pmid": "40954149", "subject": "uniprot:Q99572", "t": "2026-11-29T03:35:39Z", "verdict": "Corroborated"}
+{"claim": ["uniprot:Q14524", "binds", "chebi:85078"], "kind": "predict", "pmid": "41331039", "rule": "all 3 candidate reads stated, no baseline read stated, gap >= 0.5", "t": "2026-11-29T03:35:39Z"}
+{"baseline": [false, false, false], "candidate": [true, true, true], "decoy": "thrombin", "kind": "verdict", "metric": 1.0, "object": "chebi:85078", "pmid": "41331039", "subject": "uniprot:Q14524", "t": "2026-11-29T03:35:44Z", "verdict": "Corroborated"}
+{"claim": ["uniprot:Q92736", "binds", "uniprot:Q9BR39"], "kind": "predict", "pmid": "39838659", "rule": "all 3 candidate reads stated, no baseline read stated, gap >= 0.5", "t": "2026-11-29T03:35:44Z"}
+{"baseline": [false, false, false], "candidate": [true, true, true], "decoy": "dopamine", "kind": "verdict", "metric": 1.0, "object": "uniprot:Q9BR39", "pmid": "39838659", "subject": "uniprot:Q92736", "t": "2026-11-29T03:35:50Z", "verdict": "Corroborated"}
+{"body": null, "kind": "transcribe", "page": "uniprot:O95259", "status": 200, "t": "2026-11-29T03:36:05Z"}
+{"body": null, "kind": "transcribe", "page": "uniprot:Q00975", "status": 200, "t": "2026-11-29T03:36:27Z"}
+{"body": null, "kind": "transcribe", "page": "uniprot:Q12809", "status": 200, "t": "2026-11-29T03:37:04Z"}
+{"body": null, "kind": "transcribe", "page": "uniprot:Q13563", "status": 200, "t": "2026-11-29T03:37:31Z"}
+{"body": null, "kind": "transcribe", "page": "uniprot:Q13936", "status": 200, "t": "2026-11-29T03:37:34Z"}
+{"body": null, "kind": "transcribe", "page": "uniprot:Q14524", "status": 200, "t": "2026-11-29T03:37:47Z"}
+{"body": null, "kind": "transcribe", "page": "uniprot:Q14721", "status": 200, "t": "2026-11-29T03:37:55Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q15858\"}", "kind": "transcribe", "page": "uniprot:Q15858", "status": 503, "t": "2026-11-29T03:38:07Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q4KMQ2\"}", "kind": "transcribe", "page": "uniprot:Q4KMQ2", "status": 503, "t": "2026-11-29T03:38:24Z"}
+{"body": null, "kind": "transcribe", "page": "uniprot:Q92508", "status": 200, "t": "2026-11-29T03:38:38Z"}
+{"body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q92736\"}", "kind": "transcribe", "page": "uniprot:Q92736", "status": 503, "t": "2026-11-29T03:38:52Z"}
+{"body": null, "kind": "transcribe", "page": "uniprot:Q99571", "status": 200, "t": "2026-11-29T03:38:58Z"}
+{"body": null, "kind": "transcribe", "page": "uniprot:Q99572", "status": 200, "t": "2026-11-29T03:39:26Z"}
+{"body": null, "kind": "transcribe", "page": "uniprot:Q9UBL9", "status": 200, "t": "2026-11-29T03:39:39Z"}
