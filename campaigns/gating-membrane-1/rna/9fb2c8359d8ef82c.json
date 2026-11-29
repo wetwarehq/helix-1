@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:Q92508",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Piezo-type mechanosensitive ion channel component 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q92508.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:188a4f40e5fca97d8961b98238646e982515c509a602e2d44487562c5f1a9c71"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q92508"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "2521"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q92508.json",
+          "field": "/sequence/length",
+          "digest": "sha256:9ecd60ff3bca4fecb399dc56bd00dd675b92b0d0e913a4f2b21ca6b1ff8914a2"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q92508"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "chebi:34956"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40931497%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:d386550dc38eca6b37d12edb51cef4e2ce6719df02c33688fddb945df9c95bf6"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q92508",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "TAoRm5vaY9-a3wJnnjaFe5z2qmtkQEk-PSZ3KgTQ0og1bvzQOiATuLCCz7aHku_yonPLN_TqvtuaT9weteoQDw"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:40931497"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40931497%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:d386550dc38eca6b37d12edb51cef4e2ce6719df02c33688fddb945df9c95bf6"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q92508",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "i_P3KvenbPtgcf9n6qjO2Kdq_SLlXeMrTtzJSbu1zBMrdkPn5fChDvo5ID38eXP0dlI-M_kAVlauuTuxj1DrBQ"
+          }
+        ]
+      }
+    ],
+    "key": "24cf5db39b1a410d8cad7d234bd8d89c",
+    "nonce": "5897c54d1f1f43f23f8572fd1639b8d16de9aae28718b3c597bf19fb5457a18a",
+    "expires": "2026-11-29T03:43:37.482Z"
+  },
+  "status": 200,
+  "root": "cce7764854534572f0d633f6e952031dd026a3437495b678bed7e392e3a80fce",
+  "receipt": {
+    "success": true,
+    "transaction": "cce7764854534572f0d633f6e952031dd026a3437495b678bed7e392e3a80fce",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "aa8d1f0e7c01bf74bd5597f1e61393c6458829edde003ee2def490cd758d454e",
+            "id": "uniprot:Q92508",
+            "root": "cce7764854534572f0d633f6e952031dd026a3437495b678bed7e392e3a80fce",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:38:38.392Z"
+          },
+          "sig": "XmHepC-SiVL9bPviURDNPcyPLfosrqmFZdcbo9u9iEnFz3ejrabiix5V6M0Yj1U0B_VPPf_EuIAVilqdq9e0BQ"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:Q92508`\nname: `Piezo-type mechanosensitive ion channel component 1`\nroot: `cce7764854534572f0d633f6e952031dd026a3437495b678bed7e392e3a80fce`\n\n## Facts\n- `uniprot:Q92508` is named `Piezo-type mechanosensitive ion channel component 1`\n- `uniprot:Q92508` has length `2521`\n- `uniprot:Q92508` binds [`chebi:34956`](/wiki/chebi:34956)\n- `uniprot:Q92508` cites [`pmid:40931497`](/wiki/pmid:40931497)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: cce7764854534572f0d633f6e952031dd026a3437495b678bed7e392e3a80fce\nlicence: MIT\n"
+}
