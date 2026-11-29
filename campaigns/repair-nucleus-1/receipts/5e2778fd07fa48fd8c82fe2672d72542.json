@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:O75771",
+  "root": "1c92bd2beeaff617f3e9aa7203eaf9850b4ebbb3072226c345af5b19ec8d5c1b",
+  "receipt": {
+    "success": true,
+    "transaction": "1c92bd2beeaff617f3e9aa7203eaf9850b4ebbb3072226c345af5b19ec8d5c1b",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "01a540ab21738efde0693dbaddb2a52d1a073e9973c9e8bc38e4c66b4a1586b5",
+            "id": "uniprot:O75771",
+            "root": "1c92bd2beeaff617f3e9aa7203eaf9850b4ebbb3072226c345af5b19ec8d5c1b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:47:58.453Z"
+          },
+          "sig": "JnGV6PqVwjX_HIa2FRkyJkghK4kB--1G0FpK-QBCo0CAG3kbnHR4Gt6-Ag6gHzXNVKZq8luzasho0F4rpgCjCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "DNA repair protein RAD51 homolog 4"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O75771.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:58598e54bd6a1faf6f2c5b2a90604e0fac2bae8a35694556000831148fe87bbc"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O75771"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "328"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O75771.json",
+        "field": "/sequence/length",
+        "digest": "sha256:2452984f72ef1195df62ab3f23748777dbf39767229425f1bfd0862d476e5840"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O75771"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:15422"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41196948%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:f36c545322bb98332f70ccbd669d905064a0347d3a7a9d658f374a06153dd458"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O75771",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "UjZQmDW7N3yCFjf9giS2-VHMXyeGEOtapNS6EOm1VWmqkcj0hI7EtESpXt4MuyoJCV3dYMfG4ybmP9Ul19o7DA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41196948"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41196948%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:f36c545322bb98332f70ccbd669d905064a0347d3a7a9d658f374a06153dd458"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O75771",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "_k9L5rFY-KcP2-peVdTV1RLUFHpd4y2mkIWwaSJ5ClzncpM1duzjcTWHdrmWWB_L54VND2ZTUa1kicidMdANAg"
+        }
+      ]
+    }
+  ]
+}
