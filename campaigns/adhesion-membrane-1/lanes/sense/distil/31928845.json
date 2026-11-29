@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "TENM2",
+    "partner_kind": "protein",
+    "partner": "ADGRL1",
+    "sentence": "Ten2 binds all three Latrophilins (Lphn1\u2013Lphn3; Figure S2C) but, on its own, does not bind FLRT (Figures 2J, S2D, and S2E)."
+  },
+  {
+    "receptor_gene": "TENM2",
+    "partner_kind": "protein",
+    "partner": "ADGRL2",
+    "sentence": "Ten2 binds all three Latrophilins (Lphn1\u2013Lphn3; Figure S2C) but, on its own, does not bind FLRT (Figures 2J, S2D, and S2E)."
+  },
+  {
+    "receptor_gene": "TENM2",
+    "partner_kind": "protein",
+    "partner": "ADGRL3",
+    "sentence": "Ten2 binds all three Latrophilins (Lphn1\u2013Lphn3; Figure S2C) but, on its own, does not bind FLRT (Figures 2J, S2D, and S2E)."
+  }
+]

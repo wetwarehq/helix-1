@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "ADGRL1",
+    "partner_kind": "protein",
+    "partner": "NRXN1",
+    "sentence": "Unexpectedly, we have now identified a direct binding interaction between the extracellular domains of CL1 and neurexins that is regulated by alternative splicing of neurexins at splice site 4 (SS4)."
+  },
+  {
+    "receptor_gene": "ADGRL1",
+    "partner_kind": "protein",
+    "partner": "NRXN2",
+    "sentence": "The results of these experiments reveal that CL1 binds to neurexin-1\u03b2 and -2\u03b2 with slightly different nanomolar affinities ( Fig. 4 )."
+  },
+  {
+    "receptor_gene": "ADGRL1",
+    "partner_kind": "protein",
+    "partner": "NRXN3",
+    "sentence": "Interestingly, although neurexin-1\u03b2 and -2\u03b2 displayed similar affinities, the apparent binding affinity of neurexin-3\u03b2 was \u223c10-fold lower, suggesting a possible difference among neurexin isoforms ( Fig. 12 )."
+  }
+]

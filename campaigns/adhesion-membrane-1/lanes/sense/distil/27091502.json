@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "FLRT2",
+    "partner_kind": "protein",
+    "partner": "UNC5D",
+    "sentence": "The resulting structure revealed an unexpected stoichiometry, in which each copy of FLRT2 LRR binds one copy of Unc5D Ig and two copies of Lphn3 Lec\u2013Olf ( Fig. 3a\u2013f )."
+  },
+  {
+    "receptor_gene": "ADGRL3",
+    "partner_kind": "protein",
+    "partner": "FLRT2",
+    "sentence": "Interface A provides contacts between the Lphn3A Olf domain and the concave surface of FLRT2 LRR ( Fig. 6a )."
+  },
+  {
+    "receptor_gene": "ADGRL3",
+    "partner_kind": "protein",
+    "partner": "UNC5D",
+    "sentence": "Interface D is formed by the Lec domain of Lphn3A, which contacts a groove on the surface of Unc5D Ig1 and Ig2 ( Fig. 6c ), burying \u223c1,200 \u00c5 2 total protein surface."
+  },
+  {
+    "receptor_gene": "ADGRL3",
+    "partner_kind": "protein",
+    "partner": "ADGRL3",
+    "sentence": "The Olf domain of the second copy of Lphn3 Lec\u2013Olf (labelled Lphn3B Lec\u2013Olf ) makes extensive contacts with the Olf and Lec domains of Lphn3A Lec\u2013Olf ( Fig. 3a,e ) and inserts a negatively charged loop (S393-N405) into a cleft formed by FLRT2 LRR and Lphn3A Lec\u2013Olf ."
+  }
+]

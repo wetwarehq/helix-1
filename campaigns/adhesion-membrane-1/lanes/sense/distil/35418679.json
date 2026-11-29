@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "ADGRF1",
+    "partner_kind": "chemical",
+    "partner": "LPC 16:0",
+    "sentence": "Using ADGRD1 as a control, we discovered that two lysophosphatidylcholine (LPC) molecules\u2014LPC 16:0 and LPC 16:1\u2014bound specifically to ADGRF1, and that other classes of phospholipids did not (Fig. 4b, Extended Data Fig. 7)."
+  },
+  {
+    "receptor_gene": "ADGRF1",
+    "partner_kind": "chemical",
+    "partner": "LPC 16:1",
+    "sentence": "Using ADGRD1 as a control, we discovered that two lysophosphatidylcholine (LPC) molecules\u2014LPC 16:0 and LPC 16:1\u2014bound specifically to ADGRF1, and that other classes of phospholipids did not (Fig. 4b, Extended Data Fig. 7)."
+  }
+]

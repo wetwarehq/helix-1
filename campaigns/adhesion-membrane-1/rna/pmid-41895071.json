@@ -1,0 +1,32 @@
+{
+  "rna": {
+    "id": "pmid:41895071",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Adhesion G protein-coupled receptors."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41895071%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:6ff41814e72da020e1314374f5c301fa41e4d02c2a43046cb04dc4ac6ab40553"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:41895071"
+      }
+    ],
+    "key": "cc504760cc234846afe5284c5e6b9571",
+    "nonce": "e980158023d233b872bddcb24fceab4653d58e007a3b5552627d539dd22262d0",
+    "expires": "2026-11-29T03:56:39.818Z"
+  },
+  "status": 503,
+  "root": null,
+  "receipt": null,
+  "body": "{\"code\":\"unavailable\",\"id\":\"pmid:41895071\"}"
+}

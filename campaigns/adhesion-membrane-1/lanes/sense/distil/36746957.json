@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "ADGRL3",
+    "partner_kind": "protein",
+    "partner": "TENM2",
+    "sentence": "We determined the ADGRL3 Lec affinity to TEN2 as 129 nM (Supplementary Fig. 8a)."
+  },
+  {
+    "receptor_gene": "ADGRL3",
+    "partner_kind": "protein",
+    "partner": "FLRT3",
+    "sentence": "We performed a similar set of experiments to test the ADGRL3 binding to FLRT3 (Fig. 4e)."
+  }
+]

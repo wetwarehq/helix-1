@@ -1,0 +1,38 @@
+[
+  {
+    "receptor_gene": "TENM2",
+    "partner_kind": "protein",
+    "partner": "ADGRL3",
+    "sentence": "The structure reveals that the N-terminal lectin domain of LPHN3 binds to the TEN2 barrel at a site far away from the alternatively spliced region."
+  },
+  {
+    "receptor_gene": "TENM2",
+    "partner_kind": "protein",
+    "partner": "ADGRL3",
+    "sentence": "Our TEN2/LPHN3 complex structure comprises a heterodimer of ~100 \u00d7 50 \u00d7 115 \u00c5 in which the Lec domain of LPHN3 interacts with the side of the barrel domain of TEN2 (Fig. 1d\u2013f)."
+  },
+  {
+    "receptor_gene": "ADGRL3",
+    "partner_kind": "protein",
+    "partner": "FLRT3",
+    "sentence": "These results suggest that TEN2 and FLRT3, both ligands of LPHN3, can simultaneously bind to LPHN3 and form a trimeric complex in vitro, supporting the in vivo observations that coincident binding of both TEN2 and FLRT3 to LPHN3 is required for excitatory synapse formation 3."
+  },
+  {
+    "receptor_gene": "TENM2",
+    "partner_kind": "protein",
+    "partner": "ADGRL3",
+    "sentence": "Our cryo-EM map thus revealed that LPHN3 binds to a highly conserved surface on the barrel of TEN2 that likely evolved to bind to LPHNs after diverging from bacterial toxins."
+  },
+  {
+    "receptor_gene": "TENM2",
+    "partner_kind": "protein",
+    "partner": "ADGRL3",
+    "sentence": "Cell-surface staining experiments also showed that the soluble Lec domain of LPHN3 binds to both TEN2 splice isoforms, confirming the flow cytometry experiments (Fig. 6c, right)."
+  },
+  {
+    "receptor_gene": "TENM2",
+    "partner_kind": "protein",
+    "partner": "ADGRL3",
+    "sentence": "Finally, gel filtration chromatography experiments performed with the full-length TEN2 and LPHN3 ECRs as soluble proteins unattached to membranes showed that when no restraints are applied on TEN2 and LPHN3, both TEN2 splice isoforms robustly interacted with LPHN3 (Fig. 6d)."
+  }
+]

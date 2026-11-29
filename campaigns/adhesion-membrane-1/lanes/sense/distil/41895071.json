@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "ADGRB3",
+    "partner_kind": "protein",
+    "partner": "C1QL3",
+    "sentence": "The extended complement C1r/C1s/, Uegf, Bmp1 (CUB) domain 75 , 162 (also referred to as atypical CUB domain 163 ) of B3 ( Fig. 1 A) interacts with its ligand, complement component 1q-like 3 (C1ql3), 76 , 164 , 165 Ca 2+ -dependently in a 3:3 stoichiometry. 163"
+  },
+  {
+    "receptor_gene": "ADGRE5",
+    "partner_kind": "protein",
+    "partner": "CD55",
+    "sentence": "Crystal structures of E5 in complex with CD55 167 and of E2 168 showed that the 3 epidermal growth factor (EGF) domains of E5 have a stable conformation for a trans -interaction with 3 short consensus repeat domains of CD55 in an antiparallel orientation ( Fig. 3 C)."
+  },
+  {
+    "receptor_gene": "ADGRB1",
+    "partner_kind": "protein",
+    "partner": "RTN4R",
+    "sentence": "B1 and B3 require glycans\u2014C-mannosylated tryptophan and O-fucosylated threonine residues in their thrombospondin domains\u2014to bind to its ligands, the reticulon-4 receptors ( Fig. 3 B). 62 , 64"
+  },
+  {
+    "receptor_gene": "ADGRB3",
+    "partner_kind": "protein",
+    "partner": "RTN4R",
+    "sentence": "B1 and B3 require glycans\u2014C-mannosylated tryptophan and O-fucosylated threonine residues in their thrombospondin domains\u2014to bind to its ligands, the reticulon-4 receptors ( Fig. 3 B). 62 , 64"
+  }
+]

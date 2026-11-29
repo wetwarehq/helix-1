@@ -1,0 +1,32 @@
+[
+  {
+    "receptor_gene": "CELSR2",
+    "partner_kind": "protein",
+    "partner": "WNT3A",
+    "sentence": "C2 is upregulated in GBM and can bind to and stabilize WNT3A."
+  },
+  {
+    "receptor_gene": "ADGRD1",
+    "partner_kind": "protein",
+    "partner": "PTK7",
+    "sentence": "PTK7 binds D1\u2019s ENT, possibly triggering the release of the cleaved ENT from the 7TMD."
+  },
+  {
+    "receptor_gene": "ADGRD1",
+    "partner_kind": "protein",
+    "partner": "ESYT1",
+    "sentence": "ESYT1 uses its calcium-sensitive domain to bind to D1\u2019s ICT."
+  },
+  {
+    "receptor_gene": "ADGRE2",
+    "partner_kind": "protein",
+    "partner": "CFHR1",
+    "sentence": "E2 is expressed on neutrophils, where it functions as a recognition factor for necrotic cells by binding serum factor H-related protein 1 (FHR1), thereby stimulating inflammation [ 3 , 56 ]."
+  },
+  {
+    "receptor_gene": "ADGRG3",
+    "partner_kind": "chemical",
+    "partner": "beclomethasone dipropionate",
+    "sentence": "A recent study utilizing cryo-EM showed that BDP binds to ICL2 of G3, which in turn stabilizes trimeric G 0 -G3 binding."
+  }
+]

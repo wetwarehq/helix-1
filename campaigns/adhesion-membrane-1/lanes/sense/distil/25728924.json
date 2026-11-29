@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "ADGRL3",
+    "partner_kind": "protein",
+    "partner": "FLRT2",
+    "sentence": "Surface plasmon resonance (SPR) experiments revealed high-affinity binding between wild-type FLRT2 and LPHN3 proteins, with K d values in the range 18\u201340 nM depending on the experimental setup ( Figures 3 A\u20133E)."
+  },
+  {
+    "receptor_gene": "ADGRL3",
+    "partner_kind": "protein",
+    "partner": "FLRT2",
+    "sentence": "Consistent with the SPR data, wild-type LPHN3 Lec-Olf , but not the mutant, bound to full-length FLRT2 expressed at the surface of cells ( Figures 3 F and 3G)."
+  },
+  {
+    "receptor_gene": "ADGRL3",
+    "partner_kind": "chemical",
+    "partner": "calcium",
+    "sentence": "We present crystallographic data for the mouse Latrophilin3 lectin and olfactomedin-like (Olf) domains, thereby revealing the Olf \u03b2-propeller fold and conserved calcium-binding site."
+  },
+  {
+    "receptor_gene": "ADGRL3",
+    "partner_kind": "chemical",
+    "partner": "sodium",
+    "sentence": "The result of this analysis points to calcium (CBVS = 1.767) and sodium (CBVS = 1.560) for the octahedrally coordinated and pentacoordinated ion, respectively."
+  }
+]

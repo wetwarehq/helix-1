@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "ADGRL1",
+    "partner_kind": "protein",
+    "partner": "CNTN6",
+    "sentence": "In contrast to previously described ligands, contactin-6 was unable to mediate trans -cellular adhesion through its contact with latrophilin-1 ( Zuko et al., 2016 )."
+  },
+  {
+    "receptor_gene": "ADGRL1",
+    "partner_kind": "protein",
+    "partner": "NRXN1",
+    "sentence": "However, despite the fact that all three latrophilin isoforms possess the highly homologous Olfactomedin domain, only latrophilin-1 was shown to establish heterophilic contact with neurexins through that domain to stabilize intercellular adhesion while attempts to demonstrate similar binding for latrophilin-2 and latrophilin-3 have failed ( Figure 1B ; Boucard et al., 2012 ; O\u2019Sullivan et al., 2014 ; Zuko et al., 2016 )."
+  },
+  {
+    "receptor_gene": "ADGRL1",
+    "partner_kind": "protein",
+    "partner": "TENM2",
+    "sentence": "Out of these high molecular weight proteins, teneurin-2 or Lasso (teneurin-2 splice variant), was the first to be identified as a high-affinity partner for latrophilins although the remaining isoforms were subsequently included as part of the potential interactors ( Silva et al., 2011 ; O\u2019Sullivan et al., 2012 , 2014 ; Boucard et al., 2014 )."
+  },
+  {
+    "receptor_gene": "ADGRL1",
+    "partner_kind": "protein",
+    "partner": "FLRT3",
+    "sentence": "Previously known for their role in cell migration, the Fibronectin and Leucine-Rich Transmembrane proteins or FLRT were identified as high-affinity ligands for latrophilins in brain tissues ( O\u2019Sullivan et al., 2012 )."
+  }
+]

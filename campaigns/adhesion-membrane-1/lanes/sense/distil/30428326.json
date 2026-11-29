@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "ADGRL3",
+    "partner_kind": "chemical",
+    "partner": "synthesized Stachel peptide",
+    "sentence": "To confirm direct interaction between the Stachel peptide and the TM domain of Lphns rather than another domain of Lphn, we tested whether a construct encoding the TM domain of Lphn3 binds to a synthesized Stachel peptide."
+  },
+  {
+    "receptor_gene": "ADGRL3",
+    "partner_kind": "protein",
+    "partner": "Gi proteins",
+    "sentence": "Comparison of empty insect cell membranes with those embedded with Lphn3 showed an increase in binding to purified Gi proteins, suggesting that human Lphn3 couples to Gi ( Figure S1 F)."
+  }
+]

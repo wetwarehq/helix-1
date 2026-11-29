@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "CELSR1",
+    "partner_kind": "protein",
+    "partner": "CELSR1",
+    "sentence": "We add to this list CELSR1, which uses its N-terminal CADH repeats to mediate homophilic adhesion in trans."
+  },
+  {
+    "receptor_gene": "CELSR1",
+    "partner_kind": "protein",
+    "partner": "CELSR2",
+    "sentence": "Finally, we found that CELSR1 and CELSR2 can form heterophilic aggregates when two cell populations expressing these proteins are mixed, and this effect is also disrupted by EGTA supplementation (Supplementary Fig. 6f\u2013h)."
+  }
+]
