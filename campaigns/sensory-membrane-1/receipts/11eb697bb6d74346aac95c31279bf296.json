@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P24071",
+  "root": "f3601a9fe6b3adbb8b284cbeb9b93963eae64192824fac1390a9dfa67bde60d0",
+  "receipt": {
+    "success": true,
+    "transaction": "f3601a9fe6b3adbb8b284cbeb9b93963eae64192824fac1390a9dfa67bde60d0",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7929205aa479241f6d9f85d95866f29c080c5fa62634ccecf24924166991e9b2",
+            "id": "uniprot:P24071",
+            "root": "f3601a9fe6b3adbb8b284cbeb9b93963eae64192824fac1390a9dfa67bde60d0",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T02:59:44.508Z"
+          },
+          "sig": "5R5DK1wAXdAwp4B86sdANaefZhXCCkx3yxX9lPrTRMmVu2v6MO8pzr5n6IjrcYMO6oODs1CJ3jXcyXkNYmQ7AQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Immunoglobulin alpha Fc receptor"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P24071.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:c8c5e4f286b6dfda4e696370fdc223b3879f0e7d1b413193581794532ec69aeb"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P24071"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "287"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P24071.json",
+        "field": "/sequence/length",
+        "digest": "sha256:d7cdaa5ca0582076c8e772cce739e32c5077cfd24f2ea33f04bb754594989a56"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P24071"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P30273"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42889072%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:58e037efa319b3739b1b4c3262f19cd501ae1ead1a66d979dd9030f2252ebcc9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P24071",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "ET5N3FbmvsUZxhHaIrkyWSt0RuCGPzD4e6o1zQ7RyVxXso46mqua5YvfcQOZ1hHEr-I9bt-8Ygb0bwvHOcPYCg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:42889072"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42889072%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:58e037efa319b3739b1b4c3262f19cd501ae1ead1a66d979dd9030f2252ebcc9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P24071",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "HFpHoO1OV_GBsDFd1oqHdHqPfunIezOpHD5uqfszb52z96atdHNTBhu_cUuOh-qdt4U0P0fA3pOa0KCes1rlCA"
+        }
+      ]
+    }
+  ]
+}
