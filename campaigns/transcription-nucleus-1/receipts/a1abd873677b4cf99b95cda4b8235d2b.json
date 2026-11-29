@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P18847",
+  "root": "c933ecf32017b6876db8cc8c070bbe418b157af19f3f974f07030fdd70e92ece",
+  "receipt": {
+    "success": true,
+    "transaction": "c933ecf32017b6876db8cc8c070bbe418b157af19f3f974f07030fdd70e92ece",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b6dc5e9ca8bb74ff2d9122a621a6b7fbe5003ffd6b06af03852964fbac121ed9",
+            "id": "uniprot:P18847",
+            "root": "c933ecf32017b6876db8cc8c070bbe418b157af19f3f974f07030fdd70e92ece",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:28:23.606Z"
+          },
+          "sig": "RVCFCMkDYqw0dnVE1fARYtkv55jfgCV3XmdsgT4vrD0HT2pCK41q1SK8V3GkzH7KXtVyvwJVvSGSaMNOG7suBw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cyclic AMP-dependent transcription factor ATF-3"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P18847.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:0ce31838c9b5239277d998f244b01560bbc05c2d2b56cdbd1e34e1e80c64dbbf"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P18847"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "181"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P18847.json",
+        "field": "/sequence/length",
+        "digest": "sha256:580811fa95269f3ecd4f22d176e079d36093573680b6ef66fa341e687a15b5da"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P18847"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:O15379"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42563701%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:6b13e5b5b45d8e33c5b71e35f95a0968623a97f6725bb68850704659d214b60a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P18847",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "9NPY30Lf8DijBPRxtGjMTZ5mav2AJp3atkpV0qdV8ZqKgmVVyHpAHmKTM79Ixy1f8CIzswLp6haVMIpApMxtCA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:42563701"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42563701%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:6b13e5b5b45d8e33c5b71e35f95a0968623a97f6725bb68850704659d214b60a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P18847",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "uQlWc0j-6v6ei3XH5IwAhdcUYidGBAQq48bazHBXwSIHmj4AgmNbmc27jYQQ_dkpOd0HvjR5Lp9D32DQwH1hDg"
+        }
+      ]
+    }
+  ]
+}
