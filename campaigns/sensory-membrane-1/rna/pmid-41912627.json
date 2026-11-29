@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:41912627",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Structural insight into ligand binding and activation of the orphan GPCR Mas1."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41912627%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:ddee3636054c2ffdea6e2ccf282290e540b78e6c8a72a44c9760e12c923e7b0d"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:41912627"
+      }
+    ],
+    "key": "3d3321077434454db62019f24746a9c1",
+    "nonce": "7c6ea255d9cd9662a840c73d98c0b84d3f0b6f618e1c456dbadb7f300d8b0799",
+    "expires": "2026-11-29T03:08:03.835Z"
+  },
+  "status": 200,
+  "root": "e78bfc91f3795dcf62be61afa2264337ccc2a689c82e9b9723df715e1c24dab4",
+  "receipt": {
+    "success": true,
+    "transaction": "e78bfc91f3795dcf62be61afa2264337ccc2a689c82e9b9723df715e1c24dab4",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e9d719e06c2c04ad6a5234a52c1faf015d8069d45153ca8f59723d9296a8ec2b",
+            "id": "pmid:41912627",
+            "root": "e78bfc91f3795dcf62be61afa2264337ccc2a689c82e9b9723df715e1c24dab4",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:03:04.763Z"
+          },
+          "sig": "nVVoINza6c6n1TLp_m71M4fY2-qBQZjZQp5vgNze14lsItu-QNf76GA30ZDjs-SxXsjia_O1Vrgo2Vp4sGupCg"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:41912627`\nname: `Structural insight into ligand binding and activation of the orphan GPCR Mas1.`\nroot: `e78bfc91f3795dcf62be61afa2264337ccc2a689c82e9b9723df715e1c24dab4`\n\n## Facts\n- `pmid:41912627` is named `Structural insight into ligand binding and activation of the orphan GPCR Mas1.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: e78bfc91f3795dcf62be61afa2264337ccc2a689c82e9b9723df715e1c24dab4\nlicence: MIT\n"
+}

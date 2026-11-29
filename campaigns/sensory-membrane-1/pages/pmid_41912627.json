@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural insight into ligand binding and activation of the orphan GPCR Mas1."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41912627%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:ddee3636054c2ffdea6e2ccf282290e540b78e6c8a72a44c9760e12c923e7b0d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41912627"
+    }
+  ],
+  "root": "e78bfc91f3795dcf62be61afa2264337ccc2a689c82e9b9723df715e1c24dab4"
+}
