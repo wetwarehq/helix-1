@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:25332179",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Endoplasmic reticulum resident protein 44 (ERp44) deficiency in mice and zebrafish leads to cardiac developmental and functional defects."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:25332179%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:8548600fe45ab9cdfa082219c76689049f1beabc40dc7143c4826ce8b4f2e83d"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:25332179"
+      }
+    ],
+    "key": "13f65b217ce94c62834bdc36ee9d83ae",
+    "nonce": "a0e05de2b15126220ea44b5f42e783b43ecaf5b01c3bef7f42abeffe56732d16",
+    "expires": "2026-11-29T06:58:00.175Z"
+  },
+  "status": 200,
+  "root": "0947e5fda48b39dcd4c3b9981aa6e0b996280aafdc932ead109c108ab6643341",
+  "receipt": {
+    "success": true,
+    "transaction": "0947e5fda48b39dcd4c3b9981aa6e0b996280aafdc932ead109c108ab6643341",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c7ef3cf1d218cdd52c439bcc91e191b1066f32ffb8665dca183d1fc876640926",
+            "id": "pmid:25332179",
+            "root": "0947e5fda48b39dcd4c3b9981aa6e0b996280aafdc932ead109c108ab6643341",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T06:53:08.222Z"
+          },
+          "sig": "PE2cXMtM17t5C0gYaMZtZ-pzZeTaFG5cbPPKWySI-SvjFwoCvhFTYiDyJFCytTTxS0e24VvrY3EqkydyBgq-Dw"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:25332179`\nname: `Endoplasmic reticulum resident protein 44 (ERp44) deficiency in mice and zebrafish leads to cardiac developmental and functional defects.`\nroot: `0947e5fda48b39dcd4c3b9981aa6e0b996280aafdc932ead109c108ab6643341`\n\n## Facts\n- `pmid:25332179` is named `Endoplasmic reticulum resident protein 44 (ERp44) deficiency in mice and zebrafish leads to cardiac developmental and functional defects.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 0947e5fda48b39dcd4c3b9981aa6e0b996280aafdc932ead109c108ab6643341\nlicence: MIT\n"
+}

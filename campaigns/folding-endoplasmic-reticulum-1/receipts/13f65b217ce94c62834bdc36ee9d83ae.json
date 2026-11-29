@@ -1,0 +1,44 @@
+{
+  "page": "pmid:25332179",
+  "root": "0947e5fda48b39dcd4c3b9981aa6e0b996280aafdc932ead109c108ab6643341",
+  "receipt": {
+    "success": true,
+    "transaction": "0947e5fda48b39dcd4c3b9981aa6e0b996280aafdc932ead109c108ab6643341",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c7ef3cf1d218cdd52c439bcc91e191b1066f32ffb8665dca183d1fc876640926",
+            "id": "pmid:25332179",
+            "root": "0947e5fda48b39dcd4c3b9981aa6e0b996280aafdc932ead109c108ab6643341",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T06:53:08.222Z"
+          },
+          "sig": "PE2cXMtM17t5C0gYaMZtZ-pzZeTaFG5cbPPKWySI-SvjFwoCvhFTYiDyJFCytTTxS0e24VvrY3EqkydyBgq-Dw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Endoplasmic reticulum resident protein 44 (ERp44) deficiency in mice and zebrafish leads to cardiac developmental and functional defects."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:25332179%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:8548600fe45ab9cdfa082219c76689049f1beabc40dc7143c4826ce8b4f2e83d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:25332179"
+    }
+  ]
+}

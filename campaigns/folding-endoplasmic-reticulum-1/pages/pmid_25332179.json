@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Endoplasmic reticulum resident protein 44 (ERp44) deficiency in mice and zebrafish leads to cardiac developmental and functional defects."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:25332179%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:8548600fe45ab9cdfa082219c76689049f1beabc40dc7143c4826ce8b4f2e83d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:25332179"
+    }
+  ],
+  "root": "0947e5fda48b39dcd4c3b9981aa6e0b996280aafdc932ead109c108ab6643341"
+}
