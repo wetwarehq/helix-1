@@ -1,0 +1,230 @@
+{
+  "rna": {
+    "id": "uniprot:P08183",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "ATP-dependent translocase ABCB1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P08183.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:1933ee3c1dfa8bc3e740a8a5cc278a9ab9d195eb6bc2894cc2e11331106215a3"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P08183"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "1280"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P08183.json",
+          "field": "/sequence/length",
+          "digest": "sha256:6f13d39f5c4665967f7df9f2f7311187fda905292da1a5a7cef66dd8cb6e9dd8"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P08183"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "chebi:9948"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40240353%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:ed7fe69b98b7edd623c8a717c736be9daf1c123bac1e3f9ac64f3ccb9bd0f932"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P08183",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "02PWnPu6Kg8Fe5fQtMq6JyI3xCrVcA1YY66JYGNVbVPRri4TBvQUQNCUCHpQO8BfhtaqcB10QBliwfOvrGBDAA"
+          }
+        ]
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "chebi:15422"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41282418%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:5b7ca3c0d0978747777f239429fe8a3188a14d4e813a4df376308fc7ecebb6cd"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P08183",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "TgaE2KbqgVNDTXQYO5r3aZmCbgVowHLiy3YAvVYg1lktYy79Dfvf7Oxwzb1SIwb-8lFYKndxacANUVZMShDEBA"
+          }
+        ]
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "chebi:16761"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41282418%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:5b7ca3c0d0978747777f239429fe8a3188a14d4e813a4df376308fc7ecebb6cd"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P08183",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "zrYPAF8tFHo3WnRsH1x8Uy9y4u7o3tpyr0fqvtMKDO76ZdHnGoebbiMR2dVHXKQIYHYlwlLV26QUFmgkW_mMCg"
+          }
+        ]
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "chebi:32159"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36904118%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:ff7ebe84e0ea4e81f010f975ae8a2f611e4a3cc88e47bb327d34bc856a70d86e"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P08183",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "Y5uYaoJfgCHJSgPADEl6kKM7hNVrzf4vvzPuSmnI-9evDhQjIACEMXml9bHxbMRasaDCqtV4zdrO5HVHbM5UDA"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:36904118"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36904118%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:ff7ebe84e0ea4e81f010f975ae8a2f611e4a3cc88e47bb327d34bc856a70d86e"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P08183",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "cybR9bUAB6CVEsZO9TTbHZcI-NcoFb24ZORFwwmgLGa95SDK-TF62-BlLzLTfZgMH4WRjZ4gbV0QFAcqP328CQ"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:40240353"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40240353%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:ed7fe69b98b7edd623c8a717c736be9daf1c123bac1e3f9ac64f3ccb9bd0f932"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P08183",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "7nWvR0mjAemGuIytHEjZEUavcBwXnpgSNvWHliwxZ5_94FzkVIqyBctbrLGy2UPKzJHa7bgHY7YhcHkQ0ifbBw"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:41282418"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41282418%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:5b7ca3c0d0978747777f239429fe8a3188a14d4e813a4df376308fc7ecebb6cd"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P08183",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "MkXVtDBaAvV-MPAzQsiqpP4asaQYHeBdimKQlpzwugrDrM_xgFIqDPg0pwONT7TqGys1gBDj5c7yX7sIhLZZAQ"
+          }
+        ]
+      }
+    ],
+    "key": "099c7305766a46758a7f5efe438316b8",
+    "nonce": "a3ebb6e7de9e88df4c59b2f100a129a0117a045cb8b508f43a98cc0141f0daf5",
+    "expires": "2026-11-29T03:23:44.219Z"
+  },
+  "status": 200,
+  "root": "87f8bf8af6ae054cd4de0912d2754ec98bb2c1d387931372c31ad8287d4b3cca",
+  "receipt": {
+    "success": true,
+    "transaction": "87f8bf8af6ae054cd4de0912d2754ec98bb2c1d387931372c31ad8287d4b3cca",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "788d774c493a26856a7c18defc4d75d412180e216436eeab0a96a8086568f57e",
+            "id": "uniprot:P08183",
+            "root": "87f8bf8af6ae054cd4de0912d2754ec98bb2c1d387931372c31ad8287d4b3cca",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:18:52.217Z"
+          },
+          "sig": "xpnEvDUJIdNMxmFJu-QruojUxDhICAZhyqyj0U5XSSrSL77oBK0xGmjHpmOpPB78ezxc3ErEY4i16rMNEq81DQ"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:P08183`\nname: `ATP-dependent translocase ABCB1`\nroot: `87f8bf8af6ae054cd4de0912d2754ec98bb2c1d387931372c31ad8287d4b3cca`\n\n## Facts\n- `uniprot:P08183` is named `ATP-dependent translocase ABCB1`\n- `uniprot:P08183` has length `1280`\n- `uniprot:P08183` binds [`chebi:9948`](/wiki/chebi:9948)\n- `uniprot:P08183` binds [`chebi:15422`](/wiki/chebi:15422)\n- `uniprot:P08183` binds [`chebi:16761`](/wiki/chebi:16761)\n- `uniprot:P08183` binds [`chebi:32159`](/wiki/chebi:32159)\n- `uniprot:P08183` cites [`pmid:36904118`](/wiki/pmid:36904118)\n- `uniprot:P08183` cites [`pmid:40240353`](/wiki/pmid:40240353)\n- `uniprot:P08183` cites [`pmid:41282418`](/wiki/pmid:41282418)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 87f8bf8af6ae054cd4de0912d2754ec98bb2c1d387931372c31ad8287d4b3cca\nlicence: MIT\n"
+}
