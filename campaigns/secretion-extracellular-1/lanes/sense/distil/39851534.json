@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "CCR3",
+    "partner_kind": "protein",
+    "partner": "CCL24",
+    "sentence": "CCL24 (eotaxin-2) is a chemokine secreted by immune cells and epithelial cells, which promotes the trafficking of immune cells and the activation of profibrotic cells through CCR3 receptor binding."
+  }
+]

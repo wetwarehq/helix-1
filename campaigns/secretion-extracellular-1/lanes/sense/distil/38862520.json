@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "TWSG1",
+    "partner_kind": "protein",
+    "partner": "BMP7",
+    "sentence": "The TWSG1 NTD bound to BMP7 and GDF5 with equilibrium dissociation constants ( K d s) of 0.094 and 0.38 \u03bcM, respectively, and slightly weaker to BMP2 (with a K d of 1.015 \u03bcM) (Fig. 1F\u2013H , and Supplementary Fig. 2 )."
+  },
+  {
+    "receptor_gene": "TWSG1",
+    "partner_kind": "protein",
+    "partner": "GDF5",
+    "sentence": "The TWSG1 NTD binds to the finger region of GDF5 and interacts with both protomers of the GDF5 dimer."
+  },
+  {
+    "receptor_gene": "TWSG1",
+    "partner_kind": "protein",
+    "partner": "BMP2",
+    "sentence": "The TWSG1 NTD bound to BMP7 and GDF5 with equilibrium dissociation constants ( K d s) of 0.094 and 0.38 \u03bcM, respectively, and slightly weaker to BMP2 (with a K d of 1.015 \u03bcM) (Fig. 1F\u2013H , and Supplementary Fig. 2 )."
+  },
+  {
+    "receptor_gene": "TWSG1",
+    "partner_kind": "protein",
+    "partner": "CHRDL2",
+    "sentence": "We validated our SPR data using SEC-MALS, where we observed stable complexes of CHRDL2 with either the TWSG1 CTD or full-length TWSG1."
+  }
+]

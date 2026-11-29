@@ -1,0 +1,32 @@
+{
+  "rna": {
+    "id": "pmid:38862520",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Molecular mechanism of BMP signal control by Twisted gastrulation."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38862520%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:6abac45b1d95da4060a1aecceb4749ad78278c5d55c8e0fc17e79244aecbc82a"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:38862520"
+      }
+    ],
+    "key": "d021fd0982f549ae90088ac5eb50bb5b",
+    "nonce": "276844134f4d35e244d91eb6db97e9425b049da2d051a170bab94d9806e95e8a",
+    "expires": "2026-11-29T07:05:39.752Z"
+  },
+  "status": 503,
+  "root": null,
+  "receipt": null,
+  "body": "{\"code\":\"unavailable\",\"id\":\"pmid:38862520\"}"
+}

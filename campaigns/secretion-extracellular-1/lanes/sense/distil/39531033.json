@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "SURF4",
+    "partner_kind": "protein",
+    "partner": "SDF4",
+    "sentence": "We further show that ER export signals of Cab45 and NUCB1 bind co-translationally to SURF4 via a lumenal pocket, contrasting prevailing models of receptor engagement only upon protein folding/maturation."
+  },
+  {
+    "receptor_gene": "SURF4",
+    "partner_kind": "protein",
+    "partner": "NUCB1",
+    "sentence": "We similarly detected co-translational binding between NUCB1 and SURF4 ( Fig. S4 H )."
+  }
+]
