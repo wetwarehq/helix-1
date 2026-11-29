@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "TLN1",
+    "partner_kind": "protein",
+    "partner": "VCL",
+    "sentence": "These experiments confirmed the interaction of Tln1 with known binding partners like vinculin, KANK1 46 and KANK2 47 and also identified a new interactor, the Lipoma-preferred partner (LPP) protein 48 , that specifically engages with Tln1 through the rod domain."
+  },
+  {
+    "receptor_gene": "TLN1",
+    "partner_kind": "protein",
+    "partner": "KANK1",
+    "sentence": "These experiments confirmed the interaction of Tln1 with known binding partners like vinculin, KANK1 46 and KANK2 47 and also identified a new interactor, the Lipoma-preferred partner (LPP) protein 48 , that specifically engages with Tln1 through the rod domain."
+  },
+  {
+    "receptor_gene": "TLN1",
+    "partner_kind": "protein",
+    "partner": "KANK2",
+    "sentence": "These experiments confirmed the interaction of Tln1 with known binding partners like vinculin, KANK1 46 and KANK2 47 and also identified a new interactor, the Lipoma-preferred partner (LPP) protein 48 , that specifically engages with Tln1 through the rod domain."
+  },
+  {
+    "receptor_gene": "TLN1",
+    "partner_kind": "protein",
+    "partner": "LPP",
+    "sentence": "These experiments confirmed the interaction of Tln1 with known binding partners like vinculin, KANK1 46 and KANK2 47 and also identified a new interactor, the Lipoma-preferred partner (LPP) protein 48 , that specifically engages with Tln1 through the rod domain."
+  }
+]

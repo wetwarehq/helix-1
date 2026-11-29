@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "TPM1",
+    "partner_kind": "protein",
+    "partner": "ACTA1",
+    "sentence": "Neither mutation affected the Tpm1.7 affinity for filamentous actin (F-actin)."
+  },
+  {
+    "receptor_gene": "TPM1",
+    "partner_kind": "protein",
+    "partner": "ACTA1",
+    "sentence": "The E40K and E54K substitutions did not affect affinity of Tpm1.7 to F-actin ( Figure 3 )."
+  },
+  {
+    "receptor_gene": "CFL1",
+    "partner_kind": "protein",
+    "partner": "ACTA1",
+    "sentence": "The chosen concentrations permitted simultaneous binding of both cofilin and phalloidin to F-actin, ensuring uniform filament staining suitable for microscopy."
+  },
+  {
+    "receptor_gene": "ACTA1",
+    "partner_kind": "chemical",
+    "partner": "phalloidin",
+    "sentence": "The chosen concentrations permitted simultaneous binding of both cofilin and phalloidin to F-actin, ensuring uniform filament staining suitable for microscopy."
+  }
+]

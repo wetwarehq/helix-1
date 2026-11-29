@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "MYH2",
+    "partner_kind": "protein",
+    "partner": "ACTA1",
+    "sentence": "Myosin II, a motor protein, binds to and exerts force on actin filaments through the conversion of chemical energy into mechanical work via ATP hydrolysis ( Al Azzam et al., 2021 ; Howard, 2001 ; Finer et al., 1994 )."
+  },
+  {
+    "receptor_gene": "MYH2",
+    "partner_kind": "chemical",
+    "partner": "ATP",
+    "sentence": "Myosin II exhibits a strongly-bound state with actin in the presence of ADP and a weakly-bound state when bound to ATP ( Stachowiak et al., 2012 ; Debold et al., 2013 )."
+  },
+  {
+    "receptor_gene": "MYH2",
+    "partner_kind": "protein",
+    "partner": "ACTA1",
+    "sentence": "In contrast, in the ADP-bound state, myosin binds tightly to actin, leading to reduced motor activity and a more rigid, static bundle, evidenced by decreased dissipation."
+  }
+]

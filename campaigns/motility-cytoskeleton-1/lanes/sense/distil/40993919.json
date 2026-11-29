@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "INF2",
+    "partner_kind": "protein",
+    "partner": "ACTB",
+    "sentence": "Consistent with previous analyses using a larger INF2 fragment [ 17 ], the full WH2/DAD peptide was able to bind both exogenous GFP\u2010actin and endogenous actin."
+  },
+  {
+    "receptor_gene": "INF2",
+    "partner_kind": "protein",
+    "partner": "CALM1",
+    "sentence": "While GFP\u2010CaM successfully bound to the 2\u201321 peptide, no binding was observed with the INF2 WH2/DAD, indicating that the H region of the WH2/DAD of INF2 does not function as a CaMBS (Fig. 4D )."
+  }
+]

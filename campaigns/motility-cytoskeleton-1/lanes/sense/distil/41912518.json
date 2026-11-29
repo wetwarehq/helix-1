@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "ACTB",
+    "partner_kind": "protein",
+    "partner": "PFN1",
+    "sentence": "Although neither mutant was incorporated into the network, they retained interactions with different actin-binding proteins: G13R binds profilin, which regulates network assembly at the cell edge, while R62D binds cofilin, a disassembly factor not localized to the leading edge 25."
+  },
+  {
+    "receptor_gene": "ACTB",
+    "partner_kind": "protein",
+    "partner": "CFL1",
+    "sentence": "Although neither mutant was incorporated into the network, they retained interactions with different actin-binding proteins: G13R binds profilin, which regulates network assembly at the cell edge, while R62D binds cofilin, a disassembly factor not localized to the leading edge 25."
+  }
+]

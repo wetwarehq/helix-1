@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "ACTA1",
+    "partner_kind": "chemical",
+    "partner": "F-tractin",
+    "sentence": "To elucidate these effects, we determined the cryo-EM structure of the F-tractin\u2013F-actin complex, revealing that F-tractin consists of a flexible N-terminal region and an amphipathic C-terminal helix."
+  },
+  {
+    "receptor_gene": "ACTA1",
+    "partner_kind": "chemical",
+    "partner": "F-tractin opt",
+    "sentence": "We then determined the structure of F-tractin opt in complex with F-actin at 3.4 \u00c5 ( Fig. S2 and Table 1 )."
+  },
+  {
+    "receptor_gene": "ACTA1",
+    "partner_kind": "chemical",
+    "partner": "F-tractin opt",
+    "sentence": "We observed a dose-dependent increase of F-tractin opt in the pellet fraction and estimated the F-actin\u2013F-tractin opt K d to be 8.5 \u00b1 1.2 \u00b5M."
+  },
+  {
+    "receptor_gene": "ACTA1",
+    "partner_kind": "chemical",
+    "partner": "Lifeact",
+    "sentence": "Our structural analysis showed that these peptides are analogous and bind to the same region on the actin filament ( Fig. 4, A\u2013C )."
+  }
+]

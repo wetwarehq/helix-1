@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "LIMA1",
+    "partner_kind": "protein",
+    "partner": "BPNT1",
+    "sentence": "Together, these results suggest that LIMA1 indeed interacts with BPNT1."
+  },
+  {
+    "receptor_gene": "LIMA1",
+    "partner_kind": "protein",
+    "partner": "STUB1",
+    "sentence": "First, we confirmed the formation of a tripartite complex through reciprocal co-IP assays, which demonstrated endogenous interactions among LIMA1, STUB1 and BPNT1 (Fig. 5C, D and Supplementary Fig. S6A )."
+  }
+]

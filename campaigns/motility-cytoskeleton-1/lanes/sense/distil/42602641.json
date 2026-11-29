@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "ACTB",
+    "partner_kind": "chemical",
+    "partner": "phalloidin",
+    "sentence": "Because phalloidin binds to F-actin, which is intracellularly localized, the absence of an F-actin signal indicated that non-permeabilized conditions were maintained throughout the experiment."
+  }
+]

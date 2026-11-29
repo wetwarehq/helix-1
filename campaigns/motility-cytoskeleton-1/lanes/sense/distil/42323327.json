@@ -1,0 +1,38 @@
+[
+  {
+    "receptor_gene": "MYL12B",
+    "partner_kind": "protein",
+    "partner": "MYL12B",
+    "sentence": "A stabilizing interface between the two heavy chains is formed between the RLC BH and the RLC FH , which is mediated by the phosphorylation domain (PD FH ) of the RLC FH (Fig. 2 ) that is resolved until residue R16 ."
+  },
+  {
+    "receptor_gene": "MYL12B",
+    "partner_kind": "protein",
+    "partner": "MYL6",
+    "sentence": "The PD BH runs across segment 3 and interfaces with the N-terminus of ELC BH (Fig. 2c ) and that is resolved until K3 ."
+  },
+  {
+    "receptor_gene": "MYL12B",
+    "partner_kind": "protein",
+    "partner": "MYH10",
+    "sentence": "The positively charged PD BH which includes the phosphorylatable S19 BH emanates from the RLC BH and contacts a negatively charged surface in segment 3 (Fig. 2d,e )."
+  },
+  {
+    "receptor_gene": "MYL6",
+    "partner_kind": "protein",
+    "partner": "MYH10",
+    "sentence": "Another interface is established between the ELC BH and loop-1 BH (Supplementary Fig. 3c )."
+  },
+  {
+    "receptor_gene": "MYL6",
+    "partner_kind": "protein",
+    "partner": "MYH10",
+    "sentence": "Molecular interactions are also present between loop-1 FH , ELC FH , and segment 1, whereas the RLC FH does not interface with the motor domain (Fig. 1 , Supplementary Fig. 3c,d )."
+  },
+  {
+    "receptor_gene": "MYL12B",
+    "partner_kind": "protein",
+    "partner": "MYL12B",
+    "sentence": "Similarly, the negatively charged EF-hand 1 region of the RLC BH interacts with the positively charged N-terminus of the RLC FH (Fig. 2e )."
+  }
+]

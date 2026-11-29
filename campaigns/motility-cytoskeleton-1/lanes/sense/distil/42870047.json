@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "TMOD3",
+    "partner_kind": "protein",
+    "partner": "G6PD",
+    "sentence": "Co-IP assays in human platelets (Fig. 5C) and HEK 293T cells (Appendix Fig. S 2B) further confirmed the interaction between G6PD and TMOD3."
+  },
+  {
+    "receptor_gene": "TMOD3",
+    "partner_kind": "protein",
+    "partner": "G6PD",
+    "sentence": "In our study, TMOD3 was identified as a G6PD-interacting protein by mass spectrometry (Fig. 5B)."
+  },
+  {
+    "receptor_gene": "TMOD3",
+    "partner_kind": "protein",
+    "partner": "G6PD",
+    "sentence": "G6PD interacted with TMOD3 to regulate actin dynamics and PPF independently of its canonical metabolic function."
+  }
+]

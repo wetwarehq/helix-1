@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "MYH7",
+    "partner_kind": "protein",
+    "partner": "MYL3",
+    "sentence": "Each heavy chain consists of an N-terminal globular motor domain, light chain binding domain (LCD) (where one ELC and one RLC bind) followed by an alpha helical region through which two heavy chains dimerize to form a coiled coil."
+  },
+  {
+    "receptor_gene": "MYH7",
+    "partner_kind": "protein",
+    "partner": "MYL2",
+    "sentence": "Each heavy chain consists of an N-terminal globular motor domain, light chain binding domain (LCD) (where one ELC and one RLC bind) followed by an alpha helical region through which two heavy chains dimerize to form a coiled coil."
+  },
+  {
+    "receptor_gene": "MYH7",
+    "partner_kind": "protein",
+    "partner": "MYH7",
+    "sentence": "Each heavy chain consists of an N-terminal globular motor domain, light chain binding domain (LCD) (where one ELC and one RLC bind) followed by an alpha helical region through which two heavy chains dimerize to form a coiled coil."
+  },
+  {
+    "receptor_gene": "MYH7",
+    "partner_kind": "chemical",
+    "partner": "mavacamten",
+    "sentence": "Mavacamten is bound to both the BH and FH of the IHM mava ( Fig. 4, B and C )."
+  }
+]

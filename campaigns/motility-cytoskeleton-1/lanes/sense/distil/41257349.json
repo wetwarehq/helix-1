@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "CTNNA1",
+    "partner_kind": "protein",
+    "partner": "VCL",
+    "sentence": "Vinculin then binds simultaneously to \u03b1-catenin and actin filaments to reinforce the link between CCCs and the actin cytoskeleton."
+  },
+  {
+    "receptor_gene": "ACTB",
+    "partner_kind": "protein",
+    "partner": "VCL",
+    "sentence": "Vinculin then binds simultaneously to \u03b1-catenin and actin filaments to reinforce the link between CCCs and the actin cytoskeleton."
+  },
+  {
+    "receptor_gene": "CDH1",
+    "partner_kind": "protein",
+    "partner": "CTNNA1",
+    "sentence": "The intracellular domain of E-cadherin interacts with several cytoplasmic proteins, most importantly \u03b2-catenin and \u03b1-catenin."
+  },
+  {
+    "receptor_gene": "CDH1",
+    "partner_kind": "protein",
+    "partner": "CTNNB1",
+    "sentence": "The intracellular domain of E-cadherin interacts with several cytoplasmic proteins, most importantly \u03b2-catenin and \u03b1-catenin."
+  }
+]

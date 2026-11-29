@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "MYO1B",
+    "partner_kind": "protein",
+    "partner": "UNC45A",
+    "sentence": "MYO1b physically interacts with UNC45A through its specific domain."
+  },
+  {
+    "receptor_gene": "MYO1B",
+    "partner_kind": "protein",
+    "partner": "LRRK2",
+    "sentence": "Interaction between MYO1B and LRRK2 via the tail domain of MYO1B promotes intracellular calcium elevation, thereby inhibiting autophagy flux."
+  },
+  {
+    "receptor_gene": "MYO1B",
+    "partner_kind": "protein",
+    "partner": "MCU",
+    "sentence": "The MYO1b protein interacts directly with the MCU complex, which is on the inner mitochondrial membrane."
+  },
+  {
+    "receptor_gene": "MYO1B",
+    "partner_kind": "protein",
+    "partner": "MCU",
+    "sentence": "By binding to MCU, MYO1b protects it by keeping MARCH5 from interacting with it in space."
+  }
+]

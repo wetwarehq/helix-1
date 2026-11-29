@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "TMOD3",
+    "partner_kind": "protein",
+    "partner": "ACTA1",
+    "sentence": "From the data, we calculated an apparent dissociation constant ( K D ) of 180 \u00b1 10.6 nM for pointed end binding under our experimental conditions (Fig. 7 D)."
+  },
+  {
+    "receptor_gene": "SH3BGRL",
+    "partner_kind": "protein",
+    "partner": "ACTA1",
+    "sentence": "We determined apparent K D values of 85 \u00b1 5.2 nM for SH3BGRL and 31.0 \u00b1 2.2 nM for SH3BGRL-3 (Fig. 7 D)."
+  },
+  {
+    "receptor_gene": "SH3BGRL3",
+    "partner_kind": "protein",
+    "partner": "ACTA1",
+    "sentence": "We determined apparent K D values of 85 \u00b1 5.2 nM for SH3BGRL and 31.0 \u00b1 2.2 nM for SH3BGRL-3 (Fig. 7 D)."
+  }
+]

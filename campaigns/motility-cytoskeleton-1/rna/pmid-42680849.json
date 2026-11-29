@@ -1,0 +1,32 @@
+{
+  "rna": {
+    "id": "pmid:42680849",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Butyrate counteracts maternal obesity-induced cardiac defects by promoting PLEKHG3-actin binding."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42680849%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:99c1fbbf66cb6a8be4406cc38decbf7830bc3c6478678cc5143544454c6faa32"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:42680849"
+      }
+    ],
+    "key": "29f238e6f26946cdbbd8d16abed77d8b",
+    "nonce": "8b9ea0c490911f895ccbd268e498c2cbc291d669bc39a81d4bab0d42700515f7",
+    "expires": "2026-11-29T06:33:38.935Z"
+  },
+  "status": 503,
+  "root": null,
+  "receipt": null,
+  "body": "{\"code\":\"unavailable\",\"id\":\"pmid:42680849\"}"
+}

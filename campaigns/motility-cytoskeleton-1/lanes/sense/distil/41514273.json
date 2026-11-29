@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "NEXN",
+    "partner_kind": "protein",
+    "partner": "RAB7B",
+    "sentence": "GFP-nexilin, and not the GFP control, co-immunoprecipitated with endogenous Rab7b, indicating that nexilin indeed interacts with Rab7b (Fig. 2 B)."
+  },
+  {
+    "receptor_gene": "NEXN",
+    "partner_kind": "protein",
+    "partner": "MYH9",
+    "sentence": "Nexilin was immunoprecipitated with GFP-trap magnetic agarose beads in U2OS cells transfected with GFP-nexilin, and myosin II was co-immunoprecipitated with it, revealing that nexilin indeed interacts with myosin II (Fig. 3 A)."
+  },
+  {
+    "receptor_gene": "NEXN",
+    "partner_kind": "protein",
+    "partner": "MCOLN1",
+    "sentence": "GFP-nexilin was able to co-immunoprecipitate endogenous TRPML1, indicating an interaction between the two proteins (Fig. 3 D)."
+  }
+]

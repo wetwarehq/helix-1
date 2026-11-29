@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "TUBB",
+    "partner_kind": "chemical",
+    "partner": "mycalolide C",
+    "sentence": "In this study, using a photoaffinity biotin probe, we identified tubulin as a new, actin\u2010independent target of mycalolide C (MyC)."
+  },
+  {
+    "receptor_gene": "ACTB",
+    "partner_kind": "chemical",
+    "partner": "mycalolide C",
+    "sentence": "These results suggest that MyC binds independently to tubulin and actin and has a different mechanism of action from ApA ( 4 ), which binds to \u03b1/\u03b2\u2010tubulin heterodimer only in the presence of actin [ 51 ]."
+  }
+]

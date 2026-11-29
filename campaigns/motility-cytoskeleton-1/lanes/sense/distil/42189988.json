@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "SHROOM3",
+    "partner_kind": "protein",
+    "partner": "ACTB",
+    "sentence": "The 1073S variant again showed reduced binding to \u03b2-ACTIN and also \u03b1-cardiac-ACTIN ( Fig. 5 E \u2013 G )."
+  },
+  {
+    "receptor_gene": "SHROOM3",
+    "partner_kind": "protein",
+    "partner": "ACTC1",
+    "sentence": "The 1073S variant again showed reduced binding to \u03b2-ACTIN and also \u03b1-cardiac-ACTIN ( Fig. 5 E \u2013 G )."
+  }
+]

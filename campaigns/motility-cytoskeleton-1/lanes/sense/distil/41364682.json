@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "ACTA2",
+    "partner_kind": "chemical",
+    "partner": "Alexa488-phalloidin",
+    "sentence": "We observed that the emission of Alexa488-phalloidin was reduced after actin binding, with maxima shifting from 520 nm to 517 nm ( Fig 3D ), indicating their reduced freedom after protein binding."
+  },
+  {
+    "receptor_gene": "CALD1",
+    "partner_kind": "chemical",
+    "partner": "eosin",
+    "sentence": "The content of necrotic proteins cannot be detected after brief ischaemia, but eosin selectively binds to large proteins (caldesmon, myosin chains, tropomyosin) and protein complexes."
+  },
+  {
+    "receptor_gene": "TPM1",
+    "partner_kind": "chemical",
+    "partner": "eosin",
+    "sentence": "The content of necrotic proteins cannot be detected after brief ischaemia, but eosin selectively binds to large proteins (caldesmon, myosin chains, tropomyosin) and protein complexes."
+  },
+  {
+    "receptor_gene": "MYH11",
+    "partner_kind": "chemical",
+    "partner": "eosin",
+    "sentence": "The content of necrotic proteins cannot be detected after brief ischaemia, but eosin selectively binds to large proteins (caldesmon, myosin chains, tropomyosin) and protein complexes."
+  }
+]

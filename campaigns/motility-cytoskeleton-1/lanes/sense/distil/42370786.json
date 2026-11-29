@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "MSN",
+    "partner_kind": "protein",
+    "partner": "CRB1",
+    "sentence": "The juxtamembrane intracellular FERM (Four\u2010point\u2010one [Band4.1 protein], Ezrin, Radixin, Moesin)\u2014binding domain (FBD) of Crb binds several proteins relevant to Crb function, including Yurt (a protein that antagonizes Crb's apical domain promoting function), Moesin, which links Crb (and the apical membrane) to the underlying apical actin network, and Expanded (Ex), an upstream regulator of Hippo signaling [ 16 , 18 , 27 ]."
+  },
+  {
+    "receptor_gene": "MYH9",
+    "partner_kind": "protein",
+    "partner": "ACTB",
+    "sentence": "Myosin proteins have a conserved N\u2010terminal head (motor) domain that binds ATP and actin, a regulatory neck domain and a highly divergent C\u2010terminal tail domain that attaches to cargo or to other myosins."
+  },
+  {
+    "receptor_gene": "MYH9",
+    "partner_kind": "chemical",
+    "partner": "ATP",
+    "sentence": "Myosin proteins have a conserved N\u2010terminal head (motor) domain that binds ATP and actin, a regulatory neck domain and a highly divergent C\u2010terminal tail domain that attaches to cargo or to other myosins."
+  }
+]

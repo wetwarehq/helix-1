@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "ACTB",
+    "partner_kind": "protein",
+    "partner": "YAP1",
+    "sentence": "Here we discover YAP as a novel G-actin binding protein."
+  },
+  {
+    "receptor_gene": "ACTB",
+    "partner_kind": "protein",
+    "partner": "YAP1",
+    "sentence": "In this study, we identify a direct interaction between YAP and G-actin within the cell nucleus, where YAP binds with TEAD to activate gene expression [ 70 ]."
+  },
+  {
+    "receptor_gene": "ACTB",
+    "partner_kind": "protein",
+    "partner": "YAP1",
+    "sentence": "Using this assay, we found that YAP and actin robustly interacted to a comparable level as YAP and TEAD1 (Fig. 1A \u2013 C ), and that this interaction was dependent on YAP, since silencing of YAP using shRNA abolished detectable PLA dots (Fig. 1A \u2013 C )."
+  }
+]

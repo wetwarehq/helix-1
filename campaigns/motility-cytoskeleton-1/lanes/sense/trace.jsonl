@@ -1,0 +1,282 @@
+{"kind": "skip", "pmid": "39966646", "t": "2026-11-29T06:08:31Z", "why": "no binding sentence"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 3, "pmid": "41854080", "t": "2026-11-29T06:08:32Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 4, "pmid": "43028927", "t": "2026-11-29T06:08:34Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "42949293", "t": "2026-11-29T06:08:39Z"}
+{"kind": "skip", "pmid": "43011303", "t": "2026-11-29T06:08:41Z", "why": "no binding sentence"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 5, "pmid": "42481460", "t": "2026-11-29T06:08:47Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 4, "pmid": "42410114", "t": "2026-11-29T06:08:50Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "42450336", "t": "2026-11-29T06:08:50Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "43045727", "t": "2026-11-29T06:08:59Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 1, "pmid": "42103214", "t": "2026-11-29T06:08:59Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 6, "pmid": "42323327", "t": "2026-11-29T06:09:01Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "42985995", "t": "2026-11-29T06:09:03Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 6, "pmid": "42680849", "t": "2026-11-29T06:09:05Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 1, "pmid": "42337253", "t": "2026-11-29T06:09:07Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "42951369", "t": "2026-11-29T06:09:07Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "42699119", "t": "2026-11-29T06:09:11Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 3, "pmid": "40852588", "t": "2026-11-29T06:09:12Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "42921013", "t": "2026-11-29T06:09:14Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "43078861", "t": "2026-11-29T06:09:16Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 3, "pmid": "42870047", "t": "2026-11-29T06:09:17Z"}
+{"kind": "skip", "pmid": "43004034", "t": "2026-11-29T06:09:18Z", "why": "no binding sentence"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 1, "pmid": "41380971", "t": "2026-11-29T06:09:26Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "42727851", "t": "2026-11-29T06:09:28Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "42296994", "t": "2026-11-29T06:09:28Z"}
+{"kind": "skip", "pmid": "43011305", "t": "2026-11-29T06:09:33Z", "why": "no binding sentence"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "42726867", "t": "2026-11-29T06:09:34Z"}
+{"kind": "skip", "pmid": "42691043", "t": "2026-11-29T06:09:36Z", "why": "no binding sentence"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "42653342", "t": "2026-11-29T06:09:36Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "42037760", "t": "2026-11-29T06:09:37Z"}
+{"kind": "skip", "pmid": "42840282", "t": "2026-11-29T06:09:42Z", "why": "no binding sentence"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 1, "pmid": "42303603", "t": "2026-11-29T06:09:44Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "41593316", "t": "2026-11-29T06:09:48Z"}
+{"kind": "skip", "pmid": "42793030", "t": "2026-11-29T06:09:49Z", "why": "no binding sentence"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 4, "pmid": "41135679", "t": "2026-11-29T06:09:50Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "42461972", "t": "2026-11-29T06:09:52Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "42611950", "t": "2026-11-29T06:09:58Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 1, "pmid": "42769743", "t": "2026-11-29T06:09:58Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "41650190", "t": "2026-11-29T06:09:58Z"}
+{"kind": "skip", "pmid": "42871914", "t": "2026-11-29T06:09:59Z", "why": "no binding sentence"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "41968673", "t": "2026-11-29T06:10:04Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "42187715", "t": "2026-11-29T06:10:07Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 4, "pmid": "41743193", "t": "2026-11-29T06:10:08Z"}
+{"kind": "skip", "pmid": "41684538", "t": "2026-11-29T06:10:09Z", "why": "no binding sentence"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 1, "pmid": "42602641", "t": "2026-11-29T06:10:09Z"}
+{"kind": "skip", "pmid": "42684516", "t": "2026-11-29T06:10:11Z", "why": "no binding sentence"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "43032467", "t": "2026-11-29T06:10:12Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 1, "pmid": "41604247", "t": "2026-11-29T06:10:13Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "41982646", "t": "2026-11-29T06:10:16Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "40858537", "t": "2026-11-29T06:10:16Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "42338474", "t": "2026-11-29T06:10:17Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "42893121", "t": "2026-11-29T06:10:18Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "42163648", "t": "2026-11-29T06:10:30Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 1, "pmid": "42677351", "t": "2026-11-29T06:10:33Z"}
+{"kind": "skip", "pmid": "42118024", "t": "2026-11-29T06:10:35Z", "why": "no binding sentence"}
+{"kind": "skip", "pmid": "41594813", "t": "2026-11-29T06:10:37Z", "why": "no binding sentence"}
+{"kind": "skip", "pmid": "41357736", "t": "2026-11-29T06:10:38Z", "why": "no binding sentence"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 2, "pmid": "42331848", "t": "2026-11-29T06:10:39Z"}
+{"kind": "skip", "pmid": "42775097", "t": "2026-11-29T06:10:40Z", "why": "no binding sentence"}
+{"kind": "skip", "pmid": "43087630", "t": "2026-11-29T06:10:47Z", "why": "no binding sentence"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 2, "pmid": "40993919", "t": "2026-11-29T06:10:50Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "42202079", "t": "2026-11-29T06:10:51Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "41996500", "t": "2026-11-29T06:10:59Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "41306084", "t": "2026-11-29T06:11:00Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 3, "pmid": "42975690", "t": "2026-11-29T06:11:02Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 6, "pmid": "42271387", "t": "2026-11-29T06:11:05Z"}
+{"kind": "skip", "pmid": "43100933", "t": "2026-11-29T06:11:09Z", "why": "no binding sentence"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "41911947", "t": "2026-11-29T06:11:12Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "42755916", "t": "2026-11-29T06:11:13Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "42668575", "t": "2026-11-29T06:11:15Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 4, "pmid": "41959892", "t": "2026-11-29T06:11:19Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 5, "pmid": "41478570", "t": "2026-11-29T06:11:25Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "40007458", "t": "2026-11-29T06:11:25Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "42969015", "t": "2026-11-29T06:11:25Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 5, "pmid": "40484375", "t": "2026-11-29T06:11:26Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "42427095", "t": "2026-11-29T06:11:27Z"}
+{"kind": "skip", "pmid": "42240970", "t": "2026-11-29T06:11:30Z", "why": "no binding sentence"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "41876635", "t": "2026-11-29T06:11:33Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "42189043", "t": "2026-11-29T06:11:39Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "42579569", "t": "2026-11-29T06:11:41Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "41730871", "t": "2026-11-29T06:11:41Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 4, "pmid": "42054462", "t": "2026-11-29T06:11:42Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "42882504", "t": "2026-11-29T06:11:46Z"}
+{"kind": "skip", "pmid": "41151864", "t": "2026-11-29T06:11:48Z", "why": "no binding sentence"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "42316426", "t": "2026-11-29T06:11:50Z"}
+{"kind": "skip", "pmid": "41915646", "t": "2026-11-29T06:11:55Z", "why": "no binding sentence"}
+{"kind": "skip", "pmid": "42018738", "t": "2026-11-29T06:11:55Z", "why": "no binding sentence"}
+{"kind": "skip", "pmid": "42990036", "t": "2026-11-29T06:12:06Z", "why": "no binding sentence"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 4, "pmid": "41364682", "t": "2026-11-29T06:12:09Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "41573677", "t": "2026-11-29T06:12:13Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "42756447", "t": "2026-11-29T06:12:16Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 4, "pmid": "42280091", "t": "2026-11-29T06:12:19Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 2, "pmid": "41912518", "t": "2026-11-29T06:12:21Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 2, "pmid": "41841634", "t": "2026-11-29T06:12:21Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "41966269", "t": "2026-11-29T06:12:29Z"}
+{"kind": "skip", "pmid": "41640095", "t": "2026-11-29T06:12:30Z", "why": "no binding sentence"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "42163310", "t": "2026-11-29T06:12:31Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 3, "pmid": "41605926", "t": "2026-11-29T06:12:34Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "41832172", "t": "2026-11-29T06:12:35Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "42082479", "t": "2026-11-29T06:12:35Z"}
+{"kind": "skip", "pmid": "41674076", "t": "2026-11-29T06:12:40Z", "why": "no binding sentence"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "42136026", "t": "2026-11-29T06:12:45Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "40867650", "t": "2026-11-29T06:12:49Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "42080354", "t": "2026-11-29T06:12:52Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 4, "pmid": "40591592", "t": "2026-11-29T06:12:53Z"}
+{"kind": "skip", "pmid": "42261073", "t": "2026-11-29T06:12:55Z", "why": "no binding sentence"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "40216917", "t": "2026-11-29T06:12:57Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 2, "pmid": "42189988", "t": "2026-11-29T06:13:02Z"}
+{"kind": "skip", "pmid": "41582276", "t": "2026-11-29T06:13:04Z", "why": "no binding sentence"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "41806920", "t": "2026-11-29T06:13:06Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "42551825", "t": "2026-11-29T06:13:06Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 1, "pmid": "41811993", "t": "2026-11-29T06:13:10Z"}
+{"kind": "skip", "pmid": "42180185", "t": "2026-11-29T06:13:10Z", "why": "no binding sentence"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "42235795", "t": "2026-11-29T06:13:17Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "41925882", "t": "2026-11-29T06:13:20Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 3, "pmid": "41514273", "t": "2026-11-29T06:13:22Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "42507715", "t": "2026-11-29T06:13:29Z"}
+{"kind": "skip", "pmid": "41698978", "t": "2026-11-29T06:13:29Z", "why": "no binding sentence"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "41268362", "t": "2026-11-29T06:13:32Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "41704374", "t": "2026-11-29T06:13:32Z"}
+{"kind": "skip", "pmid": "42144744", "t": "2026-11-29T06:13:35Z", "why": "no binding sentence"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "41862830", "t": "2026-11-29T06:13:38Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 4, "pmid": "39928047", "t": "2026-11-29T06:13:42Z"}
+{"kind": "skip", "pmid": "42727250", "t": "2026-11-29T06:13:42Z", "why": "no binding sentence"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "40544224", "t": "2026-11-29T06:13:42Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "41646085", "t": "2026-11-29T06:13:51Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 3, "pmid": "41565790", "t": "2026-11-29T06:13:59Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 3, "pmid": "42370786", "t": "2026-11-29T06:13:59Z"}
+{"kind": "skip", "pmid": "41952334", "t": "2026-11-29T06:14:01Z", "why": "no binding sentence"}
+{"kind": "skip", "pmid": "41673042", "t": "2026-11-29T06:14:02Z", "why": "no binding sentence"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "40725251", "t": "2026-11-29T06:14:03Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 1, "pmid": "41482545", "t": "2026-11-29T06:14:06Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 2, "pmid": "42054467", "t": "2026-11-29T06:14:07Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 4, "pmid": "41353402", "t": "2026-11-29T06:14:08Z"}
+{"kind": "skip", "pmid": "42204136", "t": "2026-11-29T06:14:08Z", "why": "no binding sentence"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 1, "pmid": "41399508", "t": "2026-11-29T06:14:10Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "42458551", "t": "2026-11-29T06:14:11Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "41942263", "t": "2026-11-29T06:14:14Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "40246959", "t": "2026-11-29T06:14:20Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "41067919", "t": "2026-11-29T06:14:24Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 4, "pmid": "41257349", "t": "2026-11-29T06:14:25Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 1, "pmid": "41190559", "t": "2026-11-29T06:14:33Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "41687303", "t": "2026-11-29T06:14:33Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 2, "pmid": "41540000", "t": "2026-11-29T06:14:36Z"}
+{"kind": "skip", "pmid": "41462422", "t": "2026-11-29T06:14:39Z", "why": "no binding sentence"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "39782767", "t": "2026-11-29T06:14:39Z"}
+{"kind": "skip", "pmid": "42444812", "t": "2026-11-29T06:14:40Z", "why": "no binding sentence"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "41669551", "t": "2026-11-29T06:14:41Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "40001582", "t": "2026-11-29T06:14:42Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 0, "pmid": "41879504", "t": "2026-11-29T06:14:44Z"}
+{"kind": "distil", "model": "google/gemini-3.5-flash", "n": 1, "pmid": "41912506", "t": "2026-11-29T06:15:12Z"}
+{"kind": "need", "object": "uniprot:P23677", "pmid": "42410114", "subject": "uniprot:P68133", "t": "2026-11-29T06:15:14Z"}
+{"kind": "need", "object": "uniprot:P23677", "pmid": "42410114", "subject": "uniprot:P68133", "t": "2026-11-29T06:15:15Z"}
+{"kind": "need", "object": "uniprot:Q70EL1", "pmid": "42410114", "subject": "uniprot:P68133", "t": "2026-11-29T06:15:16Z"}
+{"kind": "need", "object": "uniprot:Q70EL1", "pmid": "42410114", "subject": "uniprot:P68133", "t": "2026-11-29T06:15:17Z"}
+{"code": "off_frontier", "gene": "ACTN2", "kind": "refuse", "pmid": "42481460", "t": "2026-11-29T06:15:18Z"}
+{"code": "prose_leak", "kind": "refuse", "pmid": "42481460", "t": "2026-11-29T06:15:18Z", "why": "sentence not verbatim"}
+{"code": "prose_leak", "kind": "refuse", "pmid": "42481460", "t": "2026-11-29T06:15:18Z", "why": "sentence not verbatim"}
+{"code": "prose_leak", "kind": "refuse", "pmid": "42481460", "t": "2026-11-29T06:15:18Z", "why": "sentence not verbatim"}
+{"code": "prose_leak", "kind": "refuse", "pmid": "42481460", "t": "2026-11-29T06:15:18Z", "why": "sentence not verbatim"}
+{"code": "prose_leak", "kind": "refuse", "pmid": "43028927", "t": "2026-11-29T06:15:18Z", "why": "sentence not verbatim"}
+{"code": "prose_leak", "kind": "refuse", "pmid": "43028927", "t": "2026-11-29T06:15:18Z", "why": "sentence not verbatim"}
+{"code": "off_frontier", "gene": "FMN1", "kind": "refuse", "pmid": "43028927", "t": "2026-11-29T06:15:19Z"}
+{"kind": "need", "object": "uniprot:P60709", "pmid": "43028927", "subject": "uniprot:P07737", "t": "2026-11-29T06:15:20Z"}
+{"kind": "need", "object": "chebi:17968", "pmid": "42680849", "subject": "uniprot:A1L390", "t": "2026-11-29T06:15:23Z"}
+{"code": "prose_leak", "kind": "refuse", "pmid": "42680849", "t": "2026-11-29T06:15:23Z", "why": "sentence not verbatim"}
+{"code": "prose_leak", "kind": "refuse", "pmid": "42680849", "t": "2026-11-29T06:15:23Z", "why": "sentence not verbatim"}
+{"kind": "need", "object": "uniprot:A1L390", "pmid": "42680849", "subject": "uniprot:P68032", "t": "2026-11-29T06:15:24Z"}
+{"kind": "need", "object": "uniprot:A1L390", "pmid": "42680849", "subject": "uniprot:P60709", "t": "2026-11-29T06:15:25Z"}
+{"kind": "need", "object": "uniprot:A1L390", "pmid": "42680849", "subject": "uniprot:P68133", "t": "2026-11-29T06:15:26Z"}
+{"kind": "need", "object": "uniprot:P46937", "pmid": "41854080", "subject": "uniprot:P60709", "t": "2026-11-29T06:15:27Z"}
+{"kind": "need", "object": "uniprot:P46937", "pmid": "41854080", "subject": "uniprot:P60709", "t": "2026-11-29T06:15:29Z"}
+{"kind": "need", "object": "uniprot:P46937", "pmid": "41854080", "subject": "uniprot:P60709", "t": "2026-11-29T06:15:30Z"}
+{"code": "off_frontier", "gene": "DBN1", "kind": "refuse", "pmid": "42337253", "t": "2026-11-29T06:15:30Z"}
+{"code": "off_frontier", "gene": "MYH2", "kind": "refuse", "pmid": "40852588", "t": "2026-11-29T06:15:31Z"}
+{"code": "off_frontier", "gene": "MYH2", "kind": "refuse", "pmid": "40852588", "t": "2026-11-29T06:15:32Z"}
+{"code": "off_frontier", "gene": "MYH2", "kind": "refuse", "pmid": "40852588", "t": "2026-11-29T06:15:32Z"}
+{"code": "prose_leak", "kind": "refuse", "pmid": "42323327", "t": "2026-11-29T06:15:32Z", "why": "sentence not verbatim"}
+{"code": "prose_leak", "kind": "refuse", "pmid": "42323327", "t": "2026-11-29T06:15:32Z", "why": "sentence not verbatim"}
+{"code": "off_frontier", "gene": "MYL12B", "kind": "refuse", "pmid": "42323327", "t": "2026-11-29T06:15:33Z"}
+{"code": "off_frontier", "gene": "MYL6", "kind": "refuse", "pmid": "42323327", "t": "2026-11-29T06:15:33Z"}
+{"code": "off_frontier", "gene": "MYL6", "kind": "refuse", "pmid": "42323327", "t": "2026-11-29T06:15:34Z"}
+{"code": "off_frontier", "gene": "MYL12B", "kind": "refuse", "pmid": "42323327", "t": "2026-11-29T06:15:35Z"}
+{"code": "off_frontier", "gene": "MYH7", "kind": "refuse", "pmid": "42103214", "t": "2026-11-29T06:15:35Z"}
+{"code": "prose_leak", "kind": "refuse", "pmid": "42870047", "t": "2026-11-29T06:15:35Z", "why": "sentence not verbatim"}
+{"code": "prose_leak", "kind": "refuse", "pmid": "42870047", "t": "2026-11-29T06:15:35Z", "why": "sentence not verbatim"}
+{"code": "prose_leak", "kind": "refuse", "pmid": "42870047", "t": "2026-11-29T06:15:35Z", "why": "sentence not verbatim"}
+{"kind": "skip", "partner": "phosphatidylinositol 4,5-bisphosphate", "pmid": "41380971", "t": "2026-11-29T06:15:38Z", "why": "partner unresolved"}
+{"code": "off_frontier", "gene": "MYBPC3", "kind": "refuse", "pmid": "41135679", "t": "2026-11-29T06:15:39Z"}
+{"code": "off_frontier", "gene": "MYBPC3", "kind": "refuse", "pmid": "41135679", "t": "2026-11-29T06:15:39Z"}
+{"code": "off_frontier", "gene": "MYBPC3", "kind": "refuse", "pmid": "41135679", "t": "2026-11-29T06:15:40Z"}
+{"code": "off_frontier", "gene": "MYBPC3", "kind": "refuse", "pmid": "41135679", "t": "2026-11-29T06:15:40Z"}
+{"kind": "need", "object": "uniprot:P60709", "pmid": "41743193", "subject": "uniprot:P23528", "t": "2026-11-29T06:15:42Z"}
+{"kind": "need", "object": "uniprot:P08648", "pmid": "41743193", "subject": "uniprot:Q8N8S7", "t": "2026-11-29T06:15:43Z"}
+{"kind": "need", "object": "uniprot:P60709", "pmid": "41743193", "subject": "uniprot:Q92558", "t": "2026-11-29T06:15:44Z"}
+{"kind": "need", "object": "uniprot:P61160", "pmid": "41743193", "subject": "uniprot:Q92558", "t": "2026-11-29T06:15:46Z"}
+{"kind": "skip", "partner": "Lfat1", "pmid": "41604247", "t": "2026-11-29T06:15:47Z", "why": "partner unresolved"}
+{"kind": "need", "object": "uniprot:Q9BXM7", "pmid": "42303603", "subject": "uniprot:Q9UHB6", "t": "2026-11-29T06:15:48Z"}
+{"kind": "need", "object": "uniprot:Q01518", "pmid": "42769743", "subject": "uniprot:P68133", "t": "2026-11-29T06:15:49Z"}
+{"kind": "need", "object": "chebi:8040", "pmid": "42602641", "subject": "uniprot:P60709", "t": "2026-11-29T06:15:51Z"}
+{"kind": "need", "object": "uniprot:P50990", "pmid": "42677351", "subject": "uniprot:Q9HD67", "t": "2026-11-29T06:15:52Z"}
+{"kind": "skip", "partner": "Ceg14", "pmid": "42331848", "t": "2026-11-29T06:15:53Z", "why": "partner unresolved"}
+{"kind": "skip", "partner": "CHVC", "pmid": "42331848", "t": "2026-11-29T06:15:54Z", "why": "partner unresolved"}
+{"code": "off_frontier", "gene": "INF2", "kind": "refuse", "pmid": "40993919", "t": "2026-11-29T06:15:55Z"}
+{"code": "off_frontier", "gene": "INF2", "kind": "refuse", "pmid": "40993919", "t": "2026-11-29T06:15:56Z"}
+{"kind": "need", "object": "uniprot:Q92769", "pmid": "42975690", "subject": "uniprot:P09493", "t": "2026-11-29T06:15:57Z"}
+{"kind": "need", "object": "uniprot:Q86TM6", "pmid": "42975690", "subject": "uniprot:P09493", "t": "2026-11-29T06:15:58Z"}
+{"kind": "need", "object": "chebi:59756", "pmid": "42975690", "subject": "uniprot:P09493", "t": "2026-11-29T06:16:00Z"}
+{"kind": "need", "object": "uniprot:P68133", "pmid": "40484375", "subject": "uniprot:O15020", "t": "2026-11-29T06:16:01Z"}
+{"kind": "need", "object": "uniprot:Q13813", "pmid": "40484375", "subject": "uniprot:O15020", "t": "2026-11-29T06:16:02Z"}
+{"kind": "need", "object": "uniprot:P68133", "pmid": "40484375", "subject": "uniprot:O15020", "t": "2026-11-29T06:16:03Z"}
+{"kind": "need", "object": "uniprot:Q13813", "pmid": "40484375", "subject": "uniprot:O15020", "t": "2026-11-29T06:16:04Z"}
+{"kind": "need", "object": "uniprot:Q13813", "pmid": "40484375", "subject": "uniprot:O15020", "t": "2026-11-29T06:16:06Z"}
+{"kind": "need", "object": "uniprot:Q96P70", "pmid": "41478570", "subject": "uniprot:P68133", "t": "2026-11-29T06:16:07Z"}
+{"code": "prose_leak", "kind": "refuse", "pmid": "41478570", "t": "2026-11-29T06:16:07Z", "why": "sentence not verbatim"}
+{"code": "prose_leak", "kind": "refuse", "pmid": "41478570", "t": "2026-11-29T06:16:07Z", "why": "sentence not verbatim"}
+{"code": "prose_leak", "kind": "refuse", "pmid": "41478570", "t": "2026-11-29T06:16:07Z", "why": "sentence not verbatim"}
+{"code": "prose_leak", "kind": "refuse", "pmid": "41478570", "t": "2026-11-29T06:16:07Z", "why": "sentence not verbatim"}
+{"kind": "need", "object": "uniprot:P14618", "pmid": "42271387", "subject": "uniprot:P35080", "t": "2026-11-29T06:16:08Z"}
+{"kind": "need", "object": "uniprot:P00558", "pmid": "42271387", "subject": "uniprot:P35579", "t": "2026-11-29T06:16:10Z"}
+{"kind": "need", "object": "uniprot:P08237", "pmid": "42271387", "subject": "uniprot:P60709", "t": "2026-11-29T06:16:11Z"}
+{"kind": "need", "object": "uniprot:P04075", "pmid": "42271387", "subject": "uniprot:P60709", "t": "2026-11-29T06:16:12Z"}
+{"kind": "need", "object": "uniprot:P04406", "pmid": "42271387", "subject": "uniprot:P60709", "t": "2026-11-29T06:16:13Z"}
+{"kind": "need", "object": "uniprot:P04075", "pmid": "42271387", "subject": "uniprot:P12814", "t": "2026-11-29T06:16:15Z"}
+{"code": "off_frontier", "gene": "MYO1B", "kind": "refuse", "pmid": "41959892", "t": "2026-11-29T06:16:15Z"}
+{"code": "off_frontier", "gene": "MYO1B", "kind": "refuse", "pmid": "41959892", "t": "2026-11-29T06:16:16Z"}
+{"code": "off_frontier", "gene": "MYO1B", "kind": "refuse", "pmid": "41959892", "t": "2026-11-29T06:16:16Z"}
+{"code": "off_frontier", "gene": "MYO1B", "kind": "refuse", "pmid": "41959892", "t": "2026-11-29T06:16:17Z"}
+{"code": "off_frontier", "gene": "MYH7", "kind": "refuse", "pmid": "42054462", "t": "2026-11-29T06:16:18Z"}
+{"code": "off_frontier", "gene": "MYH7", "kind": "refuse", "pmid": "42054462", "t": "2026-11-29T06:16:18Z"}
+{"code": "off_frontier", "gene": "MYH7", "kind": "refuse", "pmid": "42054462", "t": "2026-11-29T06:16:19Z"}
+{"code": "off_frontier", "gene": "MYH7", "kind": "refuse", "pmid": "42054462", "t": "2026-11-29T06:16:19Z"}
+{"kind": "need", "object": "uniprot:P68133", "pmid": "42280091", "subject": "uniprot:P09493", "t": "2026-11-29T06:16:21Z"}
+{"kind": "need", "object": "uniprot:P68133", "pmid": "42280091", "subject": "uniprot:P09493", "t": "2026-11-29T06:16:22Z"}
+{"kind": "need", "object": "uniprot:P68133", "pmid": "42280091", "subject": "uniprot:P23528", "t": "2026-11-29T06:16:23Z"}
+{"kind": "need", "object": "chebi:8040", "pmid": "42280091", "subject": "uniprot:P68133", "t": "2026-11-29T06:16:25Z"}
+{"kind": "skip", "partner": "Alexa488-phalloidin", "pmid": "41364682", "t": "2026-11-29T06:16:27Z", "why": "partner unresolved"}
+{"kind": "skip", "partner": "eosin", "pmid": "41364682", "t": "2026-11-29T06:16:29Z", "why": "partner unresolved"}
+{"kind": "skip", "partner": "eosin", "pmid": "41364682", "t": "2026-11-29T06:16:30Z", "why": "partner unresolved"}
+{"code": "off_frontier", "gene": "MYH11", "kind": "refuse", "pmid": "41364682", "t": "2026-11-29T06:16:31Z"}
+{"kind": "skip", "partner": "mycalolide C", "pmid": "41841634", "t": "2026-11-29T06:16:32Z", "why": "partner unresolved"}
+{"kind": "skip", "partner": "mycalolide C", "pmid": "41841634", "t": "2026-11-29T06:16:33Z", "why": "partner unresolved"}
+{"code": "prose_leak", "kind": "refuse", "pmid": "41912518", "t": "2026-11-29T06:16:33Z", "why": "sentence not verbatim"}
+{"code": "prose_leak", "kind": "refuse", "pmid": "41912518", "t": "2026-11-29T06:16:33Z", "why": "sentence not verbatim"}
+{"code": "off_frontier", "gene": "PDLIM5", "kind": "refuse", "pmid": "41605926", "t": "2026-11-29T06:16:34Z"}
+{"code": "off_frontier", "gene": "PDLIM5", "kind": "refuse", "pmid": "41605926", "t": "2026-11-29T06:16:35Z"}
+{"code": "off_frontier", "gene": "ICAM1", "kind": "refuse", "pmid": "41605926", "t": "2026-11-29T06:16:35Z"}
+{"code": "off_frontier", "gene": "TNNT2", "kind": "refuse", "pmid": "40591592", "t": "2026-11-29T06:16:36Z"}
+{"code": "off_frontier", "gene": "TNNT2", "kind": "refuse", "pmid": "40591592", "t": "2026-11-29T06:16:37Z"}
+{"code": "off_frontier", "gene": "TNNT1", "kind": "refuse", "pmid": "40591592", "t": "2026-11-29T06:16:37Z"}
+{"code": "off_frontier", "gene": "TNNT3", "kind": "refuse", "pmid": "40591592", "t": "2026-11-29T06:16:38Z"}
+{"kind": "need", "object": "uniprot:P60709", "pmid": "42189988", "subject": "uniprot:Q8TF72", "t": "2026-11-29T06:16:39Z"}
+{"kind": "need", "object": "uniprot:P68032", "pmid": "42189988", "subject": "uniprot:Q8TF72", "t": "2026-11-29T06:16:40Z"}
+{"kind": "need", "object": "uniprot:O14744", "pmid": "41811993", "subject": "uniprot:Q68EN5", "t": "2026-11-29T06:16:42Z"}
+{"kind": "need", "object": "uniprot:Q96AH8", "pmid": "41514273", "subject": "uniprot:Q0ZGT2", "t": "2026-11-29T06:16:43Z"}
+{"kind": "need", "object": "uniprot:P35579", "pmid": "41514273", "subject": "uniprot:Q0ZGT2", "t": "2026-11-29T06:16:44Z"}
+{"kind": "need", "object": "uniprot:Q9GZU1", "pmid": "41514273", "subject": "uniprot:Q0ZGT2", "t": "2026-11-29T06:16:45Z"}
+{"kind": "skip", "partner": "F-tractin", "pmid": "39928047", "t": "2026-11-29T06:16:53Z", "why": "partner unresolved"}
+{"kind": "skip", "partner": "F-tractin opt", "pmid": "39928047", "t": "2026-11-29T06:16:54Z", "why": "partner unresolved"}
+{"kind": "skip", "partner": "F-tractin opt", "pmid": "39928047", "t": "2026-11-29T06:16:55Z", "why": "partner unresolved"}
+{"kind": "skip", "partner": "Lifeact", "pmid": "39928047", "t": "2026-11-29T06:16:58Z", "why": "partner unresolved"}
+{"kind": "need", "object": "uniprot:P82279", "pmid": "42370786", "subject": "uniprot:P26038", "t": "2026-11-29T06:16:59Z"}
+{"kind": "need", "object": "uniprot:P60709", "pmid": "42370786", "subject": "uniprot:P35579", "t": "2026-11-29T06:17:01Z"}
+{"kind": "need", "object": "chebi:15422", "pmid": "42370786", "subject": "uniprot:P35579", "t": "2026-11-29T06:17:02Z"}
+{"kind": "need", "object": "uniprot:P68133", "pmid": "41565790", "subject": "uniprot:Q9NYL9", "t": "2026-11-29T06:17:03Z"}
+{"code": "off_frontier", "gene": "SH3BGRL", "kind": "refuse", "pmid": "41565790", "t": "2026-11-29T06:17:04Z"}
+{"code": "off_frontier", "gene": "SH3BGRL3", "kind": "refuse", "pmid": "41565790", "t": "2026-11-29T06:17:05Z"}
+{"code": "off_frontier", "gene": "CLEC9A", "kind": "refuse", "pmid": "41482545", "t": "2026-11-29T06:17:05Z"}
+{"code": "off_frontier", "gene": "MYH7", "kind": "refuse", "pmid": "42054467", "t": "2026-11-29T06:17:06Z"}
+{"code": "off_frontier", "gene": "MYH7", "kind": "refuse", "pmid": "42054467", "t": "2026-11-29T06:17:07Z"}
+{"kind": "need", "object": "uniprot:P18206", "pmid": "41353402", "subject": "uniprot:Q9Y490", "t": "2026-11-29T06:17:08Z"}
+{"kind": "need", "object": "uniprot:Q14678", "pmid": "41353402", "subject": "uniprot:Q9Y490", "t": "2026-11-29T06:17:09Z"}
+{"kind": "need", "object": "uniprot:Q63ZY3", "pmid": "41353402", "subject": "uniprot:Q9Y490", "t": "2026-11-29T06:17:10Z"}
+{"kind": "need", "object": "uniprot:Q93052", "pmid": "41353402", "subject": "uniprot:Q9Y490", "t": "2026-11-29T06:17:12Z"}
+{"kind": "need", "object": "uniprot:Q8TDY4", "pmid": "41190559", "subject": "uniprot:P15311", "t": "2026-11-29T06:17:13Z"}
+{"code": "prose_leak", "kind": "refuse", "pmid": "41399508", "t": "2026-11-29T06:17:13Z", "why": "sentence not verbatim"}
+{"kind": "need", "object": "uniprot:P18206", "pmid": "41257349", "subject": "uniprot:P35221", "t": "2026-11-29T06:17:14Z"}
+{"kind": "need", "object": "uniprot:P18206", "pmid": "41257349", "subject": "uniprot:P60709", "t": "2026-11-29T06:17:15Z"}
+{"code": "off_frontier", "gene": "CDH1", "kind": "refuse", "pmid": "41257349", "t": "2026-11-29T06:17:16Z"}
+{"code": "off_frontier", "gene": "CDH1", "kind": "refuse", "pmid": "41257349", "t": "2026-11-29T06:17:17Z"}
+{"kind": "need", "object": "uniprot:O95861", "pmid": "41540000", "subject": "uniprot:Q9UHB6", "t": "2026-11-29T06:17:18Z"}
+{"code": "prose_leak", "kind": "refuse", "pmid": "41540000", "t": "2026-11-29T06:17:18Z", "why": "sentence not verbatim"}
+{"kind": "need", "object": "uniprot:Q71U36", "pmid": "41912506", "subject": "uniprot:Q12756", "t": "2026-11-29T06:17:19Z"}

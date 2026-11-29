@@ -1,0 +1,38 @@
+[
+  {
+    "receptor_gene": "PLEKHG3",
+    "partner_kind": "chemical",
+    "partner": "butyrate",
+    "sentence": "Mechanistically, drug affinity-responsive target stability (DARTS) assays and molecular docking analyses identify pleckstrin homology and RhoGEF domain containing G3 (PLEKHG3), which enables actin binding activity, as a direct target of butyrate."
+  },
+  {
+    "receptor_gene": "PLEKHG3",
+    "partner_kind": "chemical",
+    "partner": "butyric acid",
+    "sentence": "DARTS analysis demonstrated that incubation with butyric acid protected PLEKHG3 from non-specific proteolysis (Fig. 4F,G)."
+  },
+  {
+    "receptor_gene": "PLEKHG3",
+    "partner_kind": "chemical",
+    "partner": "butyrate",
+    "sentence": "Mutating this residue to alanine (Q175A) markedly weakened the interaction between butyrate and PLEKHG3 (Fig. 4I\u2013K)."
+  },
+  {
+    "receptor_gene": "ACTC1",
+    "partner_kind": "protein",
+    "partner": "PLEKHG3",
+    "sentence": "Notably, butyrate treatment enhanced the interaction between PLEKHG3 and F-Actin compared to the untreated group."
+  },
+  {
+    "receptor_gene": "ACTB",
+    "partner_kind": "protein",
+    "partner": "PLEKHG3",
+    "sentence": "Notably, butyrate treatment enhanced the interaction between PLEKHG3 and F-Actin compared to the untreated group."
+  },
+  {
+    "receptor_gene": "ACTA1",
+    "partner_kind": "protein",
+    "partner": "PLEKHG3",
+    "sentence": "Notably, butyrate treatment enhanced the interaction between PLEKHG3 and F-Actin compared to the untreated group."
+  }
+]

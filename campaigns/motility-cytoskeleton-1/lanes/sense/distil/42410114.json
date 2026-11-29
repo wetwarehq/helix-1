@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "ACTA1",
+    "partner_kind": "protein",
+    "partner": "ITPKA",
+    "sentence": "ITPKA constitutively binds to actin filaments and, due to homodimer formation, exhibits actin filament bundling activity 36 ."
+  },
+  {
+    "receptor_gene": "ACTA1",
+    "partner_kind": "protein",
+    "partner": "ITPKA",
+    "sentence": "The amino acid residues Arg28\u2013Ala49 bind to the hydrophobic cleft between SD1 and SD3, and also contact the DNase-binding loop (D-loop) of the adjacent actin subunit (A \u2212 2 ; Fig. 1a and Extended Data Fig. 1 )."
+  },
+  {
+    "receptor_gene": "ACTA1",
+    "partner_kind": "protein",
+    "partner": "USP54",
+    "sentence": "The mutant helix binds to the canonical SFM pocket in the same orientation and polarity as ITPKA and Lifeact."
+  },
+  {
+    "receptor_gene": "ACTA1",
+    "partner_kind": "protein",
+    "partner": "USP54",
+    "sentence": "Furthermore, the introduced glutamate at P9 in USP54 M1 interacts with actin residues Ser350 and Leu349."
+  }
+]

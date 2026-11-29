@@ -1,0 +1,32 @@
+[
+  {
+    "receptor_gene": "ACTA1",
+    "partner_kind": "protein",
+    "partner": "IPO9",
+    "sentence": "Contrary to this established model of actin import, we demonstrate that IPO9 directly binds to monomeric actin with midnanomolar affinity and, rather than promoting IPO9\u2013actin complex formation, cofilin competitively inhibits the binding of IPO9 to actin."
+  },
+  {
+    "receptor_gene": "ACTA1",
+    "partner_kind": "protein",
+    "partner": "IPO9",
+    "sentence": "In an initial pulldown with glutathione-S-transferase (GST)-IPO9, we observed specific direct binding between actin and IPO9 in the absence of cofilin (Fig. S1B)."
+  },
+  {
+    "receptor_gene": "CFL1",
+    "partner_kind": "protein",
+    "partner": "ACTA1",
+    "sentence": "In this format, we measure the cofilin\u2013G-actin affinity to be KD = 20 \u00b1 7 \u03bcM (Fig. S3, A and B), which is within the range of affinities others have measured for cofilin (62, 63)."
+  },
+  {
+    "receptor_gene": "ACTA1",
+    "partner_kind": "protein",
+    "partner": "RAN",
+    "sentence": "Employing a two-state binding kinetic fit model, we determine a KD of 300 nM (95% CI, 100\u2013600 nM), indicating a modest affinity of RanGTP for G-actin, approaching the affinity regime of other well-characterized ABPs (52)."
+  },
+  {
+    "receptor_gene": "ACTA1",
+    "partner_kind": "protein",
+    "partner": "IPO9",
+    "sentence": "Using a concentration series of IPO9 (10\u20131500 nM), we observed a specific binding signal approaching saturation with increasing concentrations of IPO9 in each injection (i), followed by characteristic dissociation upon buffer flow (d) (Figs. 1C, S1C)."
+  }
+]

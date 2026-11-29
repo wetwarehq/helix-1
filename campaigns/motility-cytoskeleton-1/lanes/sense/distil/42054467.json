@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "MYH7",
+    "partner_kind": "chemical",
+    "partner": "mavacamten",
+    "sentence": "Among these, the side chains of D168 (negatively charged) and N711 (polar), along with the backbone amide nitrogen of R712, formed direct hydrogen bonds with both ligands ( Fig. 1, G and H )."
+  },
+  {
+    "receptor_gene": "MYH7",
+    "partner_kind": "chemical",
+    "partner": "omecamtiv mecarbil",
+    "sentence": "Among these, the side chains of D168 (negatively charged) and N711 (polar), along with the backbone amide nitrogen of R712, formed direct hydrogen bonds with both ligands ( Fig. 1, G and H )."
+  }
+]

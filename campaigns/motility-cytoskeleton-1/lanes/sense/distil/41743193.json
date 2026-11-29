@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "CFL1",
+    "partner_kind": "protein",
+    "partner": "ACTB",
+    "sentence": "Cofilin-1 binds along actin filaments, twisting their helical structure and inserting between actin subunits, which weakens lateral contacts and induces fractures, creating new barbed and pointed ends for polymerization and depolymerization."
+  },
+  {
+    "receptor_gene": "ENAH",
+    "partner_kind": "protein",
+    "partner": "ITGA5",
+    "sentence": "Mena, particularly its invasive isoform MenaINV, guides directional migration (haptotaxis) by binding to \u03b15\u03b21 integrin, enhancing cancer cell sensitivity to fibronectin gradients through increased integrin association, FAK signaling, and actin polymerization, enabling tumor cells to migrate toward ECM-rich areas like blood vessels and metastatic sites."
+  },
+  {
+    "receptor_gene": "WASF1",
+    "partner_kind": "protein",
+    "partner": "ACTB",
+    "sentence": "Once exposed, the V (WH2) motif of WAVE binds a G-actin monomer and delivers it directly to the inactive Arp2/3 complex, positioning the actin between Arp2 and Arp3."
+  },
+  {
+    "receptor_gene": "WASF1",
+    "partner_kind": "protein",
+    "partner": "ACTR2",
+    "sentence": "Simultaneously, the CA region binds Arp2/ARPC1 and Arp3, stabilizing their rearrangement into a short-pitch, actin-dimer\u2013like configuration."
+  }
+]

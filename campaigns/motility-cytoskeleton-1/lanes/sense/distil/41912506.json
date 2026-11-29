@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "KIF1A",
+    "partner_kind": "protein",
+    "partner": "TUBA1A",
+    "sentence": "We identify a salt bridge between KIF1A residue R350 and \u03b1-tubulin E415 that forms only in the open conformation of the motor domain and is disrupted in both mutants."
+  }
+]

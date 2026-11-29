@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "PDLIM5",
+    "partner_kind": "protein",
+    "partner": "ACTN1",
+    "sentence": "We found that PDLIM5 binds to ACTN1/ACTN4 via its LIM domains (Fig. 5a , Supplementary Fig. 8a, b ) and binds to actin through its PDZ domain (Supplementary Fig. 8c )."
+  },
+  {
+    "receptor_gene": "PDLIM5",
+    "partner_kind": "protein",
+    "partner": "ACTN4",
+    "sentence": "We found that PDLIM5 binds to ACTN1/ACTN4 via its LIM domains (Fig. 5a , Supplementary Fig. 8a, b ) and binds to actin through its PDZ domain (Supplementary Fig. 8c )."
+  },
+  {
+    "receptor_gene": "ICAM1",
+    "partner_kind": "protein",
+    "partner": "ACTN4",
+    "sentence": "Further validation revealed that PDLIM5 knockdown increased the binding of ICAM1 to ACTN4 (Fig. 7f )."
+  }
+]

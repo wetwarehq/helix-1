@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "MATCAP",
+    "partner_kind": "protein",
+    "partner": "PRMT5",
+    "sentence": "To verify this interaction, we conducted MBP pull-down assays, which showed PRMT5 binds to MATCAP, establishing MATCAP as a bona fide binder of PRMT5 ( Figure 2C )."
+  }
+]

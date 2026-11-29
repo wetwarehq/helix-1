@@ -1,0 +1,32 @@
+[
+  {
+    "receptor_gene": "SPTBN2",
+    "partner_kind": "protein",
+    "partner": "ACTA1",
+    "sentence": "WT \u03b2-III-spectrin binds actin with Kd = 24.6 \u00b1 12.0 \u03bcM, Figure 6 A ."
+  },
+  {
+    "receptor_gene": "SPTBN2",
+    "partner_kind": "protein",
+    "partner": "SPTAN1",
+    "sentence": "We show that both the R480W and E532_M544del mutants can bind \u03b1-II-spectrin."
+  },
+  {
+    "receptor_gene": "SPTBN2",
+    "partner_kind": "protein",
+    "partner": "ACTA1",
+    "sentence": "The R480W mutant binds actin with a Kd of 34.9 \u00b1 14.4 \u03bcM, indicating that the mutation has no significant impact on \u03b2-III-spectrin actin binding."
+  },
+  {
+    "receptor_gene": "SPTBN2",
+    "partner_kind": "protein",
+    "partner": "SPTAN1",
+    "sentence": "Quantitation of \u03b1-II-spectrin band depletion, relative to the amount of \u03b2-III-spectrin loaded, shows that the WT and mutant \u03b2-III-spectrin proteins bind a similar amount of \u03b1-II-spectrin."
+  },
+  {
+    "receptor_gene": "SPTBN2",
+    "partner_kind": "protein",
+    "partner": "SPTAN1",
+    "sentence": "In samples containing \u03b2-III-spectrin combined with \u03b1-II-spectrin, the \u03b1-II-spectrin and \u03b2-III-spectrin proteins shift up (migrate more slowly) to form a new single intense band, representing a physical complex between \u03b2-III-spectrin and \u03b1-II-spectrin."
+  }
+]

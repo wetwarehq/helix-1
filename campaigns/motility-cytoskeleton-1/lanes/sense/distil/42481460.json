@@ -1,0 +1,32 @@
+[
+  {
+    "receptor_gene": "ACTN2",
+    "partner_kind": "protein",
+    "partner": "ACTA1",
+    "sentence": "To test the modelling predictions of impaired ABD function, the functional impact of five ACTN2-ABD variants on actin binding was assessed using actin co-sedimentation assays with fixed actin and increasing ACTN2 concentrations."
+  },
+  {
+    "receptor_gene": "ACTN2",
+    "partner_kind": "protein",
+    "partner": "ACTA1",
+    "sentence": "The M92V variant exhibited an increased K d compared to WT (WT K d = 3.75 \u00b5M, M92V K d = 13.4 \u00b5M), indicating an overall reduction in actin-binding affinity, while R93Q displayed no changes (Fig. S5A, B, Table S4)."
+  },
+  {
+    "receptor_gene": "ACTN2",
+    "partner_kind": "protein",
+    "partner": "ACTA1",
+    "sentence": "In contrast, S147L showed increased binding affinity but reduced binding capacity (Fig. S5C, Table S4)."
+  },
+  {
+    "receptor_gene": "ACTN2",
+    "partner_kind": "protein",
+    "partner": "ACTA1",
+    "sentence": "G111V displayed no change in binding affinity but exhibited a decrease in binding capacity, while T247M demonstrated increases in both affinity and capacity (Figs. 4A, B and S6A, Table S4)."
+  },
+  {
+    "receptor_gene": "ACTN2",
+    "partner_kind": "protein",
+    "partner": "ACTN2",
+    "sentence": "The resulting structures showed no detectable disruption in dimer formation (Fig. 3B), consistent with the mass photometry data."
+  }
+]

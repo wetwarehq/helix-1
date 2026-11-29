@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "ACTB",
+    "partner_kind": "protein",
+    "partner": "Ceg14",
+    "sentence": "The results indicate that Ceg14 directly interacts with actin (Supplementary Fig. 2a )."
+  },
+  {
+    "receptor_gene": "ACTB",
+    "partner_kind": "protein",
+    "partner": "CHVC",
+    "sentence": "By contrast, CHVC bound actin and hydrolyzed ATP (Fig. 4e, f )."
+  }
+]

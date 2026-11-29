@@ -1,0 +1,38 @@
+[
+  {
+    "receptor_gene": "PFN2",
+    "partner_kind": "protein",
+    "partner": "PKM",
+    "sentence": "Additionally, profilin 2 interacts with PKM2 and appears necessary for its nuclear translocation [ 29 , 30 ], indicating that ABPs may govern intracellular trafficking alongside catalytic state."
+  },
+  {
+    "receptor_gene": "MYH9",
+    "partner_kind": "protein",
+    "partner": "PGK1",
+    "sentence": "Under hypoxia, phosphoglycerate kinase 1 (PGK1) interacts with the motor protein MYH9 to stabilize transcriptional complexes like \u03b2-catenin/c-Myc, promoting a glycolytic feed-forward circuit [ 50 ]."
+  },
+  {
+    "receptor_gene": "ACTB",
+    "partner_kind": "protein",
+    "partner": "PFKM",
+    "sentence": "Phosphofructokinase (PFK), a rate-limiting enzyme of glycolysis, binds to filamentous actin in a concentration-dependent manner in several models [ 22 ]; this tethering has been observed to preserve PFK enzymatic tetramers under specific stress conditions, such as low pH or hypothermia [ 23 ]."
+  },
+  {
+    "receptor_gene": "ACTB",
+    "partner_kind": "protein",
+    "partner": "ALDOA",
+    "sentence": "Furthermore, studies indicate that actin binding to aldolase (ALD) may antagonize PFK-1 inhibition by ascorbate [ 24 , 25 ], suggesting a regulatory node integrating flux with cytoskeletal state."
+  },
+  {
+    "receptor_gene": "ACTB",
+    "partner_kind": "protein",
+    "partner": "GAPDH",
+    "sentence": "Furthermore, GAPDH may function as an energy sensor [ 62 ]; its autophosphorylation by ATP increases its affinity for F-actin, linking localized energy availability to cytoskeletal stability [ 63 ]."
+  },
+  {
+    "receptor_gene": "ACTN1",
+    "partner_kind": "protein",
+    "partner": "ALDOA",
+    "sentence": "In muscle fibers, Ca 2+ fluctuations during contraction modulate the binding affinity of ALD for \u03b1-actinin, potentially synchronizing ATP production with mechanical work [ 59 ]."
+  }
+]

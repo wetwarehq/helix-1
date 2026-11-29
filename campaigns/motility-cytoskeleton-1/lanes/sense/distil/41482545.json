@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "CLEC9A",
+    "partner_kind": "protein",
+    "partner": "ACTB",
+    "sentence": "DNGR-1 binds to F-actin exposed by dead cells and allows cDC1s to detect necrotic cell debris, including from dead cancer cells."
+  }
+]

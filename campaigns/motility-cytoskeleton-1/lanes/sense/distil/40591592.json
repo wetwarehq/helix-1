@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "TNNT2",
+    "partner_kind": "protein",
+    "partner": "TPM1",
+    "sentence": "The results in Fig. 4 A showed that with the two previously known Tm-binding sites 1 and 2 both removed, mini-TnT retains an ability of saturable binding to Tm whereas mini-TnT-CD14 completely lost the binding activity."
+  },
+  {
+    "receptor_gene": "TNNT2",
+    "partner_kind": "protein",
+    "partner": "ACTA1",
+    "sentence": "Another interesting finding is that mini-TnT but not mini-TnT-CD14 also binds F-actin in the absence of Tm ( Fig. 7 B )."
+  },
+  {
+    "receptor_gene": "TNNT1",
+    "partner_kind": "protein",
+    "partner": "TPM1",
+    "sentence": "The ELISA Tm-binding curves in Fig. 8 B show that all three isoforms of mini-TnTs bind Tm in contrast to the mini-TnT-CD14 negative control."
+  },
+  {
+    "receptor_gene": "TNNT3",
+    "partner_kind": "protein",
+    "partner": "TPM1",
+    "sentence": "The ELISA Tm-binding curves in Fig. 8 B show that all three isoforms of mini-TnTs bind Tm in contrast to the mini-TnT-CD14 negative control."
+  }
+]

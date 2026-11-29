@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "CAPZA1",
+    "partner_kind": "protein",
+    "partner": "ACTB",
+    "sentence": "Meanwhile, capping proteins bind to the fast-growing barbed ends of filaments, terminating elongation and preventing uncontrolled polymerization, thus ensuring precise spatiotemporal control of filament length [40, 52]."
+  },
+  {
+    "receptor_gene": "ACTR2",
+    "partner_kind": "protein",
+    "partner": "ACTB",
+    "sentence": "This activated complex then binds to the side of a pre-existing mother filament and initiates the growth of a new daughter filament at a characteristic 70\u00b0 angle relative to the mother filament [46]."
+  },
+  {
+    "receptor_gene": "FMN1",
+    "partner_kind": "protein",
+    "partner": "ACTB",
+    "sentence": "They nucleate actin polymerization in cooperation with profilin and remain processively bound to growing barbed ends."
+  },
+  {
+    "receptor_gene": "PFN1",
+    "partner_kind": "protein",
+    "partner": "ACTB",
+    "sentence": "Profilin then binds ATP-actin and shuttles these monomers to filament barbed ends to support reassembly."
+  }
+]
