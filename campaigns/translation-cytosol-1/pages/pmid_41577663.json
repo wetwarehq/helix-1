@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "NatA engages in multi-factor complexes at the ribosomal polypeptide tunnel exit."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41577663%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:1a20c018e6ba96f986e76eac0a24bc1e77fb83dc6952c830c5d24098119309b8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41577663"
+    }
+  ],
+  "root": "3bb276ee1618ea16b833601ae6da9378293658da70a979927c9167a4a7f99197"
+}

@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:41577663",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "NatA engages in multi-factor complexes at the ribosomal polypeptide tunnel exit."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41577663%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:1a20c018e6ba96f986e76eac0a24bc1e77fb83dc6952c830c5d24098119309b8"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:41577663"
+      }
+    ],
+    "key": "6ddc046fb8324502b46a15efa40cde97",
+    "nonce": "7628dac3a33419f931593b2b738bb539b81d2c5c4d5947aaaa7c633b60f45078",
+    "expires": "2026-11-29T06:12:15.771Z"
+  },
+  "status": 200,
+  "root": "3bb276ee1618ea16b833601ae6da9378293658da70a979927c9167a4a7f99197",
+  "receipt": {
+    "success": true,
+    "transaction": "3bb276ee1618ea16b833601ae6da9378293658da70a979927c9167a4a7f99197",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "fc71ddc65fae056a7782b9d0770aee5ccd9a33788c029ac7b3da86a023cb553f",
+            "id": "pmid:41577663",
+            "root": "3bb276ee1618ea16b833601ae6da9378293658da70a979927c9167a4a7f99197",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T06:07:16.670Z"
+          },
+          "sig": "WklDkf3D1OZO14k8spnjr0xnQtB5PxD86tDrYvlIJEnDHOinP6-FIxTlAgEBozLrqPfxnSK5xe8WmUB2hB1iBQ"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:41577663`\nname: `NatA engages in multi-factor complexes at the ribosomal polypeptide tunnel exit.`\nroot: `3bb276ee1618ea16b833601ae6da9378293658da70a979927c9167a4a7f99197`\n\n## Facts\n- `pmid:41577663` is named `NatA engages in multi-factor complexes at the ribosomal polypeptide tunnel exit.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 3bb276ee1618ea16b833601ae6da9378293658da70a979927c9167a4a7f99197\nlicence: MIT\n"
+}
