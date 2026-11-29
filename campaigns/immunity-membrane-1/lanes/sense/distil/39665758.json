@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "PTGDR2",
+    "partner_kind": "chemical",
+    "partner": "Prostaglandin D2",
+    "sentence": "We have solved the structures of DP2 with both PGD 2 and indomethacin bound, revealing insights into their distinct but overlapping binding characteristics."
+  },
+  {
+    "receptor_gene": "PTGDR2",
+    "partner_kind": "chemical",
+    "partner": "indomethacin",
+    "sentence": "We have solved the structures of DP2 with both PGD 2 and indomethacin bound, revealing insights into their distinct but overlapping binding characteristics."
+  }
+]

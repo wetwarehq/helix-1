@@ -1,0 +1,38 @@
+[
+  {
+    "receptor_gene": "CD28",
+    "partner_kind": "chemical",
+    "partner": "compound 100",
+    "sentence": "Two candidates, 100 and 104 , exhibited submicromolar affinity with dissociation constants ( K d ) of 344 \u00b1 23 nM and 407 \u00b1 15 nM, respectively."
+  },
+  {
+    "receptor_gene": "CD28",
+    "partner_kind": "chemical",
+    "partner": "compound 104",
+    "sentence": "Two candidates, 100 and 104 , exhibited submicromolar affinity with dissociation constants ( K d ) of 344 \u00b1 23 nM and 407 \u00b1 15 nM, respectively."
+  },
+  {
+    "receptor_gene": "CD28",
+    "partner_kind": "chemical",
+    "partner": "compound 24",
+    "sentence": "24 and 68 demonstrated low-micromolar binding ( K d = 2.2 \u00b1 1.4 \u03bcM and 4.1 \u00b1 3.2 \u03bcM), while 1 bound with moderate affinity ( K d = 14.2 \u00b1 3.2 \u03bcM)."
+  },
+  {
+    "receptor_gene": "CD28",
+    "partner_kind": "chemical",
+    "partner": "compound 68",
+    "sentence": "24 and 68 demonstrated low-micromolar binding ( K d = 2.2 \u00b1 1.4 \u03bcM and 4.1 \u00b1 3.2 \u03bcM), while 1 bound with moderate affinity ( K d = 14.2 \u00b1 3.2 \u03bcM)."
+  },
+  {
+    "receptor_gene": "CD28",
+    "partner_kind": "chemical",
+    "partner": "compound 1",
+    "sentence": "24 and 68 demonstrated low-micromolar binding ( K d = 2.2 \u00b1 1.4 \u03bcM and 4.1 \u00b1 3.2 \u03bcM), while 1 bound with moderate affinity ( K d = 14.2 \u00b1 3.2 \u03bcM)."
+  },
+  {
+    "receptor_gene": "CD28",
+    "partner_kind": "chemical",
+    "partner": "compound 28",
+    "sentence": "Several additional compounds displayed midmicromolar engagement ( 5 , 10 , 50 , 63 , 64 , 58 ; K d \u2248 36\u201385 \u03bcM), whereas 28 showed substantially weaker binding ( K d = 427 \u00b1 29 \u03bcM) ( Figures B\u2013J and S19 )."
+  }
+]

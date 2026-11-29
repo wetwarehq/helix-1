@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "PDCD1",
+    "partner_kind": "protein",
+    "partner": "CD274",
+    "sentence": "Dostarlimab is a humanized IgG4\u04a1 antibody that binds PD-1 on T cells and blocks interactions with its ligands PD-L1 and PD-L2, thereby activating immune responses. 42"
+  },
+  {
+    "receptor_gene": "PDCD1",
+    "partner_kind": "protein",
+    "partner": "PDCD1LG2",
+    "sentence": "Dostarlimab is a humanized IgG4\u04a1 antibody that binds PD-1 on T cells and blocks interactions with its ligands PD-L1 and PD-L2, thereby activating immune responses. 42"
+  },
+  {
+    "receptor_gene": "IL13RA1",
+    "partner_kind": "protein",
+    "partner": "IL13",
+    "sentence": "Tralokinumab is a human IgG4\u03bb antibody that interferes with IL-13-mediated signaling by blocking its interactions with both IL-13 receptor \u03b11 and IL-13 receptor \u03b12."
+  },
+  {
+    "receptor_gene": "IL13RA2",
+    "partner_kind": "protein",
+    "partner": "IL13",
+    "sentence": "Tralokinumab is a human IgG4\u03bb antibody that interferes with IL-13-mediated signaling by blocking its interactions with both IL-13 receptor \u03b11 and IL-13 receptor \u03b12."
+  }
+]

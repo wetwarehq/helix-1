@@ -1,0 +1,38 @@
+[
+  {
+    "receptor_gene": "PDCD1",
+    "partner_kind": "protein",
+    "partner": "CD274",
+    "sentence": "PD-L1, a cell-surface protein, binds to its receptor PD-1 on immune cells, downregulating T cell inflammatory activity to promote self-tolerance by the immune system."
+  },
+  {
+    "receptor_gene": "PDCD1",
+    "partner_kind": "protein",
+    "partner": "CD274",
+    "sentence": "The target for nivolumab is the PD-1 receptor, and the antibody blocks the interaction of PD-1 with its ligands, PD-L1 and PD-L2, releasing PD-1 pathway-mediated immune inhibition [ 51 , 52 ]."
+  },
+  {
+    "receptor_gene": "PDCD1",
+    "partner_kind": "protein",
+    "partner": "PDCD1LG2",
+    "sentence": "The target for nivolumab is the PD-1 receptor, and the antibody blocks the interaction of PD-1 with its ligands, PD-L1 and PD-L2, releasing PD-1 pathway-mediated immune inhibition [ 51 , 52 ]."
+  },
+  {
+    "receptor_gene": "PDCD1",
+    "partner_kind": "protein",
+    "partner": "CD274",
+    "sentence": "Spartalizumab is a humanized IgG4 mAb that binds PD-1 with sub-nanomolar affinity and blocks its interaction with PD-L1/PD-L2, preventing PD-1-mediated inhibitory signaling and leading to T-cell activation."
+  },
+  {
+    "receptor_gene": "PDCD1",
+    "partner_kind": "protein",
+    "partner": "PDCD1LG2",
+    "sentence": "Spartalizumab is a humanized IgG4 mAb that binds PD-1 with sub-nanomolar affinity and blocks its interaction with PD-L1/PD-L2, preventing PD-1-mediated inhibitory signaling and leading to T-cell activation."
+  },
+  {
+    "receptor_gene": "PDCD1",
+    "partner_kind": "protein",
+    "partner": "CD274",
+    "sentence": "Avelumab not only blocks PD-L1 binding to PD-1, but it also induces ADCC in cancers [ 150 ]."
+  }
+]

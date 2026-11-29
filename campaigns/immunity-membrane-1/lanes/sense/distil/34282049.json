@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "IL12RB2",
+    "partner_kind": "protein",
+    "partner": "IL12A",
+    "sentence": "The RoseTTAFold model fits the experimental cryo-EM density well and identified a shared interaction between Y189 in IL-12p35 and G115 in IL-12R\u03b22 analogous to the packing between W156 in IL-23p19 with G116 in IL-23R."
+  }
+]

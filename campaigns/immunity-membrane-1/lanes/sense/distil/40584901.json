@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "CD40",
+    "partner_kind": "protein",
+    "partner": "CD40LG",
+    "sentence": "CD154 effectively binds to human CD40."
+  }
+]

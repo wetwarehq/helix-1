@@ -1,0 +1,32 @@
+[
+  {
+    "receptor_gene": "CD2",
+    "partner_kind": "protein",
+    "partner": "CD58",
+    "sentence": "Human CD2 is expressed by T\u2010 and NK cells and, by binding to the broadly\u2010expressed CD58, contributes to antiviral responses, autoimmunity, transplant rejection, and tumor immune evasion [ 52 ], likely by setting cellular activation thresholds [ 53 , 54 ]."
+  },
+  {
+    "receptor_gene": "CTLA4",
+    "partner_kind": "protein",
+    "partner": "CD80",
+    "sentence": "CTLA\u20104 forms hydrophobic contacts with the mostly nonpolar surface of CD80 [ 35 ]."
+  },
+  {
+    "receptor_gene": "CTLA4",
+    "partner_kind": "protein",
+    "partner": "CD86",
+    "sentence": "There is a small rotation in the sidechain of M99 (part of the MYPPPY motif) when binding CD86, as well as some changes in the position of the C\u2010terminus of the G strand, neither of which occurs when CTLA\u20104 binds CD80 [ 36 ]."
+  },
+  {
+    "receptor_gene": "PDCD1",
+    "partner_kind": "protein",
+    "partner": "CD274",
+    "sentence": "The ligand\u2010binding sites of PD\u20101 were mapped via perturbations of PD\u20101 backbone NMR signals in the presence of soluble PD\u2010L1 and PD\u2010L2 [ 38 ] (Figure 7c )."
+  },
+  {
+    "receptor_gene": "PDCD1",
+    "partner_kind": "protein",
+    "partner": "PDCD1LG2",
+    "sentence": "Although PD\u2010L1 and PD\u2010L2 bound the same region of PD\u20101, for PD\u2010L2 there were fewer contributions from its BC and FG loops."
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "SIGLEC5",
+    "partner_kind": "chemical",
+    "partner": "cell surface glycoRNAs",
+    "sentence": "To investigate receptor recognition, binding assays with Siglec-Fc fusion proteins were performed, demonstrating that Siglec-5 interacts with cell surface glycoRNAs."
+  },
+  {
+    "receptor_gene": "SIGLEC11",
+    "partner_kind": "chemical",
+    "partner": "cell surface glycoRNAs",
+    "sentence": "Building on this foundation, Chai et al. more explicitly demonstrated that Siglec-11 binds cell surface glycoRNAs in an RNase-sensitive manner ( 19 )."
+  }
+]

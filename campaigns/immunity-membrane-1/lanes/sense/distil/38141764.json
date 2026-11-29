@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "SIGLEC7",
+    "partner_kind": "protein",
+    "partner": "SPN",
+    "sentence": "We also show that Siglec-7 binds selectively to CD43 DiSiaCore1 but not to other CD43 glycoforms expressed in the immune system."
+  },
+  {
+    "receptor_gene": "SIGLEC7",
+    "partner_kind": "protein",
+    "partner": "SELPLG",
+    "sentence": "We also identified a few other mucin-type glycoproteins that interacted with Siglec-7, including PSGL1 and GP1\u237a."
+  },
+  {
+    "receptor_gene": "SIGLEC7",
+    "partner_kind": "protein",
+    "partner": "GP1BA",
+    "sentence": "We also identified a few other mucin-type glycoproteins that interacted with Siglec-7, including PSGL1 and GP1\u237a."
+  }
+]

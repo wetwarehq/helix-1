@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "KIR2DL1",
+    "partner_kind": "protein",
+    "partner": "HLA-C",
+    "sentence": "Therefore, we used SPR analysis to quantify the binding of KIR2DL1 and KIR2DS1 to RBK21 and the MHC class I molecule (HLA-Cw4)."
+  },
+  {
+    "receptor_gene": "KIR2DS1",
+    "partner_kind": "protein",
+    "partner": "HLA-C",
+    "sentence": "Therefore, we used SPR analysis to quantify the binding of KIR2DL1 and KIR2DS1 to RBK21 and the MHC class I molecule (HLA-Cw4)."
+  }
+]

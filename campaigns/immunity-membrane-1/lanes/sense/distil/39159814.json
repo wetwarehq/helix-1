@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "TREM2",
+    "partner_kind": "chemical",
+    "partner": "heparan sulfate",
+    "sentence": "Our biochemical interaction and cell surface binding analyses revealed that TREM2 selectively binds specific HS structures, with 6-O-sulfation and, to a lesser extent, the IdoA residue playing crucial roles."
+  },
+  {
+    "receptor_gene": "TREM2",
+    "partner_kind": "chemical",
+    "partner": "heparin",
+    "sentence": "In surface plasmon resonance (SPR) experiments, we immobilized biotinylated streptavidin sensor chips and generated sensorgrams depicting the interaction between TREM2 and chip surface-immobilized heparin by injecting TREM2 at various concentrations (1000, 500, 250, 125, and 63 nM) ( Fig. 2 , A and B )."
+  }
+]

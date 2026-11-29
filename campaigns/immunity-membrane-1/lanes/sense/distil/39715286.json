@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "FCGR3A",
+    "partner_kind": "protein",
+    "partner": "IGHG1",
+    "sentence": "Fucosylation has been found to reduce the binding affinity of human IgG1 to Fc\u03b3RIIIA and Fc\u03b3RIIIB to undetectable levels [ 22 ]."
+  },
+  {
+    "receptor_gene": "FCGR3B",
+    "partner_kind": "protein",
+    "partner": "IGHG1",
+    "sentence": "Fucosylation has been found to reduce the binding affinity of human IgG1 to Fc\u03b3RIIIA and Fc\u03b3RIIIB to undetectable levels [ 22 ]."
+  },
+  {
+    "receptor_gene": "FCGR3A",
+    "partner_kind": "protein",
+    "partner": "IGHG1",
+    "sentence": "The presence of fucose on the Asn-297 N-linked glycan of IgG significantly reduces its binding affinity to Fc\u03b3RIIIA, but has little effect on the affinity to other FcRs, such as Fc\u03b3RIIA ( Fig 4A ) [ 22 , 24 , 25 ]."
+  },
+  {
+    "receptor_gene": "FCGR2A",
+    "partner_kind": "protein",
+    "partner": "IGHG1",
+    "sentence": "The presence of fucose on the Asn-297 N-linked glycan of IgG significantly reduces its binding affinity to Fc\u03b3RIIIA, but has little effect on the affinity to other FcRs, such as Fc\u03b3RIIA ( Fig 4A ) [ 22 , 24 , 25 ]."
+  }
+]

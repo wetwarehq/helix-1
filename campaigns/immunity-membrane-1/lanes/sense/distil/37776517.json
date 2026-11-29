@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "FPR1",
+    "partner_kind": "protein",
+    "partner": "Staphylococcus aureus enterotoxin B",
+    "sentence": "All of the primate FPR1 proteins were found to bind SEB, whereas humans were the only species for which FPR2 bound ( fig. 4 C \u2013 F )."
+  },
+  {
+    "receptor_gene": "FPR2",
+    "partner_kind": "protein",
+    "partner": "Staphylococcus aureus enterotoxin B",
+    "sentence": "All of the primate FPR1 proteins were found to bind SEB, whereas humans were the only species for which FPR2 bound ( fig. 4 C \u2013 F )."
+  },
+  {
+    "receptor_gene": "FPR2",
+    "partner_kind": "protein",
+    "partner": "FLIPr-like",
+    "sentence": "Our results indicate that bonobo FPR1 binds to S. aureus inhibitor FLIPr-like in a manner similar to human FPR2, even though it shares far more sequence similarity with human FPR1."
+  }
+]

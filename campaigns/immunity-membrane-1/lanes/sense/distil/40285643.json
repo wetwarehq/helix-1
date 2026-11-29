@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "SIGLEC7",
+    "partner_kind": "chemical",
+    "partner": "disialylated ganglioside GD3",
+    "sentence": "Siglec\u20107 binds the disialylated ganglioside GD3, a tumor\u2010associated antigen overexpressed on cancer cells to suppress immune responses."
+  },
+  {
+    "receptor_gene": "SIGLEC7",
+    "partner_kind": "chemical",
+    "partner": "DSGb3\u03b13",
+    "sentence": "Siglec\u20107 titration with ligand DSGb3\u03b13 was then performed to have deeper insights into the 3D complex; both CSP and decreases in signal intensity were observed and allowed us to map the region of the protein involved in the interaction with DSGb3\u03b13, especially surrounding the key residue Arg124 (Figures 6B and 7)."
+  },
+  {
+    "receptor_gene": "SIGLEC7",
+    "partner_kind": "chemical",
+    "partner": "DSGb3\u03b16",
+    "sentence": "The molecular binding between Siglec\u20107 and ligand DSGb3\u03b16 was also investigated by protein\u2010based NMR binding experiments (Figure 9B)."
+  }
+]
