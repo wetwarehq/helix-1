@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40324068",
+  "root": "164ed2414afea956158497699f174d22571e719366eb050b3847181d7fb6964f",
+  "receipt": {
+    "success": true,
+    "transaction": "164ed2414afea956158497699f174d22571e719366eb050b3847181d7fb6964f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "aaf2536f93971f397b4baea4ccb1cb5b5f2323e51c11f9f5691da01ade330532",
+            "id": "pmid:40324068",
+            "root": "164ed2414afea956158497699f174d22571e719366eb050b3847181d7fb6964f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T07:20:02.455Z"
+          },
+          "sig": "-lj7K9TFqijM32Hb_KpVSRCNAg6Z5MYfjygL2K-Y86aItoqjIkDvSYk0lSDr6kcmqdwipgMF_JcbSL75_moRDw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cryo-EM structure of coagulation factor Va bound to activated protein C."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40324068%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:3ad2dc7b921da28920f049a3f3343a013374e4e35eeda288d2481bbaf9885c60"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40324068"
+    }
+  ]
+}

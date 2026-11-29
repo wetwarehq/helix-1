@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cryo-EM structure of coagulation factor Va bound to activated protein C."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40324068%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:3ad2dc7b921da28920f049a3f3343a013374e4e35eeda288d2481bbaf9885c60"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40324068"
+    }
+  ],
+  "root": "164ed2414afea956158497699f174d22571e719366eb050b3847181d7fb6964f"
+}
