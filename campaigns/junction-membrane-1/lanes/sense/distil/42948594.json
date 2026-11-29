@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "ACTN4",
+    "partner_kind": "protein",
+    "partner": "ANXA2",
+    "sentence": "The direct binding of Annexin A2 and Alpha-actinin-4 was assessed through BLI measurement to accurately calculate the physicochemical parameters of this interaction."
+  },
+  {
+    "receptor_gene": "ANXA2",
+    "partner_kind": "chemical",
+    "partner": "ginsenoside Rh2",
+    "sentence": "The interaction between ginsenoside Rh2 ( Fig. 5 A) and Annexin A2 was further explored using BLI and ITC techniques."
+  }
+]

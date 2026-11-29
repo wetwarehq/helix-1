@@ -1,0 +1,94 @@
+{
+  "rna": {
+    "id": "uniprot:O43707",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Alpha-actinin-4"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/O43707.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:0882151799880c69426f495d9609f51c1edb2fd83194e688a1a9c5032e1dc275"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:O43707"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "911"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/O43707.json",
+          "field": "/sequence/length",
+          "digest": "sha256:a5ccb1c538e34663a658b1be28b16455ee5285efb10e6f1d4caba1f69ec9782b"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:O43707"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:P07355"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42948594%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:7a17bb3297db85319285ca331a085cd1fb4dba4739bdc5b5539f50a7bf5be409"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:O43707",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "vwpRYFFwK3OOll7gMeygHeivPXqvetRtMxxSxWX9syaEss3PCEgYwj0ny86GWrvSAMPmVjP2Y_g38GYYgaKeAQ"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:42948594"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42948594%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:7a17bb3297db85319285ca331a085cd1fb4dba4739bdc5b5539f50a7bf5be409"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:O43707",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "VnOsQrlXEwu69qFwVDZq2iLVdmN4wLWi06UDrSwzvakAqnUAx9v10dm1hy9XQLDH6OkruWeT8d8ml1XDDq5NCQ"
+          }
+        ]
+      }
+    ],
+    "key": "892658e65f714ecc8417c5f208b0fe7c",
+    "nonce": "7344596602d067425cdfa614736809a7de9886726fb9b25e2291017f6eee2c7a",
+    "expires": "2026-11-29T07:57:49.166Z"
+  },
+  "status": 503,
+  "root": null,
+  "receipt": null,
+  "body": "{\"code\":\"unavailable\",\"id\":\"uniprot:O43707\"}"
+}

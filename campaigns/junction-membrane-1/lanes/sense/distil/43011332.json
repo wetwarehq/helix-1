@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "TJP1",
+    "partner_kind": "protein",
+    "partner": "PEAK1",
+    "sentence": "PEAK1, a pseudokinase enriched at cell-cell contacts, interacts with the tight junction scaffold protein ZO-1 and shields it from autophagy mediated degradation."
+  }
+]

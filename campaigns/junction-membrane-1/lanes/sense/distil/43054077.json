@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "TJP1",
+    "partner_kind": "protein",
+    "partner": "MAP1LC3B",
+    "sentence": "To further prove whether ZO-1 is degraded by autolysosomes, we performed co-immunoprecipitation and immunofluorescence, and the results suggested that ZO-1 and LC3B/p62 could interact with each other ( Figures 4D, E )."
+  },
+  {
+    "receptor_gene": "TJP1",
+    "partner_kind": "protein",
+    "partner": "SQSTM1",
+    "sentence": "Although we demonstrated that ZO-1 interacts with SQSTM1/p62, the precise mechanism by which ZO-1 is recognized for autophagic degradation and whether other autophagy receptors are involved remain to be fully elucidated."
+  }
+]

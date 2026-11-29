@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "GJA3",
+    "partner_kind": "chemical",
+    "partner": "calcium",
+    "sentence": "Analysis of the cryo-EM maps revealed a well-defined Ca2+-binding site within the EC1 region of Cx46/50 that is present in both the destabilized open- and gated-states (Fig. 4a\u2013d)."
+  },
+  {
+    "receptor_gene": "GJA8",
+    "partner_kind": "chemical",
+    "partner": "calcium",
+    "sentence": "Analysis of the cryo-EM maps revealed a well-defined Ca2+-binding site within the EC1 region of Cx46/50 that is present in both the destabilized open- and gated-states (Fig. 4a\u2013d)."
+  }
+]

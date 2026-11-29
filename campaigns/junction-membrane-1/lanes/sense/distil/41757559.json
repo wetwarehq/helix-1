@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "OCLN",
+    "partner_kind": "protein",
+    "partner": "HGS",
+    "sentence": "Co-immunoprecipitation assays revealed an interaction between Occludin and HGS, which is an ESCRT-associated protein (Figure S6F)."
+  },
+  {
+    "receptor_gene": "OCLN",
+    "partner_kind": "protein",
+    "partner": "VPS35",
+    "sentence": "Because VPS35 needs to physically interact with its cargo, the interaction and spatial colocalization between Occludin and VPS35 were confirmed."
+  }
+]
