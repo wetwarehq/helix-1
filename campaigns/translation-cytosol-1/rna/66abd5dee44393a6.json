@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:P62854",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Small ribosomal subunit protein eS26"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P62854.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:1fa7b50e15afccc119cc0ddfad0abbdbb688b4350f0d5e103da4ccb80a82667e"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P62854"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "115"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P62854.json",
+          "field": "/sequence/length",
+          "digest": "sha256:28dae7c8bde2f3ca608f86d0e16a214dee74c74bee011cdfdd46bc04b655bc14"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P62854"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:O60869"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41261136%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:ab4ca35785694e3d00d8da0e337d0705f95fea6d187f71135c71eef6af78f5b7"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P62854",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "BlEMP1yLpRnChTrqzdgYzQ5A-d40qaQu9T3jzbRbr21irk_ctsGhJ0K7zGR0MrqcCX8lfbIObKl0woifFNNRDA"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:41261136"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41261136%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:ab4ca35785694e3d00d8da0e337d0705f95fea6d187f71135c71eef6af78f5b7"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P62854",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "DU9mmqyEr4bvk9mf39Sli-pPwpcBiCqXBbRfV2BTPd997zAtv22FC3xh6qK11O3hRWXb7Na4VocZRhbD9vTSDg"
+          }
+        ]
+      }
+    ],
+    "key": "66ef44d69b8f479b9590be5a25b4b49e",
+    "nonce": "d496dc368d59597fb3381a18865a709bbc0de255bf239f6adcbd9b834e4ece4e",
+    "expires": "2026-11-29T06:11:50.719Z"
+  },
+  "status": 200,
+  "root": "06839e20e19e1f13c9ce8768187bce80ae386725a76d4c4d72e08db72cb4d43b",
+  "receipt": {
+    "success": true,
+    "transaction": "06839e20e19e1f13c9ce8768187bce80ae386725a76d4c4d72e08db72cb4d43b",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "868785570d94eb3b38e0c915ed8ca833df9493c0db576ae4f8f6740a5a14318f",
+            "id": "uniprot:P62854",
+            "root": "06839e20e19e1f13c9ce8768187bce80ae386725a76d4c4d72e08db72cb4d43b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T06:06:51.728Z"
+          },
+          "sig": "XLomG9XoxxWVttddi88A1rgADeqXdDWimpRocz_onN310fbv4XOhgbUtAk5qkLLLaIMW_zMN6I_M_8o2hlocBQ"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:P62854`\nname: `Small ribosomal subunit protein eS26`\nroot: `06839e20e19e1f13c9ce8768187bce80ae386725a76d4c4d72e08db72cb4d43b`\n\n## Facts\n- `uniprot:P62854` is named `Small ribosomal subunit protein eS26`\n- `uniprot:P62854` has length `115`\n- `uniprot:P62854` binds [`uniprot:O60869`](/wiki/uniprot:O60869)\n- `uniprot:P62854` cites [`pmid:41261136`](/wiki/pmid:41261136)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 06839e20e19e1f13c9ce8768187bce80ae386725a76d4c4d72e08db72cb4d43b\nlicence: MIT\n"
+}

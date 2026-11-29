@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Small ribosomal subunit protein eS26"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P62854.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:1fa7b50e15afccc119cc0ddfad0abbdbb688b4350f0d5e103da4ccb80a82667e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P62854"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "115"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P62854.json",
+        "field": "/sequence/length",
+        "digest": "sha256:28dae7c8bde2f3ca608f86d0e16a214dee74c74bee011cdfdd46bc04b655bc14"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P62854"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:O60869"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41261136%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:ab4ca35785694e3d00d8da0e337d0705f95fea6d187f71135c71eef6af78f5b7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P62854",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "BlEMP1yLpRnChTrqzdgYzQ5A-d40qaQu9T3jzbRbr21irk_ctsGhJ0K7zGR0MrqcCX8lfbIObKl0woifFNNRDA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41261136"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41261136%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:ab4ca35785694e3d00d8da0e337d0705f95fea6d187f71135c71eef6af78f5b7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P62854",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "DU9mmqyEr4bvk9mf39Sli-pPwpcBiCqXBbRfV2BTPd997zAtv22FC3xh6qK11O3hRWXb7Na4VocZRhbD9vTSDg"
+        }
+      ]
+    }
+  ],
+  "root": "06839e20e19e1f13c9ce8768187bce80ae386725a76d4c4d72e08db72cb4d43b"
+}
