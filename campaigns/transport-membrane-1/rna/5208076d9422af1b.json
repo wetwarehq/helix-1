@@ -1,0 +1,138 @@
+{
+  "rna": {
+    "id": "uniprot:P78383",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Solute carrier family 35 member B1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P78383.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:bc5a8be82de74e66e4116aa4dc347caee93e0e20b66ff364c011862d2124b308"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P78383"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "322"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P78383.json",
+          "field": "/sequence/length",
+          "digest": "sha256:f10d91a7596bf5a6773579ff1306afdc363b0be08602c768907c09261cad3a56"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P78383"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "chebi:16761"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40399679%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:5740402d748fac3eef4124afb414be12eee61e5aa3eeb5a0f0344e5a38e8f128"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P78383",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "4IpgoHpEC8yhKJLYqU30wDmnuz1J_OGkj2g-VoQD2THHS5AQn6ojEOacNXJGsijtbyg-ik1NPq_mhk5BSk5aCw"
+          }
+        ]
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "chebi:15422"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40399679%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:5740402d748fac3eef4124afb414be12eee61e5aa3eeb5a0f0344e5a38e8f128"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P78383",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "BhAwYw2r0VWEe5lhWmcKjRRXVEd_i3snFkgDy9q4JZq5xPCKtzpu_pgmyBNLP3DZAejveYtpI1LOww5JSo0UDA"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:40399679"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40399679%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:5740402d748fac3eef4124afb414be12eee61e5aa3eeb5a0f0344e5a38e8f128"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P78383",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "-KfjlMAQF3_6DUIcM1cJaMl-SIiAUQtLbwNkF018z9c5WNyXn2UniqVAgR2tEovXZqgZhws7zCoM7hCYsuuoCg"
+          }
+        ]
+      }
+    ],
+    "key": "c7a28a88efbb42899f1c88b3d0c11aae",
+    "nonce": "eae6fc85432a934deb6906976be3c5ee756e49427870ac4b2baca9306c36df98",
+    "expires": "2026-11-29T03:24:41.267Z"
+  },
+  "status": 200,
+  "root": "5f63d513f8306b789ac7f5de7a51382b53ce931f65a520fb58657d17a24e55f6",
+  "receipt": {
+    "success": true,
+    "transaction": "5f63d513f8306b789ac7f5de7a51382b53ce931f65a520fb58657d17a24e55f6",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "40c3f14accdf4b4bf618bd2c299d78de4a33b575047b9c271a1f0c80b2427d3a",
+            "id": "uniprot:P78383",
+            "root": "5f63d513f8306b789ac7f5de7a51382b53ce931f65a520fb58657d17a24e55f6",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:19:45.036Z"
+          },
+          "sig": "HxgASax4DZ3mbwUdGBtfOfGTURyKSpaOW8RLDIuPZmdzAfF_sS5FX3Z-fhl5bUqgUc2FR_6sZI2ww2fgxL2zCQ"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:P78383`\nname: `Solute carrier family 35 member B1`\nroot: `5f63d513f8306b789ac7f5de7a51382b53ce931f65a520fb58657d17a24e55f6`\n\n## Facts\n- `uniprot:P78383` is named `Solute carrier family 35 member B1`\n- `uniprot:P78383` has length `322`\n- `uniprot:P78383` binds [`chebi:16761`](/wiki/chebi:16761)\n- `uniprot:P78383` binds [`chebi:15422`](/wiki/chebi:15422)\n- `uniprot:P78383` cites [`pmid:40399679`](/wiki/pmid:40399679)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 5f63d513f8306b789ac7f5de7a51382b53ce931f65a520fb58657d17a24e55f6\nlicence: MIT\n"
+}
