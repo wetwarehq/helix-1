@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:Q14954",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Killer cell immunoglobulin-like receptor 2DS1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q14954.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:1aea28b1be6a25b0df5b0db467f4a725245a3c9a62083f3e9020666ac78dd8a8"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q14954"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "304"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q14954.json",
+          "field": "/sequence/length",
+          "digest": "sha256:d874e4e4a5df21173b0f83e313151f813bea4f488686efe670ae47f87c177595"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q14954"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:P10321"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40500441%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:0f80ab16cca0c2f061cecfd6df93f338636bad9de9400628b1238976fc1ee043"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q14954",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "lPxJHrlW69TH35ZbY6696uCdsNC6TDzEwho5wd8p7U9KcVASvRLRE6IHjW63iDAMSOr9YFrbBFzWU_2CrlCJBg"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:40500441"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40500441%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:0f80ab16cca0c2f061cecfd6df93f338636bad9de9400628b1238976fc1ee043"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q14954",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "YSvWfbVEH6-2IFTi4ccrQocEoncbdpBUWTRIQGcIg2gDod0kdhnhImh_a9GLI2TgBUwGx1Wf4mYDPw4Daus7CA"
+          }
+        ]
+      }
+    ],
+    "key": "d84df2833ee6423db482e71b301c0394",
+    "nonce": "5b2788d4df047d6f813272ad7c0d3c1348b0e1140db5390327c4cd5255c152d1",
+    "expires": "2026-11-29T04:09:42.397Z"
+  },
+  "status": 200,
+  "root": "f7e2ada3f19951496c4b4595a3e757f38cc3be6478c239a4126fa0c8441d29d8",
+  "receipt": {
+    "success": true,
+    "transaction": "f7e2ada3f19951496c4b4595a3e757f38cc3be6478c239a4126fa0c8441d29d8",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c76470aa5d53066ad4e62d66769f01c2d7594fe11002aa916404698f72622cbd",
+            "id": "uniprot:Q14954",
+            "root": "f7e2ada3f19951496c4b4595a3e757f38cc3be6478c239a4126fa0c8441d29d8",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T04:04:43.390Z"
+          },
+          "sig": "Xdet4YN_mXeh8aPTOE_EoBdv5YmHU3dLmUHirWWUv5xDjMPEFBNPdci7ZhY1KApl_iPttCnKmHz-Vz5KdtxNCg"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:Q14954`\nname: `Killer cell immunoglobulin-like receptor 2DS1`\nroot: `f7e2ada3f19951496c4b4595a3e757f38cc3be6478c239a4126fa0c8441d29d8`\n\n## Facts\n- `uniprot:Q14954` is named `Killer cell immunoglobulin-like receptor 2DS1`\n- `uniprot:Q14954` has length `304`\n- `uniprot:Q14954` binds [`uniprot:P10321`](/wiki/uniprot:P10321)\n- `uniprot:Q14954` cites [`pmid:40500441`](/wiki/pmid:40500441)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: f7e2ada3f19951496c4b4595a3e757f38cc3be6478c239a4126fa0c8441d29d8\nlicence: MIT\n"
+}

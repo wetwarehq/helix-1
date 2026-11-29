@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Killer cell immunoglobulin-like receptor 2DS1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q14954.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:1aea28b1be6a25b0df5b0db467f4a725245a3c9a62083f3e9020666ac78dd8a8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q14954"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "304"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q14954.json",
+        "field": "/sequence/length",
+        "digest": "sha256:d874e4e4a5df21173b0f83e313151f813bea4f488686efe670ae47f87c177595"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q14954"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P10321"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40500441%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:0f80ab16cca0c2f061cecfd6df93f338636bad9de9400628b1238976fc1ee043"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q14954",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "lPxJHrlW69TH35ZbY6696uCdsNC6TDzEwho5wd8p7U9KcVASvRLRE6IHjW63iDAMSOr9YFrbBFzWU_2CrlCJBg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:40500441"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40500441%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:0f80ab16cca0c2f061cecfd6df93f338636bad9de9400628b1238976fc1ee043"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q14954",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "YSvWfbVEH6-2IFTi4ccrQocEoncbdpBUWTRIQGcIg2gDod0kdhnhImh_a9GLI2TgBUwGx1Wf4mYDPw4Daus7CA"
+        }
+      ]
+    }
+  ],
+  "root": "f7e2ada3f19951496c4b4595a3e757f38cc3be6478c239a4126fa0c8441d29d8"
+}
