@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "PU.1 as a Master Regulator of Immune Cell Development and Function: Structural Basis, Gene Regulatory Networks, Disease Roles, and Therapeutic Targeting."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42792602%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:1ff6a48f802402b1f6199e75d1c87dc1a8e114231383fef34cf313dbd86a0fb3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42792602"
+    }
+  ],
+  "root": "94580bb4f684d787264bc7628885daed0f9b03e18dbebdd936dbdd38ee105381"
+}

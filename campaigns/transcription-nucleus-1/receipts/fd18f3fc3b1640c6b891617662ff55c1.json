@@ -1,0 +1,44 @@
+{
+  "page": "pmid:42792602",
+  "root": "94580bb4f684d787264bc7628885daed0f9b03e18dbebdd936dbdd38ee105381",
+  "receipt": {
+    "success": true,
+    "transaction": "94580bb4f684d787264bc7628885daed0f9b03e18dbebdd936dbdd38ee105381",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "971e6c536b40cb1882411087442169824c21360e19ab92bb7d05ff2841ee9435",
+            "id": "pmid:42792602",
+            "root": "94580bb4f684d787264bc7628885daed0f9b03e18dbebdd936dbdd38ee105381",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:29:24.337Z"
+          },
+          "sig": "mczrBXSMe2LTX3uK-P834eaExJqCvRrZ-zrJ8s987SavBWj4VQ25k1Yf8Yq_xUoQcCDTFob_pT59PytFhrEpDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "PU.1 as a Master Regulator of Immune Cell Development and Function: Structural Basis, Gene Regulatory Networks, Disease Roles, and Therapeutic Targeting."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42792602%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:1ff6a48f802402b1f6199e75d1c87dc1a8e114231383fef34cf313dbd86a0fb3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42792602"
+    }
+  ]
+}

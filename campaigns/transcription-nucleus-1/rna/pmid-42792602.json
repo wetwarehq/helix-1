@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:42792602",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "PU.1 as a Master Regulator of Immune Cell Development and Function: Structural Basis, Gene Regulatory Networks, Disease Roles, and Therapeutic Targeting."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42792602%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:1ff6a48f802402b1f6199e75d1c87dc1a8e114231383fef34cf313dbd86a0fb3"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:42792602"
+      }
+    ],
+    "key": "fd18f3fc3b1640c6b891617662ff55c1",
+    "nonce": "966260e85f15f719064fb925b5e2fe3bbd2e99baad1e084e4e29ed9a1e254c4e",
+    "expires": "2026-11-29T05:34:22.024Z"
+  },
+  "status": 200,
+  "root": "94580bb4f684d787264bc7628885daed0f9b03e18dbebdd936dbdd38ee105381",
+  "receipt": {
+    "success": true,
+    "transaction": "94580bb4f684d787264bc7628885daed0f9b03e18dbebdd936dbdd38ee105381",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "971e6c536b40cb1882411087442169824c21360e19ab92bb7d05ff2841ee9435",
+            "id": "pmid:42792602",
+            "root": "94580bb4f684d787264bc7628885daed0f9b03e18dbebdd936dbdd38ee105381",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:29:24.337Z"
+          },
+          "sig": "mczrBXSMe2LTX3uK-P834eaExJqCvRrZ-zrJ8s987SavBWj4VQ25k1Yf8Yq_xUoQcCDTFob_pT59PytFhrEpDQ"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:42792602`\nname: `PU.1 as a Master Regulator of Immune Cell Development and Function: Structural Basis, Gene Regulatory Networks, Disease Roles, and Therapeutic Targeting.`\nroot: `94580bb4f684d787264bc7628885daed0f9b03e18dbebdd936dbdd38ee105381`\n\n## Facts\n- `pmid:42792602` is named `PU.1 as a Master Regulator of Immune Cell Development and Function: Structural Basis, Gene Regulatory Networks, Disease Roles, and Therapeutic Targeting.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 94580bb4f684d787264bc7628885daed0f9b03e18dbebdd936dbdd38ee105381\nlicence: MIT\n"
+}
