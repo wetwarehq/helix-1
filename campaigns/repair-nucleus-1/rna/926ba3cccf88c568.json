@@ -1,0 +1,184 @@
+{
+  "rna": {
+    "id": "uniprot:O43542",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "DNA repair protein XRCC3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/O43542.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:eca0fbd65568a453f5beb2b7b3902dd7279836b3c88fd9a5a9845e427a6e7a7d"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:O43542"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "346"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/O43542.json",
+          "field": "/sequence/length",
+          "digest": "sha256:6aac0cf87a32e631536122c3f2f9a2df215f56f28792a43a8658b0593f2e5255"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:O43542"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:Q06609"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41196948%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:f36c545322bb98332f70ccbd669d905064a0347d3a7a9d658f374a06153dd458"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:O43542",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "QTGK8R5FL5aaDeYrLXJz2-bfJJbfeh3J-E3O-9Ysm3q8BezjO1XRBIkR-7bx4hGj8_4aGNm6RMeOGnDSAeB7DQ"
+          }
+        ]
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "chebi:15422"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41196948%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:f36c545322bb98332f70ccbd669d905064a0347d3a7a9d658f374a06153dd458"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:O43542",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "Mor5OJTClRBSHkXlkLsq6DPt7YbnJeUjewCY82txSRPOHLh1cTsFkQw_69uhK5vCy55K8T6TZBm9KsANRSU0Cg"
+          }
+        ]
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:Q8IYD8"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41719405%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:a4577bd16c7569959cfcb7641fdbe4aef67df84f396816904804cba674a6dad4"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:O43542",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "Zf1dqvy5zDVBhOEUXapID0zIV7s8RQYs__fPR9VLlqQBHUMS_PDcH8B5FZKGl8zqK9kphMS0ykkJ5PXTITWmCg"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:41196948"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41196948%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:f36c545322bb98332f70ccbd669d905064a0347d3a7a9d658f374a06153dd458"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:O43542",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "LHZj7QIpURTXJPX7t9aLufHUPXZ622NVdLMnfMqNRPwqM2EDiXhzAJPmp7K4a7SVcBVUQRgJLDrhEeLX_mPvCQ"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:41719405"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41719405%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:a4577bd16c7569959cfcb7641fdbe4aef67df84f396816904804cba674a6dad4"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:O43542",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "BP2ZfOa91kOwVfVyHt-zoDyqTmBKE077h8igwzaM3v7KM5QBiFh02NGjQbnZYJvLm2QWLutajliZdoK_N33uCg"
+          }
+        ]
+      }
+    ],
+    "key": "3aefd207ff2e4d6eb26104339541e694",
+    "nonce": "e25eae6cba00b4de00008f4b7d57c74efe92391af96bb0dac6c07db5eaf32483",
+    "expires": "2026-11-29T05:52:08.231Z"
+  },
+  "status": 200,
+  "root": "9743f56f030ac339ee8b141fe3dea1b6a4a30fdc01f975c1bbd2ee82f2613b76",
+  "receipt": {
+    "success": true,
+    "transaction": "9743f56f030ac339ee8b141fe3dea1b6a4a30fdc01f975c1bbd2ee82f2613b76",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "0eab020709a3e7c0743d2b72501b7b8ed8cd27d9f54417f306a8902e3c7d4703",
+            "id": "uniprot:O43542",
+            "root": "9743f56f030ac339ee8b141fe3dea1b6a4a30fdc01f975c1bbd2ee82f2613b76",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:47:12.990Z"
+          },
+          "sig": "EUrkDhZLAAC-S6A0zdutnYw3u_ChBlIX17LMe3Pg1P3JdbmmFsl-DUgz9VThKRyVTy3GAh0ZIxRxrUTHKfB-AA"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:O43542`\nname: `DNA repair protein XRCC3`\nroot: `9743f56f030ac339ee8b141fe3dea1b6a4a30fdc01f975c1bbd2ee82f2613b76`\n\n## Facts\n- `uniprot:O43542` is named `DNA repair protein XRCC3`\n- `uniprot:O43542` has length `346`\n- `uniprot:O43542` binds [`uniprot:Q06609`](/wiki/uniprot:Q06609)\n- `uniprot:O43542` binds [`chebi:15422`](/wiki/chebi:15422)\n- `uniprot:O43542` binds [`uniprot:Q8IYD8`](/wiki/uniprot:Q8IYD8)\n- `uniprot:O43542` cites [`pmid:41196948`](/wiki/pmid:41196948)\n- `uniprot:O43542` cites [`pmid:41719405`](/wiki/pmid:41719405)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 9743f56f030ac339ee8b141fe3dea1b6a4a30fdc01f975c1bbd2ee82f2613b76\nlicence: MIT\n"
+}
