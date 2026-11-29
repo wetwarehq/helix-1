@@ -1,0 +1,44 @@
+{
+  "page": "pmid:43079498",
+  "root": "c4d79667dbe6733f5f3a33d6aaa9d6d0edd15c53e98b5710c000093bb9b75535",
+  "receipt": {
+    "success": true,
+    "transaction": "c4d79667dbe6733f5f3a33d6aaa9d6d0edd15c53e98b5710c000093bb9b75535",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6749c14902e23c9e7e258053ad1b046ed8a8bbf68e18e31fa0a85026ff9e7f66",
+            "id": "pmid:43079498",
+            "root": "c4d79667dbe6733f5f3a33d6aaa9d6d0edd15c53e98b5710c000093bb9b75535",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T07:44:30.471Z"
+          },
+          "sig": "8JTd5fIUF6t9fN6mxFZVjYjkL0yz0RZjPgJmj37sitUmV-bqYZg86KUd38Jo_WhKC9fFziKZHhD2skGW6X2rDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "INPP5E interactome reveals novel connections to growth factor signaling."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:43079498%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:d58c35870b0aadf537f338aef3927b74323efc7d2268e6463fda68b6e30aa73d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:43079498"
+    }
+  ]
+}

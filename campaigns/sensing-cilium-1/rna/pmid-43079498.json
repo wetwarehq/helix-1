@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:43079498",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "INPP5E interactome reveals novel connections to growth factor signaling."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:43079498%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:d58c35870b0aadf537f338aef3927b74323efc7d2268e6463fda68b6e30aa73d"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:43079498"
+      }
+    ],
+    "key": "234812de2a854867bdb7b8295076b4ba",
+    "nonce": "e8530ea64e3e7f0cab095f9c121495aee018d6f9e20d68e9a103ad187024b7db",
+    "expires": "2026-11-29T07:49:29.741Z"
+  },
+  "status": 200,
+  "root": "c4d79667dbe6733f5f3a33d6aaa9d6d0edd15c53e98b5710c000093bb9b75535",
+  "receipt": {
+    "success": true,
+    "transaction": "c4d79667dbe6733f5f3a33d6aaa9d6d0edd15c53e98b5710c000093bb9b75535",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6749c14902e23c9e7e258053ad1b046ed8a8bbf68e18e31fa0a85026ff9e7f66",
+            "id": "pmid:43079498",
+            "root": "c4d79667dbe6733f5f3a33d6aaa9d6d0edd15c53e98b5710c000093bb9b75535",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T07:44:30.471Z"
+          },
+          "sig": "8JTd5fIUF6t9fN6mxFZVjYjkL0yz0RZjPgJmj37sitUmV-bqYZg86KUd38Jo_WhKC9fFziKZHhD2skGW6X2rDg"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:43079498`\nname: `INPP5E interactome reveals novel connections to growth factor signaling.`\nroot: `c4d79667dbe6733f5f3a33d6aaa9d6d0edd15c53e98b5710c000093bb9b75535`\n\n## Facts\n- `pmid:43079498` is named `INPP5E interactome reveals novel connections to growth factor signaling.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: c4d79667dbe6733f5f3a33d6aaa9d6d0edd15c53e98b5710c000093bb9b75535\nlicence: MIT\n"
+}

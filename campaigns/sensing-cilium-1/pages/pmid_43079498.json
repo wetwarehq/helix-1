@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "INPP5E interactome reveals novel connections to growth factor signaling."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:43079498%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:d58c35870b0aadf537f338aef3927b74323efc7d2268e6463fda68b6e30aa73d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:43079498"
+    }
+  ],
+  "root": "c4d79667dbe6733f5f3a33d6aaa9d6d0edd15c53e98b5710c000093bb9b75535"
+}
