@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9UBN7",
+  "root": "b3f940d08ae02d4ae4f1ab34b65e5c9caf6f61bdb971c19d89c4cb55575af9f8",
+  "receipt": {
+    "success": true,
+    "transaction": "b3f940d08ae02d4ae4f1ab34b65e5c9caf6f61bdb971c19d89c4cb55575af9f8",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f4b673b980c1ba36d9e17fb4c72ebe0de4ba1b2820cdd811e7d4d61682883d9c",
+            "id": "uniprot:Q9UBN7",
+            "root": "b3f940d08ae02d4ae4f1ab34b65e5c9caf6f61bdb971c19d89c4cb55575af9f8",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T07:42:10.028Z"
+          },
+          "sig": "R_UDl9KJPBXmrONczHETW9DDgob7qdp1FgrEhrnOeKlS_OnowWpIXLEzRA0YFaOiLbDDZrxWqJ7n7IRr_aF_Cg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Protein deacetylase HDAC6"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9UBN7.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:82160a83ee63acc528715b76c3c87a22f0395841c2736a79d2da752dad78e8cf"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UBN7"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1215"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9UBN7.json",
+        "field": "/sequence/length",
+        "digest": "sha256:e7faa8b075ab5b412691a8b097ebfee4bb5fd87c448bfffc35ed519a449702ce"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UBN7"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q99873"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42691060%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:2e5d929fc60531e33acb15b5308a6b764ab3c471084f0d87efdeea8a7e9e8c20"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UBN7",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "KNgwxGkf-7IGkGRCLKwZQbK3uIEMYfX52nv2ugynWlXO-NiHPE9DGpknlmR6NBWtRlBkfZl5hh9W_rzTXoKiCg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:42691060"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42691060%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:2e5d929fc60531e33acb15b5308a6b764ab3c471084f0d87efdeea8a7e9e8c20"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UBN7",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "kti3vhLqVqnHGPkBE_BB5n-O7gst543YTGrsSkDfrgUCGS9QOX2nM9g7XFo_-Z5BXHYbvzaToiVcSnzUZ7lVBQ"
+        }
+      ]
+    }
+  ]
+}
