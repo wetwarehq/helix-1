@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P22455",
+  "root": "b4f6964ffb984ba844b05314db79efd1a06bf22f32b78fc3aa0b01812b023a32",
+  "receipt": {
+    "success": true,
+    "transaction": "b4f6964ffb984ba844b05314db79efd1a06bf22f32b78fc3aa0b01812b023a32",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e8405ba1fa686d7028d7dedb35d5ef0abeb6e67a486b0f09ed6f69449630aee7",
+            "id": "uniprot:P22455",
+            "root": "b4f6964ffb984ba844b05314db79efd1a06bf22f32b78fc3aa0b01812b023a32",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T02:59:41.343Z"
+          },
+          "sig": "yasWmgtLwRK65WwA758Svc7hPdu3CxDFuwRuvcnbYgiQ4Egweu81JOPAyml3TEFSmntfk7sEBiPBhFC4dENmBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Fibroblast growth factor receptor 4"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P22455.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:22139fcee46d2f01f5d377cac2dcf5d97f2706f0289a72ab6cf4a52031b3d962"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P22455"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "802"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P22455.json",
+        "field": "/sequence/length",
+        "digest": "sha256:477f4b2cdd3fe2b9fdd7dfb887f98252ef26cecf13eb53289116a1344382256d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P22455"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:O95750"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41368631%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:6a73bd9f281d2e3fdb2c041a4db90ae13a49820e69c04bdb265b852d07422267"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P22455",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "xynL3jauR_5JtyG-5TjFytBiXOZyhTHnHXVlqtmHdSHoqFopZqvpycudIo5RiqqSUJKVgBzLfVhfgVZrnXOdCQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41368631"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41368631%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:6a73bd9f281d2e3fdb2c041a4db90ae13a49820e69c04bdb265b852d07422267"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P22455",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "LnNZ3XHbyydqLmmJV-jqsO1Ki61NYaYow9erpOu8QNY2GdTVQpGEy6lsJAHKjhFq9Ff8KUtbXP3v2lpVfjM9Dw"
+        }
+      ]
+    }
+  ]
+}
