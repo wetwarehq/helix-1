@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "PRDX4",
+    "partner_kind": "protein",
+    "partner": "PDIA6",
+    "sentence": "Immunoprecipitation with an anti-Prx4 antibody, followed by immunoblotting with an antibody for each PDIs, indicated that endogenous Prx4 binds to P5 and ERp46 exclusively ( Fig. 1C )."
+  },
+  {
+    "receptor_gene": "PRDX4",
+    "partner_kind": "protein",
+    "partner": "TXNDC5",
+    "sentence": "Immunoprecipitation with an anti-Prx4 antibody, followed by immunoblotting with an antibody for each PDIs, indicated that endogenous Prx4 binds to P5 and ERp46 exclusively ( Fig. 1C )."
+  }
+]

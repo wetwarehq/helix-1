@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "P4HB",
+    "partner_kind": "protein",
+    "partner": "ERO1A",
+    "sentence": "PDI bound Ero1\u03b1 with \u223c5.5-fold stronger affinity than Prx4 at pH 7.4, which is similar to the pH in the ER (1.94 and 10.6 \u03bcm, respectively, Fig. 3 A and supplemental Fig. 3)."
+  },
+  {
+    "receptor_gene": "P4HB",
+    "partner_kind": "protein",
+    "partner": "PRDX4",
+    "sentence": "PDI bound Ero1\u03b1 with \u223c5.5-fold stronger affinity than Prx4 at pH 7.4, which is similar to the pH in the ER (1.94 and 10.6 \u03bcm, respectively, Fig. 3 A and supplemental Fig. 3)."
+  },
+  {
+    "receptor_gene": "ERP44",
+    "partner_kind": "protein",
+    "partner": "ERO1A",
+    "sentence": "In contrast, the two enzymes displayed similar affinities for ERp44 at pH 6.4 (5.15 and 6.92 \u03bcm, for Ero1\u03b1 and Prx4, respectively)."
+  },
+  {
+    "receptor_gene": "ERP44",
+    "partner_kind": "protein",
+    "partner": "PRDX4",
+    "sentence": "In contrast, the two enzymes displayed similar affinities for ERp44 at pH 6.4 (5.15 and 6.92 \u03bcm, for Ero1\u03b1 and Prx4, respectively)."
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "ERP44",
+    "partner_kind": "chemical",
+    "partner": "Zn2+",
+    "sentence": "These results unequivocally demonstrate that Zn2+ reversibly binds to ERp44 with submicromolar affinity, inducing significant conformational changes and dimerization."
+  },
+  {
+    "receptor_gene": "ERP44",
+    "partner_kind": "protein",
+    "partner": "ERO1A",
+    "sentence": "In support of this, the ITC analysis showed that Zn2+-dependent formation of the Ero1\u03b1\u2013ERp44 complex produced larger enthalpy changes with sixfold higher affinity (Kd = 0.22 \u00b5M), compared to the Zn2+-independent association (Kd = 1.31 \u00b5M) (Fig. 4e)."
+  },
+  {
+    "receptor_gene": "ERP44",
+    "partner_kind": "chemical",
+    "partner": "Cu2+",
+    "sentence": "The ITC analysis showed that ERp44 binds Cu2+ ions, but with micromolar affinity (Kd = 1.65 \u00b5M) (Supplementary Fig. 5A)."
+  },
+  {
+    "receptor_gene": "ERP44",
+    "partner_kind": "protein",
+    "partner": "ERP44",
+    "sentence": "When a mixture of ERp44 (60 \u00b5M) and ZnCl2 (120 \u00b5M) was loaded onto a SEC column, the majority of ERp44 was eluted as non-covalent homodimers (Fig. 1c) with a molecular mass of ~80 kDa, as determined by SEC combined with multi-angle light scattering (SEC-MALS) analyses (Supplementary Fig. 1C)."
+  }
+]

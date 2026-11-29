@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "ERP44",
+    "partner_kind": "protein",
+    "partner": "ERO1A",
+    "sentence": "In surface plasmon resonance (SPR) assays ( Masui et al., 2011 ), ERp44 WT showed a pH-dependent reactivity toward Ero1\u03b1, having a higher affinity for its partner at pH 6.5 than at pH 7.5 ( Figure 4 E)."
+  },
+  {
+    "receptor_gene": "ERP44",
+    "partner_kind": "chemical",
+    "partner": "polyethylene glycol 2000-modified maleimide",
+    "sentence": "Next, we monitored reactivity of the active site C29 as a function of pH and found that ERp44 bound more polyethylene glycol 2000-modified maleimide (MalPEG) as the pH was lowered from 8.0 to 6.0 ( Figure 1 C), with 50% MalPEG binding at pH 6.6 ( Figure 1 C, right panel, red dots)."
+  }
+]

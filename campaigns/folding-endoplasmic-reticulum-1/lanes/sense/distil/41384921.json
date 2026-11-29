@@ -1,0 +1,38 @@
+[
+  {
+    "receptor_gene": "PDIA1",
+    "partner_kind": "protein",
+    "partner": "ERO1A",
+    "sentence": "The hydrophobic phenylalanine-enriched \u03b2-hairpin loop in Ero1\u03b1 (endoplasmic reticulum oxidoreductin 1) binds to aromatic PDIA1 residues at the b\u2032 pocket, a mechanism that accounts for Ero1\u03b1 preference for PDIA1 over other PDIs, a feature favoring its oxidation of PDIA1 a\u2032-domain."
+  },
+  {
+    "receptor_gene": "PDIA6",
+    "partner_kind": "protein",
+    "partner": "ERN1",
+    "sentence": "Also, ERp5 binds to an oxidized Cys residue from luminal IRE1\u03b1 domain, both suppressing its activation and facilitating its return to inactive conformation."
+  },
+  {
+    "receptor_gene": "PDIA1",
+    "partner_kind": "protein",
+    "partner": "ERN1",
+    "sentence": "In addition, PDIA1 is phosphorylated by FAM20-C under ER stress, switching function from a foldase to a holdase, which prevents protein misfolding and directly binds IRE1\u03b1 in a Cys-independent fashion, attenuating its activity."
+  },
+  {
+    "receptor_gene": "ERP44",
+    "partner_kind": "protein",
+    "partner": "ITPR1",
+    "sentence": "Conversely, the PDI family member ERp44 interacts with IP3R1 luminal domain Cys residues when these are reduced, inhibiting IP3R1-dependent Ca 2+ release."
+  },
+  {
+    "receptor_gene": "STIM1",
+    "partner_kind": "protein",
+    "partner": "PDIA1",
+    "sentence": "The luminal Cys residues (Cys49 and Cys56) of STIM1 were implicated in redox sensing within the ER lumen and interact with PDIA1 and ERp57."
+  },
+  {
+    "receptor_gene": "STIM1",
+    "partner_kind": "protein",
+    "partner": "PDIA3",
+    "sentence": "The luminal Cys residues (Cys49 and Cys56) of STIM1 were implicated in redox sensing within the ER lumen and interact with PDIA1 and ERp57."
+  }
+]

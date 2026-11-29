@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "ERP44",
+    "partner_kind": "protein",
+    "partner": "ITPR1",
+    "sentence": "Transfecting WT cardiomyocytes with lentivirus\u2010HIS\u2010tagged ERp44, followed by IP of ERp44 with an anti\u2010ERp44 antibody showed a clear coprecipitation of IP 3 R with ERp44 and was confirmed using the anti\u2010His antibody (results not shown)."
+  },
+  {
+    "receptor_gene": "ERP44",
+    "partner_kind": "protein",
+    "partner": "RYR2",
+    "sentence": "We explored the possibility of ERp44 interacting with RyR 2 and observed that ERp44 binds, to a lesser extent, the RyR 2 M5\u2010M10 domain (data not show)."
+  }
+]

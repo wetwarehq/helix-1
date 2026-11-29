@@ -1,0 +1,38 @@
+[
+  {
+    "receptor_gene": "FKBP8",
+    "partner_kind": "protein",
+    "partner": "HSP90AA1",
+    "sentence": "First, we confirmed the interaction between FKBP8 and Hsp90 by co-immunoprecipitation and showed that it was disrupted by point mutations in the FKBD and TPR domains, consistent with earlier structural studies 50 (Fig. 1H )."
+  },
+  {
+    "receptor_gene": "FKBP8",
+    "partner_kind": "protein",
+    "partner": "HSP90AA1",
+    "sentence": "mFKBP8 interacts with the C-terminal domains of both Hsp90 protomers through its helix H7e (Fig. 5C )."
+  },
+  {
+    "receptor_gene": "FKBP8",
+    "partner_kind": "protein",
+    "partner": "ABCG2",
+    "sentence": "Notably, the \u0394TPR mutant failed to interact with both Hsp90 and ABCG2, whereas the \u0394FKBD mutant bound misfolded ABCG2 but not Hsp90."
+  },
+  {
+    "receptor_gene": "FKBP8",
+    "partner_kind": "protein",
+    "partner": "ABCG2",
+    "sentence": "Crosslinked ABCG2 products were detected at positions I96 or L97 (Fig. 6A , lanes 14 and 24), two residues within the hydrophobic cluster, indicating that the surface directly contacts unfolded ABCG2."
+  },
+  {
+    "receptor_gene": "HSPA8",
+    "partner_kind": "protein",
+    "partner": "ABCG2",
+    "sentence": "Affinity purification of ABCG2 Cyt revealed co-precipitated Hsc70 and DNAJB1 (Fig. 8B ), indicating the generation of an ABCG2 Cyt -loaded Hsc70- DNAJB1 complex 60 , 61 ."
+  },
+  {
+    "receptor_gene": "DNAJB1",
+    "partner_kind": "protein",
+    "partner": "ABCG2",
+    "sentence": "Affinity purification of ABCG2 Cyt revealed co-precipitated Hsc70 and DNAJB1 (Fig. 8B ), indicating the generation of an ABCG2 Cyt -loaded Hsc70- DNAJB1 complex 60 , 61 ."
+  }
+]

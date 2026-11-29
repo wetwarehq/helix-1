@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "LMAN1",
+    "partner_kind": "protein",
+    "partner": "MCFD2",
+    "sentence": "Thus, full-length ERGIC-53 likely exists as a mixture of covalent and noncovalent homotetramers, and each protomer forms a 1:1 complex with MCFD2."
+  },
+  {
+    "receptor_gene": "MCFD2",
+    "partner_kind": "chemical",
+    "partner": "Zn2+",
+    "sentence": "Consistently, our isothermal titration calorimetry (ITC) analysis revealed that an EDTA-treated MCFD2 sample can bind up to two molar equivalents of Zn 2+ with micromolar affinity (Fig. 3c)."
+  }
+]
