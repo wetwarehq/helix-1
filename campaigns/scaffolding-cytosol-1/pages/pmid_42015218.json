@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "GULP1 protects against diabetic cardiomyopathy through IKIP/NF-\u03baB-dependent improvement of mitochondrial function."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42015218%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:6cd325652d6bb8d6e878aa9bd5f0ed6ce4cdc03d3598aa627ab17551ee96df75"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42015218"
+    }
+  ],
+  "root": "d9bab76a51ff330508e14b36d449744207a2cc2f532d339d92e0fb22b621062e"
+}

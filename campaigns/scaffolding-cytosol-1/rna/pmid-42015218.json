@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:42015218",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "GULP1 protects against diabetic cardiomyopathy through IKIP/NF-κB-dependent improvement of mitochondrial function."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42015218%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:6cd325652d6bb8d6e878aa9bd5f0ed6ce4cdc03d3598aa627ab17551ee96df75"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:42015218"
+      }
+    ],
+    "key": "7007202de72949f19514c4d5ba3341c7",
+    "nonce": "9b0af6eead332645347b46d8e833e015cef3e947dfad25bd15c783944111160b",
+    "expires": "2026-11-29T05:19:55.245Z"
+  },
+  "status": 200,
+  "root": "d9bab76a51ff330508e14b36d449744207a2cc2f532d339d92e0fb22b621062e",
+  "receipt": {
+    "success": true,
+    "transaction": "d9bab76a51ff330508e14b36d449744207a2cc2f532d339d92e0fb22b621062e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1f5ada76ec76a3b5b41dfad31c1e9527b28008dca7f8e09bbf789a888102b3f3",
+            "id": "pmid:42015218",
+            "root": "d9bab76a51ff330508e14b36d449744207a2cc2f532d339d92e0fb22b621062e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:14:56.143Z"
+          },
+          "sig": "t0GYeTeI53pl6VaXglaFFP6dJvCTkNcICYkQOsocOQJJuBiZsQlqeotXS1TJlBk4367A0wzp5i5hmy7U-KGxAw"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:42015218`\nname: `GULP1 protects against diabetic cardiomyopathy through IKIP/NF-κB-dependent improvement of mitochondrial function.`\nroot: `d9bab76a51ff330508e14b36d449744207a2cc2f532d339d92e0fb22b621062e`\n\n## Facts\n- `pmid:42015218` is named `GULP1 protects against diabetic cardiomyopathy through IKIP/NF-κB-dependent improvement of mitochondrial function.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: d9bab76a51ff330508e14b36d449744207a2cc2f532d339d92e0fb22b621062e\nlicence: MIT\n"
+}
