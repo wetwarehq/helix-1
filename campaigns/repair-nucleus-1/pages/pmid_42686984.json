@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The long non-coding RNA-encoded microprotein MKKS3 drives colorectal cancer chemoresistance."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42686984%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:937fb11d2e92ccbd2b646b9025f620c5ff4209cbc192bbcce99ff9d19b4926f7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42686984"
+    }
+  ],
+  "root": "a099ece03ce76926f3169affe940a5bd018d4a2d2642b83d45745df236b17f4f"
+}
