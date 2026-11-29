@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:Q16665",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Hypoxia-inducible factor 1-alpha"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q16665.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:37fcd4f4ecd72fd85f617d07e73d2ebb1f2a66e787cec117c11edcaf123f130f"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q16665"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "826"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q16665.json",
+          "field": "/sequence/length",
+          "digest": "sha256:f6543e952ecb93fba1fa65c547c5073a5d25aba46611fe6cc76c1d2645deb3ff"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q16665"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:P51159"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40635095%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:ee3faab34b9ff8fd20cf4663ed6fb14b602d7021d140e4f80cdad6abc5534cb0"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q16665",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "tVWQDmWAZSjsHhCKS_Bqv_dOfilC36cT91F82N_5BhEYDLGRn7WYrQhWCaL4_g2BgcfZUUMArhANNFOaMmpwCw"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:40635095"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40635095%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:ee3faab34b9ff8fd20cf4663ed6fb14b602d7021d140e4f80cdad6abc5534cb0"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q16665",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "AArAtHSDlNSIoN9VKuRNddISTKuL9O6ckuCsBLGtO3kXCQ6REK_tgMAun27txZjResav058ESzflI7_c7epCDg"
+          }
+        ]
+      }
+    ],
+    "key": "98ab037157114d53bf84fa7ec0f93d8a",
+    "nonce": "f7b6865b56cc058125f374fabb7d011bd6f82648d72c920566cf5d58d12597af",
+    "expires": "2026-11-29T05:07:25.387Z"
+  },
+  "status": 200,
+  "root": "1537c654e6f05f2cc3876bdadca2e0ffc31cc2f4af61a5d2efe0b685f77e6ab2",
+  "receipt": {
+    "success": true,
+    "transaction": "1537c654e6f05f2cc3876bdadca2e0ffc31cc2f4af61a5d2efe0b685f77e6ab2",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5cc98b8ecd56968685056252cee1f3cf5c4e9fd7295f5e7f847dca87eeb64cb3",
+            "id": "uniprot:Q16665",
+            "root": "1537c654e6f05f2cc3876bdadca2e0ffc31cc2f4af61a5d2efe0b685f77e6ab2",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:02:29.876Z"
+          },
+          "sig": "BTWFbuDIEf5io3m9aODBHVs-E81vk1S12W-Ga6fZkEp2Adn_jV9uZYKJXaFG_9DNhWiRx1wfQNmFtAcDJe9VDQ"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:Q16665`\nname: `Hypoxia-inducible factor 1-alpha`\nroot: `1537c654e6f05f2cc3876bdadca2e0ffc31cc2f4af61a5d2efe0b685f77e6ab2`\n\n## Facts\n- `uniprot:Q16665` is named `Hypoxia-inducible factor 1-alpha`\n- `uniprot:Q16665` has length `826`\n- `uniprot:Q16665` binds [`uniprot:P51159`](/wiki/uniprot:P51159)\n- `uniprot:Q16665` cites [`pmid:40635095`](/wiki/pmid:40635095)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 1537c654e6f05f2cc3876bdadca2e0ffc31cc2f4af61a5d2efe0b685f77e6ab2\nlicence: MIT\n"
+}
