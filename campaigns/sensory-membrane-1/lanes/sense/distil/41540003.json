@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "EGFR",
+    "partner_kind": "chemical",
+    "partner": "PCB126",
+    "sentence": "B[a]P promotes EGFR activation and downstream AHR signaling, whereas dioxin-like polychlorinated biphenyl PCB126 binds to the extracellular domain of EGFR, inhibiting ligand-induced activation."
+  }
+]
