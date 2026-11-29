@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Neuronal acetylcholine receptor subunit alpha-4"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P43681.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:4c4de94fde9bcebea690ad08c2a930514e5d692cdaf993506ceef851426f828a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P43681"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "627"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P43681.json",
+        "field": "/sequence/length",
+        "digest": "sha256:9a35532c7499c19daeacafc961657409c7280ce59d7ae1a3606dd638ac3d99ec"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P43681"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:84500"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32221310%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:5c8f8a7fe195aee071867fff446dd47b96e815096990c5a8796e862e8c43049b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P43681",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "ZzJw-4Y7ZhI0biGgpqnnrefuvfqluNeJ2ApjksfNbNAu1x2oOP4yfA9KtEmsmw3RsmGT0LuXWr8MP2Kc724IAA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:32221310"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32221310%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:5c8f8a7fe195aee071867fff446dd47b96e815096990c5a8796e862e8c43049b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P43681",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "JoK9hNcHOwCPFxnXf-zcnlzGjKEa323we5yfKfjX0nadXY5qQUbiILG225Zo69QP5Fxj6DY0NT8QL9PgQY7mDQ"
+        }
+      ]
+    }
+  ],
+  "root": "baa9dde121a3525d47b9428906c6ddb5555e6e8dc5c7bd98b000a1d559f4c841"
+}
