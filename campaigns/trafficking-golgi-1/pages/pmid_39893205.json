@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "GTPase GPN3 facilitates cell proliferation and migration in non-small cell lung cancer by impeding clathrin-mediated endocytosis of EGFR."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39893205%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:96f7f2fabe759f3d507dba8f32e8761b3e0b3da176d0c4bb60ce2a7cdabd3c92"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39893205"
+    }
+  ],
+  "root": "78e3cd9ef52aa6b7ce358c60d2b6094e6d7f3234008235c008b38ab4bc69b37e"
+}

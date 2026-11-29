@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:39893205",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "GTPase GPN3 facilitates cell proliferation and migration in non-small cell lung cancer by impeding clathrin-mediated endocytosis of EGFR."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39893205%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:96f7f2fabe759f3d507dba8f32e8761b3e0b3da176d0c4bb60ce2a7cdabd3c92"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:39893205"
+      }
+    ],
+    "key": "fae21d31811f4186b2545267c154a6f7",
+    "nonce": "e57dcdfa231661a324d591d996665bf95b94c48297dfc8a911ade59ff7c77b20",
+    "expires": "2026-11-29T06:42:49.861Z"
+  },
+  "status": 200,
+  "root": "78e3cd9ef52aa6b7ce358c60d2b6094e6d7f3234008235c008b38ab4bc69b37e",
+  "receipt": {
+    "success": true,
+    "transaction": "78e3cd9ef52aa6b7ce358c60d2b6094e6d7f3234008235c008b38ab4bc69b37e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1512e86f4e8dddc1cdebd88d360a4d86f9144f411afb41bbb4139328ee155f79",
+            "id": "pmid:39893205",
+            "root": "78e3cd9ef52aa6b7ce358c60d2b6094e6d7f3234008235c008b38ab4bc69b37e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T06:37:50.713Z"
+          },
+          "sig": "ytUeMNIlGjF1LWkYPlkp4pjkyrDTWyQEDX8avbrMdJlpgnhr3NVxNEVx56iszAp74C0Je32caZrtfFracivwBg"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:39893205`\nname: `GTPase GPN3 facilitates cell proliferation and migration in non-small cell lung cancer by impeding clathrin-mediated endocytosis of EGFR.`\nroot: `78e3cd9ef52aa6b7ce358c60d2b6094e6d7f3234008235c008b38ab4bc69b37e`\n\n## Facts\n- `pmid:39893205` is named `GTPase GPN3 facilitates cell proliferation and migration in non-small cell lung cancer by impeding clathrin-mediated endocytosis of EGFR.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 78e3cd9ef52aa6b7ce358c60d2b6094e6d7f3234008235c008b38ab4bc69b37e\nlicence: MIT\n"
+}
