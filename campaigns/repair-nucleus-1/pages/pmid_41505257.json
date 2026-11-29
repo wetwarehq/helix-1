@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The FANCD2-FANCI heterodimer coordinates chromatin openness and cell cycle progression throughout DNA double-strand break repair."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41505257%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:b0129746214b8018e393d3770330e7fd81a0e5a271ffe15612e09deeac9c5305"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41505257"
+    }
+  ],
+  "root": "ac69861db2304d9a444c8b65e14f59f3ad10050927c7af54e9fead94d52c1eef"
+}

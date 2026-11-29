@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:41505257",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "The FANCD2-FANCI heterodimer coordinates chromatin openness and cell cycle progression throughout DNA double-strand break repair."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41505257%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:b0129746214b8018e393d3770330e7fd81a0e5a271ffe15612e09deeac9c5305"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:41505257"
+      }
+    ],
+    "key": "17544e2fc3804f4bba2f7ad0002ab7c0",
+    "nonce": "2965612d699e403f61a5dddee36b8e153a360171e46a459fb7f3f90ad4d4cac6",
+    "expires": "2026-11-29T06:00:33.071Z"
+  },
+  "status": 200,
+  "root": "ac69861db2304d9a444c8b65e14f59f3ad10050927c7af54e9fead94d52c1eef",
+  "receipt": {
+    "success": true,
+    "transaction": "ac69861db2304d9a444c8b65e14f59f3ad10050927c7af54e9fead94d52c1eef",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "64f7ee0f02e9d96ffa889ace0cf0733e968ea709e2356aab24dbfc88524b51d7",
+            "id": "pmid:41505257",
+            "root": "ac69861db2304d9a444c8b65e14f59f3ad10050927c7af54e9fead94d52c1eef",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:55:39.133Z"
+          },
+          "sig": "vtJHddFKfHg0qpMvP5HtXAUhAi0swTYyf76B2yuafYxrsANWEPs0BPFXhRZ3V1bzuiGT4R3IUh3YDQRsAqfAAQ"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:41505257`\nname: `The FANCD2-FANCI heterodimer coordinates chromatin openness and cell cycle progression throughout DNA double-strand break repair.`\nroot: `ac69861db2304d9a444c8b65e14f59f3ad10050927c7af54e9fead94d52c1eef`\n\n## Facts\n- `pmid:41505257` is named `The FANCD2-FANCI heterodimer coordinates chromatin openness and cell cycle progression throughout DNA double-strand break repair.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: ac69861db2304d9a444c8b65e14f59f3ad10050927c7af54e9fead94d52c1eef\nlicence: MIT\n"
+}
