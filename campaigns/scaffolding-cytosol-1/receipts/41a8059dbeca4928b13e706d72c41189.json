@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41956989",
+  "root": "d3031771a1ce505ef7ec8634e3a75f169c91c144d7f95da1eaaf761198489e7f",
+  "receipt": {
+    "success": true,
+    "transaction": "d3031771a1ce505ef7ec8634e3a75f169c91c144d7f95da1eaaf761198489e7f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "08b0fca60ad7ab691555fef24617c056773d1c8e016efe120bcd3f0905aaa53e",
+            "id": "pmid:41956989",
+            "root": "d3031771a1ce505ef7ec8634e3a75f169c91c144d7f95da1eaaf761198489e7f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:14:14.503Z"
+          },
+          "sig": "nQhpS4XbCHdijcmzeOsC7AMr3Uxj-MXUfG1FLMhdGwac1pqU8Kkx_ixd5QDeJSUzBBkZlEW4gQbhqPu64FeLAg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Low-dose TNF-\u03b1 drives malignant progression and lipid metabolism in glioblastoma through the TRAF2-FASN axis."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41956989%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:0cff23ae55bae5c003f4ecc7684d8b4cbf98c024ed39ac7aee7e68494e178480"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41956989"
+    }
+  ]
+}

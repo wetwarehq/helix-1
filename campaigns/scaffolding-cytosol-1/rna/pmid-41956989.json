@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:41956989",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Low-dose TNF-α drives malignant progression and lipid metabolism in glioblastoma through the TRAF2-FASN axis."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41956989%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:0cff23ae55bae5c003f4ecc7684d8b4cbf98c024ed39ac7aee7e68494e178480"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:41956989"
+      }
+    ],
+    "key": "41a8059dbeca4928b13e706d72c41189",
+    "nonce": "ee28669d38f926724b2555f9226811c1aca5c1c6cbcff42a357d528cb03ceddd",
+    "expires": "2026-11-29T05:19:13.894Z"
+  },
+  "status": 200,
+  "root": "d3031771a1ce505ef7ec8634e3a75f169c91c144d7f95da1eaaf761198489e7f",
+  "receipt": {
+    "success": true,
+    "transaction": "d3031771a1ce505ef7ec8634e3a75f169c91c144d7f95da1eaaf761198489e7f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "08b0fca60ad7ab691555fef24617c056773d1c8e016efe120bcd3f0905aaa53e",
+            "id": "pmid:41956989",
+            "root": "d3031771a1ce505ef7ec8634e3a75f169c91c144d7f95da1eaaf761198489e7f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:14:14.503Z"
+          },
+          "sig": "nQhpS4XbCHdijcmzeOsC7AMr3Uxj-MXUfG1FLMhdGwac1pqU8Kkx_ixd5QDeJSUzBBkZlEW4gQbhqPu64FeLAg"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:41956989`\nname: `Low-dose TNF-α drives malignant progression and lipid metabolism in glioblastoma through the TRAF2-FASN axis.`\nroot: `d3031771a1ce505ef7ec8634e3a75f169c91c144d7f95da1eaaf761198489e7f`\n\n## Facts\n- `pmid:41956989` is named `Low-dose TNF-α drives malignant progression and lipid metabolism in glioblastoma through the TRAF2-FASN axis.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: d3031771a1ce505ef7ec8634e3a75f169c91c144d7f95da1eaaf761198489e7f\nlicence: MIT\n"
+}
