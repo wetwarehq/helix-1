@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41610306",
+  "root": "20054aced7f298d06c8cf3b01e98331dbc37430bcf95404d7f4bd8569aabd5df",
+  "receipt": {
+    "success": true,
+    "transaction": "20054aced7f298d06c8cf3b01e98331dbc37430bcf95404d7f4bd8569aabd5df",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5ba7289aaf4f448e89c4ea73616b81422378cb92a761771edc0aadb9482d9c37",
+            "id": "pmid:41610306",
+            "root": "20054aced7f298d06c8cf3b01e98331dbc37430bcf95404d7f4bd8569aabd5df",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T07:20:16.761Z"
+          },
+          "sig": "rGTTOm8ZMWADKsnnI60AW2RPQk0_7-Wg0Zn87-fEK71p3T7eO9PAOpGxsHmfdwtfQirwUfV-TEhSxGy8SM6JDw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Biology of von Willebrand disease."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41610306%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:8d932000f58b696f4b549afe7d2be2f8b4caafe24aa5d72ef839d62cd0be6e10"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41610306"
+    }
+  ]
+}

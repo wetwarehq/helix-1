@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Biology of von Willebrand disease."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41610306%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:8d932000f58b696f4b549afe7d2be2f8b4caafe24aa5d72ef839d62cd0be6e10"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41610306"
+    }
+  ],
+  "root": "20054aced7f298d06c8cf3b01e98331dbc37430bcf95404d7f4bd8569aabd5df"
+}

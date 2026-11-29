@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:41610306",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Biology of von Willebrand disease."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41610306%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:8d932000f58b696f4b549afe7d2be2f8b4caafe24aa5d72ef839d62cd0be6e10"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:41610306"
+      }
+    ],
+    "key": "353437eb3b9a47ebb9ca93995df788bc",
+    "nonce": "71b9f7fe45c80dbdc16b8aa7de248996a2912a453f5f3d382ad35081221fed05",
+    "expires": "2026-11-29T07:25:13.775Z"
+  },
+  "status": 200,
+  "root": "20054aced7f298d06c8cf3b01e98331dbc37430bcf95404d7f4bd8569aabd5df",
+  "receipt": {
+    "success": true,
+    "transaction": "20054aced7f298d06c8cf3b01e98331dbc37430bcf95404d7f4bd8569aabd5df",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5ba7289aaf4f448e89c4ea73616b81422378cb92a761771edc0aadb9482d9c37",
+            "id": "pmid:41610306",
+            "root": "20054aced7f298d06c8cf3b01e98331dbc37430bcf95404d7f4bd8569aabd5df",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T07:20:16.761Z"
+          },
+          "sig": "rGTTOm8ZMWADKsnnI60AW2RPQk0_7-Wg0Zn87-fEK71p3T7eO9PAOpGxsHmfdwtfQirwUfV-TEhSxGy8SM6JDw"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:41610306`\nname: `Biology of von Willebrand disease.`\nroot: `20054aced7f298d06c8cf3b01e98331dbc37430bcf95404d7f4bd8569aabd5df`\n\n## Facts\n- `pmid:41610306` is named `Biology of von Willebrand disease.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 20054aced7f298d06c8cf3b01e98331dbc37430bcf95404d7f4bd8569aabd5df\nlicence: MIT\n"
+}
