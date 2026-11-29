@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Dynein axonemal assembly factor 19"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8IW40.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:1264e92985cbbfba0402603bc42c2dd2013fcca0a938888469257efc40d8068f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8IW40"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "242"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8IW40.json",
+        "field": "/sequence/length",
+        "digest": "sha256:14063697603e22d600d336bee6cff12c8be93509ce84a0642918d89b2aef1753"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8IW40"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9Y230"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42837447%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:44616b58255ea7779ff414a3124388cc99c4810f8275412cdb85f74a647b8d8f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8IW40",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "VLPQoyB3uCF9EmZiHX23aXg4ZnsKTNrtPy1_AuqO-vIvAhxrpjRzEWpQcKHFFWY99iM00UqeuZWg0msm6fqaCw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:42837447"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42837447%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:44616b58255ea7779ff414a3124388cc99c4810f8275412cdb85f74a647b8d8f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8IW40",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "uvm1Y0-9SoozKRaaV5VB-2vPBd2Cy7jVCUf7IdJpe2I7a_UXrXNscEpPsA5U3D790cOg7_s5WeVpQKOW8SUlCg"
+        }
+      ]
+    }
+  ],
+  "root": "b4abe711a8ce1cc1914bb070540837c4fc9e051ff6db67cd383edf55db9df71c"
+}

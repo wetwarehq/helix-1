@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:Q8IW40",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Dynein axonemal assembly factor 19"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q8IW40.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:1264e92985cbbfba0402603bc42c2dd2013fcca0a938888469257efc40d8068f"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q8IW40"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "242"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q8IW40.json",
+          "field": "/sequence/length",
+          "digest": "sha256:14063697603e22d600d336bee6cff12c8be93509ce84a0642918d89b2aef1753"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q8IW40"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:Q9Y230"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42837447%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:44616b58255ea7779ff414a3124388cc99c4810f8275412cdb85f74a647b8d8f"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q8IW40",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "VLPQoyB3uCF9EmZiHX23aXg4ZnsKTNrtPy1_AuqO-vIvAhxrpjRzEWpQcKHFFWY99iM00UqeuZWg0msm6fqaCw"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:42837447"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42837447%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:44616b58255ea7779ff414a3124388cc99c4810f8275412cdb85f74a647b8d8f"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q8IW40",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "uvm1Y0-9SoozKRaaV5VB-2vPBd2Cy7jVCUf7IdJpe2I7a_UXrXNscEpPsA5U3D790cOg7_s5WeVpQKOW8SUlCg"
+          }
+        ]
+      }
+    ],
+    "key": "d38fe70b004f46fb94253a418f495466",
+    "nonce": "75efe61c968e7a17447e572887dfe21801d4926b9e97bd6391a2c17dc03c8fa8",
+    "expires": "2026-11-29T07:46:13.208Z"
+  },
+  "status": 200,
+  "root": "b4abe711a8ce1cc1914bb070540837c4fc9e051ff6db67cd383edf55db9df71c",
+  "receipt": {
+    "success": true,
+    "transaction": "b4abe711a8ce1cc1914bb070540837c4fc9e051ff6db67cd383edf55db9df71c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "50a9b26e8d2f1a6a996a5712af1c2a4def6c8dbc697e2a271c7494e0ee989248",
+            "id": "uniprot:Q8IW40",
+            "root": "b4abe711a8ce1cc1914bb070540837c4fc9e051ff6db67cd383edf55db9df71c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T07:41:14.062Z"
+          },
+          "sig": "Kpenwx4eUrqc-tzUN3upjymD9c3oHBKL2m3ryqzncyXdyyPGWEBmhgIQNARYVraaT_UpUWsdHaQ8BAPVYv7yCQ"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:Q8IW40`\nname: `Dynein axonemal assembly factor 19`\nroot: `b4abe711a8ce1cc1914bb070540837c4fc9e051ff6db67cd383edf55db9df71c`\n\n## Facts\n- `uniprot:Q8IW40` is named `Dynein axonemal assembly factor 19`\n- `uniprot:Q8IW40` has length `242`\n- `uniprot:Q8IW40` binds [`uniprot:Q9Y230`](/wiki/uniprot:Q9Y230)\n- `uniprot:Q8IW40` cites [`pmid:42837447`](/wiki/pmid:42837447)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: b4abe711a8ce1cc1914bb070540837c4fc9e051ff6db67cd383edf55db9df71c\nlicence: MIT\n"
+}
