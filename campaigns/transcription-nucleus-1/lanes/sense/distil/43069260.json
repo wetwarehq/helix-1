@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "ZEB1",
+    "partner_kind": "protein",
+    "partner": "TEAD1",
+    "sentence": "Co-transfection of TEAD1 and ZEB1 mutant plasmids in HEK293T cells revealed that the binding between ZEB1 and TEAD1 was significantly reduced when the CID domain was absent, whereas mutations in other domains of ZEB1 did not notably affect its ability to bind TEAD1 (Fig. 4j)."
+  }
+]

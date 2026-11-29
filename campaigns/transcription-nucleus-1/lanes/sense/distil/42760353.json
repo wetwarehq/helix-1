@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "SMAD4",
+    "partner_kind": "chemical",
+    "partner": "chromatin",
+    "sentence": "Here, we demonstrated that SMAD4 regulated 3D genome organization through its canonical transcription factor activity by directly binding chromatin, thereby suppressing lung tumorigenesis."
+  },
+  {
+    "receptor_gene": "SMAD4",
+    "partner_kind": "chemical",
+    "partner": "chromatin",
+    "sentence": "Mechanistically, SMAD4 directly bound chromatin loops and spatially connected gene promoters with active or repressive regulatory elements to control transcription."
+  },
+  {
+    "receptor_gene": "SMAD4",
+    "partner_kind": "chemical",
+    "partner": "DNA",
+    "sentence": "ChIP-qPCR analysis also showed H3K27ac enrichment at the distal anchor of the ELF3-associated chromatin loop and revealed SMAD4 direct binding at the ELF3 promoter (Fig. 4C, D), suggesting that SMAD4 loss facilitated the formation of an aberrant loop connecting a distal enhancer to the ELF3 promoter."
+  }
+]

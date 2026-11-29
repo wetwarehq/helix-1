@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "ERG",
+    "partner_kind": "chemical",
+    "partner": "PBITE-1",
+    "sentence": "Together, these data provide direct evidence that PBITE-1 binds and stabilizes ERG in cells and exhibits improved target engagement relative to the initial hit compound F0341."
+  },
+  {
+    "receptor_gene": "ERG",
+    "partner_kind": "chemical",
+    "partner": "F0341",
+    "sentence": "These results validated F0341 as a bona fide small-molecule binder of ERG suitable for further optimization and structure\u2013activity relationship (SAR) studies."
+  },
+  {
+    "receptor_gene": "ERG",
+    "partner_kind": "chemical",
+    "partner": "Bio-PBITE-1",
+    "sentence": "Pulldown assays followed by Western blot showed that Bio-PBITE-1 efficiently enriched endogenous ERG from VCaP lysates and ERG from PC3 cells overexpressing ERG, whereas BRD4 protein was not detected ( Fig. 4 B ), confirming both the direct interaction and binding specificity."
+  }
+]

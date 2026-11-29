@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "SPI1",
+    "partner_kind": "protein",
+    "partner": "USP7",
+    "sentence": "Conversely, PU.1 stability is actively maintained by deubiquitination: the deubiquitinase USP7 directly binds and deubiquitinates PU.1, shielding it from proteasomal degradation."
+  },
+  {
+    "receptor_gene": "SPI1",
+    "partner_kind": "protein",
+    "partner": "GATA1",
+    "sentence": "PU.1 and GATA-1 can physically interact and repress one another\u2019s transcriptional activity [96, 97]."
+  }
+]

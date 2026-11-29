@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "SNAI1",
+    "partner_kind": "protein",
+    "partner": "KDM1A",
+    "sentence": "SNAIL contains an N-terminal SNAG domain that is a high-affinity ligand for the histone substrate binding lysine-specific demethylase 1 (LSD1)."
+  },
+  {
+    "receptor_gene": "SNAI1",
+    "partner_kind": "chemical",
+    "partner": "DNA E-box sequences",
+    "sentence": "SNAIL also contains a C-terminal zinc finger domain that binds to DNA E-box sequences."
+  }
+]

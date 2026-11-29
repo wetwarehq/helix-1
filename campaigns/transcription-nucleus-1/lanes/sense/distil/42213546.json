@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "AR",
+    "partner_kind": "chemical",
+    "partner": "testosterone",
+    "sentence": "At the cellular level, the AR is activated in response to binding of its ligands, the hormones testosterone or dihydrotestosterone (DHT), which induces conformational changes that support receptor dimerization, translocation to the nucleus, DNA binding, and protein\u2013protein interactions."
+  },
+  {
+    "receptor_gene": "AR",
+    "partner_kind": "chemical",
+    "partner": "dihydrotestosterone",
+    "sentence": "At the cellular level, the AR is activated in response to binding of its ligands, the hormones testosterone or dihydrotestosterone (DHT), which induces conformational changes that support receptor dimerization, translocation to the nucleus, DNA binding, and protein\u2013protein interactions."
+  }
+]

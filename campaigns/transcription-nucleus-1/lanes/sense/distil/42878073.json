@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "FOSL2",
+    "partner_kind": "protein",
+    "partner": "IRF2BP2",
+    "sentence": "Mechanistically, IRF2BP2 bound to and stabilized Fos-related antigen 2 (FOSL2), an activator protein 1 (AP-1) family member, thereby facilitating FOSL2/c-Jun complex formation and repressing SOX9 expression."
+  }
+]

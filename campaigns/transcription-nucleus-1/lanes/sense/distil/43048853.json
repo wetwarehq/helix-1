@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "MYB",
+    "partner_kind": "chemical",
+    "partner": "5\u2032SE TAL1-associated sequence",
+    "sentence": "We next examined the binding of c-MYB with the 5\u2032SE TAL1-associated sequence and the WT sequence."
+  },
+  {
+    "receptor_gene": "MYB",
+    "partner_kind": "chemical",
+    "partner": "mutant TAL1-associated sequence",
+    "sentence": "The binding of c-MYB to the mutant TAL1-associated sequence occurred with a >10-fold lower affinity compared to the ZF-Myb (1.16 \u03bcM versus 109 nM, Fig. 2A)."
+  },
+  {
+    "receptor_gene": "MYB",
+    "partner_kind": "chemical",
+    "partner": "TAL1 5\u2032SE",
+    "sentence": "Binding of MYB could be detected at the TAL1 5\u2032SE in Jurkat cells but not at the negative control GAPDH promoter (Fig. 2C)."
+  }
+]

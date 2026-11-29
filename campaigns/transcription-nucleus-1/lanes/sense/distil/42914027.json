@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "AR",
+    "partner_kind": "protein",
+    "partner": "FOSL1",
+    "sentence": "The interaction between Fra-1 and AR at the protein level was confirmed by immunoprecipitation and Western blotting ( Figs. 2 B and S2 C )."
+  },
+  {
+    "receptor_gene": "AR",
+    "partner_kind": "protein",
+    "partner": "BATF",
+    "sentence": "We observed that several TFs, such as V-Maf Avian musculoskeletal fibrosarcoma oncogene homolog A (MAFA), basic leucine zipper ATF-like transcription factor (BATF), and Fra-1, interacted with AR in U2OS cells ( Fig. S2 B )."
+  },
+  {
+    "receptor_gene": "AR",
+    "partner_kind": "protein",
+    "partner": "MAFA",
+    "sentence": "We observed that several TFs, such as V-Maf Avian musculoskeletal fibrosarcoma oncogene homolog A (MAFA), basic leucine zipper ATF-like transcription factor (BATF), and Fra-1, interacted with AR in U2OS cells ( Fig. S2 B )."
+  }
+]

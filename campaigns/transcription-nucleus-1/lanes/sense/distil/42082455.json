@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "NSD3",
+    "partner_kind": "chemical",
+    "partner": "rDNA",
+    "sentence": "Conversely, NSD3L binds to a narrow sequence on rDNA located upstream of the rRNA transcription start site (TSS), displacing FOSL2, a member of the FOS/JUN transcription factor family."
+  },
+  {
+    "receptor_gene": "NSD3",
+    "partner_kind": "chemical",
+    "partner": "rDNA",
+    "sentence": "Using the same ChIP primers used for Pol I and UBTF, we found that NSD3L strongly binds to rDNA in proximity of rDNA promoter (Fig. 3A )."
+  },
+  {
+    "receptor_gene": "UBTF",
+    "partner_kind": "chemical",
+    "partner": "rDNA",
+    "sentence": "As for Pol I, also UBTF bound the entire sequence of rDNA."
+  },
+  {
+    "receptor_gene": "FOSL2",
+    "partner_kind": "chemical",
+    "partner": "rDNA",
+    "sentence": "In all, these results suggest that NSD3L and FOSL2 bind preferentially to the rDNA spacer promoter on the rDNA."
+  }
+]

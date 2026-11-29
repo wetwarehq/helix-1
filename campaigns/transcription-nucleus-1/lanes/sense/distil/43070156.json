@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "POU5F1",
+    "partner_kind": "protein",
+    "partner": "SOX2",
+    "sentence": "As OCT4 can form homodimers or heterodimers with SOX2 or SOX17, and binds to different sets of motifs depending on cellular context, we then interrogated the binding of OCT4 to OCT4:SOX2, OCT4:SOX17, OCT4 octamer motifs, and palindromic motifs MORE and CpGPal where OCT4 binds as a homodimer [ 36 ]."
+  },
+  {
+    "receptor_gene": "POU5F1",
+    "partner_kind": "protein",
+    "partner": "SOX17",
+    "sentence": "As OCT4 can form homodimers or heterodimers with SOX2 or SOX17, and binds to different sets of motifs depending on cellular context, we then interrogated the binding of OCT4 to OCT4:SOX2, OCT4:SOX17, OCT4 octamer motifs, and palindromic motifs MORE and CpGPal where OCT4 binds as a homodimer [ 36 ]."
+  },
+  {
+    "receptor_gene": "POU5F1",
+    "partner_kind": "protein",
+    "partner": "POU5F1",
+    "sentence": "As OCT4 can form homodimers or heterodimers with SOX2 or SOX17, and binds to different sets of motifs depending on cellular context, we then interrogated the binding of OCT4 to OCT4:SOX2, OCT4:SOX17, OCT4 octamer motifs, and palindromic motifs MORE and CpGPal where OCT4 binds as a homodimer [ 36 ]."
+  }
+]

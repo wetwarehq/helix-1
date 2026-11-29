@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "ATF3",
+    "partner_kind": "protein",
+    "partner": "HDAC3",
+    "sentence": "Co-IP indicated that HDAC3 directly interacted with ATF3 both in vitro and in vivo ( Fig. 4C and D )."
+  }
+]

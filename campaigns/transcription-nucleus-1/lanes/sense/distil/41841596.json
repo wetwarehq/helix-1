@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "GATA1",
+    "partner_kind": "chemical",
+    "partner": "dsDNA",
+    "sentence": "Finally, GATA1 was the only protein that is a transcription factor and also binds to dsDNA."
+  },
+  {
+    "receptor_gene": "CNBP",
+    "partner_kind": "chemical",
+    "partner": "single-stranded oligonucleotides",
+    "sentence": "CNBP is a CCHC-type seven zinc finger nucleic acid-binding protein that preferentially binds single-stranded oligonucleotides."
+  }
+]

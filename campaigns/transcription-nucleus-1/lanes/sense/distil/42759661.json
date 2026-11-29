@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "MYC",
+    "partner_kind": "protein",
+    "partner": "TAF2",
+    "sentence": "Anti-HA ab, but not control IgG, efficiently pulled down TAF2-V5, and anti-V5 ab efficiently pulled down MYC-HA, confirming that MYC and TAF2 interact with each other ( Fig. 2 B )."
+  },
+  {
+    "receptor_gene": "MYC",
+    "partner_kind": "protein",
+    "partner": "TAF2",
+    "sentence": "Anti-MYC ab efficiently pulled down TAF2, and anti-TAF2 ab efficiently pulled down MYC, confirming interaction of endogenous TAF2 and MYC ( Fig. 2 C )."
+  },
+  {
+    "receptor_gene": "MYC",
+    "partner_kind": "protein",
+    "partner": "TBP",
+    "sentence": "In HuH-7 cells, endogenous interaction of MYC with other TFIID components, such as TBP and TAF8, was also observed by co-IP assays ( Fig. S1 B )."
+  },
+  {
+    "receptor_gene": "MYC",
+    "partner_kind": "protein",
+    "partner": "TAF8",
+    "sentence": "In HuH-7 cells, endogenous interaction of MYC with other TFIID components, such as TBP and TAF8, was also observed by co-IP assays ( Fig. S1 B )."
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "AR",
+    "partner_kind": "chemical",
+    "partner": "RU59063",
+    "sentence": "As expected, RU59063 alone inhibited AR transcriptional activity by about only about 40% in 22Rv1 cells expressing both AR and AR-V7, since RU59063 binds to the ligand-binding domain of AR ( Figure a,b)."
+  },
+  {
+    "receptor_gene": "MBD2",
+    "partner_kind": "chemical",
+    "partner": "DNA",
+    "sentence": "We observed chemical shift perturbations in MBD2 upon nucleic acid binding, indicating that the protein was properly folded and could bind DNA ( Figure S1a )."
+  }
+]

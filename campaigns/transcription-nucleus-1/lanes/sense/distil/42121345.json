@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "JUN",
+    "partner_kind": "protein",
+    "partner": "SMAD3",
+    "sentence": "For instance, the AP\u20101 members c\u2010Jun and JunB are known to interact with Smad3, while Fra\u20101 can form a complex with Smad2/3 following TGF\u03b2 stimulation; however, c\u2010Fos is not necessary for this interaction [ 85 , 86 ]."
+  },
+  {
+    "receptor_gene": "JUNB",
+    "partner_kind": "protein",
+    "partner": "SMAD3",
+    "sentence": "For instance, the AP\u20101 members c\u2010Jun and JunB are known to interact with Smad3, while Fra\u20101 can form a complex with Smad2/3 following TGF\u03b2 stimulation; however, c\u2010Fos is not necessary for this interaction [ 85 , 86 ]."
+  },
+  {
+    "receptor_gene": "FOSL1",
+    "partner_kind": "protein",
+    "partner": "SMAD2",
+    "sentence": "For instance, the AP\u20101 members c\u2010Jun and JunB are known to interact with Smad3, while Fra\u20101 can form a complex with Smad2/3 following TGF\u03b2 stimulation; however, c\u2010Fos is not necessary for this interaction [ 85 , 86 ]."
+  },
+  {
+    "receptor_gene": "FOSL1",
+    "partner_kind": "protein",
+    "partner": "SMAD3",
+    "sentence": "For instance, the AP\u20101 members c\u2010Jun and JunB are known to interact with Smad3, while Fra\u20101 can form a complex with Smad2/3 following TGF\u03b2 stimulation; however, c\u2010Fos is not necessary for this interaction [ 85 , 86 ]."
+  }
+]

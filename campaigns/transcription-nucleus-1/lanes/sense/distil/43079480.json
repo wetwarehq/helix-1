@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "CDX1",
+    "partner_kind": "chemical",
+    "partner": "PVT1 exon 9 associated promoter",
+    "sentence": "PEAP-ASO disrupted CDX1 binding to PEAP, as confirmed by CUT&RUN (Fig. 5 A)."
+  }
+]
