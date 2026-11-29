@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Regulation of the apico-basolateral trafficking polarity of the homologous copper-ATPases ATP7A and ATP7B."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38032054%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:4e1ea2927b60df02d0e15fe10d5e0de7f6f1025e155c77d95bfdc4e52475041e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38032054"
+    }
+  ],
+  "root": "daf4b2cffea90c4a461efe5678f5126131b45bdf88f2ee283d3328a45427a388"
+}
