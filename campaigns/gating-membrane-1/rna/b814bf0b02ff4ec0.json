@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:O95259",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Voltage-gated delayed rectifier potassium channel KCNH1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/O95259.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:6b223fe9465aa0669b9991ac867eab33dc3f9f620e59749720f09f4c1fde4d08"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:O95259"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "989"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/O95259.json",
+          "field": "/sequence/length",
+          "digest": "sha256:926a7fc32c08e49183ba9969eb0fe284d7572a79934f3da12dcb26458777091d"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:O95259"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "chebi:75633"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42429056%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:f07e1b778bf33b7ef0226490a83812233f26bb2f61d11ce328f0f00ba03ce774"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:O95259",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "-QW-l15zWYMxKwpzuyON1hpiKA4blCdEVxOGkdEAhZ4-4hIOEonPj_3TU8wGDVmLCYu_8BH1Yv3F3Z9dsDdrCg"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:42429056"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42429056%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:f07e1b778bf33b7ef0226490a83812233f26bb2f61d11ce328f0f00ba03ce774"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:O95259",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "8i2eQzYc86ZcwjthkUfZg1weqvscE2dyoXXZShT_JRLOXHsP03M0820rBBLP0c8xfFaNpQ6AvypuNjczHvJBCg"
+          }
+        ]
+      }
+    ],
+    "key": "154a60be867944b98572881f9535a746",
+    "nonce": "313ab3983acb4045cef3c9159090ad4f01c30830699062cda1599f9231dc1b9d",
+    "expires": "2026-11-29T03:40:57.628Z"
+  },
+  "status": 200,
+  "root": "5c3cc19c4a4e9b7c705ae8718e50ce089c152b8a008f782c75a69536ca1fb2de",
+  "receipt": {
+    "success": true,
+    "transaction": "5c3cc19c4a4e9b7c705ae8718e50ce089c152b8a008f782c75a69536ca1fb2de",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "64302ca6200a36ef7162c285b96545318b8fb2496c8643821e6b3bac1b732941",
+            "id": "uniprot:O95259",
+            "root": "5c3cc19c4a4e9b7c705ae8718e50ce089c152b8a008f782c75a69536ca1fb2de",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:36:05.506Z"
+          },
+          "sig": "yGOa5KwuB4gcEgG4T5cKyt7ODP2WtON735ztkbAULDmXevvCAlcL_ImDuJT4EkRIbUuHlaHR5wjgep-1FiZVDg"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:O95259`\nname: `Voltage-gated delayed rectifier potassium channel KCNH1`\nroot: `5c3cc19c4a4e9b7c705ae8718e50ce089c152b8a008f782c75a69536ca1fb2de`\n\n## Facts\n- `uniprot:O95259` is named `Voltage-gated delayed rectifier potassium channel KCNH1`\n- `uniprot:O95259` has length `989`\n- `uniprot:O95259` binds [`chebi:75633`](/wiki/chebi:75633)\n- `uniprot:O95259` cites [`pmid:42429056`](/wiki/pmid:42429056)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 5c3cc19c4a4e9b7c705ae8718e50ce089c152b8a008f782c75a69536ca1fb2de\nlicence: MIT\n"
+}
