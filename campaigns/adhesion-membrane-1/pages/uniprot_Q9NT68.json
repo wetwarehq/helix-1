@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Teneurin-2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9NT68.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:4a820e00e3c179821d1a47a2cea5dd115a1cf7a8c961e094aa352f8901482fe1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9NT68"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "2774"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9NT68.json",
+        "field": "/sequence/length",
+        "digest": "sha256:a073f12ea698964c47150c2b8f5fa937c639bdc54e223aef67d9fa65b7b2fa60"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9NT68"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9HAR2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32358586%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:544368396d32381885a5f48236986066b3f52c988e11f7b8350900f084a72a5d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9NT68",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "vKjsvew446-jPfzrgC0h6drIZX51_CjMOlHhlwieDibLZz3rhioYft8N4a6uzvh97ymqhx7YUPMbpDH2APlJCQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:32358586"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32358586%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:544368396d32381885a5f48236986066b3f52c988e11f7b8350900f084a72a5d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9NT68",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "dIFzkhS69ysQbmFNOOFpiW1oB0cDJ-cxVwe7jPFEOzkpQ2A1DyqfpmVsEfJgkGKCwm1_w20YyseuGSr67QSbCw"
+        }
+      ]
+    }
+  ],
+  "root": "802bcd096f2a61665cda6a07fdce87b3d05320df6bd4ef9190a32f93e76ef915"
+}

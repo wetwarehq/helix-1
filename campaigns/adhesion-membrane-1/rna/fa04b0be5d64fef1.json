@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:Q9NT68",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Teneurin-2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9NT68.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:4a820e00e3c179821d1a47a2cea5dd115a1cf7a8c961e094aa352f8901482fe1"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9NT68"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "2774"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9NT68.json",
+          "field": "/sequence/length",
+          "digest": "sha256:a073f12ea698964c47150c2b8f5fa937c639bdc54e223aef67d9fa65b7b2fa60"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9NT68"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:Q9HAR2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32358586%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:544368396d32381885a5f48236986066b3f52c988e11f7b8350900f084a72a5d"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9NT68",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "vKjsvew446-jPfzrgC0h6drIZX51_CjMOlHhlwieDibLZz3rhioYft8N4a6uzvh97ymqhx7YUPMbpDH2APlJCQ"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:32358586"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32358586%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:544368396d32381885a5f48236986066b3f52c988e11f7b8350900f084a72a5d"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9NT68",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "dIFzkhS69ysQbmFNOOFpiW1oB0cDJ-cxVwe7jPFEOzkpQ2A1DyqfpmVsEfJgkGKCwm1_w20YyseuGSr67QSbCw"
+          }
+        ]
+      }
+    ],
+    "key": "6212bafe190b4ac3a035ee9997fdf0cd",
+    "nonce": "ae4b4fbeb5d43c2d8a6c4af42d2a98c8a65410334cd9744a1585f7bb66763faa",
+    "expires": "2026-11-29T03:55:02.637Z"
+  },
+  "status": 200,
+  "root": "802bcd096f2a61665cda6a07fdce87b3d05320df6bd4ef9190a32f93e76ef915",
+  "receipt": {
+    "success": true,
+    "transaction": "802bcd096f2a61665cda6a07fdce87b3d05320df6bd4ef9190a32f93e76ef915",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c892b95cb4e306c2d94f870959a31fc809e9804f59b54bae4413cac373bc7ff6",
+            "id": "uniprot:Q9NT68",
+            "root": "802bcd096f2a61665cda6a07fdce87b3d05320df6bd4ef9190a32f93e76ef915",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:50:11.318Z"
+          },
+          "sig": "QJF4Aku5yz-miiug-wxTCo2aGEvrkdSCg3loXX3DtoL-jA6l0TGNOXJc7yde5iKBz3XlsUjlzw0jrCwrPEC-AQ"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:Q9NT68`\nname: `Teneurin-2`\nroot: `802bcd096f2a61665cda6a07fdce87b3d05320df6bd4ef9190a32f93e76ef915`\n\n## Facts\n- `uniprot:Q9NT68` is named `Teneurin-2`\n- `uniprot:Q9NT68` has length `2774`\n- `uniprot:Q9NT68` binds [`uniprot:Q9HAR2`](/wiki/uniprot:Q9HAR2)\n- `uniprot:Q9NT68` cites [`pmid:32358586`](/wiki/pmid:32358586)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 802bcd096f2a61665cda6a07fdce87b3d05320df6bd4ef9190a32f93e76ef915\nlicence: MIT\n"
+}
