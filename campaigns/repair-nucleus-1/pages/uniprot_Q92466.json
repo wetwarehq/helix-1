@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "DNA damage-binding protein 2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q92466.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:76b0ab6a247612317b177b4097b658cd4592b9e82a673cbde90ba244ab58d1a2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q92466"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "427"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q92466.json",
+        "field": "/sequence/length",
+        "digest": "sha256:42f25adecf47629878e89e31b2073d1af009c9c76f4140a06313af5e5950eabc"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q92466"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:49603"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41208896%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:7f9780de38585babcd4a8f93a20c75019cb6c44da52c82930c31be499bd74f03"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q92466",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "q5KcttG3se8igk488oBMEXsddgxh6cShYahAL7qKJM3RR7BHWIlDWWhGHfXd-XxTfTXmiJHr7IPsUQRzIyRYDw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41208896"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41208896%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:7f9780de38585babcd4a8f93a20c75019cb6c44da52c82930c31be499bd74f03"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q92466",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "_xYRrBInM2REhfx9K6yLLgdWQ6oopPv_Sfvlh0-sFXgTLq1Um4UxE3cUVoLz19huZxebFgl5_oV4GHFh18XoBA"
+        }
+      ]
+    }
+  ],
+  "root": "a229d56d22028557187924788048e98acbba9486aa804c80b4a9846ef7864982"
+}

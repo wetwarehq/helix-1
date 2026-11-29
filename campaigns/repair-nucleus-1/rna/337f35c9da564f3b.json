@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:Q92466",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "DNA damage-binding protein 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q92466.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:76b0ab6a247612317b177b4097b658cd4592b9e82a673cbde90ba244ab58d1a2"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q92466"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "427"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q92466.json",
+          "field": "/sequence/length",
+          "digest": "sha256:42f25adecf47629878e89e31b2073d1af009c9c76f4140a06313af5e5950eabc"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q92466"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "chebi:49603"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41208896%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:7f9780de38585babcd4a8f93a20c75019cb6c44da52c82930c31be499bd74f03"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q92466",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "q5KcttG3se8igk488oBMEXsddgxh6cShYahAL7qKJM3RR7BHWIlDWWhGHfXd-XxTfTXmiJHr7IPsUQRzIyRYDw"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:41208896"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41208896%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:7f9780de38585babcd4a8f93a20c75019cb6c44da52c82930c31be499bd74f03"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q92466",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "_xYRrBInM2REhfx9K6yLLgdWQ6oopPv_Sfvlh0-sFXgTLq1Um4UxE3cUVoLz19huZxebFgl5_oV4GHFh18XoBA"
+          }
+        ]
+      }
+    ],
+    "key": "3b96039d8cbb41c383685fcc4e4ea664",
+    "nonce": "f79ff28e61ee922f9f10ff2372b0276bcbdab60ce3b0f72590023b69b056e8f6",
+    "expires": "2026-11-29T05:57:40.692Z"
+  },
+  "status": 200,
+  "root": "a229d56d22028557187924788048e98acbba9486aa804c80b4a9846ef7864982",
+  "receipt": {
+    "success": true,
+    "transaction": "a229d56d22028557187924788048e98acbba9486aa804c80b4a9846ef7864982",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "bf3b9d907f9a7c29a33198a25155e24762453c04977247655abdd0dda583d8c1",
+            "id": "uniprot:Q92466",
+            "root": "a229d56d22028557187924788048e98acbba9486aa804c80b4a9846ef7864982",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:52:41.807Z"
+          },
+          "sig": "FSU6Qps3H1p9HyFAHzYYgjZFOpRYQUIxfQSP4PC8AH2gfDkDvbQBAIawmi82JUf1HL3jx1I_DnFh4hgg7uXkDw"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:Q92466`\nname: `DNA damage-binding protein 2`\nroot: `a229d56d22028557187924788048e98acbba9486aa804c80b4a9846ef7864982`\n\n## Facts\n- `uniprot:Q92466` is named `DNA damage-binding protein 2`\n- `uniprot:Q92466` has length `427`\n- `uniprot:Q92466` binds [`chebi:49603`](/wiki/chebi:49603)\n- `uniprot:Q92466` cites [`pmid:41208896`](/wiki/pmid:41208896)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: a229d56d22028557187924788048e98acbba9486aa804c80b4a9846ef7864982\nlicence: MIT\n"
+}
