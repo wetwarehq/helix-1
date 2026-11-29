@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:P10646",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Tissue factor pathway inhibitor"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P10646.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:791519fbd91453170c91576e29a5c8cd4fd7656dff087e14d9847385c12c50e4"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P10646"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "304"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P10646.json",
+          "field": "/sequence/length",
+          "digest": "sha256:d874e4e4a5df21173b0f83e313151f813bea4f488686efe670ae47f87c177595"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P10646"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:Q9Y251"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42794639%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:7316ef4b5170254de1cf4265b596340594c65b1fb187e94568384bee851fe1fe"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P10646",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "adsZUq7i4ZH87XR04xQrS8c4UxYBADCu2RJKABy-FO6NUonfMFCl8anXRSWSvcffoMs70qyIzok5XgZmQ5jNBA"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:42794639"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42794639%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:7316ef4b5170254de1cf4265b596340594c65b1fb187e94568384bee851fe1fe"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P10646",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "PgdrHOZZ2D_Yj0avu00-4mXldQ9X0Y34ep8inuw4-YpTq6HnzGB7dd3gon_5ldXPrvXtfHNh97C1_W6RGUwqAw"
+          }
+        ]
+      }
+    ],
+    "key": "41014f37ce02412797f913caac6ffbf8",
+    "nonce": "0bd60c20f5ec522b3ce5978f82979ed550365cd82ba80aee42693fad9b87c282",
+    "expires": "2026-11-29T07:24:14.898Z"
+  },
+  "status": 200,
+  "root": "c51d9c42e868f11d872c29d181fd7a2512e6a2d1e7a8c111a8f59b869da9d1cd",
+  "receipt": {
+    "success": true,
+    "transaction": "c51d9c42e868f11d872c29d181fd7a2512e6a2d1e7a8c111a8f59b869da9d1cd",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "98171a66c21841c67ee879f00e2f528d611b00dc606910140637772b31bc9859",
+            "id": "uniprot:P10646",
+            "root": "c51d9c42e868f11d872c29d181fd7a2512e6a2d1e7a8c111a8f59b869da9d1cd",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T07:19:21.787Z"
+          },
+          "sig": "G-gIBUphQXE9Vutk0YyenC6VOdg22Te88M-IW9el3MV3FqjQ9GNYPmQ8o3TjVT-kbBYod7Gv4DLomiG9LMfiCw"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:P10646`\nname: `Tissue factor pathway inhibitor`\nroot: `c51d9c42e868f11d872c29d181fd7a2512e6a2d1e7a8c111a8f59b869da9d1cd`\n\n## Facts\n- `uniprot:P10646` is named `Tissue factor pathway inhibitor`\n- `uniprot:P10646` has length `304`\n- `uniprot:P10646` binds [`uniprot:Q9Y251`](/wiki/uniprot:Q9Y251)\n- `uniprot:P10646` cites [`pmid:42794639`](/wiki/pmid:42794639)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: c51d9c42e868f11d872c29d181fd7a2512e6a2d1e7a8c111a8f59b869da9d1cd\nlicence: MIT\n"
+}
