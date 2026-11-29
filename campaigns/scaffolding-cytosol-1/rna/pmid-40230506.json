@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:40230506",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Claudin-11, a hypomyelinating leukodystrophy 22 (HLD22)-responsible protein, uniquely interacts with shroom-2 to change cell phenotypes."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40230506%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:95e267da126a1cb4f202746d5cbfe7d23f64dc718d597a16a4c5c04de7965437"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:40230506"
+      }
+    ],
+    "key": "a3c5c71093ab4cbe8553d8d950477bb1",
+    "nonce": "668468fd9739b90f952b009c7c56bf91460a90c178a1a410e35cfe2e480a238c",
+    "expires": "2026-11-29T05:17:27.827Z"
+  },
+  "status": 200,
+  "root": "32a9f46fa1869214d22a83d8d0194f4bbaf6a0477d60fa6a0bca115cfe0fc774",
+  "receipt": {
+    "success": true,
+    "transaction": "32a9f46fa1869214d22a83d8d0194f4bbaf6a0477d60fa6a0bca115cfe0fc774",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6f0631f035308cf4c8624565d868b9cd433f0017e13a6d0faa9d7b8a8c1e3737",
+            "id": "pmid:40230506",
+            "root": "32a9f46fa1869214d22a83d8d0194f4bbaf6a0477d60fa6a0bca115cfe0fc774",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:12:28.502Z"
+          },
+          "sig": "gmh1bTYsUWoNHwJ80AbqyyFDTg_pfKP6g7A4oVGcjjyQQOd1C6gMGgAozgTb76QUpaokJEhN9wqngSknwcsABA"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:40230506`\nname: `Claudin-11, a hypomyelinating leukodystrophy 22 (HLD22)-responsible protein, uniquely interacts with shroom-2 to change cell phenotypes.`\nroot: `32a9f46fa1869214d22a83d8d0194f4bbaf6a0477d60fa6a0bca115cfe0fc774`\n\n## Facts\n- `pmid:40230506` is named `Claudin-11, a hypomyelinating leukodystrophy 22 (HLD22)-responsible protein, uniquely interacts with shroom-2 to change cell phenotypes.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 32a9f46fa1869214d22a83d8d0194f4bbaf6a0477d60fa6a0bca115cfe0fc774\nlicence: MIT\n"
+}

@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Claudin-11, a hypomyelinating leukodystrophy 22 (HLD22)-responsible protein, uniquely interacts with shroom-2 to change cell phenotypes."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40230506%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:95e267da126a1cb4f202746d5cbfe7d23f64dc718d597a16a4c5c04de7965437"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40230506"
+    }
+  ],
+  "root": "32a9f46fa1869214d22a83d8d0194f4bbaf6a0477d60fa6a0bca115cfe0fc774"
+}
