@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Transcription factor ETV7"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9Y603.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:e6104b9edf676dc1efd9f24c4f0539bb0f1c158ac37770c3c813776de8191c75"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9Y603"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "341"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9Y603.json",
+        "field": "/sequence/length",
+        "digest": "sha256:524b2d27a1e7fbc3a1614fa661e2dcad68462352feeb8bf633deaccfb8aa84f3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9Y603"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P42345"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37779156%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:b338fa264234037045f55fadf288b8b5bd14803745b4f56ebdfb206d154cd319"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9Y603",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "GbxnBM4dtNr_K-dpgLGVB9Ua5hMU8Dxj3nS21iNN41HysAl-IjjtyZa5Oxh-oYS3V2V-IxltwaX2Ov0zLhD_Dg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:37779156"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37779156%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:b338fa264234037045f55fadf288b8b5bd14803745b4f56ebdfb206d154cd319"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9Y603",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "1vUcsNV2BIr3C5PpAchLxfqw1-6gePzRO44wLW8OmR56shnmZcgyTqfCx3PulSuyz6fgDXeAkwKiFmtb-G-gDA"
+        }
+      ]
+    }
+  ],
+  "root": "d26c7f53d0ea40c1114062a80fe216c108517c63adab6140dd2008e351290507"
+}
