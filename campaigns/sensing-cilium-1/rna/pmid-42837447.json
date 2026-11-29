@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:42837447",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "DNAAF19-RUVBL1/2 complex recruits multiple adaptors to promote dynein arm assembly."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42837447%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:7a596d77ffc3c30e854129eaad8903d8af53cd3d08f45b05201d3389d4aeee9b"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:42837447"
+      }
+    ],
+    "key": "31fe3f42128946f5b0825495595ab456",
+    "nonce": "45ac5110eb060799d9dc78eeb2f85abd4a04b1f8c1fce7ecb5fe2229ae4ab138",
+    "expires": "2026-11-29T07:49:23.417Z"
+  },
+  "status": 200,
+  "root": "cbeef4501c7b7513f3f21c10340a29b4169d9bf06b3f2de9aef5b8d06ba09d7d",
+  "receipt": {
+    "success": true,
+    "transaction": "cbeef4501c7b7513f3f21c10340a29b4169d9bf06b3f2de9aef5b8d06ba09d7d",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d4486ec4e01bc6565ecf229e97536c93f36865eac947e70c65dacafb1327a429",
+            "id": "pmid:42837447",
+            "root": "cbeef4501c7b7513f3f21c10340a29b4169d9bf06b3f2de9aef5b8d06ba09d7d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T07:44:27.371Z"
+          },
+          "sig": "fIegel_S_bxf8WdPg7676GJ6eXniQ00BAA4Tw_iHhz1ifVYXHKNzABUk3UZxs-I0JpdCciGzg3vmY2nRxW6JAA"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:42837447`\nname: `DNAAF19-RUVBL1/2 complex recruits multiple adaptors to promote dynein arm assembly.`\nroot: `cbeef4501c7b7513f3f21c10340a29b4169d9bf06b3f2de9aef5b8d06ba09d7d`\n\n## Facts\n- `pmid:42837447` is named `DNAAF19-RUVBL1/2 complex recruits multiple adaptors to promote dynein arm assembly.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: cbeef4501c7b7513f3f21c10340a29b4169d9bf06b3f2de9aef5b8d06ba09d7d\nlicence: MIT\n"
+}
