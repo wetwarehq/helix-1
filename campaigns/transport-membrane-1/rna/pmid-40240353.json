@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:40240353",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Cryo-EM of human P-glycoprotein reveals an intermediate occluded conformation during active drug transport."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40240353%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:cd3577c1c05d5d84d08e5738be3d9d61642a6b366dffc31e77e102157bb24c44"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:40240353"
+      }
+    ],
+    "key": "007fbe50b4e44768abd10c20b8146d15",
+    "nonce": "879af3544c0fb83b38257210bddc9a48b36740eaca1900595a4734258cb32701",
+    "expires": "2026-11-29T03:27:41.462Z"
+  },
+  "status": 200,
+  "root": "b3ac7b809aedf21e5b8d24ebdb944d8504182fefc7c2234dddce25f27ecb90f1",
+  "receipt": {
+    "success": true,
+    "transaction": "b3ac7b809aedf21e5b8d24ebdb944d8504182fefc7c2234dddce25f27ecb90f1",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "87681270e040d897ad97600de1d53079231b30b42ed5af79939705f8baca5e4c",
+            "id": "pmid:40240353",
+            "root": "b3ac7b809aedf21e5b8d24ebdb944d8504182fefc7c2234dddce25f27ecb90f1",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:22:42.188Z"
+          },
+          "sig": "TURDm5nEqPyCDmOCmy0r6advpWzc1Px8bwEQJqt24DJIdy0_Et6YaxRFT9DkDIZSj1R6HIzWajlHU-GnLoZzDg"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:40240353`\nname: `Cryo-EM of human P-glycoprotein reveals an intermediate occluded conformation during active drug transport.`\nroot: `b3ac7b809aedf21e5b8d24ebdb944d8504182fefc7c2234dddce25f27ecb90f1`\n\n## Facts\n- `pmid:40240353` is named `Cryo-EM of human P-glycoprotein reveals an intermediate occluded conformation during active drug transport.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: b3ac7b809aedf21e5b8d24ebdb944d8504182fefc7c2234dddce25f27ecb90f1\nlicence: MIT\n"
+}

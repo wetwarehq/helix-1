@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cryo-EM of human P-glycoprotein reveals an intermediate occluded conformation during active drug transport."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40240353%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:cd3577c1c05d5d84d08e5738be3d9d61642a6b366dffc31e77e102157bb24c44"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40240353"
+    }
+  ],
+  "root": "b3ac7b809aedf21e5b8d24ebdb944d8504182fefc7c2234dddce25f27ecb90f1"
+}
