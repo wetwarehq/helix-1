@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:42376816",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Multivalent interactions mediate SNAIL transcription factor stimulation of the nucleosome deacetylase activity of the CoREST complex."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42376816%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:51b64900e32f31035801f4677f43af1828b074aa2eddc9a64c863e6b28831d90"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:42376816"
+      }
+    ],
+    "key": "8db7ff0f29e940a9b97af12c56f33811",
+    "nonce": "82a0ab942348ba4b82a8eac7ff73f54ae1b35ed6cbe65e4c4e583c58d36e85af",
+    "expires": "2026-11-29T05:34:12.125Z"
+  },
+  "status": 200,
+  "root": "9ab4cde45f7700f993c74a8655d3874589a6e9b623eecf08c38fb9ccb70d412a",
+  "receipt": {
+    "success": true,
+    "transaction": "9ab4cde45f7700f993c74a8655d3874589a6e9b623eecf08c38fb9ccb70d412a",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "de4ca919c830c7db3a62bf83cb27dd847fe339d2377211c8767c019a192001a5",
+            "id": "pmid:42376816",
+            "root": "9ab4cde45f7700f993c74a8655d3874589a6e9b623eecf08c38fb9ccb70d412a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:29:12.868Z"
+          },
+          "sig": "PAXP24EGpcWsA2YYkdyTdmOUh1MWoSzXFlCkdLa0087jslGrERDsD3CP11MtR08VMsfuYWYoNGtJBHO5AZ08AA"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:42376816`\nname: `Multivalent interactions mediate SNAIL transcription factor stimulation of the nucleosome deacetylase activity of the CoREST complex.`\nroot: `9ab4cde45f7700f993c74a8655d3874589a6e9b623eecf08c38fb9ccb70d412a`\n\n## Facts\n- `pmid:42376816` is named `Multivalent interactions mediate SNAIL transcription factor stimulation of the nucleosome deacetylase activity of the CoREST complex.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 9ab4cde45f7700f993c74a8655d3874589a6e9b623eecf08c38fb9ccb70d412a\nlicence: MIT\n"
+}
