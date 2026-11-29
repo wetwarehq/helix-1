@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:38461189",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "STAP-2 facilitates insulin signaling through binding to CAP/c-Cbl and regulates adipocyte differentiation."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38461189%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:6042dd0e66f585ec96c176cb8dca2a18e1502f0ca6eb02854a2abb009528f1f7"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:38461189"
+      }
+    ],
+    "key": "ea10130b0d1845d8a84f929a32c33d00",
+    "nonce": "2412aeb0b12cc4d116c55aadde47d000c3062201c467bea6cc801e377f111878",
+    "expires": "2026-11-29T05:14:53.378Z"
+  },
+  "status": 200,
+  "root": "58a5b292423045f6e442d98cb2becf87fe5571a84d3eb3addd43800a5b40e7ee",
+  "receipt": {
+    "success": true,
+    "transaction": "58a5b292423045f6e442d98cb2becf87fe5571a84d3eb3addd43800a5b40e7ee",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7d0ad78ff8bde36697a5506ded4ef1b89e99b71494fdafca2a726405784a1397",
+            "id": "pmid:38461189",
+            "root": "58a5b292423045f6e442d98cb2becf87fe5571a84d3eb3addd43800a5b40e7ee",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:09:54.645Z"
+          },
+          "sig": "8tEl-waiFWblFm4JLpO7hYfOl12Qc0Zvnuxeg6i7YfKikdMfPb-FKsdBxbuheLrPuj04FoTXmIg9-1gwVJ2UAg"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:38461189`\nname: `STAP-2 facilitates insulin signaling through binding to CAP/c-Cbl and regulates adipocyte differentiation.`\nroot: `58a5b292423045f6e442d98cb2becf87fe5571a84d3eb3addd43800a5b40e7ee`\n\n## Facts\n- `pmid:38461189` is named `STAP-2 facilitates insulin signaling through binding to CAP/c-Cbl and regulates adipocyte differentiation.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 58a5b292423045f6e442d98cb2becf87fe5571a84d3eb3addd43800a5b40e7ee\nlicence: MIT\n"
+}

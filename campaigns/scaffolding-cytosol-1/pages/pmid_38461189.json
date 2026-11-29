@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "STAP-2 facilitates insulin signaling through binding to CAP/c-Cbl and regulates adipocyte differentiation."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38461189%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:6042dd0e66f585ec96c176cb8dca2a18e1502f0ca6eb02854a2abb009528f1f7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38461189"
+    }
+  ],
+  "root": "58a5b292423045f6e442d98cb2becf87fe5571a84d3eb3addd43800a5b40e7ee"
+}
