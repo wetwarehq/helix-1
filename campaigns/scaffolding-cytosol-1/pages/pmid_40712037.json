@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "DNA damage response pathway regulates Nrf2 in response to oxidative stress."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40712037%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:b35bdfe3f5e7b3460ac7b0e66426c96a17ddea397a50dbaed1e497cb9e45ccba"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40712037"
+    }
+  ],
+  "root": "49f3f92f63fa9bf16ae8fbfff9db70d296fb99a24dd27cf4ebda368c2858e23a"
+}

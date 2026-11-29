@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:40712037",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "DNA damage response pathway regulates Nrf2 in response to oxidative stress."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40712037%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:b35bdfe3f5e7b3460ac7b0e66426c96a17ddea397a50dbaed1e497cb9e45ccba"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:40712037"
+      }
+    ],
+    "key": "42d2f439d5754328ad5c5a3f42d2d77e",
+    "nonce": "5b1adeb6e456c3802f621adfe5f2e18a5b8626ed375645b0faa20b2f0629a452",
+    "expires": "2026-11-29T05:18:02.743Z"
+  },
+  "status": 200,
+  "root": "49f3f92f63fa9bf16ae8fbfff9db70d296fb99a24dd27cf4ebda368c2858e23a",
+  "receipt": {
+    "success": true,
+    "transaction": "49f3f92f63fa9bf16ae8fbfff9db70d296fb99a24dd27cf4ebda368c2858e23a",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ab08e7ad195e9d08eda31067ed0047f70260f1d65d33d94297bab7283ed2cfff",
+            "id": "pmid:40712037",
+            "root": "49f3f92f63fa9bf16ae8fbfff9db70d296fb99a24dd27cf4ebda368c2858e23a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:13:03.650Z"
+          },
+          "sig": "PegIIgxaby_ud5uRInzNzlrSMb12ND8D96FManOb9lEfD7do3nsTEk88CLO_yZKrBEpEiYNdnoPx5RWzmV6AAQ"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:40712037`\nname: `DNA damage response pathway regulates Nrf2 in response to oxidative stress.`\nroot: `49f3f92f63fa9bf16ae8fbfff9db70d296fb99a24dd27cf4ebda368c2858e23a`\n\n## Facts\n- `pmid:40712037` is named `DNA damage response pathway regulates Nrf2 in response to oxidative stress.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 49f3f92f63fa9bf16ae8fbfff9db70d296fb99a24dd27cf4ebda368c2858e23a\nlicence: MIT\n"
+}
