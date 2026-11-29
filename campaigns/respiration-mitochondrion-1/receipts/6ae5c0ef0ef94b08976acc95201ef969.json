@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:O95140",
+  "root": "7bfcedf59d31a8802a81bd78acde280f5801de7d0a1e3a398da0c4cdd0d03e34",
+  "receipt": {
+    "success": true,
+    "transaction": "7bfcedf59d31a8802a81bd78acde280f5801de7d0a1e3a398da0c4cdd0d03e34",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "0be476345d91f5889a112ed65527a2125608e6005f836e57fbb7b7381f027eb2",
+            "id": "uniprot:O95140",
+            "root": "7bfcedf59d31a8802a81bd78acde280f5801de7d0a1e3a398da0c4cdd0d03e34",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T06:32:17.159Z"
+          },
+          "sig": "6uD3xOqZjHEk4xTzBFGE48AwlRSm_iJo5ETsOYFp-OpcVCZ2efbgjIs0yLksqSWbaqUX9a2Fq2iKrbNoC_bxCA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Mitofusin-2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O95140.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:0751cf2ac7df4e2d11875e8a351764b24aa49808d1ea250a402a2e45330f56af"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O95140"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "757"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O95140.json",
+        "field": "/sequence/length",
+        "digest": "sha256:b6bc077d6675a7c8cc9e2fa5a08c86ba59b675d69af118052bb390c3cf11e5e0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O95140"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:O60260"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41039497%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:7fc2c8be0e335d522ab246d870c00c80b4f1cfb69199ca39a48b4074df5ca0a8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O95140",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "hVVwaSjwaD70dPHNj1PaK7rVl5rg3PLpl_HDjJDOsgT00BDCljjz3SDrNXDtDLwCX_dQBeGgY7nLcvYo4387DA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41039497"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41039497%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:7fc2c8be0e335d522ab246d870c00c80b4f1cfb69199ca39a48b4074df5ca0a8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O95140",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "GOmDKD63PgLDFPTMTWlcagcBEevwu9FCDy_79__050mFatXG1Ei8Jg9GePPG04VsiHisbsjt_Cb6T9ZTldwbAA"
+        }
+      ]
+    }
+  ]
+}
