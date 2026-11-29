@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural insights into the substrate uptake and inhibition of the human creatine transporter (hCRT)."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40892912%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:e049f54db72751f801dcf69dfb9bbe8b4a6692a3e1a44dab413af1aa495403ec"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40892912"
+    }
+  ],
+  "root": "ae215dde5ae0ca5724535db513185cb0ead1bcada5ef18563806f7318f1e2747"
+}
