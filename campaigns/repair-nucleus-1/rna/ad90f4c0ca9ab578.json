@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:O14497",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "AT-rich interactive domain-containing protein 1A"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/O14497.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:18d04a9f5173257a4a5fefd576677a147c62fdddf4323e754fa6e0c997bf3b5a"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:O14497"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "2285"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/O14497.json",
+          "field": "/sequence/length",
+          "digest": "sha256:d8f548dedc438e25dabc4184ee96adb398c5f8d23bb9c81a8509b28a90458e51"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:O14497"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:P35222"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42750032%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:14bb91bab6ad76fb7555c6158ddbb0bf2e340296365410e89e5ffa3452ef2dda"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:O14497",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "yLCm7lrErg4nlcRRtCsRKbcc1v6bU5DfxHg4gKCnK4Jop7E0z-qqyyyEX374YAl1pQILTUtr4UgVOV9J9lePBA"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:42750032"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42750032%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:14bb91bab6ad76fb7555c6158ddbb0bf2e340296365410e89e5ffa3452ef2dda"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:O14497",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "ew6v9pU0sJXH0biVQmjDcGxHhbvoKiV6UxeOULQyjhnAXi0IT_oR-nsBVUC8td4wjtC5WYQ9OFaBVxIw5UGDCg"
+          }
+        ]
+      }
+    ],
+    "key": "2fbd5489ae1e49ff9f9d3f7c81b25940",
+    "nonce": "a414d605b4b55c7baca54b0ebd83eddb65c592fb6312d6fc38a9e3a3b986fbb9",
+    "expires": "2026-11-29T05:51:36.395Z"
+  },
+  "status": 200,
+  "root": "f9f0d28f46ea7a5496679dfd380de692eaf5300c925eb9257fad0eccb229ee73",
+  "receipt": {
+    "success": true,
+    "transaction": "f9f0d28f46ea7a5496679dfd380de692eaf5300c925eb9257fad0eccb229ee73",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "44d5b5d72d46a86c20043579288501f3a2d68340c6484be872ba1f1ec7773d15",
+            "id": "uniprot:O14497",
+            "root": "f9f0d28f46ea7a5496679dfd380de692eaf5300c925eb9257fad0eccb229ee73",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:46:41.944Z"
+          },
+          "sig": "eJnpV9nKa3m_CDSLlGWly6Pc63_7qM9XugxhV6s_m0Qbsn1_nnAQcuEcy7266VsOAk0_jRhbzunC1aFXIo5VCg"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:O14497`\nname: `AT-rich interactive domain-containing protein 1A`\nroot: `f9f0d28f46ea7a5496679dfd380de692eaf5300c925eb9257fad0eccb229ee73`\n\n## Facts\n- `uniprot:O14497` is named `AT-rich interactive domain-containing protein 1A`\n- `uniprot:O14497` has length `2285`\n- `uniprot:O14497` binds [`uniprot:P35222`](/wiki/uniprot:P35222)\n- `uniprot:O14497` cites [`pmid:42750032`](/wiki/pmid:42750032)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: f9f0d28f46ea7a5496679dfd380de692eaf5300c925eb9257fad0eccb229ee73\nlicence: MIT\n"
+}
