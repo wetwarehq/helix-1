@@ -1,0 +1,83 @@
+{
+  "rna": {
+    "id": "uniprot:P00533",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "21494bf3fdfda76e0a6d2b68b467ec9e789e15ecd9b3ba916187c054c2a23348",
+    "append": [
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:Q9UHW5"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39893205%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:a595870bc2db577204fe765d6fab8a69f6b1522186ec1a8155231b69fcf24375"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P00533",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "plu06pl6mEDL_M7fGMQUVLwM19Ku7yNY0tgSRloCn7uohzkq9nnJYvT5IKOaxFdhvGWH1UCellotcHhnXeVmAg"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:39893205"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39893205%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:a595870bc2db577204fe765d6fab8a69f6b1522186ec1a8155231b69fcf24375"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P00533",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "GA8Wijntib5fw6ikBkFN_fC24DhEwrgeSQP22qpS6d-F27GBPmjNHnKatb92wsjr_tJa3s-jffUtL-FZbnUjDA"
+          }
+        ]
+      }
+    ],
+    "key": "f085ade17e4b44b2a7030ea17b4fbaf2",
+    "nonce": "011eb151c5ab258e9040cd2d0622c445690ffed1935b17e776a1e20f4e8103b4",
+    "expires": "2026-11-29T06:42:14.261Z"
+  },
+  "status": 200,
+  "root": "63f3b6e3246d95a129deb64b8c0df5eb9ad3ead47e2c24708ba9fe897ccf32df",
+  "receipt": {
+    "success": true,
+    "transaction": "63f3b6e3246d95a129deb64b8c0df5eb9ad3ead47e2c24708ba9fe897ccf32df",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7bfa306eb12362517ebc10f43144e28051805fb08f8331b7b761bda880f280d1",
+            "id": "uniprot:P00533",
+            "root": "63f3b6e3246d95a129deb64b8c0df5eb9ad3ead47e2c24708ba9fe897ccf32df",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T06:37:20.942Z"
+          },
+          "sig": "LJZ3lwXX4hPbg2cZZ7GTgIrqEpiNbj2rmiT2LneruVxh4Q1vdQnfm_PC-_V2-eZ885cj9AbymPnw9X31WTrHCA"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:P00533`\nname: `Epidermal growth factor receptor`\nroot: `63f3b6e3246d95a129deb64b8c0df5eb9ad3ead47e2c24708ba9fe897ccf32df`\n\n## Facts\n- `uniprot:P00533` is named `Epidermal growth factor receptor`\n- `uniprot:P00533` has length `1210`\n- `uniprot:P00533` binds [`uniprot:P62993`](/wiki/uniprot:P62993)\n- `uniprot:P00533` binds [`uniprot:P27701`](/wiki/uniprot:P27701)\n- `uniprot:P00533` cites [`pmid:42018692`](/wiki/pmid:42018692)\n- `uniprot:P00533` cites [`pmid:42128630`](/wiki/pmid:42128630)\n- `uniprot:P00533` binds [`uniprot:Q9UHW5`](/wiki/uniprot:Q9UHW5)\n- `uniprot:P00533` cites [`pmid:39893205`](/wiki/pmid:39893205)\n\n## Hypotheses (not evidence)\n- `uniprot:P00533` binds [`uniprot:P01133`](/wiki/uniprot:P01133)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 63f3b6e3246d95a129deb64b8c0df5eb9ad3ead47e2c24708ba9fe897ccf32df\nlicence: MIT\n"
+}
