@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41550929",
+  "root": "e45a590c74f0c6ee09359b919e1072e61f2baa5c1cf230e00c07e9cbddec2113",
+  "receipt": {
+    "success": true,
+    "transaction": "e45a590c74f0c6ee09359b919e1072e61f2baa5c1cf230e00c07e9cbddec2113",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d7b2b5669562e4f09e8c6e7ad8e299ae0ab0c269ac9dba43761211f79b2ec3c5",
+            "id": "pmid:41550929",
+            "root": "e45a590c74f0c6ee09359b919e1072e61f2baa5c1cf230e00c07e9cbddec2113",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:14:00.179Z"
+          },
+          "sig": "wKdxex2dDKB1fZHaByAiVRNryNr4Nmw6nm9dXZU9U7F_I7JCgI_-9y7LL4CgCz-ZYDzhX6Gghm-gfL9J7l72Dw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "STING activation by teniposide: a potential direct mechanism beyond cGAS stimulation."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41550929%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:8879c105027ddae6984105971600a60b2453981b818e641c4f37c81dfb0eba85"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41550929"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "STING activation by teniposide: a potential direct mechanism beyond cGAS stimulation."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41550929%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:8879c105027ddae6984105971600a60b2453981b818e641c4f37c81dfb0eba85"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41550929"
+    }
+  ],
+  "root": "e45a590c74f0c6ee09359b919e1072e61f2baa5c1cf230e00c07e9cbddec2113"
+}
