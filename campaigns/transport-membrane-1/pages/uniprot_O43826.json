@@ -1,0 +1,106 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Glucose-6-phosphate exchanger SLC37A4"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O43826.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:f2afc127251a1672e0eaddc5268babb29e947ada22e33ab0d8b71a19ba5b15b9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O43826"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "429"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O43826.json",
+        "field": "/sequence/length",
+        "digest": "sha256:2d1007980f49215311f7f1012e84f99b801eb5daeca04dedea3ada41cc45353b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O43826"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:16112"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41616054%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:213061ce9c72da81e3e5f1d11cbd2bf94273d1008bd36f5b291cd28e6d905314"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O43826",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "znADi4P1CDoVywO8VPD-X5qZbGl9tMEPeewJj0LtFPwYQLcpdw6w6KB-0Ty0VJPzDIlpDqhFq_WMOUNWf3_DCw"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:26020"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41616054%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:213061ce9c72da81e3e5f1d11cbd2bf94273d1008bd36f5b291cd28e6d905314"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O43826",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "KmRqb2YUsx0O0jmY-HGeEsxsMdEIqCiDNsyT_ACXpd_fbjD-OzoBYS4SoEE66Q8KJjhMESH298if-PgwLdP4Bg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41616054"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41616054%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:213061ce9c72da81e3e5f1d11cbd2bf94273d1008bd36f5b291cd28e6d905314"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O43826",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "yPAF8Au3ZstmASP3VgzJ9uYGeu_AIdi2GXBX1uXoollNcNKz6C3rxvp9bftvjQSWc35npI30-RBpknoKhmpoAA"
+        }
+      ]
+    }
+  ],
+  "root": "37db37d562b45140a044b3abaa9c9f586fad1d906918aca800a5c4925de29970"
+}
