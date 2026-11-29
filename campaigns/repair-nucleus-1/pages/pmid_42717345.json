@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Targeting E3 ubiquitin ligases: Mechanistic breakthroughs and novel clinical translation pathways for tumor radioimmunotherapy."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42717345%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:7899b367e453e5f84ee4c481b6d34c81715e98d9783327ad05f5b080496bc1a4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42717345"
+    }
+  ],
+  "root": "6eb4ebcf92bd02a328b9b6161145f934bc5d8cb50d6b3d8c2d743a3d3eb63ab6"
+}
