@@ -179,10 +179,17 @@ class Run:
         f = self.m["frontier"]
         return f.get("locationTerm", f["compartment"]), f.get("keyword")
 
+    CUES = re.compile(r"\b(binds? to|binding to|bound to|interacts? with|in complex with|complexed with)\b", re.I)
+
     def distil(self, paper, text, n):
         cache = self.dir / "lanes" / "sense" / "distil" / f"{paper['pmid']}.json"
         if cache.exists():
             return json.loads(cache.read_text())
+        if not self.CUES.search(text):
+            cache.parent.mkdir(parents=True, exist_ok=True)
+            cache.write_text("[]")
+            self.log("sense", "skip", pmid=paper["pmid"], why="no binding sentence")
+            return []
         f = self.m["frontier"]
         sys_ = self.DISTIL.format(n=n, function=f["function"], compartment=f["compartment"],
                                   subjectIs=f.get("subjectIs", "a cell-membrane receptor"))
