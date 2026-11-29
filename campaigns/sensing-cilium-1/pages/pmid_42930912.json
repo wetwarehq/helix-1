@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "BRD10 Regulates DZIP1 Localization at the Primary Cilium During Mitral Valvulogenesis."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42930912%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:0738dff4a61e6fd91d337fa59ce2592cc5cd8d324bfd6e24dcdc112782c1083a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42930912"
+    }
+  ],
+  "root": "8ba20c5c673f6f29d4b6b6993c18bddcd120e09f5bd8105da7744b1bf1889b78"
+}
