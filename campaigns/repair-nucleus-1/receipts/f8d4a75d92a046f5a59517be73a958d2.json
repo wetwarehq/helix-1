@@ -1,0 +1,44 @@
+{
+  "page": "pmid:42472105",
+  "root": "c2601860eaa3138e5fbf94066c3bf9aa1332403e1870a8fd6ede2ed9000e205f",
+  "receipt": {
+    "success": true,
+    "transaction": "c2601860eaa3138e5fbf94066c3bf9aa1332403e1870a8fd6ede2ed9000e205f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "514c8ac9a9b62e22e2277d6795920e17864e13c14d59fa8a83e64177f374e4f4",
+            "id": "pmid:42472105",
+            "root": "c2601860eaa3138e5fbf94066c3bf9aa1332403e1870a8fd6ede2ed9000e205f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:56:19.883Z"
+          },
+          "sig": "sAbYNJQ33LRpVBoQJglcqtFG1-4ZUA6fJVG4aGdeH7wX-ut_tXNDh2X8M-YwzLxRjRQeAn8cCFykyeP3IF0-DA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "KAT8-mediated epigenetic modifications: Physiological functions, heterogeneity in disease, and advances in targeted development."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42472105%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:dad20d2482f2be573397e9fade164376f561f64503e06dc35ae6b58fea00b015"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42472105"
+    }
+  ]
+}

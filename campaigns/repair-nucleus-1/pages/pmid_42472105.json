@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "KAT8-mediated epigenetic modifications: Physiological functions, heterogeneity in disease, and advances in targeted development."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42472105%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:dad20d2482f2be573397e9fade164376f561f64503e06dc35ae6b58fea00b015"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42472105"
+    }
+  ],
+  "root": "c2601860eaa3138e5fbf94066c3bf9aa1332403e1870a8fd6ede2ed9000e205f"
+}
