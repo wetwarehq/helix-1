@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:Q9NRF2",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "SH2B adapter protein 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9NRF2.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:9b445dff976a28c3aee18c796c8631d0212ca0d2e4ba3713a3eeb005cc4f9e16"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9NRF2"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "756"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9NRF2.json",
+          "field": "/sequence/length",
+          "digest": "sha256:a7f0b84de7a450eaf6ffab449cb0f141b69eb701ffb455f375c3dae4277b25c1"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9NRF2"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:P35568"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41410190%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:f011554d27046682f0f26b7131e0a2ca0f4522ec44a9288fe6d8e8f54af655e1"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9NRF2",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "H8i2qmnNEEMT9kHAnnOzMYadoct8cIRzWDxcPHrzpesJaoax5hy-BApRrKlX-_JhivXb-nClaL1TbBHM7sWrAg"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:41410190"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41410190%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:f011554d27046682f0f26b7131e0a2ca0f4522ec44a9288fe6d8e8f54af655e1"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9NRF2",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "YsFemSFDdmiLXFdRSAT7IJTBV0apaeLc2oJhHJCv97-t9kd8OdElk8h_n4MASAej9PvtumGvis3JntUkT5YkCw"
+          }
+        ]
+      }
+    ],
+    "key": "7ae2bf271b69470390d7a38c014214cf",
+    "nonce": "05e4ca4d8fd05c528ed7c6c3ef36fc0a06164ff70fb764b5cfe9cc2602a803e5",
+    "expires": "2026-11-29T05:12:50.304Z"
+  },
+  "status": 200,
+  "root": "b702e5e905ec27b885a7a51be5d08d002ffd7dffe517a0ac862833efb9392e91",
+  "receipt": {
+    "success": true,
+    "transaction": "b702e5e905ec27b885a7a51be5d08d002ffd7dffe517a0ac862833efb9392e91",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c01fc9b2c57be9697968ab6f51d0da57eb24bb9f114607817562d8dbfa10e298",
+            "id": "uniprot:Q9NRF2",
+            "root": "b702e5e905ec27b885a7a51be5d08d002ffd7dffe517a0ac862833efb9392e91",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:07:51.305Z"
+          },
+          "sig": "iVMPF04nBGtii-Q92OuJHKPFQZps59OwHWZhJZgfqnMCO0FXGW45_Hz5HIT8MukTP6VPRlayGDki7wcMbda8AA"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:Q9NRF2`\nname: `SH2B adapter protein 1`\nroot: `b702e5e905ec27b885a7a51be5d08d002ffd7dffe517a0ac862833efb9392e91`\n\n## Facts\n- `uniprot:Q9NRF2` is named `SH2B adapter protein 1`\n- `uniprot:Q9NRF2` has length `756`\n- `uniprot:Q9NRF2` binds [`uniprot:P35568`](/wiki/uniprot:P35568)\n- `uniprot:Q9NRF2` cites [`pmid:41410190`](/wiki/pmid:41410190)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: b702e5e905ec27b885a7a51be5d08d002ffd7dffe517a0ac862833efb9392e91\nlicence: MIT\n"
+}
