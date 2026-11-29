@@ -1,0 +1,106 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Glutamate receptor 2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P42262.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:727827385ff703811fd7d4ba699e286ccbc204ecf831009d406468b4ccd12032"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P42262"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "883"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P42262.json",
+        "field": "/sequence/length",
+        "digest": "sha256:3055e0d8130c7a197bc6e020afe9bea1edef31f33b720cc326dd404d8e3f82d5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P42262"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q6UXU4"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42830315%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:bcad659cb072735dfc59576ebb7aa8721f908f09d3721abbd2943726a03b863b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P42262",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "RZKKa38afOfXTNai1Z_h0nOHWTsOASEMRM9dztml9JfGvlWtG6GuU6RrEa0SfjNi_3GVQq1kZmWBJgsfAYHcCQ"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9UF02"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42830315%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:bcad659cb072735dfc59576ebb7aa8721f908f09d3721abbd2943726a03b863b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P42262",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Pa0cYfqmSO8VjF---F_GtwZEcOt2pIsCf5oSIopknui0BlqzhAJnn-NZOthmtn1ZD-cUD7QnWiPWyQMLBOc1CQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:42830315"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42830315%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:bcad659cb072735dfc59576ebb7aa8721f908f09d3721abbd2943726a03b863b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P42262",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "OsskKNqpeDnsV_2Oi30G6LfDi2IDES7qYOSsbxLHtuMnNSpAVwlq2WJQTFGlAu4jQd_1iFrofwWx5H-dgeBEBg"
+        }
+      ]
+    }
+  ],
+  "root": "3bbdb32806e5e42c8389b542f816d4bf19c5ee8034196a48a555c178ac8e002a"
+}

@@ -1,0 +1,138 @@
+{
+  "rna": {
+    "id": "uniprot:P42262",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Glutamate receptor 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P42262.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:727827385ff703811fd7d4ba699e286ccbc204ecf831009d406468b4ccd12032"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P42262"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "883"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P42262.json",
+          "field": "/sequence/length",
+          "digest": "sha256:3055e0d8130c7a197bc6e020afe9bea1edef31f33b720cc326dd404d8e3f82d5"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P42262"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:Q6UXU4"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42830315%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:bcad659cb072735dfc59576ebb7aa8721f908f09d3721abbd2943726a03b863b"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P42262",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "RZKKa38afOfXTNai1Z_h0nOHWTsOASEMRM9dztml9JfGvlWtG6GuU6RrEa0SfjNi_3GVQq1kZmWBJgsfAYHcCQ"
+          }
+        ]
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:Q9UF02"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42830315%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:bcad659cb072735dfc59576ebb7aa8721f908f09d3721abbd2943726a03b863b"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P42262",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "Pa0cYfqmSO8VjF---F_GtwZEcOt2pIsCf5oSIopknui0BlqzhAJnn-NZOthmtn1ZD-cUD7QnWiPWyQMLBOc1CQ"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:42830315"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42830315%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:bcad659cb072735dfc59576ebb7aa8721f908f09d3721abbd2943726a03b863b"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P42262",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "OsskKNqpeDnsV_2Oi30G6LfDi2IDES7qYOSsbxLHtuMnNSpAVwlq2WJQTFGlAu4jQd_1iFrofwWx5H-dgeBEBg"
+          }
+        ]
+      }
+    ],
+    "key": "0991c3f94ccb452e8cbf13fc85ba1109",
+    "nonce": "168a4f55105024be281c6403c6ef619a81da443f4acfd52e7b50c013be04e32a",
+    "expires": "2026-11-29T03:05:30.300Z"
+  },
+  "status": 200,
+  "root": "3bbdb32806e5e42c8389b542f816d4bf19c5ee8034196a48a555c178ac8e002a",
+  "receipt": {
+    "success": true,
+    "transaction": "3bbdb32806e5e42c8389b542f816d4bf19c5ee8034196a48a555c178ac8e002a",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "4694d8efa62635337f443c9c6d9f2d61d0a796f0afeb48f26489dd772f72fa65",
+            "id": "uniprot:P42262",
+            "root": "3bbdb32806e5e42c8389b542f816d4bf19c5ee8034196a48a555c178ac8e002a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:00:39.093Z"
+          },
+          "sig": "HUvtiGt_NOgQtyhA8V0xefYwRIhtkpqCZ3vGdwucjlrAnR1JgPurBUVmJkdQ2LWA3jeNcBp-hVNqVCTPQvkzAQ"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:P42262`\nname: `Glutamate receptor 2`\nroot: `3bbdb32806e5e42c8389b542f816d4bf19c5ee8034196a48a555c178ac8e002a`\n\n## Facts\n- `uniprot:P42262` is named `Glutamate receptor 2`\n- `uniprot:P42262` has length `883`\n- `uniprot:P42262` binds [`uniprot:Q6UXU4`](/wiki/uniprot:Q6UXU4)\n- `uniprot:P42262` binds [`uniprot:Q9UF02`](/wiki/uniprot:Q9UF02)\n- `uniprot:P42262` cites [`pmid:42830315`](/wiki/pmid:42830315)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 3bbdb32806e5e42c8389b542f816d4bf19c5ee8034196a48a555c178ac8e002a\nlicence: MIT\n"
+}
