@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:Q5VTR2",
+  "root": "c0c82780be63af4039355b751afd7c9cf9a2bd19271b658d28d82d49eb0ca5ab",
+  "receipt": {
+    "success": true,
+    "transaction": "c0c82780be63af4039355b751afd7c9cf9a2bd19271b658d28d82d49eb0ca5ab",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5c3fe014b08445a53c8606cf428c367bebfb7501dc6563ee52f74879a5649e67",
+            "id": "uniprot:Q5VTR2",
+            "root": "c0c82780be63af4039355b751afd7c9cf9a2bd19271b658d28d82d49eb0ca5ab",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:51:40.371Z"
+          },
+          "sig": "5U4l9mQmUjEvD2rFQ2AUp2kER_D-2hCqVSfVxmfO0GiMyu9v9PltXFaJb2AbYl4MacPluPxR2wCf3vFU9E89BA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "E3 ubiquitin-protein ligase BRE1A"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q5VTR2.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:844cdf3754fc8cbb67c287c2411d3ffc3cc405055496358a0147657192daa49b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q5VTR2"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "975"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q5VTR2.json",
+        "field": "/sequence/length",
+        "digest": "sha256:0aa598c735f77296910c9b61658e9411d38061dc817b9e35b5ea4867d83f7603"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q5VTR2"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:O75150"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41533567%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:dbd193610e38de9d69d22edc4c5647286c7126e97fb504890115ef784cfbcea5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q5VTR2",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "2gEbrsyv7dF_nHjVIliVjWkHvdNOsrXUgyzhdchXrLHAIS378HepOqTjcIMR6MjxRFVGP7KH_1QJMd9DHW6jCA"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9BTA9"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41533567%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:dbd193610e38de9d69d22edc4c5647286c7126e97fb504890115ef784cfbcea5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q5VTR2",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "fLvolsj4aNM14t0hhWVIqO5Vyvrpay9uLbs14ThizsREAMSfQI3tmh5pMPA5mbdPH-8VwprqVNiWcvKS4C_bCQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41533567"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41533567%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:dbd193610e38de9d69d22edc4c5647286c7126e97fb504890115ef784cfbcea5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q5VTR2",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "VM6DePUPTJIdZzjV2LGo3v6HFXvjnM99EhCx6TXdEdBFXJX4tIw10HbJj759bbQYWoJmUj_VooJbsVKQZamDDg"
+        }
+      ]
+    }
+  ]
+}
