@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37253806",
+  "root": "857f9eb1dff2853502e18a642929fab6c8947cc47dfcf772908bd886f34b0952",
+  "receipt": {
+    "success": true,
+    "transaction": "857f9eb1dff2853502e18a642929fab6c8947cc47dfcf772908bd886f34b0952",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "630f8b7d388f2a54806b4ef9583756c0844b1fed3981b3b3b2a08cdf99b1f65b",
+            "id": "pmid:37253806",
+            "root": "857f9eb1dff2853502e18a642929fab6c8947cc47dfcf772908bd886f34b0952",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T04:06:18.452Z"
+          },
+          "sig": "JqkoPYJ0nEMHcUcgm_yqY55q8ijJB3T0QupJ0PrN2Y2tPUt4RgEvW03jJL5Hkwvl4Q2LOZ0fKoxPgqmaBruQCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Tumor cell-intrinsic and tumor microenvironmental conditions co-determine signaling by the glycoimmune checkpoint receptor Siglec-7."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37253806%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:a9e5fca8e65bbf541765fd42fc8c5bca33dbbb57889d08ebe9df86a42ab63cab"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37253806"
+    }
+  ]
+}
