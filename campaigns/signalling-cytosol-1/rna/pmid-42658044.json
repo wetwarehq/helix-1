@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:42658044",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "The non-canonical CDK2 activator SPY1 uses separable mechanisms to activate phosphorylated and unphosphorylated CDK2."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42658044%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:63e1f2835fab7326a4495b03a14fc6d84d84216d485ecb4085c4e9c59f9edfd2"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:42658044"
+      }
+    ],
+    "key": "8a7c81ca6e4e44b6960919f78bb06ede",
+    "nonce": "6fa2bc4df254d02f3f48c8f2be2f78702601c437b237d0730db0ad4c9b8bdce2",
+    "expires": "2026-11-29T04:37:21.456Z"
+  },
+  "status": 200,
+  "root": "94738396287ec26e028b5dad8c190508f2abe34cc24aa511f40bf805d4b60df9",
+  "receipt": {
+    "success": true,
+    "transaction": "94738396287ec26e028b5dad8c190508f2abe34cc24aa511f40bf805d4b60df9",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "981ee2aa1944b0f902990e129b569327caeadf96bca94350c5d903a537d47ded",
+            "id": "pmid:42658044",
+            "root": "94738396287ec26e028b5dad8c190508f2abe34cc24aa511f40bf805d4b60df9",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T04:32:22.145Z"
+          },
+          "sig": "W5axuZt3urQv46fr6-ugBzbM2aLdRpgaJDOBagFrYOe0YenYXOId76SI-1HpVyuxTqwbtGdm6QkUYlJ7t-agCw"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:42658044`\nname: `The non-canonical CDK2 activator SPY1 uses separable mechanisms to activate phosphorylated and unphosphorylated CDK2.`\nroot: `94738396287ec26e028b5dad8c190508f2abe34cc24aa511f40bf805d4b60df9`\n\n## Facts\n- `pmid:42658044` is named `The non-canonical CDK2 activator SPY1 uses separable mechanisms to activate phosphorylated and unphosphorylated CDK2.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 94738396287ec26e028b5dad8c190508f2abe34cc24aa511f40bf805d4b60df9\nlicence: MIT\n"
+}

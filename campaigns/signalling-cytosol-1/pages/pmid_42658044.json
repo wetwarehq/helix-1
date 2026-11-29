@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The non-canonical CDK2 activator SPY1 uses separable mechanisms to activate phosphorylated and unphosphorylated CDK2."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42658044%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:63e1f2835fab7326a4495b03a14fc6d84d84216d485ecb4085c4e9c59f9edfd2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42658044"
+    }
+  ],
+  "root": "94738396287ec26e028b5dad8c190508f2abe34cc24aa511f40bf805d4b60df9"
+}
