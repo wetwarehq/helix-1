@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "DLD",
+    "partner_kind": "protein",
+    "partner": "AARS2",
+    "sentence": "Direct interaction between DLD and AARS2 was further confirmed by reciprocal GST pull-down assays using purified proteins (Figure 2G,H)."
+  },
+  {
+    "receptor_gene": "DLD",
+    "partner_kind": "protein",
+    "partner": "SIRT5",
+    "sentence": "GST pull-down assays further demonstrated direct binding between DLD and SIRT5 in vitro, and the catalytically inactive SIRT5 H158Y mutant retained DLD-binding capacity comparable to WT SIRT5 (Figure 5E,F), indicating that substrate recognition occurs independently of catalytic activity."
+  }
+]

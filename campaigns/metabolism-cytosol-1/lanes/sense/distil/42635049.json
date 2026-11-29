@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "NDUFS1",
+    "partner_kind": "protein",
+    "partner": "USP10",
+    "sentence": "Co-IP experiments confirmed the interaction between USP10 and NDUFS1 ( Figure 5, D and E )."
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "HSD17B4",
+    "partner_kind": "protein",
+    "partner": "SPOP",
+    "sentence": "The reason for the inhibition of HSD17B4: a mutation in Speckle type BTB/POZ protein (SPOP), which can bind to an SBC motif 315 RATST 319 in HSD17B4 and promote the stabilization of this protein, disrupts the interaction between SPOP-HSD17B4 and leads to the HSD17B4 protein destruction [111]."
+  },
+  {
+    "receptor_gene": "HSD17B4",
+    "partner_kind": "chemical",
+    "partner": "Triton X-100",
+    "sentence": "The crystal structure of the SCP-2-like domain (residues 618\u2013736) from human HSD17B4 was resolved at 1.75 \u00c5 resolution, in complex with Triton X-100, a lipid molecule analog."
+  },
+  {
+    "receptor_gene": "HSD17B4",
+    "partner_kind": "chemical",
+    "partner": "VK2",
+    "sentence": "By assessing VK2\u2019s effect on HCC cell proliferation driven by HSD17B4 and its impact on key signaling pathways such as STAT3, AKT, and MEK/ERK, it was found that VK2 interacts with HSD17B4 without changing its expression levels."
+  }
+]

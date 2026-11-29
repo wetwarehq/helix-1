@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "UGGT1",
+    "partner_kind": "protein",
+    "partner": "SELENOF",
+    "sentence": "In a control experiment, UGGT1 and SEP15 were overexpressed in HEK cells, and a UGGT1 pull-down brought down SEP15 as well."
+  }
+]

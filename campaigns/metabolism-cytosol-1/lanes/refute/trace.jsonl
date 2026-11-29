@@ -1,0 +1,5 @@
+{"claim": ["uniprot:P15559", "binds", "chebi:85990"], "kind": "predict", "pmid": "41838958", "rule": "all 3 candidate reads stated, no baseline read stated, gap >= 0.5", "t": "2026-11-29T07:28:00Z"}
+{"baseline": [false, false, false], "candidate": [true, true, true], "decoy": "glucagon", "kind": "verdict", "metric": 1.0, "object": "chebi:85990", "pmid": "41838958", "subject": "uniprot:P15559", "t": "2026-11-29T07:28:05Z", "verdict": "Corroborated"}
+{"claim": ["uniprot:P15559", "binds", "uniprot:Q16665"], "kind": "predict", "pmid": "42571403", "rule": "all 3 candidate reads stated, no baseline read stated, gap >= 0.5", "t": "2026-11-29T07:28:05Z"}
+{"baseline": [false, false, false], "candidate": [true, true, true], "decoy": "dopamine", "kind": "verdict", "metric": 1.0, "object": "uniprot:Q16665", "pmid": "42571403", "subject": "uniprot:P15559", "t": "2026-11-29T07:28:10Z", "verdict": "Corroborated"}
+{"body": "{\"code\":\"bad_predicate\",\"id\":\"uniprot:P15559\"}", "kind": "transcribe", "page": "uniprot:P15559", "status": 400, "t": "2026-11-29T07:28:28Z"}

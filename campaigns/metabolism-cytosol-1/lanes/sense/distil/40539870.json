@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "SCCPDH",
+    "partner_kind": "chemical",
+    "partner": "VU439",
+    "sentence": "TMR and Myc bands colocalized at \u223c45 kDa, confirming direct VU439 labeling of SCCPDH."
+  },
+  {
+    "receptor_gene": "SCCPDH",
+    "partner_kind": "chemical",
+    "partner": "VX-445",
+    "sentence": "Addition of VX-445 in 5 or 10-fold excess decreased enrichment of SCCPDH by 50 or 70%, respectively, indicating that excess VX-445 outcompetes VU439 binding to SCCPDH."
+  }
+]

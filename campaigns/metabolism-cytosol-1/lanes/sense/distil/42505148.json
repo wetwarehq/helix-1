@@ -1,0 +1,32 @@
+[
+  {
+    "receptor_gene": "BLVRB",
+    "partner_kind": "chemical",
+    "partner": "NADP+",
+    "sentence": "Ternary crystal structures of BLVRB/NADP + /BCT2066 (PDB 13EA ), BLVRB/NADP + /BCT2104 (PDB 13DZ ), and BLVRB/NADP + /BCT2109 (PDB 13EB ) were determined at 1.7 \u00c5, 1.7 \u00c5, and 1.8 \u00c5, respectively ( Table S1 provides crystallographic refinement characteristics)."
+  },
+  {
+    "receptor_gene": "BLVRB",
+    "partner_kind": "chemical",
+    "partner": "BCT2066",
+    "sentence": "Ternary crystal structures of BLVRB/NADP + /BCT2066 (PDB 13EA ), BLVRB/NADP + /BCT2104 (PDB 13DZ ), and BLVRB/NADP + /BCT2109 (PDB 13EB ) were determined at 1.7 \u00c5, 1.7 \u00c5, and 1.8 \u00c5, respectively ( Table S1 provides crystallographic refinement characteristics)."
+  },
+  {
+    "receptor_gene": "BLVRB",
+    "partner_kind": "chemical",
+    "partner": "BCT2104",
+    "sentence": "Ternary crystal structures of BLVRB/NADP + /BCT2066 (PDB 13EA ), BLVRB/NADP + /BCT2104 (PDB 13DZ ), and BLVRB/NADP + /BCT2109 (PDB 13EB ) were determined at 1.7 \u00c5, 1.7 \u00c5, and 1.8 \u00c5, respectively ( Table S1 provides crystallographic refinement characteristics)."
+  },
+  {
+    "receptor_gene": "BLVRB",
+    "partner_kind": "chemical",
+    "partner": "BCT2109",
+    "sentence": "Ternary crystal structures of BLVRB/NADP + /BCT2066 (PDB 13EA ), BLVRB/NADP + /BCT2104 (PDB 13DZ ), and BLVRB/NADP + /BCT2109 (PDB 13EB ) were determined at 1.7 \u00c5, 1.7 \u00c5, and 1.8 \u00c5, respectively ( Table S1 provides crystallographic refinement characteristics)."
+  },
+  {
+    "receptor_gene": "BLVRB",
+    "partner_kind": "chemical",
+    "partner": "BCT2029_BODIPY acceptor ligands",
+    "sentence": "These data provide structural confirmation for direct BLVRB active site binding and target engagement specificity using BCT2029_BODIPY acceptor ligands."
+  }
+]
