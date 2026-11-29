@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "C2",
+    "partner_kind": "protein",
+    "partner": "C4A",
+    "sentence": "Contacts between C2 and C4b in the proconvertase are observed between the C2-CCP1 and C4b-C345C domains, between C2 CCP2-3 and C4b MG2, MG6-7 and CUB, and between C2 VWA and C4b C345C (Supplementary Fig. 4a )."
+  },
+  {
+    "receptor_gene": "C2",
+    "partner_kind": "protein",
+    "partner": "C3",
+    "sentence": "The MG3 domain of C3 interacts with residues of loop A (Lys485), loop B (Leu517, Arg519) and loop E (Trp529) of the C2b SP domain (Fig. 4f )."
+  }
+]

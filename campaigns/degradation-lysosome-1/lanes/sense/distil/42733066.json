@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "USP5",
+    "partner_kind": "protein",
+    "partner": "SDE2",
+    "sentence": "Among the constructs tested, SDE2 UBL bound to USP5 C335A with the highest affinity ( K d = 1.67 \u00b1 0.62 \u00b5M, Fig. 5B ), consistent with the presence of a specific recognition interface."
+  },
+  {
+    "receptor_gene": "USP5",
+    "partner_kind": "protein",
+    "partner": "SDE2",
+    "sentence": "Consistent with the ITC data, SDE2 UBL showed robust binding to USP5 C335A while SDE2 FL and SDE2 CT exhibited no appreciable interaction (Supplementary Fig. 14 )."
+  }
+]

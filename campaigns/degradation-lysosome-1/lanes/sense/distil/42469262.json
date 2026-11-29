@@ -1,0 +1,32 @@
+[
+  {
+    "receptor_gene": "USP16",
+    "partner_kind": "protein",
+    "partner": "UBC",
+    "sentence": "Full-length USP16 interacted with Ub with a K D of 21.5 \u03bcM, similar to the enzyme in the blocked state ( K D = 23.8 \u03bcM), and the isolated ZnF-UBP domain ( K D = 18.7 \u03bcM, see above) (Fig. 4c and Supplementary Fig. 4d )."
+  },
+  {
+    "receptor_gene": "USP5",
+    "partner_kind": "protein",
+    "partner": "UBC",
+    "sentence": "The ZnF-UBP domain of USP5 binds not only the Ub C-terminus but also makes secondary contacts (Fig. 1b )."
+  },
+  {
+    "receptor_gene": "USP16",
+    "partner_kind": "protein",
+    "partner": "FAU",
+    "sentence": "We performed SPR and FP assays with Fubi and histone H4 peptides which showed clear binding of both to the ZnF-UBP domain, although with 3-fold (Fubi) and >10-fold (histone H4) weaker affinity as compared to the UbCt peptide (Fig. 3a and Supplementary Fig. 3a )."
+  },
+  {
+    "receptor_gene": "USP16",
+    "partner_kind": "protein",
+    "partner": "H4C1",
+    "sentence": "We performed SPR and FP assays with Fubi and histone H4 peptides which showed clear binding of both to the ZnF-UBP domain, although with 3-fold (Fubi) and >10-fold (histone H4) weaker affinity as compared to the UbCt peptide (Fig. 3a and Supplementary Fig. 3a )."
+  },
+  {
+    "receptor_gene": "USP3",
+    "partner_kind": "protein",
+    "partner": "H4C1",
+    "sentence": "Interestingly, histone tail interaction appears to be restricted to USP16 and, at even weaker affinity of 400 \u00b5M, to USP3 (Fig. 3c and Supplementary Fig. 3d )."
+  }
+]

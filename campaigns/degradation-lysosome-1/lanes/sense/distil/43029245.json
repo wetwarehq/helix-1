@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "PCSK6",
+    "partner_kind": "protein",
+    "partner": "MMP14",
+    "sentence": "In smooth muscle \u03b1-actin-positive cells, PCSK6 engages in the interaction with MMP14/MMP2 and the genetic ablation of PCSK6 reduced expression of extracellular matrix remodeling enzymes in mice [ 54 ]."
+  },
+  {
+    "receptor_gene": "PCSK6",
+    "partner_kind": "protein",
+    "partner": "MMP2",
+    "sentence": "In smooth muscle \u03b1-actin-positive cells, PCSK6 engages in the interaction with MMP14/MMP2 and the genetic ablation of PCSK6 reduced expression of extracellular matrix remodeling enzymes in mice [ 54 ]."
+  },
+  {
+    "receptor_gene": "PCSK6",
+    "partner_kind": "protein",
+    "partner": "TIMP1",
+    "sentence": "The CRD further facilitates interactions with cognate surface-anchored proteins, such as TIMPs."
+  }
+]

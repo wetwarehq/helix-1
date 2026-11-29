@@ -1,0 +1,38 @@
+[
+  {
+    "receptor_gene": "CTSB",
+    "partner_kind": "chemical",
+    "partner": "DCG-04",
+    "sentence": "Streptavidin blotting of DCG\u201004\u2010labeled RAW264.7 lysates confirmed labeling of Ctsx, Ctsb, and Ctss, with complete loss of Ctsb labeling following 10 \u00b5M Z\u2010RK\u2010AOMK treatment and concurrent appearance of the non\u2010canonical Ctss species (Figure 3A )."
+  },
+  {
+    "receptor_gene": "CTSS",
+    "partner_kind": "chemical",
+    "partner": "DCG-04",
+    "sentence": "Streptavidin blotting of DCG\u201004\u2010labeled RAW264.7 lysates confirmed labeling of Ctsx, Ctsb, and Ctss, with complete loss of Ctsb labeling following 10 \u00b5M Z\u2010RK\u2010AOMK treatment and concurrent appearance of the non\u2010canonical Ctss species (Figure 3A )."
+  },
+  {
+    "receptor_gene": "CTSZ",
+    "partner_kind": "chemical",
+    "partner": "DCG-04",
+    "sentence": "Streptavidin blotting of DCG\u201004\u2010labeled RAW264.7 lysates confirmed labeling of Ctsx, Ctsb, and Ctss, with complete loss of Ctsb labeling following 10 \u00b5M Z\u2010RK\u2010AOMK treatment and concurrent appearance of the non\u2010canonical Ctss species (Figure 3A )."
+  },
+  {
+    "receptor_gene": "CTSB",
+    "partner_kind": "chemical",
+    "partner": "BODIPY-RK-AOMK",
+    "sentence": "Titration of BODIPY\u2010RK\u2010AOMK in RAW264.7 cell lysates showed concentration\u2010dependent labeling of active Ctsb, with detectable labeling observed at 0.1 \u00b5M (Figure 8B )."
+  },
+  {
+    "receptor_gene": "CTSZ",
+    "partner_kind": "chemical",
+    "partner": "BODIPY-RK-AOMK",
+    "sentence": "At higher concentrations (5 and 10 \u00b5M), BODIPY\u2010RK\u2010AOMK also labelled Ctsx, Ctss, and Ctsl to a small extent under live\u2010cell conditions (Figure 8C )."
+  },
+  {
+    "receptor_gene": "CTSS",
+    "partner_kind": "chemical",
+    "partner": "BODIPY-RK-AOMK",
+    "sentence": "At higher concentrations (5 and 10 \u00b5M), BODIPY\u2010RK\u2010AOMK also labelled Ctsx, Ctss, and Ctsl to a small extent under live\u2010cell conditions (Figure 8C )."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "receptor_gene": "USP19",
+    "partner_kind": "protein",
+    "partner": "NOX4",
+    "sentence": "Co-immunoprecipitation experiments confirmed direct interaction between USP19 and NOX4 protein, and USP19 knockdown significantly increased NOX4 polyubiquitination levels, indicating that USP19 maintains NOX4 protein stability through deubiquitinase activity ( 42 )."
+  },
+  {
+    "receptor_gene": "USP19",
+    "partner_kind": "protein",
+    "partner": "SLC7A11",
+    "sentence": "Mechanistically, it was proven that USP19 can directly bind to SLC7A11 protein and specifically remove K63-linked polyubiquitin chains on lysine residue 500 (K500) ( 43 )."
+  },
+  {
+    "receptor_gene": "USP19",
+    "partner_kind": "protein",
+    "partner": "CD274",
+    "sentence": "Mechanistically, USP19 directly binds to the intracellular domain of PD-L1 through its transmembrane domain, and utilizes its deubiquitinase activity to specifically remove K48-linked polyubiquitin chains from PD-L1, blocking its proteasomal degradation pathway and thereby stabilizing PD-L1 protein; the catalytically inactive mutant C506S cannot stabilize PD-L1 ( 68 )."
+  },
+  {
+    "receptor_gene": "USP19",
+    "partner_kind": "protein",
+    "partner": "TP53",
+    "sentence": "In HeLa cervical cancer cells, USP19 was identified as a negative regulator of p53; USP19 directly interacts with p53 protein and promotes p53 polyubiquitination through its deubiquitinase activity, shortening its protein half-life and thereby reducing p53 protein levels ( 41 )."
+  },
+  {
+    "receptor_gene": "USP19",
+    "partner_kind": "protein",
+    "partner": "PARK7",
+    "sentence": "Through Co-IP coupled with liquid chromatography-mass spectrometry analysis, PARK7 was identified as a USP19-interacting protein; USP19 directly binds to PARK7 and delays PARK7 degradation via the proteasome pathway through deubiquitination, thereby stabilizing PARK7 protein ( 101 )."
+  },
+  {
+    "receptor_gene": "USP19",
+    "partner_kind": "protein",
+    "partner": "MYC",
+    "sentence": "At the molecular mechanism level, USP19 directly binds to c-Myc through its deubiquitinase activity, removing polyubiquitin chains from c-Myc to maintain its protein stability, thereby delaying c-Myc degradation via the ubiquitin-proteasome pathway ( 11 )."
+  }
+]

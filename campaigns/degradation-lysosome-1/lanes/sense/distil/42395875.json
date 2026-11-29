@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "CTSA",
+    "partner_kind": "protein",
+    "partner": "NEU1",
+    "sentence": "In human cells, the ERC has been identified as a heterotrimeric complex composed of an elastin-binding protein (EBP), the membrane-associated protective protein cathepsin A (PPCA), and the membrane-bound neuraminidase Neu-1."
+  },
+  {
+    "receptor_gene": "CTSA",
+    "partner_kind": "protein",
+    "partner": "GLB1",
+    "sentence": "In human cells, the ERC has been identified as a heterotrimeric complex composed of an elastin-binding protein (EBP), the membrane-associated protective protein cathepsin A (PPCA), and the membrane-bound neuraminidase Neu-1."
+  },
+  {
+    "receptor_gene": "NEU1",
+    "partner_kind": "protein",
+    "partner": "GLB1",
+    "sentence": "In human cells, the ERC has been identified as a heterotrimeric complex composed of an elastin-binding protein (EBP), the membrane-associated protective protein cathepsin A (PPCA), and the membrane-bound neuraminidase Neu-1."
+  }
+]

@@ -1,0 +1,6 @@
+{"claim": ["uniprot:P10619", "binds", "uniprot:Q99519"], "kind": "predict", "pmid": "42395875", "rule": "all 3 candidate reads stated, no baseline read stated, gap >= 0.5", "t": "2026-11-29T06:45:56Z"}
+{"baseline": [false, false, false], "candidate": [false, false, false], "decoy": "thrombin", "kind": "verdict", "metric": 0.0, "object": "uniprot:Q99519", "pmid": "42395875", "subject": "uniprot:P10619", "t": "2026-11-29T06:46:04Z", "verdict": "Refuted"}
+{"claim": ["uniprot:P10619", "binds", "uniprot:P16278"], "kind": "predict", "pmid": "42395875", "rule": "all 3 candidate reads stated, no baseline read stated, gap >= 0.5", "t": "2026-11-29T06:46:04Z"}
+{"baseline": [false, false, false], "candidate": [false, false, false], "decoy": "insulin", "kind": "verdict", "metric": 0.0, "object": "uniprot:P16278", "pmid": "42395875", "subject": "uniprot:P10619", "t": "2026-11-29T06:46:13Z", "verdict": "Refuted"}
+{"claim": ["uniprot:P53634", "binds", "chebi:81843"], "kind": "predict", "pmid": "42933337", "rule": "all 3 candidate reads stated, no baseline read stated, gap >= 0.5", "t": "2026-11-29T06:46:13Z"}
+{"baseline": [false, false, false], "candidate": [false, false, false], "decoy": "insulin", "kind": "verdict", "metric": 0.0, "object": "chebi:81843", "pmid": "42933337", "subject": "uniprot:P53634", "t": "2026-11-29T06:46:19Z", "verdict": "Refuted"}

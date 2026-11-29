@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "SPPL2A",
+    "partner_kind": "chemical",
+    "partner": "L-685,458",
+    "sentence": "Upon L-685,458 inhibitor binding, the distance between TM2 and TM9 decreased substantially along with an increase in the variance of all three metrics in comparison to the apo system, indicating that the inhibitor does not rigidly lock the gate but instead redistributes the conformational sampling to a closer configuration than the apo state does."
+  },
+  {
+    "receptor_gene": "PSEN1",
+    "partner_kind": "chemical",
+    "partner": "compound E",
+    "sentence": "In this study, we bridge this gap by deploying state-of-the-art, all-atom molecular dynamics (MD) simulations of human SPPL2a embedded in a POPC lipid bilayer at a microsecond time scale across three functional states\ue5f8apo SPPL2a (PDB: 9K92 ), L-685,458-bound SPPL2a (PDB: 9K93 ), and compound E-bound PS1 from \u03b3-secretase (PDB: 9K95 )."
+  },
+  {
+    "receptor_gene": "SPPL2A",
+    "partner_kind": "chemical",
+    "partner": "POPC",
+    "sentence": "PyLipID analysis, which quantified lipid interaction kinetics across the 1 \u03bcs trajectories, revealed that POPC contacts with the transmembrane domains of SPPL2a and PS1 extend beyond nonspecific annular shell interactions, identifying discrete residue-level binding hotspots."
+  },
+  {
+    "receptor_gene": "PSEN1",
+    "partner_kind": "chemical",
+    "partner": "POPC",
+    "sentence": "PyLipID analysis, which quantified lipid interaction kinetics across the 1 \u03bcs trajectories, revealed that POPC contacts with the transmembrane domains of SPPL2a and PS1 extend beyond nonspecific annular shell interactions, identifying discrete residue-level binding hotspots."
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "LGMN",
+    "partner_kind": "chemical",
+    "partner": "GVTN-CR",
+    "sentence": "Under these conditions, GVTN\u2010GR inhibition remained unchanged, whereas GVTN\u2010CR inhibition was markedly reduced, confirming that the covalent interaction is mediated by disulfide bond formation between the P1' cysteine and Cys189 on hLEG (Figure S5)."
+  },
+  {
+    "receptor_gene": "LGMN",
+    "partner_kind": "chemical",
+    "partner": "Z-VAN-AMC",
+    "sentence": "In contrast, Z\u2010VAN\u2010AMC showed a Km of ~20 \u03bcM, indicating stronger binding, and displayed substrate inhibition with a Ki of 16 \u03bcM (Figure 9b)."
+  },
+  {
+    "receptor_gene": "LGMN",
+    "partner_kind": "chemical",
+    "partner": "Z-AAN-AMC",
+    "sentence": "Z\u2010AAN\u2010AMC exhibited a Km of 55 \u03bcM, reflecting moderate affinity for hLEG (Figure 9a)."
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "CTSC",
+    "partner_kind": "chemical",
+    "partner": "fluazinam",
+    "sentence": "Fluazinam and talabostat mesylate inhibited rHuDPP1 only at substantially higher concentrations, with IC 50 of 122.3 and 78.81 \u03bcM, respectively ( Fig. S5D and F )."
+  },
+  {
+    "receptor_gene": "CTSC",
+    "partner_kind": "chemical",
+    "partner": "talabostat mesylate",
+    "sentence": "Fluazinam and talabostat mesylate inhibited rHuDPP1 only at substantially higher concentrations, with IC 50 of 122.3 and 78.81 \u03bcM, respectively ( Fig. S5D and F )."
+  }
+]

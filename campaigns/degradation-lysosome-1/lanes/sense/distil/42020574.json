@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "F2",
+    "partner_kind": "protein",
+    "partner": "F5",
+    "sentence": "Our finding that the a2-loop binds to exosite I of prothrombin and constitutes the principal contact between fVa and prothrombin fully explains that observation."
+  },
+  {
+    "receptor_gene": "F10",
+    "partner_kind": "protein",
+    "partner": "F2",
+    "sentence": "Similarly, the fXa-prothrombin interface (total BSA of 1458 \u00c5 2 ) is dominated by the interaction of the substrate loop ( 317 IEGR-IV 322 ) with the active site of fXa (Appendix Tables S4 and S5 ), accounting for 77% of the total BSA."
+  },
+  {
+    "receptor_gene": "F2",
+    "partner_kind": "protein",
+    "partner": "F5",
+    "sentence": "The contact between meizothrombin and fVa is limited in nature with a total BSA of 327 \u00c5 2 , involving only the 271-loop of meizothrombin (contacting residues 261\u2013266) with the a1-loop of fVa (contacting residues 314\u2013318; Appendix Table S6 )."
+  },
+  {
+    "receptor_gene": "F10",
+    "partner_kind": "protein",
+    "partner": "F2",
+    "sentence": "The contact between meizothrombin and fXa is more extensive, with a total BSA of 2187 \u00c5 2 , half of which involves the substrate loop ( 268 IEGR-TA 273 ) with the active site of fXa (Appendix Table S7 )."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "receptor_gene": "USP35",
+    "partner_kind": "protein",
+    "partner": "NFE2L2",
+    "sentence": "Mechanistically, USP35 directly binds to NRF2 and antagonizes its ubiquitin-mediated degradation, thereby maintaining NRF2 protein levels."
+  },
+  {
+    "receptor_gene": "USP35",
+    "partner_kind": "protein",
+    "partner": "SNAI1",
+    "sentence": "Mechanistically, USP35 directly binds to Snail1 and removes its polyubiquitin chains, thereby enhancing Snail1 protein stability."
+  },
+  {
+    "receptor_gene": "USP35",
+    "partner_kind": "protein",
+    "partner": "CXCR3",
+    "sentence": "Zou et al. discovered that USP35 directly binds to and deubiquitinates CXCR3 in MCL, stabilizing its expression by blocking ubiquitin-proteasome-mediated degradation."
+  },
+  {
+    "receptor_gene": "USP35",
+    "partner_kind": "protein",
+    "partner": "STING1",
+    "sentence": "Mechanistically, USP35 binds to and deubiquitinates STING, thereby inhibiting its activity and the subsequent STING-TBK1-IRF3 pathway activation and interferon production."
+  },
+  {
+    "receptor_gene": "USP35",
+    "partner_kind": "chemical",
+    "partner": "Chidamide",
+    "sentence": "In lung cancer models, Chidamide was shown to physically bind to USP35 and reduce its protein expression."
+  }
+]

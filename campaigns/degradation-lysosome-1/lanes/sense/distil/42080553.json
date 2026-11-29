@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "TMPRSS2",
+    "partner_kind": "chemical",
+    "partner": "Camostat mesylate",
+    "sentence": "They bind TMPRSS2 covalently and irreversibly ( 92 , 93 ) ( Fig. 3 )."
+  },
+  {
+    "receptor_gene": "TMPRSS2",
+    "partner_kind": "chemical",
+    "partner": "Nafamostat mesylate",
+    "sentence": "They bind TMPRSS2 covalently and irreversibly ( 92 , 93 ) ( Fig. 3 )."
+  },
+  {
+    "receptor_gene": "TMPRSS2",
+    "partner_kind": "chemical",
+    "partner": "N-0385",
+    "sentence": "Both bind TMPRSS2 covalently and reversibly."
+  },
+  {
+    "receptor_gene": "TMPRSS2",
+    "partner_kind": "chemical",
+    "partner": "MM3122",
+    "sentence": "Both bind TMPRSS2 covalently and reversibly."
+  }
+]
