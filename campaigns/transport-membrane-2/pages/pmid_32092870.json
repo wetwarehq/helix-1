@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Overexpression of ABCB1 Transporter Confers Resistance to mTOR Inhibitor WYE-354 in Cancer Cells."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32092870%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:9f4f612fc7b36f40f64349516726c2c6caac6a41bc2541ff1bda4efe6b68f159"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:32092870"
+    }
+  ],
+  "root": "5cb1576df9865d0836e37c33c67beebd142ed1226121d8ccf3030e5c9dcc22f3"
+}
