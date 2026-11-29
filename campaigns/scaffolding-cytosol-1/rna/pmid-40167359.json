@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:40167359",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Silencing CACYBP suppresses lung adenocarcinoma growth via CDK1 inhibition."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40167359%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:e73e1d591d1fb04926a45ab8d414e7f242f1129addb884904f341cb5a379785a"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:40167359"
+      }
+    ],
+    "key": "6f31f5be0cb34e66becf1ae66a351289",
+    "nonce": "436f7ee16a922da750b12b9a9aadcbc32d0394f21046f97878b4df7c9a911866",
+    "expires": "2026-11-29T05:17:17.327Z"
+  },
+  "status": 200,
+  "root": "17d38476362794ffa1a843edd2541cc89befc0beb1af79647cf2cdafa5232fbc",
+  "receipt": {
+    "success": true,
+    "transaction": "17d38476362794ffa1a843edd2541cc89befc0beb1af79647cf2cdafa5232fbc",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "731153a2901ea39e05101ef9230b0e35d5c607028934a358f67a50bcbdf5353a",
+            "id": "pmid:40167359",
+            "root": "17d38476362794ffa1a843edd2541cc89befc0beb1af79647cf2cdafa5232fbc",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:12:18.177Z"
+          },
+          "sig": "6175PvNC1Aw9a-3mURTCEyUUrTPopNtGX0Q24PSQPm3_t1-GygbjDybD0_t-Vqz_NfMw8JriR_j5VWw-2DRvDw"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:40167359`\nname: `Silencing CACYBP suppresses lung adenocarcinoma growth via CDK1 inhibition.`\nroot: `17d38476362794ffa1a843edd2541cc89befc0beb1af79647cf2cdafa5232fbc`\n\n## Facts\n- `pmid:40167359` is named `Silencing CACYBP suppresses lung adenocarcinoma growth via CDK1 inhibition.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 17d38476362794ffa1a843edd2541cc89befc0beb1af79647cf2cdafa5232fbc\nlicence: MIT\n"
+}
