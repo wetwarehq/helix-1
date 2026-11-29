@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:Q9Y289",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Sodium-dependent multivitamin transporter"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9Y289.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:4fdbe59536498830522f2e3207a78a304447309cd40534cd0b5996e6e245c537"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9Y289"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "635"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9Y289.json",
+          "field": "/sequence/length",
+          "digest": "sha256:2618182c3894875e16eeafa6c24e1fe926150ebc6403980c2cb1bbff192d296d"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9Y289"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "chebi:15956"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42364996%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:9d268d624b4c3507deeb11f3e02a156e5fb815065d3051008c2e7c44345de15b"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9Y289",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "LSHCMod2eg5vgDss4gHqiOhHCMd1L99Wf5GDQZ1HXFirGSKNy9ZRKJoDFAd5jk52v50K6IUcV87HO8WzqAbjCg"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:42364996"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42364996%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:9d268d624b4c3507deeb11f3e02a156e5fb815065d3051008c2e7c44345de15b"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9Y289",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "94P0pyS1qsvc3Ka2PqoZ6nJh9Lo4Iuh8Ybv6Vr_FY9ulw0_a_P2AzPyUwTM5-7-TY6oC9M9tQSt0um7CTn13Cw"
+          }
+        ]
+      }
+    ],
+    "key": "6b843c02b774439194aa5c54ebd27561",
+    "nonce": "976d8b79be6892d22e6e55d7a5ab95fda25747704db1b8fe08d8548cef469042",
+    "expires": "2026-11-29T03:26:46.377Z"
+  },
+  "status": 200,
+  "root": "0d6eae96b40793770f790e299c2b71e16665456062c57f66f508d5fc9db09e82",
+  "receipt": {
+    "success": true,
+    "transaction": "0d6eae96b40793770f790e299c2b71e16665456062c57f66f508d5fc9db09e82",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "3a763d4acacbc77117021c0f47445a4f27af0054d1e54f1fff76723f9a74ad7b",
+            "id": "uniprot:Q9Y289",
+            "root": "0d6eae96b40793770f790e299c2b71e16665456062c57f66f508d5fc9db09e82",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:21:47.266Z"
+          },
+          "sig": "3IULgv4T2iVjzRsbm5AEnbRqllUf9Eu6wzKTBqUNYqeSpy3NBCRXXlbo7q5qtvo_xpcqfLCDIssEc-Gy2GA8DA"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:Q9Y289`\nname: `Sodium-dependent multivitamin transporter`\nroot: `0d6eae96b40793770f790e299c2b71e16665456062c57f66f508d5fc9db09e82`\n\n## Facts\n- `uniprot:Q9Y289` is named `Sodium-dependent multivitamin transporter`\n- `uniprot:Q9Y289` has length `635`\n- `uniprot:Q9Y289` binds [`chebi:15956`](/wiki/chebi:15956)\n- `uniprot:Q9Y289` cites [`pmid:42364996`](/wiki/pmid:42364996)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 0d6eae96b40793770f790e299c2b71e16665456062c57f66f508d5fc9db09e82\nlicence: MIT\n"
+}

@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Sodium-dependent multivitamin transporter"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9Y289.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:4fdbe59536498830522f2e3207a78a304447309cd40534cd0b5996e6e245c537"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9Y289"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "635"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9Y289.json",
+        "field": "/sequence/length",
+        "digest": "sha256:2618182c3894875e16eeafa6c24e1fe926150ebc6403980c2cb1bbff192d296d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9Y289"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:15956"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42364996%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:9d268d624b4c3507deeb11f3e02a156e5fb815065d3051008c2e7c44345de15b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9Y289",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "LSHCMod2eg5vgDss4gHqiOhHCMd1L99Wf5GDQZ1HXFirGSKNy9ZRKJoDFAd5jk52v50K6IUcV87HO8WzqAbjCg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:42364996"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42364996%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:9d268d624b4c3507deeb11f3e02a156e5fb815065d3051008c2e7c44345de15b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9Y289",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "94P0pyS1qsvc3Ka2PqoZ6nJh9Lo4Iuh8Ybv6Vr_FY9ulw0_a_P2AzPyUwTM5-7-TY6oC9M9tQSt0um7CTn13Cw"
+        }
+      ]
+    }
+  ],
+  "root": "0d6eae96b40793770f790e299c2b71e16665456062c57f66f508d5fc9db09e82"
+}
