@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:P62330",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "ADP-ribosylation factor 6"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P62330.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:b8411e7a880cfb5ab52e3d8f1b9ff2cd60bf751a59120407e43cc5675b817025"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P62330"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "175"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P62330.json",
+          "field": "/sequence/length",
+          "digest": "sha256:dac53c17c250fd4d4d81eaf6d88435676dac1f3f3896441e277af839bf50ed8a"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P62330"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "chebi:15996"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40117306%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:547f23892e303fcc507b57ce45ee6292d30cce6deb4782ee495bd12ee0273cfa"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P62330",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "TRO6Le8nipKfm0eAUbJIFVMqslGlsb1KCZejcppdbk2cZVVq54ePUhnFQrG2Bxzf6sRRQoEXJ83J4EjX2up3AQ"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:40117306"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40117306%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:547f23892e303fcc507b57ce45ee6292d30cce6deb4782ee495bd12ee0273cfa"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P62330",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "SV395fHKl7Mv6YoXiNQgwpMSoS3852D2VWgoadHqUKaFDw1zFwzHBvxUzfGktW3urc9Yx4PrX1mJ0-AsO9VZDQ"
+          }
+        ]
+      }
+    ],
+    "key": "e6ab4e0a9afe45329fc5cbbe193958c0",
+    "nonce": "1bba3d07cd92e82d240b37bb40d92294ed83bd16eb1c757ac59980d1a7a837cd",
+    "expires": "2026-11-29T06:42:27.694Z"
+  },
+  "status": 200,
+  "root": "841e1770c6f0fbc9c090739966f17ba5726590d38ade3d530a7d89863c192384",
+  "receipt": {
+    "success": true,
+    "transaction": "841e1770c6f0fbc9c090739966f17ba5726590d38ade3d530a7d89863c192384",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "bc3a5522d8b622c529d6717aa7912aa78e018adcb7a005279067cc472decdc1c",
+            "id": "uniprot:P62330",
+            "root": "841e1770c6f0fbc9c090739966f17ba5726590d38ade3d530a7d89863c192384",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T06:37:30.225Z"
+          },
+          "sig": "3lEw6bynfCZfiI-Dmkd4BCOamjeCCMIF7JmS1kSwX6HvBx2nAFpuV0E9S7mFxB9EUbEbB_boo0MCdWkgSELSAA"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:P62330`\nname: `ADP-ribosylation factor 6`\nroot: `841e1770c6f0fbc9c090739966f17ba5726590d38ade3d530a7d89863c192384`\n\n## Facts\n- `uniprot:P62330` is named `ADP-ribosylation factor 6`\n- `uniprot:P62330` has length `175`\n- `uniprot:P62330` binds [`chebi:15996`](/wiki/chebi:15996)\n- `uniprot:P62330` cites [`pmid:40117306`](/wiki/pmid:40117306)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 841e1770c6f0fbc9c090739966f17ba5726590d38ade3d530a7d89863c192384\nlicence: MIT\n"
+}
