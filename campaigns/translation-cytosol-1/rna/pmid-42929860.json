@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:42929860",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Defective Ribosome Biogenesis Drives Tubular Senescence and Renal Fibrosis via IRBC-p53 Activation."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42929860%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:a356c641ce02183ad472df622044095207760320d171380643419b46808915aa"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:42929860"
+      }
+    ],
+    "key": "d8e061e713e845e4858c98c2e8f5712b",
+    "nonce": "c81b4e37ea9b30b62ade1fba0bbe8a4863d5f2e2a732cec28ee5a47f89a84a0e",
+    "expires": "2026-11-29T06:12:29.613Z"
+  },
+  "status": 200,
+  "root": "3831741979fba1cd59595c7471b815be720dc74ae5bdb510bae3fe91b6a14559",
+  "receipt": {
+    "success": true,
+    "transaction": "3831741979fba1cd59595c7471b815be720dc74ae5bdb510bae3fe91b6a14559",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5c0031b0854d4a3a3f042d3c41c41d02b6938a08a406d4ab99e03d6baa5059d1",
+            "id": "pmid:42929860",
+            "root": "3831741979fba1cd59595c7471b815be720dc74ae5bdb510bae3fe91b6a14559",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T06:07:30.488Z"
+          },
+          "sig": "JNwuVmXjNbBRXy3iVYzCuKbC7cTBTir5OlwaWx7liwNlUAWgdfIMOXQ3KE-dZ144tfUVtKEwwd-vYKKLeAeBBA"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:42929860`\nname: `Defective Ribosome Biogenesis Drives Tubular Senescence and Renal Fibrosis via IRBC-p53 Activation.`\nroot: `3831741979fba1cd59595c7471b815be720dc74ae5bdb510bae3fe91b6a14559`\n\n## Facts\n- `pmid:42929860` is named `Defective Ribosome Biogenesis Drives Tubular Senescence and Renal Fibrosis via IRBC-p53 Activation.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 3831741979fba1cd59595c7471b815be720dc74ae5bdb510bae3fe91b6a14559\nlicence: MIT\n"
+}

@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Defective Ribosome Biogenesis Drives Tubular Senescence and Renal Fibrosis via IRBC-p53 Activation."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42929860%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:a356c641ce02183ad472df622044095207760320d171380643419b46808915aa"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42929860"
+    }
+  ],
+  "root": "3831741979fba1cd59595c7471b815be720dc74ae5bdb510bae3fe91b6a14559"
+}
