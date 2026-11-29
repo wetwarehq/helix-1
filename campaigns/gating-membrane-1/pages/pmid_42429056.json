@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "New insights into the physiological, pathological and pharmacological roles of voltage\u2011gated potassium channel Kv10.1 in cancer (Review)."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42429056%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:3515193473e11bc5bd1f1a73aa31a7447d2dff308476a4d79491999c0c8ddb13"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42429056"
+    }
+  ],
+  "root": "a832368de617cd50c2d1e257be20441b9b028e8bf65a4db73b52f8bb55493260"
+}

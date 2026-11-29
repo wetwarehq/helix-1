@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:42429056",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "New insights into the physiological, pathological and pharmacological roles of voltage‑gated potassium channel Kv10.1 in cancer (Review)."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42429056%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:3515193473e11bc5bd1f1a73aa31a7447d2dff308476a4d79491999c0c8ddb13"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:42429056"
+      }
+    ],
+    "key": "14fd66dd5bcd4f79a56b2f11900d5da4",
+    "nonce": "16700e7f683dcaab2e0041fb4cb00a60f4bd2fe8b5bef2ce5c94fdb2ac25d9e5",
+    "expires": "2026-11-29T03:45:43.525Z"
+  },
+  "status": 200,
+  "root": "a832368de617cd50c2d1e257be20441b9b028e8bf65a4db73b52f8bb55493260",
+  "receipt": {
+    "success": true,
+    "transaction": "a832368de617cd50c2d1e257be20441b9b028e8bf65a4db73b52f8bb55493260",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7d9941204b4fefc1d994d9a68a2e86598bee342104d9a4127313ee647e2e3867",
+            "id": "pmid:42429056",
+            "root": "a832368de617cd50c2d1e257be20441b9b028e8bf65a4db73b52f8bb55493260",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:40:46.188Z"
+          },
+          "sig": "9HgN4x_0WZDl3iyYhnJeibQKqXhAXzPpI6ietNsQNX0AZtWFj7SMe-oeGxbQxJiP7153zPxKfVNUvY3ecYKEAA"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:42429056`\nname: `New insights into the physiological, pathological and pharmacological roles of voltage‑gated potassium channel Kv10.1 in cancer (Review).`\nroot: `a832368de617cd50c2d1e257be20441b9b028e8bf65a4db73b52f8bb55493260`\n\n## Facts\n- `pmid:42429056` is named `New insights into the physiological, pathological and pharmacological roles of voltage‑gated potassium channel Kv10.1 in cancer (Review).`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: a832368de617cd50c2d1e257be20441b9b028e8bf65a4db73b52f8bb55493260\nlicence: MIT\n"
+}
