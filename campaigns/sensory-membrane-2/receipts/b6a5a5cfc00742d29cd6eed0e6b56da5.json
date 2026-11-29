@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36531494",
+  "root": "29f819456f089e4d9394d649287efe447ba20bc6c14addd6d10a70a0b6766920",
+  "receipt": {
+    "success": true,
+    "transaction": "29f819456f089e4d9394d649287efe447ba20bc6c14addd6d10a70a0b6766920",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1e1688f6e5fa79ce226c48945feb67669343005fd944886d0d9b36a348a3527b",
+            "id": "pmid:36531494",
+            "root": "29f819456f089e4d9394d649287efe447ba20bc6c14addd6d10a70a0b6766920",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T08:29:40.671Z"
+          },
+          "sig": "Bn8uApMUn1hbO1Xh595DBUPZ7xyFETSghU5YGAJ8E-GvUWHNwfX2ZJZEc08hJT8absA5INwKIHiqrb-0Nsb1DQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Allosteric activation of preformed EGF receptor dimers by a single ligand binding event."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36531494%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:3159500690f1c1f508b411a4413ba0e5506803d8640e767f9a1b43a4f2628af9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36531494"
+    }
+  ]
+}

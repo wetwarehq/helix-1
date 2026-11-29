@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:36531494",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Allosteric activation of preformed EGF receptor dimers by a single ligand binding event."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36531494%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:3159500690f1c1f508b411a4413ba0e5506803d8640e767f9a1b43a4f2628af9"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:36531494"
+      }
+    ],
+    "key": "b6a5a5cfc00742d29cd6eed0e6b56da5",
+    "nonce": "a97d9697d5cf56a1377a82d3a9399416f5167e863ee9392cdfe1a4f84b09363e",
+    "expires": "2026-11-29T08:34:31.412Z"
+  },
+  "status": 200,
+  "root": "29f819456f089e4d9394d649287efe447ba20bc6c14addd6d10a70a0b6766920",
+  "receipt": {
+    "success": true,
+    "transaction": "29f819456f089e4d9394d649287efe447ba20bc6c14addd6d10a70a0b6766920",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1e1688f6e5fa79ce226c48945feb67669343005fd944886d0d9b36a348a3527b",
+            "id": "pmid:36531494",
+            "root": "29f819456f089e4d9394d649287efe447ba20bc6c14addd6d10a70a0b6766920",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T08:29:40.671Z"
+          },
+          "sig": "Bn8uApMUn1hbO1Xh595DBUPZ7xyFETSghU5YGAJ8E-GvUWHNwfX2ZJZEc08hJT8absA5INwKIHiqrb-0Nsb1DQ"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:36531494`\nname: `Allosteric activation of preformed EGF receptor dimers by a single ligand binding event.`\nroot: `29f819456f089e4d9394d649287efe447ba20bc6c14addd6d10a70a0b6766920`\n\n## Facts\n- `pmid:36531494` is named `Allosteric activation of preformed EGF receptor dimers by a single ligand binding event.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 29f819456f089e4d9394d649287efe447ba20bc6c14addd6d10a70a0b6766920\nlicence: MIT\n"
+}
