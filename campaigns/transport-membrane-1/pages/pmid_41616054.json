@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural insight into the glucose-6-phosphate transport by G6PT1 and inhibition mechanism of CGA."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41616054%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:f495e052972fef63842e6c115d1b264c3d0e8e8aa7a0baf89b0aabcabb5ef1c2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41616054"
+    }
+  ],
+  "root": "3e46962f7c172638120c396f2c378076ff099e1d389f3391435deae0cec13fd0"
+}

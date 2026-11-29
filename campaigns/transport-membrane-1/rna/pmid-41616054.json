@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:41616054",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Structural insight into the glucose-6-phosphate transport by G6PT1 and inhibition mechanism of CGA."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41616054%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:f495e052972fef63842e6c115d1b264c3d0e8e8aa7a0baf89b0aabcabb5ef1c2"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:41616054"
+      }
+    ],
+    "key": "d9f22be7a2bd41b09b36bcf1cffb6386",
+    "nonce": "d421fac7980a31d214b6ac37aae42425e831c87adc2f3ea529874beb7f989b39",
+    "expires": "2026-11-29T03:29:05.733Z"
+  },
+  "status": 200,
+  "root": "3e46962f7c172638120c396f2c378076ff099e1d389f3391435deae0cec13fd0",
+  "receipt": {
+    "success": true,
+    "transaction": "3e46962f7c172638120c396f2c378076ff099e1d389f3391435deae0cec13fd0",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "97fa4ddbbf2262904c0a339d80a7251a7bdb46e79eb33b15c56ea45ead2df411",
+            "id": "pmid:41616054",
+            "root": "3e46962f7c172638120c396f2c378076ff099e1d389f3391435deae0cec13fd0",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:24:13.136Z"
+          },
+          "sig": "vrIGBofei2KwtEolo-s-WzPcs7LMwUQvcW8Xb9wZJdJgUaEcNWBcrVrAMiBLQYMopgMNElrPs1p1w0C2rYUCAQ"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:41616054`\nname: `Structural insight into the glucose-6-phosphate transport by G6PT1 and inhibition mechanism of CGA.`\nroot: `3e46962f7c172638120c396f2c378076ff099e1d389f3391435deae0cec13fd0`\n\n## Facts\n- `pmid:41616054` is named `Structural insight into the glucose-6-phosphate transport by G6PT1 and inhibition mechanism of CGA.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 3e46962f7c172638120c396f2c378076ff099e1d389f3391435deae0cec13fd0\nlicence: MIT\n"
+}
