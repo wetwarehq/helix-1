@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Microglial transglutaminase-2 drives myelination and myelin repair via GPR56/ADGRG1 in oligodendrocyte precursor cells."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:29809138%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:2da971009c464a2215c41513d27af496eb485a7c5b3668f6c16fb460cafe4694"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:29809138"
+    }
+  ],
+  "root": "184b28fce40c1f72aa8f3aa6941a43e9623f68659fdfb51d9c0b77f6449065b7"
+}
