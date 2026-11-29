@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:38004460",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Imperatorin Restores Chemosensitivity of Multidrug-Resistant Cancer Cells by Antagonizing ABCG2-Mediated Drug Transport."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38004460%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:4c9fd5e4461195cc40d4caa9ceda5a027fd409bdda3f5bba0dc4a6321cb9dcde"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:38004460"
+      }
+    ],
+    "key": "223e8b0b735f4892b38d23be07e13f7b",
+    "nonce": "d40cbc1fe1f5c941952781194fae7b1203833871c141fbf689bf72be2a46af5a",
+    "expires": "2026-11-29T03:27:17.982Z"
+  },
+  "status": 200,
+  "root": "ee9244135ddda5c49219150dc092f1e946e468ef8411ce73833d4e3d868e9255",
+  "receipt": {
+    "success": true,
+    "transaction": "ee9244135ddda5c49219150dc092f1e946e468ef8411ce73833d4e3d868e9255",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5f653beb60fc2ff2943eece2952e78435d50fec8083721917195c7ef19ecdf65",
+            "id": "pmid:38004460",
+            "root": "ee9244135ddda5c49219150dc092f1e946e468ef8411ce73833d4e3d868e9255",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:22:18.830Z"
+          },
+          "sig": "nAjTllnB1luOsXBNhfh_1Qgv21W3gfTnea496ogUN-6nssZ4zdiROTpbSPLoKYVFyWtXBJNNMMF6brCXYyn-CQ"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:38004460`\nname: `Imperatorin Restores Chemosensitivity of Multidrug-Resistant Cancer Cells by Antagonizing ABCG2-Mediated Drug Transport.`\nroot: `ee9244135ddda5c49219150dc092f1e946e468ef8411ce73833d4e3d868e9255`\n\n## Facts\n- `pmid:38004460` is named `Imperatorin Restores Chemosensitivity of Multidrug-Resistant Cancer Cells by Antagonizing ABCG2-Mediated Drug Transport.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: ee9244135ddda5c49219150dc092f1e946e468ef8411ce73833d4e3d868e9255\nlicence: MIT\n"
+}

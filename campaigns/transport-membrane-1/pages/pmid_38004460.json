@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Imperatorin Restores Chemosensitivity of Multidrug-Resistant Cancer Cells by Antagonizing ABCG2-Mediated Drug Transport."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38004460%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:4c9fd5e4461195cc40d4caa9ceda5a027fd409bdda3f5bba0dc4a6321cb9dcde"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38004460"
+    }
+  ],
+  "root": "ee9244135ddda5c49219150dc092f1e946e468ef8411ce73833d4e3d868e9255"
+}
