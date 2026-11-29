@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Identification of a third myosin-5a-melanophilin interaction that mediates the association of myosin-5a with melanosomes."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38900147%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:3e5a8937d86a363c60f882856ed5556c036d4624740babee2f66a5e9f85782a8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38900147"
+    }
+  ],
+  "root": "4edd6d99d68ed54a383e14f08d65f61927dec913143c1e7fa8abd4549112c141"
+}

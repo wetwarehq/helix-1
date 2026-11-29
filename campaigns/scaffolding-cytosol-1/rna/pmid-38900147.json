@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:38900147",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Identification of a third myosin-5a-melanophilin interaction that mediates the association of myosin-5a with melanosomes."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38900147%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:3e5a8937d86a363c60f882856ed5556c036d4624740babee2f66a5e9f85782a8"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:38900147"
+      }
+    ],
+    "key": "dac1b68fcc804703ac582a3c6eda435a",
+    "nonce": "606444e19531e0952da2dcd296394e2486c3a9d25dcae253c6d567c94ecbdf82",
+    "expires": "2026-11-29T05:15:00.910Z"
+  },
+  "status": 200,
+  "root": "4edd6d99d68ed54a383e14f08d65f61927dec913143c1e7fa8abd4549112c141",
+  "receipt": {
+    "success": true,
+    "transaction": "4edd6d99d68ed54a383e14f08d65f61927dec913143c1e7fa8abd4549112c141",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2f9da511d3416c2ef54ae6e6228e74279a39c6376aa55ec9010bc2eddbefdd75",
+            "id": "pmid:38900147",
+            "root": "4edd6d99d68ed54a383e14f08d65f61927dec913143c1e7fa8abd4549112c141",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:10:01.653Z"
+          },
+          "sig": "hgOVGvdW7r9dGzbpzdpCoCMzM6hL3dR-J1I-DhGGMSi6R_Yg0JqkfQ0zXezlY3gFnU2fBUAMDSl6weTgQrNsCA"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:38900147`\nname: `Identification of a third myosin-5a-melanophilin interaction that mediates the association of myosin-5a with melanosomes.`\nroot: `4edd6d99d68ed54a383e14f08d65f61927dec913143c1e7fa8abd4549112c141`\n\n## Facts\n- `pmid:38900147` is named `Identification of a third myosin-5a-melanophilin interaction that mediates the association of myosin-5a with melanosomes.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 4edd6d99d68ed54a383e14f08d65f61927dec913143c1e7fa8abd4549112c141\nlicence: MIT\n"
+}
