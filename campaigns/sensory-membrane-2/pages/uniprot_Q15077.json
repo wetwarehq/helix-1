@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "P2Y purinoceptor 6"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q15077.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:3c5d556be652e7b6811fb8ddd6460a8de035e994b81010c3d3472df9ce4e5448"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q15077"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "328"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q15077.json",
+        "field": "/sequence/length",
+        "digest": "sha256:2452984f72ef1195df62ab3f23748777dbf39767229425f1bfd0862d476e5840"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q15077"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:17659"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35034430%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:d3cc311a0992a858361fad57f6ef15c6a9a55254c8d0933ea393e8b592fdec6d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q15077",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "b7jwODkq-5KqBCGHPTzQoS7bXkdsx7TbfY5XbIvHibeZ2B3hu6HRhLwzrY2Ae0dm-8HfO7aGPuC3XspebiRlAA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:35034430"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35034430%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:d3cc311a0992a858361fad57f6ef15c6a9a55254c8d0933ea393e8b592fdec6d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q15077",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "3vl_ti4A3nfmi7oJui27cb1i5iFdVlii3ok5j6hggnScpfhtFqkbAIimvdfuMRIt8BI9X_M9BNFrdsAZq8yrCw"
+        }
+      ]
+    }
+  ],
+  "root": "882a2f662597a0ea1782f02c34860861741e9e5b2460c801f23bccd039705770"
+}
