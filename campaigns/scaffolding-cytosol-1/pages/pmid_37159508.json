@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Stimulation of the catalytic activity of the tyrosine kinase Btk by the adaptor protein Grb2."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37159508%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:2630cb713eb48483b0e3c449c3f127d033f56886bf18dd4ba0b4432d0f15ca6e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37159508"
+    }
+  ],
+  "root": "b8af154a28ad35c5b9d7cf03a3a4949f0e614433f6e08ce3243b2c2cc2bf2631"
+}

@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37159508",
+  "root": "b8af154a28ad35c5b9d7cf03a3a4949f0e614433f6e08ce3243b2c2cc2bf2631",
+  "receipt": {
+    "success": true,
+    "transaction": "b8af154a28ad35c5b9d7cf03a3a4949f0e614433f6e08ce3243b2c2cc2bf2631",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b8523e47963f630debf865e6bd74f8fd1033fadb32ec9a61837cbce71d0266e8",
+            "id": "pmid:37159508",
+            "root": "b8af154a28ad35c5b9d7cf03a3a4949f0e614433f6e08ce3243b2c2cc2bf2631",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:08:51.646Z"
+          },
+          "sig": "CG2IQJhDhHdVsNm57Hweucz5_74M_sWUsqC9nBJgFLDuzH1YG7cgcI3zdGZtAjAE-wzWUDbBWkuhJEXcZcT-CA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Stimulation of the catalytic activity of the tyrosine kinase Btk by the adaptor protein Grb2."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37159508%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:2630cb713eb48483b0e3c449c3f127d033f56886bf18dd4ba0b4432d0f15ca6e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37159508"
+    }
+  ]
+}
