@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41490189",
+  "root": "84dab71cfdefcf64d57d9bc0a6a18dd9faf8247cd8fe60cf8cce16ecbceefe9f",
+  "receipt": {
+    "success": true,
+    "transaction": "84dab71cfdefcf64d57d9bc0a6a18dd9faf8247cd8fe60cf8cce16ecbceefe9f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "90ae73446fa3ec870beb7dce4af60a3350b4a3c247ced461818eee4b8f078706",
+            "id": "pmid:41490189",
+            "root": "84dab71cfdefcf64d57d9bc0a6a18dd9faf8247cd8fe60cf8cce16ecbceefe9f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T07:43:32.924Z"
+          },
+          "sig": "ixjns_MRWeDRDfQSqxej5FBxoS_yXCtMeZ6va_X3Pqa-mkw8irpqFVswBh_VTZJPziSe_4qFTYZltAzFbYfrBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The nociceptor primary cilium."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41490189%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:369cb8cc1728c2cafcd2845f11f2957cf6b6a670d375256c9d426b1e79fbacc2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41490189"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The nociceptor primary cilium."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41490189%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:369cb8cc1728c2cafcd2845f11f2957cf6b6a670d375256c9d426b1e79fbacc2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41490189"
+    }
+  ],
+  "root": "84dab71cfdefcf64d57d9bc0a6a18dd9faf8247cd8fe60cf8cce16ecbceefe9f"
+}
