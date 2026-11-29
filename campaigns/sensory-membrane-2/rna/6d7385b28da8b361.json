@@ -1,0 +1,83 @@
+{
+  "rna": {
+    "id": "uniprot:P00533",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "63f3b6e3246d95a129deb64b8c0df5eb9ad3ead47e2c24708ba9fe897ccf32df",
+    "append": [
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:P29353"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36531494%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:b43311b6444d28e66105cdd452cdc47cbee5b778211feca5a3b1728895821754"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P00533",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "PhrdvyAFEHI_CkPNf7cQtOS1eKNoMTnpI6ll5jjd5grpVEL_97EbP8SKChT_vgL_CBDCsF5b786HEYoXtBmOBg"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:36531494"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36531494%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:b43311b6444d28e66105cdd452cdc47cbee5b778211feca5a3b1728895821754"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P00533",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "JMranjq-aE_AYjUAT3C9y-YkkR2i_lGTwVC33d0SyCoZEBHsRImWbDjP3FER8x_e9xXX0YYC3S_lDN0PcOwLBg"
+          }
+        ]
+      }
+    ],
+    "key": "a1ec1945fc39435ba697db4ae4bd8981",
+    "nonce": "1bd36d8a08c95338233768616196776674c94ba82f2c83a19f3eca0e637a6c73",
+    "expires": "2026-11-29T08:24:29.266Z"
+  },
+  "status": 200,
+  "root": "c9117b611eacfa427163a9c74e13e02f4d0e309edf36e46995b13818b1ce75fd",
+  "receipt": {
+    "success": true,
+    "transaction": "c9117b611eacfa427163a9c74e13e02f4d0e309edf36e46995b13818b1ce75fd",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "590bf1929c17dce572d901d5130bb5e3cc0b948e44a1262914dd378eeb1967e9",
+            "id": "uniprot:P00533",
+            "root": "c9117b611eacfa427163a9c74e13e02f4d0e309edf36e46995b13818b1ce75fd",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T08:19:30.172Z"
+          },
+          "sig": "tq7JLrfTMmMKN1ezj7GEWqYuMgibSjTitatPdak_KnUFzPFq3K8GmtYSXVQr8dkvsT_-jt353uUNrx_8EajzDA"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:P00533`\nname: `Epidermal growth factor receptor`\nroot: `c9117b611eacfa427163a9c74e13e02f4d0e309edf36e46995b13818b1ce75fd`\n\n## Facts\n- `uniprot:P00533` is named `Epidermal growth factor receptor`\n- `uniprot:P00533` has length `1210`\n- `uniprot:P00533` binds [`uniprot:P62993`](/wiki/uniprot:P62993)\n- `uniprot:P00533` binds [`uniprot:P27701`](/wiki/uniprot:P27701)\n- `uniprot:P00533` cites [`pmid:42018692`](/wiki/pmid:42018692)\n- `uniprot:P00533` cites [`pmid:42128630`](/wiki/pmid:42128630)\n- `uniprot:P00533` binds [`uniprot:Q9UHW5`](/wiki/uniprot:Q9UHW5)\n- `uniprot:P00533` cites [`pmid:39893205`](/wiki/pmid:39893205)\n- `uniprot:P00533` binds [`uniprot:P29353`](/wiki/uniprot:P29353)\n- `uniprot:P00533` cites [`pmid:36531494`](/wiki/pmid:36531494)\n\n## Hypotheses (not evidence)\n- `uniprot:P00533` binds [`uniprot:P01133`](/wiki/uniprot:P01133)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: c9117b611eacfa427163a9c74e13e02f4d0e309edf36e46995b13818b1ce75fd\nlicence: MIT\n"
+}
