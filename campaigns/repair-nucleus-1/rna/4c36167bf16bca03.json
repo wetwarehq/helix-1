@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:P63000",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Ras-related C3 botulinum toxin substrate 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P63000.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:ba1ccac4fedf5a610c0c82b04bbeb1a3fa2f9e2d5ce06bf40e2ccdfbbe1a48cd"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P63000"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "192"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P63000.json",
+          "field": "/sequence/length",
+          "digest": "sha256:eb3be230bbd2844b1f5d8f2e4fab9ffba8ab22cfeeb69c4c1361993ba4f377b9"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P63000"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "chebi:2979"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42227063%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:2d1867eded5a9fc00d227a4c223ae79f3862b67dcbb9b971eedfaa1877d54fd7"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P63000",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "pT4A61RtxMTegLovjcBXew0QRZroUPczunPtMLahNoXn_1EgHkvMycOrXEj7lDkO_sbP5AHiIj-taJ80qDKiBg"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:42227063"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42227063%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:2d1867eded5a9fc00d227a4c223ae79f3862b67dcbb9b971eedfaa1877d54fd7"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P63000",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "UgjwPJnVmPgKzJVw1pZT0GxweRNeJnJnlNDAeHtvCpAo5Ay4lGCSBZExcgdfxGTccqs8aWvEwID67yYSkSbKAA"
+          }
+        ]
+      }
+    ],
+    "key": "fac17af9a08f47bea49910799444f9d2",
+    "nonce": "800337923a060169b48de9327a619b29521668b324979998b7a14e48e4ef98e6",
+    "expires": "2026-11-29T05:54:56.613Z"
+  },
+  "status": 200,
+  "root": "ae367126a9632c93d2f5ee74705b466552bc0e3047c69e17de999ec6d26e4323",
+  "receipt": {
+    "success": true,
+    "transaction": "ae367126a9632c93d2f5ee74705b466552bc0e3047c69e17de999ec6d26e4323",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "4357ef6ebc86abf424dddbffc77a969f362a910dd9c35717a5335243219f7b4b",
+            "id": "uniprot:P63000",
+            "root": "ae367126a9632c93d2f5ee74705b466552bc0e3047c69e17de999ec6d26e4323",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:49:57.610Z"
+          },
+          "sig": "CMchg1QEwUVYuG6Oit2F6kcbxCd6-38eTc5dGa9c1z9HxykTFH1-e97phwKmqeF5XChOC549m5nr_6HmLjenBg"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:P63000`\nname: `Ras-related C3 botulinum toxin substrate 1`\nroot: `ae367126a9632c93d2f5ee74705b466552bc0e3047c69e17de999ec6d26e4323`\n\n## Facts\n- `uniprot:P63000` is named `Ras-related C3 botulinum toxin substrate 1`\n- `uniprot:P63000` has length `192`\n- `uniprot:P63000` binds [`chebi:2979`](/wiki/chebi:2979)\n- `uniprot:P63000` cites [`pmid:42227063`](/wiki/pmid:42227063)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: ae367126a9632c93d2f5ee74705b466552bc0e3047c69e17de999ec6d26e4323\nlicence: MIT\n"
+}

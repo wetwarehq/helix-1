@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Ras-related C3 botulinum toxin substrate 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P63000.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:ba1ccac4fedf5a610c0c82b04bbeb1a3fa2f9e2d5ce06bf40e2ccdfbbe1a48cd"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P63000"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "192"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P63000.json",
+        "field": "/sequence/length",
+        "digest": "sha256:eb3be230bbd2844b1f5d8f2e4fab9ffba8ab22cfeeb69c4c1361993ba4f377b9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P63000"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:2979"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42227063%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:2d1867eded5a9fc00d227a4c223ae79f3862b67dcbb9b971eedfaa1877d54fd7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P63000",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "pT4A61RtxMTegLovjcBXew0QRZroUPczunPtMLahNoXn_1EgHkvMycOrXEj7lDkO_sbP5AHiIj-taJ80qDKiBg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:42227063"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42227063%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:2d1867eded5a9fc00d227a4c223ae79f3862b67dcbb9b971eedfaa1877d54fd7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P63000",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "UgjwPJnVmPgKzJVw1pZT0GxweRNeJnJnlNDAeHtvCpAo5Ay4lGCSBZExcgdfxGTccqs8aWvEwID67yYSkSbKAA"
+        }
+      ]
+    }
+  ],
+  "root": "ae367126a9632c93d2f5ee74705b466552bc0e3047c69e17de999ec6d26e4323"
+}
