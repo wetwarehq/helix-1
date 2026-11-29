@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Telomeric repeat-binding factor 2-interacting protein 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9NYB0.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:a21e692c4f8469b32ab64ad9959bed75a419823f286c60e408e03cef6151ce51"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9NYB0"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "399"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9NYB0.json",
+        "field": "/sequence/length",
+        "digest": "sha256:0f78540965a86402578f8188c826c1cb6c7ddcb608ae3a3201e532c7cacb6ce3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9NYB0"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P12956"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42905107%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:0dd24548fec227002124691908d120ffc6b78ea9d4c9e5ef6ac2b87bf2ef0d7f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9NYB0",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "42LkCX_TnChrG9Vood4IzeZ5LgvrxJAl82Oza1eeHyx6_GQ3bq8GmX4VAhBLx6IswD3C_0FmLpWnGnyppK_GCw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:42905107"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42905107%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:0dd24548fec227002124691908d120ffc6b78ea9d4c9e5ef6ac2b87bf2ef0d7f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9NYB0",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "nVNFYmLc79wysNvCKpkAOccJlPSEBU4baT_W5AdrC1ldkROTOng5LcsKqqeqlodSP501yN0usdtf6fzgMGyEDA"
+        }
+      ]
+    }
+  ],
+  "root": "b83075632177a32e1371a9f40fe52d7af12daa1e2a5ada3911930e82c034dc13"
+}

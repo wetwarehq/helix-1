@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:Q9NYB0",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Telomeric repeat-binding factor 2-interacting protein 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9NYB0.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:a21e692c4f8469b32ab64ad9959bed75a419823f286c60e408e03cef6151ce51"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9NYB0"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "399"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9NYB0.json",
+          "field": "/sequence/length",
+          "digest": "sha256:0f78540965a86402578f8188c826c1cb6c7ddcb608ae3a3201e532c7cacb6ce3"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9NYB0"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:P12956"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42905107%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:0dd24548fec227002124691908d120ffc6b78ea9d4c9e5ef6ac2b87bf2ef0d7f"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9NYB0",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "42LkCX_TnChrG9Vood4IzeZ5LgvrxJAl82Oza1eeHyx6_GQ3bq8GmX4VAhBLx6IswD3C_0FmLpWnGnyppK_GCw"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:42905107"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42905107%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:0dd24548fec227002124691908d120ffc6b78ea9d4c9e5ef6ac2b87bf2ef0d7f"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9NYB0",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "nVNFYmLc79wysNvCKpkAOccJlPSEBU4baT_W5AdrC1ldkROTOng5LcsKqqeqlodSP501yN0usdtf6fzgMGyEDA"
+          }
+        ]
+      }
+    ],
+    "key": "f1d3a1f8d3a44dea9c05c3d4bc823dbb",
+    "nonce": "b4fe88158e866a73875682a2c295690f9d58328ff77e5bdb92090fea7e7c5283",
+    "expires": "2026-11-29T05:59:30.553Z"
+  },
+  "status": 200,
+  "root": "b83075632177a32e1371a9f40fe52d7af12daa1e2a5ada3911930e82c034dc13",
+  "receipt": {
+    "success": true,
+    "transaction": "b83075632177a32e1371a9f40fe52d7af12daa1e2a5ada3911930e82c034dc13",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "86512bdbec7479a4749aee1188025f35eb35fbc76cc451716d4d693c9cf1afa5",
+            "id": "uniprot:Q9NYB0",
+            "root": "b83075632177a32e1371a9f40fe52d7af12daa1e2a5ada3911930e82c034dc13",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:54:31.427Z"
+          },
+          "sig": "OXNI2lEat1WagnTKUIxC-PXxmINbIq-ORE1Yzm5Num1XKj_SaMfHluFhICdjRhS4A5-DiDtI7dE96sO8goLGDg"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:Q9NYB0`\nname: `Telomeric repeat-binding factor 2-interacting protein 1`\nroot: `b83075632177a32e1371a9f40fe52d7af12daa1e2a5ada3911930e82c034dc13`\n\n## Facts\n- `uniprot:Q9NYB0` is named `Telomeric repeat-binding factor 2-interacting protein 1`\n- `uniprot:Q9NYB0` has length `399`\n- `uniprot:Q9NYB0` binds [`uniprot:P12956`](/wiki/uniprot:P12956)\n- `uniprot:Q9NYB0` cites [`pmid:42905107`](/wiki/pmid:42905107)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: b83075632177a32e1371a9f40fe52d7af12daa1e2a5ada3911930e82c034dc13\nlicence: MIT\n"
+}
