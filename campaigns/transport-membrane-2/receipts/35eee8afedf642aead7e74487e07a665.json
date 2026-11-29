@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9NP59",
+  "root": "564ef2c10bdb54a8881ea15636570606600b487e64f03dfb5e7299d71fd10e58",
+  "receipt": {
+    "success": true,
+    "transaction": "564ef2c10bdb54a8881ea15636570606600b487e64f03dfb5e7299d71fd10e58",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d72e1eeba2b8713c6b3def9e389d9a20fba7df033fba662b316866938a5fecbd",
+            "id": "uniprot:Q9NP59",
+            "root": "564ef2c10bdb54a8881ea15636570606600b487e64f03dfb5e7299d71fd10e58",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T08:44:54.405Z"
+          },
+          "sig": "TP_Y4oQwFZEXdWkdEvHbbE0Y8xxFnyADYxKaCnfF0lL0o0b_aZYYNJnX1yRM64eHNqHrjyekX5Ejevx8ktwjBw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Ferroportin"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9NP59.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:7f8d039aecd967717aebf5a3b9ddf600929b68c60b35a81fce47bacb51ed7890"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9NP59"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "571"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9NP59.json",
+        "field": "/sequence/length",
+        "digest": "sha256:f292c8c5c2fe9fd30ef1c632e6936edabe42f087e3cb50ceef0324b729383d82"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9NP59"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P81172"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33886296%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:fb0d0bc829fdda73771beb3d8f9afd232ce2bd5abb060cb7746cbaed65b7afa5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9NP59",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "N-LGSCoBY5nlSOCvMUjBvEkrVMkIdi1mg7utC0EeVjHgoKXw9a3v9M4OKtlFB8bVaVjApn0_Sot0T8fuwv2fBA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:33886296"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33886296%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:fb0d0bc829fdda73771beb3d8f9afd232ce2bd5abb060cb7746cbaed65b7afa5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9NP59",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "e1vxZPfvp8YNziTCeMdI-9QD8HP4sbkZXCL7nckxpZJzY_d9TWrb6cohNPXv_paE4U5IrQFyymDjwLx0WAwVCA"
+        }
+      ]
+    }
+  ]
+}
