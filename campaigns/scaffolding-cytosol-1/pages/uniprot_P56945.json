@@ -1,0 +1,106 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Breast cancer anti-estrogen resistance protein 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P56945.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:b2d82b4cb554da1e6d945a3f93d12b9640da65f0fe5d897c5c272c214d44f8c2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P56945"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "870"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P56945.json",
+        "field": "/sequence/length",
+        "digest": "sha256:8a9a02d73aeefd97306a08c30969a9e8d5ef03960978a1c5db4447558d40f689"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P56945"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q14289"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40362257%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:67feca092712e3a7f80a87b9cace2a0a992614f732c4e05c57013cdbbd769d39"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P56945",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "2wvbfVJ1KWM7U_vUZkYahBOdp4uPLOXMOwEuSq4SdqeXJ5UyUD80SQ_DX9MqdLNQS5cYttC2oL13u44f0UAPAw"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P51813"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40362257%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:67feca092712e3a7f80a87b9cace2a0a992614f732c4e05c57013cdbbd769d39"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P56945",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "RH5GByBBZ_yqxnTt6ptcs87onJD94FsCOvItlDaOjh6i3Khac9fykKlu3gvYiBb1ThZa36T05zlnK8hYQi8sCA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:40362257"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40362257%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:67feca092712e3a7f80a87b9cace2a0a992614f732c4e05c57013cdbbd769d39"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P56945",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "VZItXCnfbG6K4KTwGBs_SlNibnZKgxX1hQJQm6v0WInM2aoAVFC8O6gH91s05bFN4XTgc0kbW8_BLutoNWWLBg"
+        }
+      ]
+    }
+  ],
+  "root": "2da934a518e3f825265641947fc8c952a57b6d1599ef4fb37416bcef318039a1"
+}
