@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40612269",
+  "root": "ab05f51afd6ea5ff96645bcb8f3efc8c0748f38ca606f4d9bab9c51fc33bbc6c",
+  "receipt": {
+    "success": true,
+    "transaction": "ab05f51afd6ea5ff96645bcb8f3efc8c0748f38ca606f4d9bab9c51fc33bbc6c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "347716643266303bd08112d659c980fbaaa9802853abfce040882cf43c31fa43",
+            "id": "pmid:40612269",
+            "root": "ab05f51afd6ea5ff96645bcb8f3efc8c0748f38ca606f4d9bab9c51fc33bbc6c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T04:30:06.469Z"
+          },
+          "sig": "xcHl8txa1QFBH-QrcuZKzquJGqbusTZU4cPUZfUhRhV72NzbfQC_y1KwdoTs3kHSftWpKBExL_kr0u9NAWs3Cg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "ATP-competitive inhibitors for cancer treatment - kinases and the world beyond."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40612269%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:698ecdd881ac3c0c86672238f609a60b559519543245b7f4cc35838caae98429"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40612269"
+    }
+  ]
+}

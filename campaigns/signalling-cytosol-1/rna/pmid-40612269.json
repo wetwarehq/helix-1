@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:40612269",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "ATP-competitive inhibitors for cancer treatment - kinases and the world beyond."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40612269%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:698ecdd881ac3c0c86672238f609a60b559519543245b7f4cc35838caae98429"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:40612269"
+      }
+    ],
+    "key": "ed1273a99489497aacc4e7c0d552b449",
+    "nonce": "07bd4312fa9454ca5dea78ecb63507d3bc62018d370bef0db3333ea46077402b",
+    "expires": "2026-11-29T04:35:05.756Z"
+  },
+  "status": 200,
+  "root": "ab05f51afd6ea5ff96645bcb8f3efc8c0748f38ca606f4d9bab9c51fc33bbc6c",
+  "receipt": {
+    "success": true,
+    "transaction": "ab05f51afd6ea5ff96645bcb8f3efc8c0748f38ca606f4d9bab9c51fc33bbc6c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "347716643266303bd08112d659c980fbaaa9802853abfce040882cf43c31fa43",
+            "id": "pmid:40612269",
+            "root": "ab05f51afd6ea5ff96645bcb8f3efc8c0748f38ca606f4d9bab9c51fc33bbc6c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T04:30:06.469Z"
+          },
+          "sig": "xcHl8txa1QFBH-QrcuZKzquJGqbusTZU4cPUZfUhRhV72NzbfQC_y1KwdoTs3kHSftWpKBExL_kr0u9NAWs3Cg"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:40612269`\nname: `ATP-competitive inhibitors for cancer treatment - kinases and the world beyond.`\nroot: `ab05f51afd6ea5ff96645bcb8f3efc8c0748f38ca606f4d9bab9c51fc33bbc6c`\n\n## Facts\n- `pmid:40612269` is named `ATP-competitive inhibitors for cancer treatment - kinases and the world beyond.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: ab05f51afd6ea5ff96645bcb8f3efc8c0748f38ca606f4d9bab9c51fc33bbc6c\nlicence: MIT\n"
+}
