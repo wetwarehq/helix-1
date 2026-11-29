@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40399679",
+  "root": "f1de29ea49e87bdf77ded680a9edf5c91b83e15d8e7561805044c59643c16978",
+  "receipt": {
+    "success": true,
+    "transaction": "f1de29ea49e87bdf77ded680a9edf5c91b83e15d8e7561805044c59643c16978",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d20e7251bf379acf41b259d8c7e8b1335feaa7cdf5c98da332a6df23877aaed9",
+            "id": "pmid:40399679",
+            "root": "f1de29ea49e87bdf77ded680a9edf5c91b83e15d8e7561805044c59643c16978",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:22:52.890Z"
+          },
+          "sig": "j5exONkWvKZVvv59OkeeZHYe9Ju5ZyIe7aRsTqFz73M5OcxLJQaOKzcJosZYuXJ3zOIKBDGHSZWYtmRXUnutAA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Stepwise ATP translocation into the endoplasmic reticulum by human SLC35B1."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40399679%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:3a76bd6813f04b962f476b2a50450c3a6e09fe391907a58806ffe4cb6688bc8a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40399679"
+    }
+  ]
+}
