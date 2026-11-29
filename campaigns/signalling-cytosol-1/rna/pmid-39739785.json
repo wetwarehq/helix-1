@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:39739785",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Dual-action kinase inhibitors influence p38α MAP kinase dephosphorylation."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39739785%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:08608365f6ec3ea2a386ade99e7aaaacc54e150584731412d1071c190d0d0a77"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:39739785"
+      }
+    ],
+    "key": "17edecf2a1514087abc2335e58992526",
+    "nonce": "250cdca189b9a12e1163257fce63a8176160292bcb39726998280dd5e8e81396",
+    "expires": "2026-11-29T04:34:42.599Z"
+  },
+  "status": 200,
+  "root": "0f835bc48cf80fb52e5b8334dd4d838c6dd0f49854afc426b06fa4229762478b",
+  "receipt": {
+    "success": true,
+    "transaction": "0f835bc48cf80fb52e5b8334dd4d838c6dd0f49854afc426b06fa4229762478b",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6e7ca17dd12e0553de622c183a5f8afd5ef1b67be5f0a3d496d3f56d1c93c96f",
+            "id": "pmid:39739785",
+            "root": "0f835bc48cf80fb52e5b8334dd4d838c6dd0f49854afc426b06fa4229762478b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T04:29:43.312Z"
+          },
+          "sig": "V3MQf-oLw5oWNTHeOmdHUyevVqRjVGLn6JwCz8qODvk2Ys--iBC3pk0JnyVeYPRtABn17lIkJPtTQBpiqfZuCQ"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:39739785`\nname: `Dual-action kinase inhibitors influence p38α MAP kinase dephosphorylation.`\nroot: `0f835bc48cf80fb52e5b8334dd4d838c6dd0f49854afc426b06fa4229762478b`\n\n## Facts\n- `pmid:39739785` is named `Dual-action kinase inhibitors influence p38α MAP kinase dephosphorylation.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 0f835bc48cf80fb52e5b8334dd4d838c6dd0f49854afc426b06fa4229762478b\nlicence: MIT\n"
+}
