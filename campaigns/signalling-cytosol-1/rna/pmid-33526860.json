@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:33526860",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "BTK gatekeeper residue variation combined with cysteine 481 substitution causes super-resistance to irreversible inhibitors acalabrutinib, ibrutinib and zanubrutinib."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33526860%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:f40a567bb27b8e70c8e37274862548302f1384a2643f141263248e41873bc49e"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:33526860"
+      }
+    ],
+    "key": "aad96d9215044374a6c227c01fe8287f",
+    "nonce": "a34c2e67f52854c89567afc0cb43d02a8a5dce4911fc10dd69d8cfa6d5a8940e",
+    "expires": "2026-11-29T04:33:13.457Z"
+  },
+  "status": 200,
+  "root": "f6fb8e81b03eafa77e918221744a11be0ebbe4bc9a34fee6ef38ef5f0683fcf5",
+  "receipt": {
+    "success": true,
+    "transaction": "f6fb8e81b03eafa77e918221744a11be0ebbe4bc9a34fee6ef38ef5f0683fcf5",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "bc50c32a605a0b0bfb5883e013d43e56f0ae27e464bb5599a473fd66002fc493",
+            "id": "pmid:33526860",
+            "root": "f6fb8e81b03eafa77e918221744a11be0ebbe4bc9a34fee6ef38ef5f0683fcf5",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T04:28:14.986Z"
+          },
+          "sig": "cBoHKjICmNUI5_7SDREI4JcHeiSZHrAZLumQcxY4X9tnbml2UPwHqo8-K12GsIvazfIiqnHQMALYGQywqureAg"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:33526860`\nname: `BTK gatekeeper residue variation combined with cysteine 481 substitution causes super-resistance to irreversible inhibitors acalabrutinib, ibrutinib and zanubrutinib.`\nroot: `f6fb8e81b03eafa77e918221744a11be0ebbe4bc9a34fee6ef38ef5f0683fcf5`\n\n## Facts\n- `pmid:33526860` is named `BTK gatekeeper residue variation combined with cysteine 481 substitution causes super-resistance to irreversible inhibitors acalabrutinib, ibrutinib and zanubrutinib.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: f6fb8e81b03eafa77e918221744a11be0ebbe4bc9a34fee6ef38ef5f0683fcf5\nlicence: MIT\n"
+}

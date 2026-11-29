@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "BTK gatekeeper residue variation combined with cysteine 481 substitution causes super-resistance to irreversible inhibitors acalabrutinib, ibrutinib and zanubrutinib."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33526860%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:f40a567bb27b8e70c8e37274862548302f1384a2643f141263248e41873bc49e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:33526860"
+    }
+  ],
+  "root": "f6fb8e81b03eafa77e918221744a11be0ebbe4bc9a34fee6ef38ef5f0683fcf5"
+}
