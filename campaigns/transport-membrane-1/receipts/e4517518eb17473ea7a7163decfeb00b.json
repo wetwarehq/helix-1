@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9UHI5",
+  "root": "bd351a6a1b063ccd936e88a2514e7b74832caab8518e13791772d197ea90c386",
+  "receipt": {
+    "success": true,
+    "transaction": "bd351a6a1b063ccd936e88a2514e7b74832caab8518e13791772d197ea90c386",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "71c9eb823e85042ed55610588dd3d6657df48642dcef4f3fce0e8a99df6021c9",
+            "id": "uniprot:Q9UHI5",
+            "root": "bd351a6a1b063ccd936e88a2514e7b74832caab8518e13791772d197ea90c386",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:21:33.425Z"
+          },
+          "sig": "x7A_8ggVfAGS6ukmG_hwA3HYGJ4C9szHu8qPoonl7oHB0_9gCa-wj18bgqnDEpc50wA4JsjgU3wYR8HTxc3PCA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Large neutral amino acids transporter small subunit 2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9UHI5.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:fe5eb73daa6da39e4f554afaf8e529342da5b8ec32784c3bbe514d5185bf9a90"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UHI5"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "535"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9UHI5.json",
+        "field": "/sequence/length",
+        "digest": "sha256:20ca98162ba780883712eb701c84e4c06f73aba78e903935a9ad799193b4627f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UHI5"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P08195"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40967438%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:d6254e744f23f0ff277518db80cddd33dd9b5e3079c916db2619c775b85a963c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UHI5",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "vuGGFF4PvIoN1swcea87xqu2VY1T16CQoK2ZcZL76OHR9Zj_m9jM37HI9or6PkkNEzUgBsURKgyd_tVfEvVmAA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:40967438"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40967438%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:d6254e744f23f0ff277518db80cddd33dd9b5e3079c916db2619c775b85a963c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UHI5",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "mV7JO8lEiV5caCQ-n_-QxqxPMt71HeHWAJgJfNvYr_05YJrCppjGylJEhdZkiCUpVzOssvDBPpRgXcjq2mXQDQ"
+        }
+      ]
+    }
+  ]
+}
