@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41896529",
+  "root": "bee3ab8cc9ac08f3d28bf1bffc94f9205fd46b0473a3a1dfba586e78d5281b95",
+  "receipt": {
+    "success": true,
+    "transaction": "bee3ab8cc9ac08f3d28bf1bffc94f9205fd46b0473a3a1dfba586e78d5281b95",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f3dcfa7aa69327a4a149d269291cfda8a83b5732c3c5900811150f6f9daa2363",
+            "id": "pmid:41896529",
+            "root": "bee3ab8cc9ac08f3d28bf1bffc94f9205fd46b0473a3a1dfba586e78d5281b95",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:14:13.007Z"
+          },
+          "sig": "7RGztkp4kCvE1jEHMgbRUc-xDa4ujtgku6B71aaUKtm3dsTYL2qkqKGE8t1XTaNIRmLNjOVbz0dOZ8A7NT4OCw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural dynamics of the midnolin-proteasome during ubiquitin-independent substrate turnover."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41896529%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:7a11077a4a709445c369dabeca684149012d547960125c4dba083e027530c467"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41896529"
+    }
+  ]
+}

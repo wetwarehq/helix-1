@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural dynamics of the midnolin-proteasome during ubiquitin-independent substrate turnover."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41896529%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:7a11077a4a709445c369dabeca684149012d547960125c4dba083e027530c467"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41896529"
+    }
+  ],
+  "root": "bee3ab8cc9ac08f3d28bf1bffc94f9205fd46b0473a3a1dfba586e78d5281b95"
+}
