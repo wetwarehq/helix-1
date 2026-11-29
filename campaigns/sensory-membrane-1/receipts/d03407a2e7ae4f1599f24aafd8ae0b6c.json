@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9H255",
+  "root": "960f58974046cff4a025456b8d48d0c37c3bc44781688085d777ba0a871e8c3b",
+  "receipt": {
+    "success": true,
+    "transaction": "960f58974046cff4a025456b8d48d0c37c3bc44781688085d777ba0a871e8c3b",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e60167684316d61b740057efbac1d4acd2a18525dd98b1af18d101e6f8238c07",
+            "id": "uniprot:Q9H255",
+            "root": "960f58974046cff4a025456b8d48d0c37c3bc44781688085d777ba0a871e8c3b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:02:17.786Z"
+          },
+          "sig": "DoIDyksDiMdYpkhjWvBJICnVjEH2JXNayFNiF5pScph4_ef6OYbadF8K6AUyAgFhZMhnSf5cmOExBhrwvFnDCA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Olfactory receptor 51E2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9H255.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:3155a4ed862c900a5d534ed1ac8abc62a07085caeae1929f8f579dc0a211f3c1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9H255"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "320"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9H255.json",
+        "field": "/sequence/length",
+        "digest": "sha256:88820462180e5c893eff2ed73f4ec33e205d1cd5acc4d17fa7b2bca2495d3448"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9H255"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:17272"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42807750%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:b044795b3ec65a0fc398ad2bb3f62ce3fbf29f5d53576f9cb740ff7a18c7d8ae"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9H255",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "ZuZo5UyUDWguD4MzdjAns3IC3iolSNU78FK20povWQIiFmlbKCU8nnffN0zKAlF5Rm74v4OLU4mWpz8PbrQpCg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:42807750"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42807750%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:b044795b3ec65a0fc398ad2bb3f62ce3fbf29f5d53576f9cb740ff7a18c7d8ae"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9H255",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "peF9y6T3TkFVb-ARf9SvQ89yagVPl2u2u8COVqaZROYCH3VO_4Bwixl4oKo3_vh0VcYIz9HZjGEIIQk4mTTWDg"
+        }
+      ]
+    }
+  ]
+}
