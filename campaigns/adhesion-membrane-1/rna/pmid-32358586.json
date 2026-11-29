@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:32358586",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Alternative splicing controls teneurin-latrophilin interaction and synapse specificity by a shape-shifting mechanism."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32358586%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:8e9170d48de1c8c3d63f8483d18e2224883d8a76247e222f49db3be7762c6070"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:32358586"
+      }
+    ],
+    "key": "4b5d9d69586f4735b60426806da99828",
+    "nonce": "d22bebfc84e464ad180d588d57a5d20d34051244761ea5840c53e676ea7f76d7",
+    "expires": "2026-11-29T03:56:33.001Z"
+  },
+  "status": 200,
+  "root": "0515d595951e2daa821ac24348e72e7cc811870b26ce2deb813e2f35169dc877",
+  "receipt": {
+    "success": true,
+    "transaction": "0515d595951e2daa821ac24348e72e7cc811870b26ce2deb813e2f35169dc877",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "4b920c4efd5a0e40b90ba3eaaa7684aaa17bcfc6d62da8231c0f0bcfa93f01a4",
+            "id": "pmid:32358586",
+            "root": "0515d595951e2daa821ac24348e72e7cc811870b26ce2deb813e2f35169dc877",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:51:33.924Z"
+          },
+          "sig": "nvXyisd2IucuqVD6hzKTgWi1jUpaz1h8YxEV8F56L9K0JZfLWR2qX6BqyAsvlCglCrYTq9Gc6xeG1SAChq5VAA"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:32358586`\nname: `Alternative splicing controls teneurin-latrophilin interaction and synapse specificity by a shape-shifting mechanism.`\nroot: `0515d595951e2daa821ac24348e72e7cc811870b26ce2deb813e2f35169dc877`\n\n## Facts\n- `pmid:32358586` is named `Alternative splicing controls teneurin-latrophilin interaction and synapse specificity by a shape-shifting mechanism.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 0515d595951e2daa821ac24348e72e7cc811870b26ce2deb813e2f35169dc877\nlicence: MIT\n"
+}

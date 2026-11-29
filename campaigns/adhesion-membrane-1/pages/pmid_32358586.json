@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Alternative splicing controls teneurin-latrophilin interaction and synapse specificity by a shape-shifting mechanism."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32358586%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:8e9170d48de1c8c3d63f8483d18e2224883d8a76247e222f49db3be7762c6070"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:32358586"
+    }
+  ],
+  "root": "0515d595951e2daa821ac24348e72e7cc811870b26ce2deb813e2f35169dc877"
+}
