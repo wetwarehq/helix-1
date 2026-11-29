@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Coagulation factor X"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P00742.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:74ce5aa58cc936e231e735f7866ea4efc3412c0706d0d040a9fe823a611c5e30"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P00742"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "488"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P00742.json",
+        "field": "/sequence/length",
+        "digest": "sha256:a77b6cbdf6fae1676369dea1e1ea675e4c2400c9e43bd535fdfd9395cb48cbaa"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P00742"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P01584"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41984107%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:dfff6ecd2aa24f2cb3bd6142f51f6112c2ce0395ee3c418eddc713c7f0b84be9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P00742",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "JqpR2_J84JRtE7bwrhYoYYzpc-7SdwkFSj_Bp0BbfT55oNMqFGT__pOlS3GyGXQbHOSNcT3OXd9078P6VqQUCQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41984107"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41984107%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:dfff6ecd2aa24f2cb3bd6142f51f6112c2ce0395ee3c418eddc713c7f0b84be9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P00742",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "lLBcWG9fiswEaJcvt-2rI8yMtWcoK1qKAHGn8ZsmfulY2SKBzIlWZEZrEP1hSE3ZqO21NWmg77-4q4ZTig4VAA"
+        }
+      ]
+    }
+  ],
+  "root": "e0bc7a0f809f697bcc2756526e75fb284dd6bdafefb0f288bb94af9f0da046e3"
+}
