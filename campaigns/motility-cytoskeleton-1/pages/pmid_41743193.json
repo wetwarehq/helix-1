@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The Role of Actin-Binding Proteins in Breast Cancer Progression."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41743193%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:ea288e902ab384c683fd6a36f7b66afeb197eda37bcf858fbfeaeb22e73bbc9f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41743193"
+    }
+  ],
+  "root": "34640b10fd957e1ab0a577e10bc99dd0ac8e0c7327635a533d3c0349805f1f27"
+}

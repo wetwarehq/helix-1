@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:41743193",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "The Role of Actin-Binding Proteins in Breast Cancer Progression."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41743193%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:ea288e902ab384c683fd6a36f7b66afeb197eda37bcf858fbfeaeb22e73bbc9f"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:41743193"
+      }
+    ],
+    "key": "2841d9f47f3548e2ae837369feaca699",
+    "nonce": "883908cd773297f6352eb1664d7e5cc50a0f87b9ac99e2ffbcc3109bbefff7a9",
+    "expires": "2026-11-29T06:32:52.288Z"
+  },
+  "status": 200,
+  "root": "34640b10fd957e1ab0a577e10bc99dd0ac8e0c7327635a533d3c0349805f1f27",
+  "receipt": {
+    "success": true,
+    "transaction": "34640b10fd957e1ab0a577e10bc99dd0ac8e0c7327635a533d3c0349805f1f27",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e73bd3b8457f46bf959922acb88c07eedfa23c6e2195145823193782b1fcbae8",
+            "id": "pmid:41743193",
+            "root": "34640b10fd957e1ab0a577e10bc99dd0ac8e0c7327635a533d3c0349805f1f27",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T06:27:53.176Z"
+          },
+          "sig": "_wlUwpI6gZWsBon_9mKaFnD6ZcVGMH6UtkXp2yIJmmZz1pGxEloYNcXV98Lj9J3eOZ2tiwLzA3-Mx7HE-DQiCw"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:41743193`\nname: `The Role of Actin-Binding Proteins in Breast Cancer Progression.`\nroot: `34640b10fd957e1ab0a577e10bc99dd0ac8e0c7327635a533d3c0349805f1f27`\n\n## Facts\n- `pmid:41743193` is named `The Role of Actin-Binding Proteins in Breast Cancer Progression.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 34640b10fd957e1ab0a577e10bc99dd0ac8e0c7327635a533d3c0349805f1f27\nlicence: MIT\n"
+}
