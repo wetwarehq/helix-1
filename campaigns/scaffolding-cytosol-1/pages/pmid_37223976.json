@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Divergent regulation of \u03b1-arrestin ARRDC3 function by ubiquitination."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37223976%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:79935242eab03e310025974ebdf21109a7563fc95c5fcec088077c45584c03c6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37223976"
+    }
+  ],
+  "root": "e425945816c35e1ec58d06092f7acd4ac9a3fc40e55debdc9fdce838e971e8a4"
+}

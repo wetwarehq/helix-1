@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37223976",
+  "root": "e425945816c35e1ec58d06092f7acd4ac9a3fc40e55debdc9fdce838e971e8a4",
+  "receipt": {
+    "success": true,
+    "transaction": "e425945816c35e1ec58d06092f7acd4ac9a3fc40e55debdc9fdce838e971e8a4",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6f7731c575475f6b638172fa3a21120b2783a8d554b75c544437bbf909ca2cc0",
+            "id": "pmid:37223976",
+            "root": "e425945816c35e1ec58d06092f7acd4ac9a3fc40e55debdc9fdce838e971e8a4",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:08:58.125Z"
+          },
+          "sig": "gdsAYYlIXd42d3_L6J1n1zPQq9iwArOR2K8aZI1gHpSOJKLbphRuvJrHrY2TeD7tnWRO9iPl-wR38zAiD5aLBw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Divergent regulation of \u03b1-arrestin ARRDC3 function by ubiquitination."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37223976%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:79935242eab03e310025974ebdf21109a7563fc95c5fcec088077c45584c03c6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37223976"
+    }
+  ]
+}
