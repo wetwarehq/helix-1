@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Unexpected structures formed by the kinase RET C634R mutant extracellular domain suggest potential oncogenic mechanisms in MEN2A."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35985422%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:3a592c870257883161414a26b5ee06208d11d4eb5aed674b7b1b42fe1d2c9caf"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35985422"
+    }
+  ],
+  "root": "19a3ac7c75976afbaab2dc6ff945f2e53c6a963fa577e0aa2332190c2fef541d"
+}
