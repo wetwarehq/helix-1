@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:Q5S007",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Leucine-rich repeat serine/threonine-protein kinase 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q5S007.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:22572ed55555cd8a91b182517d5f5889bba970a34246a5d8049e9037cf45262f"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q5S007"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "2527"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q5S007.json",
+          "field": "/sequence/length",
+          "digest": "sha256:3f735c67d29014733cf56508d3c5dba2c87abb07313998e23b49b7c8cc0d7e4a"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q5S007"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "chebi:132484"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38039358%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:fad9dcfe8963f323685c0af7c54704fd3ab8c010e729cd98beafc010ead9e9da"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q5S007",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "qSuLL4tm2q4P3j2MhjNsKJNRTmSYiuqED67WVu7y3uGRvw-e7r7LyXyCQfyzOFe-vlgtgCsDMNHUeUe1phv0Aw"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:38039358"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38039358%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:fad9dcfe8963f323685c0af7c54704fd3ab8c010e729cd98beafc010ead9e9da"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q5S007",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "E95joC7L_3mPVt0yheFtNgHoXF_o8GjT8HBRoeBQ4liE5_xAVrT-g6rJraGIfBQ_nVjhJ15IAsLc7ggPfc41Bw"
+          }
+        ]
+      }
+    ],
+    "key": "8b4bba80c49241cf9471d79355aa2c7c",
+    "nonce": "cad23e2b6136231acd476d8ae5a3aa8f8722ca98428e92028668cdef12270e54",
+    "expires": "2026-11-29T04:32:43.413Z"
+  },
+  "status": 200,
+  "root": "5ad6d533390e6c3d9a6f16d22c72c58ae54ef1ec4e07e2249efee60c42f31351",
+  "receipt": {
+    "success": true,
+    "transaction": "5ad6d533390e6c3d9a6f16d22c72c58ae54ef1ec4e07e2249efee60c42f31351",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ce52e61d65c2c6059ced407e5e26f12cff889112b3dea07e07e0576ee9c33384",
+            "id": "uniprot:Q5S007",
+            "root": "5ad6d533390e6c3d9a6f16d22c72c58ae54ef1ec4e07e2249efee60c42f31351",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T04:27:52.628Z"
+          },
+          "sig": "9KaNlnL2N8a37sBeV3FxnDdtiwreL1sUqhIWxhm9c9Okh6xz4eY10smXH9ZuYCN5luY56IV8TFWGRi-2ZsD8BA"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:Q5S007`\nname: `Leucine-rich repeat serine/threonine-protein kinase 2`\nroot: `5ad6d533390e6c3d9a6f16d22c72c58ae54ef1ec4e07e2249efee60c42f31351`\n\n## Facts\n- `uniprot:Q5S007` is named `Leucine-rich repeat serine/threonine-protein kinase 2`\n- `uniprot:Q5S007` has length `2527`\n- `uniprot:Q5S007` binds [`chebi:132484`](/wiki/chebi:132484)\n- `uniprot:Q5S007` cites [`pmid:38039358`](/wiki/pmid:38039358)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 5ad6d533390e6c3d9a6f16d22c72c58ae54ef1ec4e07e2249efee60c42f31351\nlicence: MIT\n"
+}
