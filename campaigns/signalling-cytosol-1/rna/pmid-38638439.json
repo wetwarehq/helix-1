@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:38638439",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Bruton's tyrosine kinase inhibition limits endotoxic shock by suppressing IL-6 production by marginal zone B cells in mice."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38638439%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:9db61198816b93e7e5746c7e4ed4be66be47715e7b1a8f12c8fa0fa9d9ef0d91"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:38638439"
+      }
+    ],
+    "key": "805456a5c87a43a9b576f23faf541a6f",
+    "nonce": "03eddafcb4b94f5a40f8f3c2e26a4ef5a5ff3607d12c6ab338d07f2502dd13e2",
+    "expires": "2026-11-29T04:33:58.557Z"
+  },
+  "status": 200,
+  "root": "063f79a2571f9f7e2776555e9d5c47f309178134aa95a578c20c66dad4790ec8",
+  "receipt": {
+    "success": true,
+    "transaction": "063f79a2571f9f7e2776555e9d5c47f309178134aa95a578c20c66dad4790ec8",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "cd7c409d887a1456ad9af95ed11b3ecb2af31490f081988e118658db911329fe",
+            "id": "pmid:38638439",
+            "root": "063f79a2571f9f7e2776555e9d5c47f309178134aa95a578c20c66dad4790ec8",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T04:29:08.666Z"
+          },
+          "sig": "uS44a2M4DjXsf70WiY8zBOalqw9PJoKD96MPuMjiGlYrSEbeihYjiSXj0e_NMh5n8lj7xHbF2k-K2tefdE9dDw"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:38638439`\nname: `Bruton's tyrosine kinase inhibition limits endotoxic shock by suppressing IL-6 production by marginal zone B cells in mice.`\nroot: `063f79a2571f9f7e2776555e9d5c47f309178134aa95a578c20c66dad4790ec8`\n\n## Facts\n- `pmid:38638439` is named `Bruton's tyrosine kinase inhibition limits endotoxic shock by suppressing IL-6 production by marginal zone B cells in mice.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 063f79a2571f9f7e2776555e9d5c47f309178134aa95a578c20c66dad4790ec8\nlicence: MIT\n"
+}
