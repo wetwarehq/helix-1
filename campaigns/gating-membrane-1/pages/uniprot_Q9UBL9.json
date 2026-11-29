@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "P2X purinoceptor 2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9UBL9.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:1990b5da2cf8e9c307761c73ece8b525ccfb75f0acf88dee370622003a947c73"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UBL9"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "471"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9UBL9.json",
+        "field": "/sequence/length",
+        "digest": "sha256:064c3e311ef63912b0cc91db9681ce2d301c3e76c447febf8faa303de38cc005"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UBL9"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:15422"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40938707%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:832cbbd8fc9d74b0607eabe88dc392892d3c286cafc6b1c0b427b6d1c2eb59ea"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UBL9",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "8kmqIkega6FmTGmUuB89Bzmdsm7Ed6_ceeP2a1yzqLJECKsQYU7pPmVQ5XTqK62vm2mZpMirAk08J8MyW6_iDg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:40938707"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40938707%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:832cbbd8fc9d74b0607eabe88dc392892d3c286cafc6b1c0b427b6d1c2eb59ea"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UBL9",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "HvQqU7-si241sqeLoWKoXjjg5UEyvJJ3jd4BuzRNaRtEtTBb-eHQvIQQZbfCr2Ex9t0bQxIPhj6pjne810ypDA"
+        }
+      ]
+    }
+  ],
+  "root": "284e8796ae4e921b605fc411f14584719a6eb8ee22d614424af180076b9f43e0"
+}

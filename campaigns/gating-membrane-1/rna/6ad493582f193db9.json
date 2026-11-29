@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:Q9UBL9",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "P2X purinoceptor 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9UBL9.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:1990b5da2cf8e9c307761c73ece8b525ccfb75f0acf88dee370622003a947c73"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9UBL9"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "471"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9UBL9.json",
+          "field": "/sequence/length",
+          "digest": "sha256:064c3e311ef63912b0cc91db9681ce2d301c3e76c447febf8faa303de38cc005"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9UBL9"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "chebi:15422"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40938707%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:832cbbd8fc9d74b0607eabe88dc392892d3c286cafc6b1c0b427b6d1c2eb59ea"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9UBL9",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "8kmqIkega6FmTGmUuB89Bzmdsm7Ed6_ceeP2a1yzqLJECKsQYU7pPmVQ5XTqK62vm2mZpMirAk08J8MyW6_iDg"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:40938707"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40938707%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:832cbbd8fc9d74b0607eabe88dc392892d3c286cafc6b1c0b427b6d1c2eb59ea"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9UBL9",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "HvQqU7-si241sqeLoWKoXjjg5UEyvJJ3jd4BuzRNaRtEtTBb-eHQvIQQZbfCr2Ex9t0bQxIPhj6pjne810ypDA"
+          }
+        ]
+      }
+    ],
+    "key": "335a4a841bde4730ad5a87cb332d464d",
+    "nonce": "fc098cfc3dd007b155fbff25b04a2b5b4f7bf5bda6e2daa361ef2585a0f68f51",
+    "expires": "2026-11-29T03:44:32.980Z"
+  },
+  "status": 200,
+  "root": "284e8796ae4e921b605fc411f14584719a6eb8ee22d614424af180076b9f43e0",
+  "receipt": {
+    "success": true,
+    "transaction": "284e8796ae4e921b605fc411f14584719a6eb8ee22d614424af180076b9f43e0",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2a3de8910cb9cb045e9de87654d4b5328845f862734e73146ef121991622cc61",
+            "id": "uniprot:Q9UBL9",
+            "root": "284e8796ae4e921b605fc411f14584719a6eb8ee22d614424af180076b9f43e0",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:39:39.113Z"
+          },
+          "sig": "TrzHSx18BuV7g6tvOzTE9Fx5qXwx05fI_L5OGCuveI2A-z3HMwk9LuBnWrW4ZHj9wqVTaJ_zTJdbVjIhCcyeCA"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:Q9UBL9`\nname: `P2X purinoceptor 2`\nroot: `284e8796ae4e921b605fc411f14584719a6eb8ee22d614424af180076b9f43e0`\n\n## Facts\n- `uniprot:Q9UBL9` is named `P2X purinoceptor 2`\n- `uniprot:Q9UBL9` has length `471`\n- `uniprot:Q9UBL9` binds [`chebi:15422`](/wiki/chebi:15422)\n- `uniprot:Q9UBL9` cites [`pmid:40938707`](/wiki/pmid:40938707)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 284e8796ae4e921b605fc411f14584719a6eb8ee22d614424af180076b9f43e0\nlicence: MIT\n"
+}
