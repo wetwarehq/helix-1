@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:Q13224",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Glutamate receptor ionotropic, NMDA 2B"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q13224.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:29d83db7436680b1c3ec47d5da7ede2929affec3bd035ef2f7c953ef844c2e51"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q13224"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "1484"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q13224.json",
+          "field": "/sequence/length",
+          "digest": "sha256:47f6c8c4b34d11e58a4b8643ea77722600f0f2a2134c6b5558de0b704a6ec9fb"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q13224"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:Q9UQM7"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36284097%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:e794778e1bd018fda47a8c240748cf2a4ab5488ca581fced100af5aad6ee5f6b"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q13224",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "EwsPgtq5LUdX5dI6xvuzeorazgHXnRvUSz06Uox56au3WSs_gseINupsGvWHVFK5G4KxR8INnHf7haqYk5V7DQ"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:36284097"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36284097%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:e794778e1bd018fda47a8c240748cf2a4ab5488ca581fced100af5aad6ee5f6b"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q13224",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "2UlDCxrlRlR1SAfuIpaJqYaqOYLp3ytj06h6bZkR2S2LPkCjOXJmUwpt3thrE5hKyqcrbAeZnOb5eh4pfjWxBA"
+          }
+        ]
+      }
+    ],
+    "key": "a1ecac67c4d44ffc8bcbad707d66b335",
+    "nonce": "25d2f8a60c9e5be4359e8939dea64ac0bde6917a09b822a307976e85331579a1",
+    "expires": "2026-11-29T08:29:00.294Z"
+  },
+  "status": 200,
+  "root": "2e6dbd54ac7faec9debbf8f203f3611c84ae8c68e30278e2189f0a10cb4e9960",
+  "receipt": {
+    "success": true,
+    "transaction": "2e6dbd54ac7faec9debbf8f203f3611c84ae8c68e30278e2189f0a10cb4e9960",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "09d90d161be63259bfea9504e8156ec48d41a6fb361d1ea791f6f903ffb5c2c3",
+            "id": "uniprot:Q13224",
+            "root": "2e6dbd54ac7faec9debbf8f203f3611c84ae8c68e30278e2189f0a10cb4e9960",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T08:24:01.356Z"
+          },
+          "sig": "0xLyN0O0smynUJnf1RfQjxEq2Eql82v7_Umc7B9Z4sjtd5Gn7EXro9JpxoPiddBbl7n55OtAEZPNIqzqGpMoCg"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:Q13224`\nname: `Glutamate receptor ionotropic, NMDA 2B`\nroot: `2e6dbd54ac7faec9debbf8f203f3611c84ae8c68e30278e2189f0a10cb4e9960`\n\n## Facts\n- `uniprot:Q13224` is named `Glutamate receptor ionotropic, NMDA 2B`\n- `uniprot:Q13224` has length `1484`\n- `uniprot:Q13224` binds [`uniprot:Q9UQM7`](/wiki/uniprot:Q9UQM7)\n- `uniprot:Q13224` cites [`pmid:36284097`](/wiki/pmid:36284097)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 2e6dbd54ac7faec9debbf8f203f3611c84ae8c68e30278e2189f0a10cb4e9960\nlicence: MIT\n"
+}
