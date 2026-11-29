@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Neuronal acetylcholine receptor subunit alpha-7"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P36544.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:e084800fa46224a6b26913659bc238162051fb5d9d08ac446943d55548d4fd7e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P36544"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "502"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P36544.json",
+        "field": "/sequence/length",
+        "digest": "sha256:5344c4110f483793dc352c388e67776724c36b4bea3ffda6cab7c75b9c65aceb"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P36544"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q5JTC6"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36477694%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:402515f3aa32b21c4d41e9c99382a546dfefa1982d61695e6e6261af068ca0ba"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P36544",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "gAx1j5LFYqlaHGvGNcxq8pjqR1m29aDEtmcMchzq93Qs0bAICirmxESwSJ54sWe8QDYwkcZQNMhjVoungwN-Bg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:36477694"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36477694%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:402515f3aa32b21c4d41e9c99382a546dfefa1982d61695e6e6261af068ca0ba"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P36544",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "jMnFPzRKp6lVO8OX4HhCnM1we3jfQFVZUtVK3jriNjTLOe_S9Jsb1292Y_YKOZFa9TTPNqpHmlfM-2slrwTkCw"
+        }
+      ]
+    }
+  ],
+  "root": "503a349704c20014a27aa8e252b5a617f7e60a674d6d5088c14b661575f5a724"
+}
