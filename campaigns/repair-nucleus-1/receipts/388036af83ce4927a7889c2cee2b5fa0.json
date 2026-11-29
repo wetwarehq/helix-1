@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:P04637",
+  "root": "b3c6eee264a1d0e6d04b455a8afea0d36ab66d3d48d4c6e6fad406bf2d8ff88e",
+  "receipt": {
+    "success": true,
+    "transaction": "b3c6eee264a1d0e6d04b455a8afea0d36ab66d3d48d4c6e6fad406bf2d8ff88e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "57b38e7533899c201c85a505ca241335eb14c483714c62479ec60a61b3d34f16",
+            "id": "uniprot:P04637",
+            "root": "b3c6eee264a1d0e6d04b455a8afea0d36ab66d3d48d4c6e6fad406bf2d8ff88e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:48:13.293Z"
+          },
+          "sig": "upHG4Ax2O5auCZAH0BQ1VW33F0bKLrQxWPl-PYbvgayUqj-DTDSNvbyAPdoL8iXeKVawF1I1jc_F_8nNYFPbAg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cellular tumor antigen p53"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P04637.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:d8e27d4c3b602e05b9136cf3aaf8bd644acd26bcdc417113090fa782c7a85d9a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P04637"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "393"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P04637.json",
+        "field": "/sequence/length",
+        "digest": "sha256:99a0b871c9047c4f5555fcf062e0623174bae38746fece6efdf032d80fb2221a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P04637"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q00987"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42717345%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:9c2f6250800ec6ed9007ca4dc5f72a2f71bfb022030b2d2bf0d2c1197befab00"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P04637",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "ZYvEENAw12wNkkclNGSBSu75934lJH38SF_-haX-4BnXZx16Hk03vtFiTpnbin7pokvh3TrPLVOf7hh49j9bDA"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9NWF9"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42717345%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:9c2f6250800ec6ed9007ca4dc5f72a2f71bfb022030b2d2bf0d2c1197befab00"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P04637",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "QzpYBhW208PV9HFfpETZa1oplaw5Xb4gDfeiWWHCzUE-VqM_fU33QHBJ-dWw6TWyqX4dAt9C9oIWcNGGBYtHDA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:42717345"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42717345%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:9c2f6250800ec6ed9007ca4dc5f72a2f71bfb022030b2d2bf0d2c1197befab00"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P04637",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "sKvfARaCXadCM8Akvag7hP0CCMoiP_7HvI5ZHSwVWioyoTy6j_CWGmwSk-cfjf86N55SmYDpaiMlITmZChQLBg"
+        }
+      ]
+    }
+  ]
+}
