@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The kinesin-4 protein KIF27 forms a cytoskeletal scaffold at the transition zone to promote motile cilia structural integrity."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41400996%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:f500146d2e342cc7155daf7e6466970812a4a428b9218a447d7f59539875eb27"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41400996"
+    }
+  ],
+  "root": "a57e46eb2df4b37e735bb1a216d9ae8b01696a809a739b29db47d2ecb42a7695"
+}
