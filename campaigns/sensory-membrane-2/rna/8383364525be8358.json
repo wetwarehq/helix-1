@@ -1,0 +1,138 @@
+{
+  "rna": {
+    "id": "uniprot:P25106",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Atypical chemokine receptor 3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P25106.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:d632d4dc7c24d01de0b066389fe33b4ab6233ea8b5a48fb880b483915846040b"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P25106"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "362"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P25106.json",
+          "field": "/sequence/length",
+          "digest": "sha256:3963317a2b410e5357f4d839787aedb9ceef495514fe5cd91f846ab3a59621e0"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P25106"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:P48061"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35857509%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:eb206e119e73b78f18aecfca802debbed19a9131277fde4c49d87cdea147010c"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P25106",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "90TahTjKl_QVn4S9-PmvyZMNzqGrwu8jx0Xslfdvc5lXUvZbUVZwsQWooZowDzaDDW0WpBopWyKIi6hGgHHYCQ"
+          }
+        ]
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "chebi:16113"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35857509%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:eb206e119e73b78f18aecfca802debbed19a9131277fde4c49d87cdea147010c"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P25106",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "KA_xIhF55QofEibkBXOzPim_xofAtqh7SO9BZYPKQqN2KUEU5xamSfF8yrUvfmr7E69bIQoHrsebXq-SV6haBw"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:35857509"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35857509%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:eb206e119e73b78f18aecfca802debbed19a9131277fde4c49d87cdea147010c"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P25106",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "EGHcSSNkUE9rgLJM8RslNWirw9k5SQeRTBRDkz5TWe-nJc_i7ahwbsDNujLca3YGlHk2gVYcOBySAgt9vPPpBw"
+          }
+        ]
+      }
+    ],
+    "key": "78d19355f30d4ccaab089269595b71b8",
+    "nonce": "81b593044bf115dd30f24eac8a709e3fd9365d6a0cd66cf4f516014411dfa74e",
+    "expires": "2026-11-29T08:25:51.860Z"
+  },
+  "status": 200,
+  "root": "1dace3542640e52c21aa1acb54fa7a9b8fa16213e68e903c918688a016ea027d",
+  "receipt": {
+    "success": true,
+    "transaction": "1dace3542640e52c21aa1acb54fa7a9b8fa16213e68e903c918688a016ea027d",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "af2301ecb91ab511d6c21a60a505b66d9182ec9fd9e3a45149a39bc445ffe7c1",
+            "id": "uniprot:P25106",
+            "root": "1dace3542640e52c21aa1acb54fa7a9b8fa16213e68e903c918688a016ea027d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T08:20:52.851Z"
+          },
+          "sig": "SxB6PwTMNgchnYPqm5eHrrcUQM4hJz-jGmix3G-s0aNFDTaSF3HTd9DqDpwwbrcDhAKtzKW9p99tFSWf0RctBg"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:P25106`\nname: `Atypical chemokine receptor 3`\nroot: `1dace3542640e52c21aa1acb54fa7a9b8fa16213e68e903c918688a016ea027d`\n\n## Facts\n- `uniprot:P25106` is named `Atypical chemokine receptor 3`\n- `uniprot:P25106` has length `362`\n- `uniprot:P25106` binds [`uniprot:P48061`](/wiki/uniprot:P48061)\n- `uniprot:P25106` binds [`chebi:16113`](/wiki/chebi:16113)\n- `uniprot:P25106` cites [`pmid:35857509`](/wiki/pmid:35857509)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 1dace3542640e52c21aa1acb54fa7a9b8fa16213e68e903c918688a016ea027d\nlicence: MIT\n"
+}
