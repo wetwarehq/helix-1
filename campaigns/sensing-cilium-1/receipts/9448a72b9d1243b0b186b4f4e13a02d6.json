@@ -1,0 +1,44 @@
+{
+  "page": "pmid:42804219",
+  "root": "84d0a8a4a598876376de17cf8935bd4d65687f33dea2094a1cd7e1c310d2f197",
+  "receipt": {
+    "success": true,
+    "transaction": "84d0a8a4a598876376de17cf8935bd4d65687f33dea2094a1cd7e1c310d2f197",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "fbed8eff336a5b8187b8dbaaded92d1f1dd726e6cb77d3053acaf2304fec37aa",
+            "id": "pmid:42804219",
+            "root": "84d0a8a4a598876376de17cf8935bd4d65687f33dea2094a1cd7e1c310d2f197",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T07:44:18.858Z"
+          },
+          "sig": "L_52Rr9ZohWUHSjYR7G1zDepd3imPMQtGXlZipwD3Qw4YSmM2mVT-ioPfT7TBBnptaYDwqbq5pNi5MFILg0LAA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Ciliary Membrane Lipid Homeostasis in Health and Disease."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42804219%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:92f9fc160f25d93c2e972d496d333644bae90d14053dbf1217a69f7f5fb41f31"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42804219"
+    }
+  ]
+}
