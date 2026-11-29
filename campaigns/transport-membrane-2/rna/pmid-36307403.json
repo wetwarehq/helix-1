@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:36307403",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Structural mechanism of SGLT1 inhibitors."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36307403%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:3d3503b8d76505c987b5a75180693d77b0d63c9173d3f5d09795ef2030d9659e"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:36307403"
+      }
+    ],
+    "key": "9d7b206c26b24443852ecb26d9390cd1",
+    "nonce": "5b4c9d15943f0f8c0a846d28a8659d9df7ecf108972d598048a58b90f1eacb16",
+    "expires": "2026-11-29T08:51:05.567Z"
+  },
+  "status": 200,
+  "root": "8e75ac957ebb818daf33fafa1993cad458577ae0d63fcf28c211dfee3f42f3e7",
+  "receipt": {
+    "success": true,
+    "transaction": "8e75ac957ebb818daf33fafa1993cad458577ae0d63fcf28c211dfee3f42f3e7",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "11ab95ea5bff4d2ac470c0fd3c127e09f869b6ecfc1a460228586cbfedf4cd5b",
+            "id": "pmid:36307403",
+            "root": "8e75ac957ebb818daf33fafa1993cad458577ae0d63fcf28c211dfee3f42f3e7",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T08:46:10.316Z"
+          },
+          "sig": "UpvQeSbeA-i3qMMMoy4GooRK6yNLNVz7R0Qx4fyrF0GpwfNYYzozAcqmu_gk9RORy3up9h97dDN5q2VCxZ5uAg"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:36307403`\nname: `Structural mechanism of SGLT1 inhibitors.`\nroot: `8e75ac957ebb818daf33fafa1993cad458577ae0d63fcf28c211dfee3f42f3e7`\n\n## Facts\n- `pmid:36307403` is named `Structural mechanism of SGLT1 inhibitors.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 8e75ac957ebb818daf33fafa1993cad458577ae0d63fcf28c211dfee3f42f3e7\nlicence: MIT\n"
+}

@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural mechanism of SGLT1 inhibitors."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36307403%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:3d3503b8d76505c987b5a75180693d77b0d63c9173d3f5d09795ef2030d9659e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36307403"
+    }
+  ],
+  "root": "8e75ac957ebb818daf33fafa1993cad458577ae0d63fcf28c211dfee3f42f3e7"
+}
