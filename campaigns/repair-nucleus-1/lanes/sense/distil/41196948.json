@@ -1,0 +1,38 @@
+[
+  {
+    "receptor_gene": "XRCC3",
+    "partner_kind": "protein",
+    "partner": "RAD51",
+    "sentence": "Remarkably, the XRCC3 complex caps the 5\u2019-end of the RAD51 filament, with XRCC3 directly interacting with RAD51, and XRCC2 forming the cap."
+  },
+  {
+    "receptor_gene": "RAD51D",
+    "partner_kind": "chemical",
+    "partner": "ATP",
+    "sentence": "RAD51D and XRCC2 were both bound to ATP, as observed in the RAD51B complex, but neither is catalytically active due to the absence of an otherwise conserved catalytic glutamate residue ( fig. S7B )."
+  },
+  {
+    "receptor_gene": "XRCC2",
+    "partner_kind": "chemical",
+    "partner": "ATP",
+    "sentence": "RAD51D and XRCC2 were both bound to ATP, as observed in the RAD51B complex, but neither is catalytically active due to the absence of an otherwise conserved catalytic glutamate residue ( fig. S7B )."
+  },
+  {
+    "receptor_gene": "XRCC3",
+    "partner_kind": "chemical",
+    "partner": "ATP",
+    "sentence": "XRCC3 and RAD51 protomers were also bound to ATP, and the presence of Ca 2+ in their active sites reveal these ATPases to be inhibited."
+  },
+  {
+    "receptor_gene": "RAD51",
+    "partner_kind": "chemical",
+    "partner": "ATP",
+    "sentence": "XRCC3 and RAD51 protomers were also bound to ATP, and the presence of Ca 2+ in their active sites reveal these ATPases to be inhibited."
+  },
+  {
+    "receptor_gene": "RAD51C",
+    "partner_kind": "chemical",
+    "partner": "ADP",
+    "sentence": "Unexpectedly, RAD51C bound to ADP, despite vitrification in the presence of ATP and Ca 2+ ."
+  }
+]

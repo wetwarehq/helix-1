@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "SYCP1",
+    "partner_kind": "protein",
+    "partner": "SP1",
+    "sentence": "Coimmunoprecipitation experiments in MCF7 cells demonstrated that SYCP1 pulls down SP1, SP2, and SP5 but not KLF3, NFYA, or NFX1 ( Fig. 8C )."
+  },
+  {
+    "receptor_gene": "SYCP1",
+    "partner_kind": "protein",
+    "partner": "SP2",
+    "sentence": "Coimmunoprecipitation experiments in MCF7 cells demonstrated that SYCP1 pulls down SP1, SP2, and SP5 but not KLF3, NFYA, or NFX1 ( Fig. 8C )."
+  },
+  {
+    "receptor_gene": "SYCP1",
+    "partner_kind": "protein",
+    "partner": "SP5",
+    "sentence": "Coimmunoprecipitation experiments in MCF7 cells demonstrated that SYCP1 pulls down SP1, SP2, and SP5 but not KLF3, NFYA, or NFX1 ( Fig. 8C )."
+  }
+]

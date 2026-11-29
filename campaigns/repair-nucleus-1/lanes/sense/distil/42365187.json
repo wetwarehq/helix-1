@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "KDM2A",
+    "partner_kind": "chemical",
+    "partner": "compound 183c",
+    "sentence": "A 2.2 \u00c5 crystal structure of the KDM2A\u2013183c\u20132OG ternary complex explained the selectivity of 183c and revealed how 183c occupies the H3K36me2 substrate pocket, with a crucial group mimicking dimethylated lysine 36."
+  },
+  {
+    "receptor_gene": "KDM2A",
+    "partner_kind": "chemical",
+    "partner": "2-oxoglutarate",
+    "sentence": "A 2.2 \u00c5 crystal structure of the KDM2A\u2013183c\u20132OG ternary complex explained the selectivity of 183c and revealed how 183c occupies the H3K36me2 substrate pocket, with a crucial group mimicking dimethylated lysine 36."
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "RAD51C",
+    "partner_kind": "protein",
+    "partner": "FANCM",
+    "sentence": "Coimmunoprecipitation (co-IP) using RAD51C antibody showed an interaction of RAD51C with FANCM in control cells, and this interaction was enhanced by HU treatment ( Fig. 5C )."
+  },
+  {
+    "receptor_gene": "XRCC3",
+    "partner_kind": "protein",
+    "partner": "FANCM",
+    "sentence": "Similarly, co-IP using the XRCC3 antibody also identified an interaction with FANCM in both control and HU-treated cells ( Fig. 5D )."
+  }
+]

@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "TOPBP1",
+    "partner_kind": "protein",
+    "partner": "PLK1",
+    "sentence": "These findings indicate that PLK1 can bind directly to TOPBP1 through STP1 and STP3."
+  }
+]

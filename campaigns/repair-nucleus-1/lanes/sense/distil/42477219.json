@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "UBE2C",
+    "partner_kind": "protein",
+    "partner": "SQSTM1",
+    "sentence": "UBE2C interacts with p62 and KEAP1 to prevent NRF2 degradation."
+  },
+  {
+    "receptor_gene": "UBE2C",
+    "partner_kind": "protein",
+    "partner": "KEAP1",
+    "sentence": "UBE2C interacts with p62 and KEAP1 to prevent NRF2 degradation."
+  }
+]

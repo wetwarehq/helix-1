@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "NME1",
+    "partner_kind": "chemical",
+    "partner": "ovatodiolide",
+    "sentence": "To further validate the direct interaction between OVA and NME1, we performed surface plasmon resonance (SPR) analysis using purified recombinant NME1 protein."
+  },
+  {
+    "receptor_gene": "NME1",
+    "partner_kind": "chemical",
+    "partner": "ovatodiolide",
+    "sentence": "In line with this, pull\u2010down assays using a biotin\u2010labeled OVA probe confirmed a direct interaction between OVA and NME1 (Figure 2T)."
+  }
+]

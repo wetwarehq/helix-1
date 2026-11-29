@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "PARP1",
+    "partner_kind": "protein",
+    "partner": "XRCC1",
+    "sentence": "In the absence of active PARG, the ADP-ribosylated PARP1C remains intact and binds to XRCC1, bringing the HTRF donor (His-Tb, conjugated to an anti-His antibody) and acceptor (GST-d2, conjugated to an anti-GST antibody) into proximity."
+  }
+]

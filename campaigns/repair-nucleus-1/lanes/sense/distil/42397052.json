@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "XRCC5",
+    "partner_kind": "protein",
+    "partner": "XRCC6",
+    "sentence": "We first confirmed that XRCC5 indeed interacted with XRCC6 in 8305C and CAL\u201062 cells using co\u2010immunoprecipitation (Figure 3A)."
+  },
+  {
+    "receptor_gene": "XRCC5",
+    "partner_kind": "protein",
+    "partner": "KAT5",
+    "sentence": "Using co\u2010immunoprecipitation assay, we observed that KAT2A and KAT5 each interacted with XRCC5 in both 8305C and CAL\u201062 cells (Figure 2E)."
+  },
+  {
+    "receptor_gene": "XRCC5",
+    "partner_kind": "protein",
+    "partner": "KAT2A",
+    "sentence": "Using co\u2010immunoprecipitation assay, we observed that KAT2A and KAT5 each interacted with XRCC5 in both 8305C and CAL\u201062 cells (Figure 2E)."
+  }
+]

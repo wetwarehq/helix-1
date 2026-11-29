@@ -1,0 +1,32 @@
+[
+  {
+    "receptor_gene": "RMI1",
+    "partner_kind": "protein",
+    "partner": "RNF8",
+    "sentence": "Direct interactions between RMI1 and both the E3 ligases were observed (Figs. S1 b, c), which was subsequently confirmed by the colocalization of RNF8/RNF168 with RMI1 as well as TOP3A in cells only after HU-induced replication stress and not in cells growing under asynchronous conditions (Figs. 1 b, S2 a\u2013c)."
+  },
+  {
+    "receptor_gene": "RMI1",
+    "partner_kind": "protein",
+    "partner": "RNF168",
+    "sentence": "Direct interactions between RMI1 and both the E3 ligases were observed (Figs. S1 b, c), which was subsequently confirmed by the colocalization of RNF8/RNF168 with RMI1 as well as TOP3A in cells only after HU-induced replication stress and not in cells growing under asynchronous conditions (Figs. 1 b, S2 a\u2013c)."
+  },
+  {
+    "receptor_gene": "RMI1",
+    "partner_kind": "protein",
+    "partner": "BLM",
+    "sentence": "It was also interesting to note that we demonstrate that both RMI1 WT and 3KR retain their ability to interact with BLM, TOP3A, and RMI2, indicating that the ubiquitylation status of RMI1 does not interfere with the formation of the complex BTR."
+  },
+  {
+    "receptor_gene": "RMI1",
+    "partner_kind": "protein",
+    "partner": "TOP3A",
+    "sentence": "It was also interesting to note that we demonstrate that both RMI1 WT and 3KR retain their ability to interact with BLM, TOP3A, and RMI2, indicating that the ubiquitylation status of RMI1 does not interfere with the formation of the complex BTR."
+  },
+  {
+    "receptor_gene": "RMI1",
+    "partner_kind": "protein",
+    "partner": "RMI2",
+    "sentence": "It was also interesting to note that we demonstrate that both RMI1 WT and 3KR retain their ability to interact with BLM, TOP3A, and RMI2, indicating that the ubiquitylation status of RMI1 does not interfere with the formation of the complex BTR."
+  }
+]

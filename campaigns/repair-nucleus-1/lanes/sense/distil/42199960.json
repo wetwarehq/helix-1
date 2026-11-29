@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "MECP2",
+    "partner_kind": "protein",
+    "partner": "PARP1",
+    "sentence": "Through immunoprecipitation followed by mass spectrometry on wild-type neuronal nuclei, a direct interaction was discovered between MECP2 and the DNA repair machinery, most notably with PARP1."
+  }
+]

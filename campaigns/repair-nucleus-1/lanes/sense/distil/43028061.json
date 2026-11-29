@@ -1,0 +1,32 @@
+[
+  {
+    "receptor_gene": "XRCC1",
+    "partner_kind": "protein",
+    "partner": "POLB",
+    "sentence": "These cargoes include DNA polymerase \u03b2 (Pol\u03b2), which binds to the NTD, the DNA ligase 3 (LIG3), which binds to BRCT2, and polynucleotide kinase phosphatase (PNKP), aprataxin (APTX), and aprataxin and PNKP-like factor (APLF)."
+  },
+  {
+    "receptor_gene": "XRCC1",
+    "partner_kind": "protein",
+    "partner": "LIG3",
+    "sentence": "These cargoes include DNA polymerase \u03b2 (Pol\u03b2), which binds to the NTD, the DNA ligase 3 (LIG3), which binds to BRCT2, and polynucleotide kinase phosphatase (PNKP), aprataxin (APTX), and aprataxin and PNKP-like factor (APLF)."
+  },
+  {
+    "receptor_gene": "XRCC1",
+    "partner_kind": "chemical",
+    "partner": "poly(ADP-ribose)",
+    "sentence": "The BRCT1 domain of XRCC1 binds to the PAR chain and also recruits other associated proteins called cargoes to the sites of damage."
+  },
+  {
+    "receptor_gene": "PARP1",
+    "partner_kind": "chemical",
+    "partner": "AZD5305",
+    "sentence": "It achieves this by binding itself to the NAD + catalytic site present in the structure of PARP1 and preventing auto-PARylation from occurring, and makes PARP1 stay bound to the DNA single-stranded breaks, resulting in the breakdown of the replication fork and double-strand DNA damage [75]."
+  },
+  {
+    "receptor_gene": "ATR",
+    "partner_kind": "protein",
+    "partner": "ATRIP",
+    "sentence": "Upon DNA damage, ATR is recruited to sites of extensive ssDNA coated with replication protein A (RPA), where it forms a complex with its partner ATRIP."
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "RYBP",
+    "partner_kind": "protein",
+    "partner": "WDR5",
+    "sentence": "Our recent study demonstrated the interaction between RYBP and exogenously expressed TrxG component WDR5 (Hong et al, 2024 ), we further confirmed their physical interaction between endogenous proteins (Fig. EV2B )."
+  },
+  {
+    "receptor_gene": "RYBP",
+    "partner_kind": "protein",
+    "partner": "RNF2",
+    "sentence": "RYBP and RING1B are well-defined components of PcG (Gao et al, 2012 ), and we confirmed their interaction in ESCs (Fig. EV2A )."
+  },
+  {
+    "receptor_gene": "RYBP",
+    "partner_kind": "protein",
+    "partner": "ASH2L",
+    "sentence": "Additional endogenous TrxG proteins including ASH2L and DPY30, were also validated for their interactions with RYBP (Fig. EV2B )."
+  },
+  {
+    "receptor_gene": "RYBP",
+    "partner_kind": "protein",
+    "partner": "DPY30",
+    "sentence": "Additional endogenous TrxG proteins including ASH2L and DPY30, were also validated for their interactions with RYBP (Fig. EV2B )."
+  }
+]

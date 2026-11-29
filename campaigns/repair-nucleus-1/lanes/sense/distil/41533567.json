@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "RNF20",
+    "partner_kind": "protein",
+    "partner": "RNF40",
+    "sentence": "Neither fusion polypeptide binds both resins, indicating that the purified RNF20 and RNF40 polypeptides constitute the heterodimeric RNF-MD ( Supplementary Fig. S18 )."
+  },
+  {
+    "receptor_gene": "RNF20",
+    "partner_kind": "protein",
+    "partner": "WAC",
+    "sentence": "The SPR experiments indicated that intein-WAC binds to RNF-MD with a K D of 504 nM."
+  },
+  {
+    "receptor_gene": "RNF40",
+    "partner_kind": "protein",
+    "partner": "WAC",
+    "sentence": "The SPR experiments indicated that intein-WAC binds to RNF-MD with a K D of 504 nM."
+  }
+]

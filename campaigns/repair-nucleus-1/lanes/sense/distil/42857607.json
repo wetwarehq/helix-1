@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "RAD21",
+    "partner_kind": "protein",
+    "partner": "SMC1A",
+    "sentence": "RAD21 binds to SMC1A at its C-terminal region and to SMC3 at its N-terminal region, effectively linking the two SMC proteins into a stable tripartite structure."
+  },
+  {
+    "receptor_gene": "RAD21",
+    "partner_kind": "protein",
+    "partner": "SMC3",
+    "sentence": "RAD21 binds to SMC1A at its C-terminal region and to SMC3 at its N-terminal region, effectively linking the two SMC proteins into a stable tripartite structure."
+  },
+  {
+    "receptor_gene": "SMC1A",
+    "partner_kind": "protein",
+    "partner": "SMC3",
+    "sentence": "SMC1A and SMC3 are long coiled-coil proteins that form an antiparallel heterodimer through their hinge domains located at the center of the molecule."
+  },
+  {
+    "receptor_gene": "CTCF",
+    "partner_kind": "protein",
+    "partner": "NIPBL",
+    "sentence": "This stalling is mediated by interactions between the CTCF N-terminal tail and the NIPBL subunit of the cohesin loader, providing a structural explanation for why only convergently oriented CTCF sites function as robust loop anchors genome-wide ( Figures 5 A and 5B)."
+  }
+]

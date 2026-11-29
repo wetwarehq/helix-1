@@ -1,0 +1,140 @@
+{
+  "rna": {
+    "id": "uniprot:Q14683",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Structural maintenance of chromosomes protein 1A"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q14683.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:e73347c443ba00eb3aba5a699db9182942433f715a67753dab336ebccb2ff6b9"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q14683"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "1233"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q14683.json",
+          "field": "/sequence/length",
+          "digest": "sha256:4654d793972c3b6a1d48fb0ab58d9cb0de46c3d33d605f9222c283dfaa12d420"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q14683"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:Q9UQE7"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42857607%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:214f2086062032f5aa3e9bd13edc6d1445f2277cf4c7fadf041452573e6b99df"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q14683",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "XdzoV-QNx9MN8-xSxSjEeJ9VTAQ8guVyqNeF9s9S9O1QXOGS7R3yS7mIT_5sO_9fw2K2HmGikHSczQP5jFmcAg"
+          }
+        ]
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:Q9UQE7"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42750032%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:14bb91bab6ad76fb7555c6158ddbb0bf2e340296365410e89e5ffa3452ef2dda"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q14683",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "PIEQUVoZZyaG_Gy-0bk1fxg-wvZnxg_ZvnbrRAWdMnGnBJrmk0GtKvZUro8nHLnpfb2-MgtpKnHLyAmi4DYWCQ"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:42750032"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42750032%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:14bb91bab6ad76fb7555c6158ddbb0bf2e340296365410e89e5ffa3452ef2dda"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q14683",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "EYmPqeUmtRg0XL14WPiSU10In_90usjZocubbNA4fjJsrIKPARtrwbyENIbkgvs2kDl-hlbAU0MeC_C6m0AxCA"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:42857607"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42857607%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:214f2086062032f5aa3e9bd13edc6d1445f2277cf4c7fadf041452573e6b99df"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q14683",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "d3zvmxWbOGyhNizG30WKOp467Us_RzrRfJRz_yWH24u--Ks0W0VHiDZlpSSJV7VsB7EQlV2v2eG99EAoarRNDw"
+          }
+        ]
+      }
+    ],
+    "key": "357e1bab013f40a5b2d1a97f2781c325",
+    "nonce": "3450dff575122b95540bdc931b318494c27c898cd70d1f1ba05ab1a1c0166e01",
+    "expires": "2026-11-29T05:56:02.621Z"
+  },
+  "status": 503,
+  "root": null,
+  "receipt": null,
+  "body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q14683\"}"
+}

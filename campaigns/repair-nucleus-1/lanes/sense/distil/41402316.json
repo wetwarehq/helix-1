@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "ERCC4",
+    "partner_kind": "protein",
+    "partner": "SLX4IP",
+    "sentence": "They demonstrate that SLX4IP directly interacts with XPF without a requirement for SLX4 or other additional protein subunits, and they reveal the molecular details of the SLX4-dependent recruitment of XPF-ERCC1 to SMX."
+  },
+  {
+    "receptor_gene": "ERCC4",
+    "partner_kind": "protein",
+    "partner": "SLX4",
+    "sentence": "The cryo-EM structure of XPF-ERCC1-SLX4IP-SLX4 330-555 at 3.2 \u00c5 resolution reveals simultaneous binding of both SLX4IP and SLX4 to XPF (Fig. 1b\u2013d and Supplementary Fig. 4a, b)."
+  },
+  {
+    "receptor_gene": "ERCC1",
+    "partner_kind": "protein",
+    "partner": "XPA",
+    "sentence": "The cryo-EM structure of XPF-ERCC1-XPA at 2.9 \u00c5 resolution (Supplementary Fig. 3a\u2013e) reproduces the binding of residues 71-77 of the NER factor XPA in a groove on the surface of ERCC1 (Supplementary Fig. 3f\u2013h) observed previously in a hybrid NMR-X-ray structure 42."
+  },
+  {
+    "receptor_gene": "ERCC4",
+    "partner_kind": "chemical",
+    "partner": "DNA",
+    "sentence": "The DNA is bound by interactions with the ERCC1 HhH 2 domain, the XPF nuclease domain, and the XPF RecA1 domain (Fig. 4c\u2013e)."
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "XPC",
+    "partner_kind": "protein",
+    "partner": "GTF2H1",
+    "sentence": "The additional interaction between XPC and the TFIIH BSD2 domain observed in our cryo-EM reconstruction is mostly governed by hydrogen bonds, with XPC residues 162 to 167 forming an antiparallel \u03b2 sheet with the BSD2 domain of p62 ( Fig. 2B )."
+  },
+  {
+    "receptor_gene": "ERCC2",
+    "partner_kind": "protein",
+    "partner": "GTF2H1",
+    "sentence": "This \u03b1 helix binds to the surface of the XPD RecA2 domain and connects the p62 BSD2 domain with the inhibitory loop of p62 blocking the DNA binding cavity of XPD ( Fig. 2D )."
+  },
+  {
+    "receptor_gene": "ERCC2",
+    "partner_kind": "protein",
+    "partner": "MNAT1",
+    "sentence": "The helical bundle domain of the CAK subunit MAT1 is visualized bound to the XPD ARCH domain, confirming that the kinase module is present in these complexes ( Fig. 3A )."
+  },
+  {
+    "receptor_gene": "ERCC3",
+    "partner_kind": "protein",
+    "partner": "XPC",
+    "sentence": "The portions of XPC that were bound to the DNA in the holo-TCD complex are no longer visualized, but a C-terminal segment remains bound to the XPB RecA2 domain."
+  }
+]

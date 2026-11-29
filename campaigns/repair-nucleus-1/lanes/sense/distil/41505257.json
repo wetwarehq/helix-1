@@ -1,0 +1,38 @@
+[
+  {
+    "receptor_gene": "FANCD2",
+    "partner_kind": "chemical",
+    "partner": "single-stranded DNA",
+    "sentence": "FANCD2-FANCI binding at AsiSI DSBs on average showed a preference for the 3\u2032 strand on either side of the DSB, indicating that FANCD2-FANCI can bind single-stranded DNA."
+  },
+  {
+    "receptor_gene": "FANCI",
+    "partner_kind": "chemical",
+    "partner": "single-stranded DNA",
+    "sentence": "FANCD2-FANCI binding at AsiSI DSBs on average showed a preference for the 3\u2032 strand on either side of the DSB, indicating that FANCD2-FANCI can bind single-stranded DNA."
+  },
+  {
+    "receptor_gene": "FANCD2",
+    "partner_kind": "chemical",
+    "partner": "double-stranded DNA",
+    "sentence": "Overall, these results demonstrate that the FANCD2-FANCI heterodimer retains its binding during transitions at the DSB, binding both double-stranded DNA prior to resection activity and single-stranded DNA after resection activity."
+  },
+  {
+    "receptor_gene": "FANCI",
+    "partner_kind": "chemical",
+    "partner": "double-stranded DNA",
+    "sentence": "Overall, these results demonstrate that the FANCD2-FANCI heterodimer retains its binding during transitions at the DSB, binding both double-stranded DNA prior to resection activity and single-stranded DNA after resection activity."
+  },
+  {
+    "receptor_gene": "MRE11",
+    "partner_kind": "chemical",
+    "partner": "DNA",
+    "sentence": "The majority of the DNA bound to MRE11 ends at the cut site, indicating MRE11 is bound to unrepaired DNA ( Figure 4A , right plot)."
+  },
+  {
+    "receptor_gene": "FANCD2",
+    "partner_kind": "chemical",
+    "partner": "mitochondrial DNA",
+    "sentence": "In addition to genomic open chromatin regions, our ChIP-seq datasets also revealed that FANCD2-FANCI binds to non-genomic open chromatin regions, including mitochondrial DNA 29 and extrachromosomal DNA ( Figure S2A )."
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "TRIM29",
+    "partner_kind": "protein",
+    "partner": "MKKS",
+    "sentence": "Co-IP assays further confirmed the interaction between MKKS3 and TRIM29 (Fig. 5 e)."
+  },
+  {
+    "receptor_gene": "MSH2",
+    "partner_kind": "protein",
+    "partner": "TRIM29",
+    "sentence": "Results showed that MKKS3 significantly enhanced TRIM29 binding to H3K36me3 and MSH2 (Fig. 5 k)."
+  },
+  {
+    "receptor_gene": "TRIM29",
+    "partner_kind": "protein",
+    "partner": "STING1",
+    "sentence": "Co-IP assays revealed that MKKS3, but not MKKS3mut, enhanced the interaction between TRIM29 and STING (Fig. 5 m)."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "receptor_gene": "PRKDC",
+    "partner_kind": "protein",
+    "partner": "LMNA",
+    "sentence": "Further investigation and IP-MS analysis identified LMNA as a significant binding partner of PRKDC during TMZ therapy in the chemoresistant GBM6R cell line (Fig. 4A)."
+  },
+  {
+    "receptor_gene": "PRKDC",
+    "partner_kind": "protein",
+    "partner": "LMNA",
+    "sentence": "To validate our IP-MS analysis, we performed immunoprecipitation analysis and observed that the interaction between LMNA and PRKDC was significantly reduced during TMZ therapy in GBM6, while significantly increased in GBM6R (Fig. 4D)."
+  },
+  {
+    "receptor_gene": "PARP1",
+    "partner_kind": "protein",
+    "partner": "LMNA",
+    "sentence": "Our data indicated that during TMZ therapy, LMNA can interact with PRKDC and PARP1 (Fig. 6H, left)."
+  },
+  {
+    "receptor_gene": "PRKDC",
+    "partner_kind": "protein",
+    "partner": "LMNA",
+    "sentence": "Our data indicated that during TMZ therapy, LMNA can interact with PRKDC and PARP1 (Fig. 6H, left)."
+  },
+  {
+    "receptor_gene": "PARP1",
+    "partner_kind": "protein",
+    "partner": "LMNA",
+    "sentence": "We found only PARP1 as a possible interactor with LMNA and PRKDC in our resistance line (Fig. 6H)."
+  }
+]

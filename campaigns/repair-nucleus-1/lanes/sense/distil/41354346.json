@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "BRCA1",
+    "partner_kind": "protein",
+    "partner": "POLR2A",
+    "sentence": "Our findings reveal that the tandem BRCT domain of BRCA1 binds the Ser5-phosphorylated CTD of RNAPII, utilizing a mechanism previously established for other BRCA1 BRCT ligands."
+  },
+  {
+    "receptor_gene": "BARD1",
+    "partner_kind": "protein",
+    "partner": "POLR2A",
+    "sentence": "In summary, these data indicate that the BRCA1-BARD1 complex directly interacts with the pCTD of RNAPII."
+  }
+]

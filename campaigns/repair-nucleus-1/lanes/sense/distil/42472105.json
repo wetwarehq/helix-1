@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "ATM",
+    "partner_kind": "protein",
+    "partner": "KAT8",
+    "sentence": "KAT8 directly interacts with the leucine zipper domain of ATM, promoting ATM autophosphorylation (Ser1981) and activation."
+  },
+  {
+    "receptor_gene": "KAT8",
+    "partner_kind": "protein",
+    "partner": "KANSL1",
+    "sentence": "KANSL1 binds and activates KAT8 via its NSL1 HAT activation motif (NHAM) domain, complementary to the MRG domain of MSL3."
+  },
+  {
+    "receptor_gene": "PRKDC",
+    "partner_kind": "protein",
+    "partner": "KAT8",
+    "sentence": "Additionally, KAT8 interacts with DNA-dependent protein kinase catalytic subunit (DNA-PKcs) to modulate its phosphorylation, influencing NHEJ efficiency ( Figure 4 E)."
+  },
+  {
+    "receptor_gene": "KAT8",
+    "partner_kind": "chemical",
+    "partner": "acetyl-coenzyme A",
+    "sentence": "First, it binds acetyl-coenzyme A (Ac-CoA) to form an acetylated enzyme intermediate with release of coenzyme A."
+  }
+]

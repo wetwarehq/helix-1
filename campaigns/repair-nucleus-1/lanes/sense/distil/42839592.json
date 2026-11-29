@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "XRCC5",
+    "partner_kind": "protein",
+    "partner": "MPHOSPH8",
+    "sentence": "IP-western analysis further confirmed that exogenous Flag- KU70 or KU80 interacts with endogenous and exogenous MPP8, and these interactions remain stable after extensive washings with 1.0 M NaCl (Figure S3A\u2013C)."
+  },
+  {
+    "receptor_gene": "XRCC6",
+    "partner_kind": "protein",
+    "partner": "MPHOSPH8",
+    "sentence": "IP-western analysis further confirmed that exogenous Flag- KU70 or KU80 interacts with endogenous and exogenous MPP8, and these interactions remain stable after extensive washings with 1.0 M NaCl (Figure S3A\u2013C)."
+  },
+  {
+    "receptor_gene": "NHEJ1",
+    "partner_kind": "protein",
+    "partner": "MPHOSPH8",
+    "sentence": "Although Flag-XLF or Flag-XRCC4 marginally binds to endogenous MPP8 in DMSO-treated cells, a moderate but clear XLF-MPP8 interaction was readily detected upon Dox treatment, and this interaction significantly increased 4 h after treatment."
+  },
+  {
+    "receptor_gene": "XRCC4",
+    "partner_kind": "protein",
+    "partner": "MPHOSPH8",
+    "sentence": "Double-check: Although Flag-XLF or Flag-XRCC4 marginally binds to endogenous MPP8 in DMSO-treated cells, a moderate but clear XLF-MPP8 interaction was readily detected upon Dox treatment, and this interaction significantly increased 4 h after treatment."
+  }
+]

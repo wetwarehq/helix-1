@@ -1,0 +1,38 @@
+[
+  {
+    "receptor_gene": "SMC1A",
+    "partner_kind": "protein",
+    "partner": "SMC3",
+    "sentence": "SMC1A and SMC3 form a V-shaped heterodimer through interacting at their hinge domains."
+  },
+  {
+    "receptor_gene": "RAD21",
+    "partner_kind": "protein",
+    "partner": "STAG1",
+    "sentence": "STAG1/2 binds to the central region of RAD21, playing an essential role in chromatin loading."
+  },
+  {
+    "receptor_gene": "SMARCA4",
+    "partner_kind": "protein",
+    "partner": "REST",
+    "sentence": "For instance, the transcriptional repressor REST binds to SMARCA4, whereas the insulator protein CTCF binds to SNF2h [ 104 ]."
+  },
+  {
+    "receptor_gene": "SMARCA5",
+    "partner_kind": "protein",
+    "partner": "CTCF",
+    "sentence": "For instance, the transcriptional repressor REST binds to SMARCA4, whereas the insulator protein CTCF binds to SNF2h [ 104 ]."
+  },
+  {
+    "receptor_gene": "ARID1A",
+    "partner_kind": "protein",
+    "partner": "CTNNB1",
+    "sentence": "In addition, \u03b2-catenin functions as a molecular adapter by directly binding to ARID1A and connecting to multiple transcriptional regulators in adrenal cancer, forming a broadly applicable modular recruitment network [ 122 ]."
+  },
+  {
+    "receptor_gene": "SMARCA5",
+    "partner_kind": "protein",
+    "partner": "RAD21",
+    "sentence": "Additionally, SNF2h (the ATPase of ISWI) binds RAD21 and facilitates cohesin loading onto chromatin, an association that can be regulated by DNA methylation [ 101 ]."
+  }
+]

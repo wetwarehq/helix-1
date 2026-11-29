@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "DDB2",
+    "partner_kind": "protein",
+    "partner": "DDB1",
+    "sentence": "Mutations in the DDB2 gene are known to impair DDB2\u2013DNA or DDB2\u2013DDB1 complex formation, consequently compromising NER activity"
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "FBXW7",
+    "partner_kind": "protein",
+    "partner": "XRCC4",
+    "sentence": "As expected, FBXW7-185aa was found to interact with both XRCC4 and Lig4 following radiation treatment at the indicated time points ( Fig. 4 A ), supporting its involvement in NHEJ repair."
+  },
+  {
+    "receptor_gene": "FBXW7",
+    "partner_kind": "protein",
+    "partner": "LIG4",
+    "sentence": "As expected, FBXW7-185aa was found to interact with both XRCC4 and Lig4 following radiation treatment at the indicated time points ( Fig. 4 A ), supporting its involvement in NHEJ repair."
+  }
+]

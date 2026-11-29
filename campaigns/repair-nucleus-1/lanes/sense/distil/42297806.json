@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "XRCC4",
+    "partner_kind": "protein",
+    "partner": "UFM1",
+    "sentence": "We identify at least four bona fide UFM1 receptors \u2013 XRCC4, XLF, DNA-PKcs (N-terminal), and Ku70 \u2013 that engage UFM1 through distinct recognition modules."
+  },
+  {
+    "receptor_gene": "NHEJ1",
+    "partner_kind": "protein",
+    "partner": "UFM1",
+    "sentence": "We identify at least four bona fide UFM1 receptors \u2013 XRCC4, XLF, DNA-PKcs (N-terminal), and Ku70 \u2013 that engage UFM1 through distinct recognition modules."
+  },
+  {
+    "receptor_gene": "PRKDC",
+    "partner_kind": "protein",
+    "partner": "UFM1",
+    "sentence": "We identify at least four bona fide UFM1 receptors \u2013 XRCC4, XLF, DNA-PKcs (N-terminal), and Ku70 \u2013 that engage UFM1 through distinct recognition modules."
+  },
+  {
+    "receptor_gene": "XRCC6",
+    "partner_kind": "protein",
+    "partner": "UFM1",
+    "sentence": "We identify at least four bona fide UFM1 receptors \u2013 XRCC4, XLF, DNA-PKcs (N-terminal), and Ku70 \u2013 that engage UFM1 through distinct recognition modules."
+  }
+]

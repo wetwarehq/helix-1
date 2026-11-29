@@ -1,0 +1,38 @@
+[
+  {
+    "receptor_gene": "TERF2",
+    "partner_kind": "protein",
+    "partner": "TERF2IP",
+    "sentence": "In mammals, RAP1, recruited by TRF2, contacts KU through its BRCT domain, preventing KU from interacting with LIG4 and thus inhibiting NHEJ [ 131 ], explaining the previously elusive role of human RAP1 at telomeres [ 132 , 133 , 134 ]."
+  },
+  {
+    "receptor_gene": "TERF2IP",
+    "partner_kind": "protein",
+    "partner": "XRCC6",
+    "sentence": "In mammals, RAP1, recruited by TRF2, contacts KU through its BRCT domain, preventing KU from interacting with LIG4 and thus inhibiting NHEJ [ 131 ], explaining the previously elusive role of human RAP1 at telomeres [ 132 , 133 , 134 ]."
+  },
+  {
+    "receptor_gene": "LIG4",
+    "partner_kind": "protein",
+    "partner": "XRCC6",
+    "sentence": "In mammals, RAP1, recruited by TRF2, contacts KU through its BRCT domain, preventing KU from interacting with LIG4 and thus inhibiting NHEJ [ 131 ], explaining the previously elusive role of human RAP1 at telomeres [ 132 , 133 , 134 ]."
+  },
+  {
+    "receptor_gene": "POT1",
+    "partner_kind": "protein",
+    "partner": "ACD",
+    "sentence": "In mammals, POT1 (POT1A/POT1B in mice) additionally shields the ssDNA overhang against recognition by the ATR checkpoint kinase, through its interaction with TPP1 and possibly by sterically excluding RPA from telomeres [ 1 , 144 , 145 ]."
+  },
+  {
+    "receptor_gene": "MRE11",
+    "partner_kind": "protein",
+    "partner": "GRB2",
+    "sentence": "GRB2 (Growth Factor Receptor\u2010Bound Protein 2, an adaptor protein previously known for signal transduction in the cytoplasm) has been found to promote MRE11 recruitment to double\u2010strand breaks through direct interactions with both MRE11 and \u03b3H2AX [ 91 ], possibly independently of the canonical MRN complex."
+  },
+  {
+    "receptor_gene": "H2AX",
+    "partner_kind": "protein",
+    "partner": "GRB2",
+    "sentence": "GRB2 (Growth Factor Receptor\u2010Bound Protein 2, an adaptor protein previously known for signal transduction in the cytoplasm) has been found to promote MRE11 recruitment to double\u2010strand breaks through direct interactions with both MRE11 and \u03b3H2AX [ 91 ], possibly independently of the canonical MRN complex."
+  }
+]
