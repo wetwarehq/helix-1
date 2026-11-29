@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Association of Cell Adhesion Molecules Contactin-6 and Latrophilin-1 Regulates Neuronal Apoptosis."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:28018171%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:ab104ecfff6eb7cae50c3d60a37e9d617fc98e26b731d2cc4bd899d7f28936c3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:28018171"
+    }
+  ],
+  "root": "295b93274dd3f609bf8e4687d21d7b4386a6355e9eed5344a1a525d03ae396cc"
+}

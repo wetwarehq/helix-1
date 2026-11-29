@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:28018171",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Association of Cell Adhesion Molecules Contactin-6 and Latrophilin-1 Regulates Neuronal Apoptosis."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:28018171%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:ab104ecfff6eb7cae50c3d60a37e9d617fc98e26b731d2cc4bd899d7f28936c3"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:28018171"
+      }
+    ],
+    "key": "2a78fb72c14a4f098e262dc8bc64a852",
+    "nonce": "1dcbed102fcea0f0bb794db410cfa4b4dd38b348fec0141c526b24b2ceb937c8",
+    "expires": "2026-11-29T03:56:04.053Z"
+  },
+  "status": 200,
+  "root": "295b93274dd3f609bf8e4687d21d7b4386a6355e9eed5344a1a525d03ae396cc",
+  "receipt": {
+    "success": true,
+    "transaction": "295b93274dd3f609bf8e4687d21d7b4386a6355e9eed5344a1a525d03ae396cc",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a35c4f63092167b2faaf9546471470058094e1e5caf71baf9061223f99058fda",
+            "id": "pmid:28018171",
+            "root": "295b93274dd3f609bf8e4687d21d7b4386a6355e9eed5344a1a525d03ae396cc",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:51:12.244Z"
+          },
+          "sig": "mSyuhcTrUYxnaaZCxSLaGeDC3_g8l4TxB137tqDRmYNdFnXUzr3kCNH8I2LrNfdwpbPga--ZO7iggbEzI_StAg"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:28018171`\nname: `Association of Cell Adhesion Molecules Contactin-6 and Latrophilin-1 Regulates Neuronal Apoptosis.`\nroot: `295b93274dd3f609bf8e4687d21d7b4386a6355e9eed5344a1a525d03ae396cc`\n\n## Facts\n- `pmid:28018171` is named `Association of Cell Adhesion Molecules Contactin-6 and Latrophilin-1 Regulates Neuronal Apoptosis.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 295b93274dd3f609bf8e4687d21d7b4386a6355e9eed5344a1a525d03ae396cc\nlicence: MIT\n"
+}
