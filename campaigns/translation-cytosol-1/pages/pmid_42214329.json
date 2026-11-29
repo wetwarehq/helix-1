@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Mechanism of RACK1-dependent ZAK\u03b1 activation at stalled and collided ribosomes."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42214329%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:65afc51a6e6c177827c24e32e66398623ec104df1d235df211ee6d4fa354ef38"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42214329"
+    }
+  ],
+  "root": "40105d725987d589d820c7d32830cfa0881a1d03ce9089bd29109cbd5ef542ec"
+}

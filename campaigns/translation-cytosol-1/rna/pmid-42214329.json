@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:42214329",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Mechanism of RACK1-dependent ZAKα activation at stalled and collided ribosomes."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42214329%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:65afc51a6e6c177827c24e32e66398623ec104df1d235df211ee6d4fa354ef38"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:42214329"
+      }
+    ],
+    "key": "d49045400d054254903ae04cac795533",
+    "nonce": "a593f5e6e22ffeba39fbaf7aa45745b4210072fe98e9c37807bc3dd8c64b6ceb",
+    "expires": "2026-11-29T06:12:24.532Z"
+  },
+  "status": 200,
+  "root": "40105d725987d589d820c7d32830cfa0881a1d03ce9089bd29109cbd5ef542ec",
+  "receipt": {
+    "success": true,
+    "transaction": "40105d725987d589d820c7d32830cfa0881a1d03ce9089bd29109cbd5ef542ec",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "825fc82fc7b336533de8eff85cc7086aac3318f3fe6b614f4c8752228548aa04",
+            "id": "pmid:42214329",
+            "root": "40105d725987d589d820c7d32830cfa0881a1d03ce9089bd29109cbd5ef542ec",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T06:07:25.283Z"
+          },
+          "sig": "g_G78GpNAJ8qAToljvQ-CtfCHIXG6BAqSRPlgGLZMd1ElGIvMUrZpRUMxQkkI27wu4VERRBgtaSil3S9_-ZNCA"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:42214329`\nname: `Mechanism of RACK1-dependent ZAKα activation at stalled and collided ribosomes.`\nroot: `40105d725987d589d820c7d32830cfa0881a1d03ce9089bd29109cbd5ef542ec`\n\n## Facts\n- `pmid:42214329` is named `Mechanism of RACK1-dependent ZAKα activation at stalled and collided ribosomes.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 40105d725987d589d820c7d32830cfa0881a1d03ce9089bd29109cbd5ef542ec\nlicence: MIT\n"
+}
