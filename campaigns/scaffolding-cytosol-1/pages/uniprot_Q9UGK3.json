@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Signal-transducing adaptor protein 2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9UGK3.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:6346a4976b249fbd72ad60caf8c42a9b3ed79cbab7b547c329d3eef1209b8817"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UGK3"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "403"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9UGK3.json",
+        "field": "/sequence/length",
+        "digest": "sha256:d26eae87829adde551bf4b852f9da6b8c3c2db9b65b8b68870632a2db5f53e00"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UGK3"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9BX66"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38461189%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:37ad0c02305ffc8395d73eb4af9e457ca34b6421fbce8891c4116949ad1d7a35"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UGK3",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "0EF_IWIUOO7i1tGkIYVS6LZ8utADUVaJ0tqFtt4qpqZ7l8NmD8uIGb8pxWpDMI-jjjSZ4Es8mweqhXN9afr6BQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:38461189"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38461189%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:37ad0c02305ffc8395d73eb4af9e457ca34b6421fbce8891c4116949ad1d7a35"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UGK3",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "4so-vhkYV_NaZzoyip2rv8EaBRVQGYAclH-i2uRlIh8M1IhvWyZ1ud3jxC6UGZKClDlahoUTEvboJL8p-ZsFDg"
+        }
+      ]
+    }
+  ],
+  "root": "b1f438cbfa256fa2f327f00572dd500f7a364eda3b659866b3d6f766e211e355"
+}
