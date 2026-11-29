@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P35372",
+  "root": "0c09104d9cf9e7da7ff3444f391f3b833ce93ab94ea3074a3c1f99b953c27ec9",
+  "receipt": {
+    "success": true,
+    "transaction": "0c09104d9cf9e7da7ff3444f391f3b833ce93ab94ea3074a3c1f99b953c27ec9",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ebebfb0066d418f398376e240914c7a9d4900ab5f3bdcc2dbd3b776d2ebd285e",
+            "id": "uniprot:P35372",
+            "root": "0c09104d9cf9e7da7ff3444f391f3b833ce93ab94ea3074a3c1f99b953c27ec9",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:00:17.120Z"
+          },
+          "sig": "Tbp1mFiLTSVYRxCB1MJKAYknt3YtNXDtSTqRpxAJHKpT_35tJXGIQR6swe7GzubweRq8mtPd5q625I9khVXcDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Mu-type opioid receptor"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P35372.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:65f6e388a02727cdcbab27f120f9e4603ac75e53138a5b1d855e25316c7a3c51"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P35372"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "400"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P35372.json",
+        "field": "/sequence/length",
+        "digest": "sha256:26d228663f13a88592a12d16cf9587caab0388b262d6d9f126ed62f9333aca94"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P35372"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P63096"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41866033%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:be6fb2f679c2e82d67aab53e92cfa0b3918650e5e4e7d2b495bfca960ce08a6d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P35372",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "sVEm4GLKkXYsiZSSGwnWEx6lTjAOdn7xkKb1Yx91BWiyEXGVne6sgM5GkR0P5Xg0swRhmF6t6jv9WILtk1MiCA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41866033"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41866033%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:be6fb2f679c2e82d67aab53e92cfa0b3918650e5e4e7d2b495bfca960ce08a6d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P35372",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "ub5YaCG9r0Xr8VpitLCcljpIwuQ-263Hu0OIBXmz_bJlhIgwmT7GSDsVdwwIo4Ec81MVFbrFcIDIpxZtzezvDw"
+        }
+      ]
+    }
+  ]
+}
