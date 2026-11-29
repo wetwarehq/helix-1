@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Bardet-Biedl syndrome 1 mutations differentially impact BBSome integrity and ciliary trafficking."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42316211%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:827080852598756c96310de907c7c58afdf7371eed605f81437489aa5d9b711e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42316211"
+    }
+  ],
+  "root": "0df939c0e6c34ab4801b8d3dd204626db21640914d9a96699852ce54629c5921"
+}
