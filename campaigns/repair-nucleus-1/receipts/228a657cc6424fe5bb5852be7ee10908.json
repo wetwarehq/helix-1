@@ -1,0 +1,44 @@
+{
+  "page": "pmid:42750032",
+  "root": "b4d56cf856b2884ca3231fdfacb836b5e4389b8110dbb4415185f5da7dee60bb",
+  "receipt": {
+    "success": true,
+    "transaction": "b4d56cf856b2884ca3231fdfacb836b5e4389b8110dbb4415185f5da7dee60bb",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "aa5fa4865079278f185071619686edc1e6d585b846790a38a673a43771634b20",
+            "id": "pmid:42750032",
+            "root": "b4d56cf856b2884ca3231fdfacb836b5e4389b8110dbb4415185f5da7dee60bb",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:56:55.715Z"
+          },
+          "sig": "L-FMgn7TpG5Is2mzs4sFlOVKaIZUS4oLeHh5jwUdKlD5lL_IBU06sCw5Bc-NLcxk4cj0HGVQy3a7D8yu6qFzBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The roles of chromatin remodeling and 3D genome organization in cancers: from mechanistic insights to emerging treatment options."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42750032%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:f69631cfabcd8bd9919f5bdb2ee41c25687875f7951925f80b97fad82e3f837a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42750032"
+    }
+  ]
+}
