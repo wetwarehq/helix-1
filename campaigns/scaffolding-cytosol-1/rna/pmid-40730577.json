@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:40730577",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "ANKZF1 helps to eliminate stress-damaged mitochondria by LC3-mediated mitophagy."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40730577%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:e3767e553d7969a6dafadb6ed530342b551c6a30b6cad1be895012b4bc1b0dd0"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:40730577"
+      }
+    ],
+    "key": "01209a4f590c4cdcbd57598c289d416f",
+    "nonce": "a9ea0e36187909b4ad746f60d543d6ee4d8846cfa30eebfb89572f99f487602f",
+    "expires": "2026-11-29T05:18:12.718Z"
+  },
+  "status": 200,
+  "root": "3263da4df815aaf1bfa6c370a3f782eb86638c5f58be73a7f251b904ebb029f2",
+  "receipt": {
+    "success": true,
+    "transaction": "3263da4df815aaf1bfa6c370a3f782eb86638c5f58be73a7f251b904ebb029f2",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "4dd124f60fffb3f7714eebd67ae321c2ec579d1c587b731d19ceed9c2fe5c8d7",
+            "id": "pmid:40730577",
+            "root": "3263da4df815aaf1bfa6c370a3f782eb86638c5f58be73a7f251b904ebb029f2",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:13:13.415Z"
+          },
+          "sig": "BgyY_H9fUIyBC_YIltCL83Lah-MiaK25YgNfNOHfFCVrx0daHTLi2hQ5A04gBVhICW4pbgwBkw3Pam0_UPwLDg"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:40730577`\nname: `ANKZF1 helps to eliminate stress-damaged mitochondria by LC3-mediated mitophagy.`\nroot: `3263da4df815aaf1bfa6c370a3f782eb86638c5f58be73a7f251b904ebb029f2`\n\n## Facts\n- `pmid:40730577` is named `ANKZF1 helps to eliminate stress-damaged mitochondria by LC3-mediated mitophagy.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 3263da4df815aaf1bfa6c370a3f782eb86638c5f58be73a7f251b904ebb029f2\nlicence: MIT\n"
+}

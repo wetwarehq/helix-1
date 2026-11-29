@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "ANKZF1 helps to eliminate stress-damaged mitochondria by LC3-mediated mitophagy."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40730577%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:e3767e553d7969a6dafadb6ed530342b551c6a30b6cad1be895012b4bc1b0dd0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40730577"
+    }
+  ],
+  "root": "3263da4df815aaf1bfa6c370a3f782eb86638c5f58be73a7f251b904ebb029f2"
+}
