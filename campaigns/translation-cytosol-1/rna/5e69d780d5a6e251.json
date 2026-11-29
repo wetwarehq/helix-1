@@ -1,0 +1,161 @@
+{
+  "rna": {
+    "id": "uniprot:P42677",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Small ribosomal subunit protein eS27"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P42677.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:28031a4c9984c255e54b624b1fb70d4470d364ed231d7433d99966285575d294"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P42677"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "84"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P42677.json",
+          "field": "/sequence/length",
+          "digest": "sha256:44c8031cb036a7350d8b9b8603af662a4b9cdbd2f96e8d5de5af435c9c35da69"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P42677"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:Q9NYL2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41261136%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:ab4ca35785694e3d00d8da0e337d0705f95fea6d187f71135c71eef6af78f5b7"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P42677",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "SH828xqyctTM_JS8hCXAQalSeLqBFOXlNVcpAOk2IX8XuELWLk4bbZ4uceK32D6fCzpeagpwx6iwjHQtCT_FBg"
+          }
+        ]
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:Q9NYL2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42214329%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:28f283fc3ed5ec5688fb11c7888af6cb076bf2c56860a410fa027098525115e6"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P42677",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "tj19Qx0qqO010Q3nL2lTeIQCHijrKKorM4f4LdvCCM6H4AKgU5Xi6XPVKLf_oIbFMU_f8jCThmSD3BqReJZ0Cg"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:41261136"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41261136%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:ab4ca35785694e3d00d8da0e337d0705f95fea6d187f71135c71eef6af78f5b7"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P42677",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "6ri2TYstqzoojscSMaJ4uKq_Hjju6L5K9mt8Qin0xWRWPz5Yj0-gT3ojs0XrCmlK2asnancRnDPaaB8jomd-BQ"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:42214329"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42214329%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:28f283fc3ed5ec5688fb11c7888af6cb076bf2c56860a410fa027098525115e6"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P42677",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "qZ7Tyl39FSPsBZUC4LPb22pK5EBiIPTx8iamyhQt5rDL6b3ktLzu5ZruwGi7aEAIeZKHLaqdMMXX1z9Y8GTdAQ"
+          }
+        ]
+      }
+    ],
+    "key": "ca2c3903fae24d6a90185da9ebd25d85",
+    "nonce": "b279010a35bdd751bc2891b802ff0d92d5e940aa0fd4cdcbd72c3a6170ae4e3f",
+    "expires": "2026-11-29T06:11:12.269Z"
+  },
+  "status": 200,
+  "root": "767d48bd217407c1b665989feba1afbf99904b3e76f387bb950d83ce586f1d74",
+  "receipt": {
+    "success": true,
+    "transaction": "767d48bd217407c1b665989feba1afbf99904b3e76f387bb950d83ce586f1d74",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "3c4c42a0ccc34bde4f60754bb82c26fdd43c079ead69ee58a6816c1eb837cdd0",
+            "id": "uniprot:P42677",
+            "root": "767d48bd217407c1b665989feba1afbf99904b3e76f387bb950d83ce586f1d74",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T06:06:15.399Z"
+          },
+          "sig": "Z1m6wSxdReviyL_WePEULUbF-dkLeFL7fd90JklvCpPQ6WSc9P5nd7_F2KdJrlIE5QgZIn0sUk6k7ywy9dm9CQ"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:P42677`\nname: `Small ribosomal subunit protein eS27`\nroot: `767d48bd217407c1b665989feba1afbf99904b3e76f387bb950d83ce586f1d74`\n\n## Facts\n- `uniprot:P42677` is named `Small ribosomal subunit protein eS27`\n- `uniprot:P42677` has length `84`\n- `uniprot:P42677` binds [`uniprot:Q9NYL2`](/wiki/uniprot:Q9NYL2)\n- `uniprot:P42677` binds [`uniprot:Q9NYL2`](/wiki/uniprot:Q9NYL2)\n- `uniprot:P42677` cites [`pmid:41261136`](/wiki/pmid:41261136)\n- `uniprot:P42677` cites [`pmid:42214329`](/wiki/pmid:42214329)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 767d48bd217407c1b665989feba1afbf99904b3e76f387bb950d83ce586f1d74\nlicence: MIT\n"
+}
