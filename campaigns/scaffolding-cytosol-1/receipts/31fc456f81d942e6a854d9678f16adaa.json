@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P32121",
+  "root": "54739d443ead78d2e5059bb4457f6bbe86dec18304d44ea51137fe84c26e284b",
+  "receipt": {
+    "success": true,
+    "transaction": "54739d443ead78d2e5059bb4457f6bbe86dec18304d44ea51137fe84c26e284b",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a41735a21a8c466c4e3869b5644152a86c591e2608da7e9d535b6741ee8cf4c3",
+            "id": "uniprot:P32121",
+            "root": "54739d443ead78d2e5059bb4457f6bbe86dec18304d44ea51137fe84c26e284b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T04:56:28.378Z"
+          },
+          "sig": "e3ZJrQq3tB24J8xZUikp_2HWJjH5Xthdr1QuYRrKpYVx-vtSGsTOBcVi4VdpQ17RwGRwRmN6wREUEm-fX-xHAg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Beta-arrestin-2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P32121.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:4ca61c27d3fc6c256734d30c738570f13cb964adfa27800a3483d4cae8d16894"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P32121"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "409"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P32121.json",
+        "field": "/sequence/length",
+        "digest": "sha256:480f5a496560ae4228bb7977ecf29b2c589d7a7aa6b609534566af8cbc229a9e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P32121"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q00987"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40244017%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:c2efd70d815470ff82b50171d37d50458378047ba74dc56e33e0e1977442f1c0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P32121",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Dv4H35zStE2_ILO2wfnkWvVrt0LJj2wqa6C0C_sbFvuhzBh7x4rllK64Ektss-fjQO_pv9vSkigxIOxwl07xBQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:40244017"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40244017%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:c2efd70d815470ff82b50171d37d50458378047ba74dc56e33e0e1977442f1c0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P32121",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "ZKlGjo3Cmo4hoxjVotndDFigZ7EUO-qAerCEBdUxb4gh7fjvt1cGIv-2Inmqs0m8cwKH5JmW325u0FJn-EQNBA"
+        }
+      ]
+    }
+  ]
+}
