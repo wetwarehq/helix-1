@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "FFAR3",
+    "partner_kind": "chemical",
+    "partner": "SCFAs",
+    "sentence": "Moreover, Gpr41 and Gpr43 are widely expressed in the body, which will be activated upon SCFAs binding."
+  },
+  {
+    "receptor_gene": "FFAR2",
+    "partner_kind": "chemical",
+    "partner": "SCFAs",
+    "sentence": "Moreover, Gpr41 and Gpr43 are widely expressed in the body, which will be activated upon SCFAs binding."
+  },
+  {
+    "receptor_gene": "TLR5",
+    "partner_kind": "protein",
+    "partner": "flagellin",
+    "sentence": "Flagellin is recognized by TLR5, which is found actively expressed in B-cells and CD4 + T-cells."
+  }
+]

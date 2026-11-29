@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "TLR3",
+    "partner_kind": "chemical",
+    "partner": "double-stranded RNA",
+    "sentence": "Crystal structure analysis revealed that double-stranded RNA (dsRNA) binds to the LRR domains of the N-terminus and C-terminus of TLR3."
+  },
+  {
+    "receptor_gene": "TLR10",
+    "partner_kind": "chemical",
+    "partner": "dsRNA",
+    "sentence": "Lee revealed that TLR10 binds dsRNA in vitro at endosomal pH, indicating that dsRNA is a ligand of TLR10."
+  }
+]

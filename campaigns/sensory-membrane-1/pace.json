@@ -13,12 +13,26 @@
         "distil": "google/gemini-3.5-flash",
         "read": "anthropic/claude-sonnet-5.5"
       }
+    },
+    {
+      "turn": 2,
+      "papers": 150,
+      "needs": 2,
+      "corroborated": 2,
+      "sealed": 10,
+      "pace": 10,
+      "spentUSD": 3.3969,
+      "modelCalls": 152,
+      "models": {
+        "distil": "google/gemini-3.5-flash",
+        "read": "anthropic/claude-sonnet-5.5"
+      }
     }
   ],
   "total": {
-    "sealed": 0,
-    "pace": 0,
-    "spentUSD": 0.2907,
-    "modelCalls": 6
+    "sealed": 10,
+    "pace": 10,
+    "spentUSD": 3.6876,
+    "modelCalls": 158
   }
 }
