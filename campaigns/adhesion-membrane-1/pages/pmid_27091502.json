@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Super-complexes of adhesion GPCRs and neural guidance receptors."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:27091502%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:686f0fda18b4eade1cd01be5d96679d6ab459081b8454911b38359d035f99137"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:27091502"
+    }
+  ],
+  "root": "2f0c9c6086e4653d9c72ddde9f399ae9c24022473db101bda2da898a77ed3de8"
+}
