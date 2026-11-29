@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41225541",
+  "root": "cb51429e8c0cbf8650eaac9e1a576e4983b1cf93f5f5f7d9c7ad622cd4877818",
+  "receipt": {
+    "success": true,
+    "transaction": "cb51429e8c0cbf8650eaac9e1a576e4983b1cf93f5f5f7d9c7ad622cd4877818",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "0cc65853be3e847a2a1ed4a54ede071363b08101e6ac800ca03c00dfef060a72",
+            "id": "pmid:41225541",
+            "root": "cb51429e8c0cbf8650eaac9e1a576e4983b1cf93f5f5f7d9c7ad622cd4877818",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:13:35.416Z"
+          },
+          "sig": "LrLqpyGml6bZDcocLinqYNN1zVAdD7Qjq_liKIxQXqCCYQYnlBWfOkkhhcO0azpfVIO9sqQ0sjNXBuXpvZjeDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "TGF-\u03b22 increases eHSP90\u03b1 secretion via upregulating secretory autophagy pathway."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41225541%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:77f2ae1a2c14c97dcccdc180b550e3ce88cebe8cb075dab61ca98942e90eafe9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41225541"
+    }
+  ]
+}
