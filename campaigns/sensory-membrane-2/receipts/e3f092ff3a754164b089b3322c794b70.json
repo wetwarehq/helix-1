@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:P30874",
+  "root": "37e8532db7509c0059948b6e77b6975a9a16351b90f8de3327722792b0b521f3",
+  "receipt": {
+    "success": true,
+    "transaction": "37e8532db7509c0059948b6e77b6975a9a16351b90f8de3327722792b0b521f3",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "0232a13a98eddfc8291c75940398615dfa09971a6e6452ef9628a22637251986",
+            "id": "uniprot:P30874",
+            "root": "37e8532db7509c0059948b6e77b6975a9a16351b90f8de3327722792b0b521f3",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T08:22:21.952Z"
+          },
+          "sig": "b5G20vw5ZjSxk41SAlk67mOZwfK-vkzaOE1Qzx3CrOQ08gptAcw0J7XRvpL2rN59xi-bmbdUfMIOGQW0noQbCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Somatostatin receptor type 2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P30874.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:0b27cf159a5efd11c9a012693344b06ace2c1780429fba8ec191635269ac8c60"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P30874"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "369"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P30874.json",
+        "field": "/sequence/length",
+        "digest": "sha256:5f193b350c8aba4883dedf97367ef3080821470661d0a2e1faf420a300cb5ca8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P30874"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P61278"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35446253%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:50de4848eedb5248ecad917b8abee1916976a282fc9d3947e53bb8b748b01ce0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P30874",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "FgS2qwc5ejJB9UdnoUZ4QU9FS60wApTNOW_yguONl89WuCqAOIyQzMObm5abcYLXCqwywX0RQX1BJ50nNfSNCQ"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P63096"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35446253%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:50de4848eedb5248ecad917b8abee1916976a282fc9d3947e53bb8b748b01ce0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P30874",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "PWETZk-4bP7-LSdO1TIqhRUwZ_DUw9dnQjJjQMXgSPJNoWM4c1w5Lq2LXnRI5I4Itf6R-cMy4cCkGMJJVFJCDw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:35446253"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35446253%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:50de4848eedb5248ecad917b8abee1916976a282fc9d3947e53bb8b748b01ce0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P30874",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "407gi2yeC39UeT5CcAv8cjq7BT7pc4NDNm2PZDivEm2ZkM6us35CdD3UsK6Gp32t8N2DSUeU_5gJK08mRqyNCw"
+        }
+      ]
+    }
+  ]
+}
