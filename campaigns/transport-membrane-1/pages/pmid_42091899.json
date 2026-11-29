@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural basis for the transport mechanism and cholesterol modulation of the human proline transporter."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42091899%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:761661be40f63409d4449c41baaf7623d57125bedd82876a919b4d6d89f95530"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42091899"
+    }
+  ],
+  "root": "b5429e26cd2024966777e00f3c9873a8d85fca9d7b8fc2aba0b388a090a33d0a"
+}

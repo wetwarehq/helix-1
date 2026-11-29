@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:42091899",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Structural basis for the transport mechanism and cholesterol modulation of the human proline transporter."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42091899%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:761661be40f63409d4449c41baaf7623d57125bedd82876a919b4d6d89f95530"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:42091899"
+      }
+    ],
+    "key": "9a7de2e4c6f844abb086dab0399cbbec",
+    "nonce": "7726cc43120fde58362234282b6fc75a263a9bb8d0b0189ad24db1a7f3b3e202",
+    "expires": "2026-11-29T03:29:38.420Z"
+  },
+  "status": 200,
+  "root": "b5429e26cd2024966777e00f3c9873a8d85fca9d7b8fc2aba0b388a090a33d0a",
+  "receipt": {
+    "success": true,
+    "transaction": "b5429e26cd2024966777e00f3c9873a8d85fca9d7b8fc2aba0b388a090a33d0a",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "4fc4fe199d967ba015bd1297060b0553d3d319f38bc873c1acc5e593319da07e",
+            "id": "pmid:42091899",
+            "root": "b5429e26cd2024966777e00f3c9873a8d85fca9d7b8fc2aba0b388a090a33d0a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:24:43.500Z"
+          },
+          "sig": "nPlFhpTFfVglPT-opVxSucVyaS9e6Btb_8RSpEbhTskPbVymRKH9Xqgx6h1AlyMVMJ3wg8xMPQPwn3042RcLAQ"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:42091899`\nname: `Structural basis for the transport mechanism and cholesterol modulation of the human proline transporter.`\nroot: `b5429e26cd2024966777e00f3c9873a8d85fca9d7b8fc2aba0b388a090a33d0a`\n\n## Facts\n- `pmid:42091899` is named `Structural basis for the transport mechanism and cholesterol modulation of the human proline transporter.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: b5429e26cd2024966777e00f3c9873a8d85fca9d7b8fc2aba0b388a090a33d0a\nlicence: MIT\n"
+}
