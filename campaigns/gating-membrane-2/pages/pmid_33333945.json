@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Molecular Choreography and Structure of Ca&lt;sup&gt;2+&lt;/sup&gt; Release-Activated Ca&lt;sup&gt;2+&lt;/sup&gt; (CRAC) and K&lt;sub&gt;Ca2+&lt;/sub&gt; Channels and Their Relevance in Disease with Special Focus on Cancer."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33333945%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:7c02d2f7cafad7ca6aac672a2cc29e2c9d0cbf55b0b6b188df1375ad5a64f750"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:33333945"
+    }
+  ],
+  "root": "2e83f3db8025842ed411830542dd5e09768d8468f6d48854ea0588ec42e3805c"
+}
