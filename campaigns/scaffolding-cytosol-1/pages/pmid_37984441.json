@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The PB1 and the ZZ domain of the autophagy receptor p62/SQSTM1 regulate the interaction of p62/SQSTM1 with the autophagosome protein LC3B."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37984441%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:966aa6c27704e194f59c829d695430d9d7990277b4680be5d5a8145721b0b62f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37984441"
+    }
+  ],
+  "root": "f21a447225809ff4a6fa49d24f9f05085f87a66faaaf3db5d68e74101ee8b54f"
+}
