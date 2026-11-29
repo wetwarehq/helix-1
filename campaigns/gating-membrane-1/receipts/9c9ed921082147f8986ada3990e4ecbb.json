@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q14721",
+  "root": "ea4a8c4ee3f0f82b34f43a74acf40d51db5f14779232013ded587ec9e16e9dba",
+  "receipt": {
+    "success": true,
+    "transaction": "ea4a8c4ee3f0f82b34f43a74acf40d51db5f14779232013ded587ec9e16e9dba",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "3ee47148e5fd14d21dec71e7dcddfd1edfcc58dcaba2ec3fe2b737682843fc54",
+            "id": "uniprot:Q14721",
+            "root": "ea4a8c4ee3f0f82b34f43a74acf40d51db5f14779232013ded587ec9e16e9dba",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:37:54.966Z"
+          },
+          "sig": "8doL2K4YjUmmroiQRGjjScM2fwl_eIgvHwm34xCtwN30IHgsjY_X8GnHosbnptyAuk2Mfc-9ei11kCtYY-opDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Potassium voltage-gated channel subfamily B member 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q14721.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:f8f6cdbf6e1a892dca84953036457c1aabe892bc4ff8298d9870a106e0e9cc80"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q14721"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "858"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q14721.json",
+        "field": "/sequence/length",
+        "digest": "sha256:8e46760943785a93c7bbfd1b0e733299b05f4d9fe575cf23087da310db486f7a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q14721"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q16623"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41993970%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:e03d10a59b0e043a51886fa999e37283641da8b1ec2469d82a50b506ca089c65"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q14721",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "QZz18RNGrtHw8Ah5YEg9y-vWm4Q64PUG4j5Hve_cBfIgGEJjMY8BZikcXGCq6B_XmvSO9i4G-3JFDNaUO4tBDw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41993970"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41993970%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:e03d10a59b0e043a51886fa999e37283641da8b1ec2469d82a50b506ca089c65"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q14721",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "iBH8GudTVHT2JGos7ybea03ctZ31JX_AJTyeH3VqeKSbGJ6OFKVal7D_Ny6a3F1Aa4X56s9wQnLlrs2rkysYAw"
+        }
+      ]
+    }
+  ]
+}
