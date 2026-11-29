@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Thermophoretic analysis of ligand-specific conformational states of the inhibitory glycine receptor embedded in copolymer nanodiscs."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33024136%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:b526d75bf423ba347be980c32b38721a8a258e3286d3acf32b1ffa860d1fbe75"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:33024136"
+    }
+  ],
+  "root": "3e4e845a66075dc3378b96fe8e24efdc12fe73cc5f3a915fa414eaa76121c23e"
+}

@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:33024136",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Thermophoretic analysis of ligand-specific conformational states of the inhibitory glycine receptor embedded in copolymer nanodiscs."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33024136%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:b526d75bf423ba347be980c32b38721a8a258e3286d3acf32b1ffa860d1fbe75"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:33024136"
+      }
+    ],
+    "key": "7feb35211b2043e8a90be72c539f030b",
+    "nonce": "2bc9cfc9a38718bf99690285e88c822784fe67806e18d043b903c43e047760c7",
+    "expires": "2026-11-29T09:07:48.047Z"
+  },
+  "status": 200,
+  "root": "3e4e845a66075dc3378b96fe8e24efdc12fe73cc5f3a915fa414eaa76121c23e",
+  "receipt": {
+    "success": true,
+    "transaction": "3e4e845a66075dc3378b96fe8e24efdc12fe73cc5f3a915fa414eaa76121c23e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "111b40043fb22e15440aabc729935e2c48097d67fae9559da641a9801e8019c8",
+            "id": "pmid:33024136",
+            "root": "3e4e845a66075dc3378b96fe8e24efdc12fe73cc5f3a915fa414eaa76121c23e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T09:02:49.891Z"
+          },
+          "sig": "lbkuJMljbfxMbYCjRXG30K9TZ6J0HQI2pOeDFtRoghvGE1uABLsR9I4HomlyIU_J07I6rzQrQ49YnNpVrZPAAg"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:33024136`\nname: `Thermophoretic analysis of ligand-specific conformational states of the inhibitory glycine receptor embedded in copolymer nanodiscs.`\nroot: `3e4e845a66075dc3378b96fe8e24efdc12fe73cc5f3a915fa414eaa76121c23e`\n\n## Facts\n- `pmid:33024136` is named `Thermophoretic analysis of ligand-specific conformational states of the inhibitory glycine receptor embedded in copolymer nanodiscs.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 3e4e845a66075dc3378b96fe8e24efdc12fe73cc5f3a915fa414eaa76121c23e\nlicence: MIT\n"
+}
