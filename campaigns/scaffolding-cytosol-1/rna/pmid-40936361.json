@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:40936361",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "A TOM1 variant impairs interaction with TOLLIP, autophagosome-lysosome fusion and regulation of innate immunity."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40936361%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:f4f54b2e4a4c37a46d032649c9f4b9600ba4a8c4e5e7fcd7d9e7e62b4b5bc1dd"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:40936361"
+      }
+    ],
+    "key": "da95293c87d1451da69e7c86de72e6d6",
+    "nonce": "734be4dd32c6f9af1061dbc022d2b3569292dfa07a86133ccafe7c5d84f18997",
+    "expires": "2026-11-29T05:18:33.170Z"
+  },
+  "status": 200,
+  "root": "4a74914dfaa2876322c7d18646244ad0d17db41522c0ab86391359f80398bdcb",
+  "receipt": {
+    "success": true,
+    "transaction": "4a74914dfaa2876322c7d18646244ad0d17db41522c0ab86391359f80398bdcb",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5e1d75a61147aeab1b75f71755bd08f0c0487c899922235f865a2ffb2361be3e",
+            "id": "pmid:40936361",
+            "root": "4a74914dfaa2876322c7d18646244ad0d17db41522c0ab86391359f80398bdcb",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:13:33.941Z"
+          },
+          "sig": "wB-hx5Ca-dDhOqsmw-VzgdzCkf0KHTKeoGVrOZ3ahHsJfdewK2irgSHhBhmAVZu4bf8DJ2YLls7upqkoJMNwDA"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:40936361`\nname: `A TOM1 variant impairs interaction with TOLLIP, autophagosome-lysosome fusion and regulation of innate immunity.`\nroot: `4a74914dfaa2876322c7d18646244ad0d17db41522c0ab86391359f80398bdcb`\n\n## Facts\n- `pmid:40936361` is named `A TOM1 variant impairs interaction with TOLLIP, autophagosome-lysosome fusion and regulation of innate immunity.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 4a74914dfaa2876322c7d18646244ad0d17db41522c0ab86391359f80398bdcb\nlicence: MIT\n"
+}
