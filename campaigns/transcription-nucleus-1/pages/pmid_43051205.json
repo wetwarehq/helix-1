@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "TEAD1 Super-Enhancer-Mediated Transcriptional Dysregulation Confers Vulnerability in Nasopharyngeal Carcinoma."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:43051205%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:0387409c65850309b65197a71e09d11237b6e021a65777883e19f95f0c018e3c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:43051205"
+    }
+  ],
+  "root": "36a052a04872ce4da4950d27f550af8907bf0cd198e523798c83dd2214aa001b"
+}

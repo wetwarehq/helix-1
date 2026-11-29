@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:43051205",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "TEAD1 Super-Enhancer-Mediated Transcriptional Dysregulation Confers Vulnerability in Nasopharyngeal Carcinoma."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:43051205%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:0387409c65850309b65197a71e09d11237b6e021a65777883e19f95f0c018e3c"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:43051205"
+      }
+    ],
+    "key": "ecedc89befa842b5a8d6a50f525e72aa",
+    "nonce": "cccb23769fde9458e0a5dc4729f09eae752a81edbfadd770bf32b07ff5322e98",
+    "expires": "2026-11-29T05:34:40.499Z"
+  },
+  "status": 200,
+  "root": "36a052a04872ce4da4950d27f550af8907bf0cd198e523798c83dd2214aa001b",
+  "receipt": {
+    "success": true,
+    "transaction": "36a052a04872ce4da4950d27f550af8907bf0cd198e523798c83dd2214aa001b",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6a046759948a33cbc2c228204b6dcd8a22343a7f7747eba5d8adce6bcad29926",
+            "id": "pmid:43051205",
+            "root": "36a052a04872ce4da4950d27f550af8907bf0cd198e523798c83dd2214aa001b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:29:41.235Z"
+          },
+          "sig": "4iO7BYvACQEDSVIOPRSt1JQZMkoI2b8eV9CW2eUSP_WrJXx2yOSLptguNrH-pmxyvvleP9qPeAnWtlciVUaxBw"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:43051205`\nname: `TEAD1 Super-Enhancer-Mediated Transcriptional Dysregulation Confers Vulnerability in Nasopharyngeal Carcinoma.`\nroot: `36a052a04872ce4da4950d27f550af8907bf0cd198e523798c83dd2214aa001b`\n\n## Facts\n- `pmid:43051205` is named `TEAD1 Super-Enhancer-Mediated Transcriptional Dysregulation Confers Vulnerability in Nasopharyngeal Carcinoma.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 36a052a04872ce4da4950d27f550af8907bf0cd198e523798c83dd2214aa001b\nlicence: MIT\n"
+}
