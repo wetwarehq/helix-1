@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P43246",
+  "root": "3a9c6b9a4e5bec1191f3959aceb64de99e6ecbeddced8126f9f0ce62eafd06f3",
+  "receipt": {
+    "success": true,
+    "transaction": "3a9c6b9a4e5bec1191f3959aceb64de99e6ecbeddced8126f9f0ce62eafd06f3",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2293aa129b5f21925f8eec179e9f29c8f9d46572ced9a35fa8ba0b4ce42acd63",
+            "id": "uniprot:P43246",
+            "root": "3a9c6b9a4e5bec1191f3959aceb64de99e6ecbeddced8126f9f0ce62eafd06f3",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:49:17.456Z"
+          },
+          "sig": "F_Bq8xAWIVHaasFUCqrByDMpXSmzq8xm5LX0l1IJLWNbausr5EDq2GNhEWtyj8LYXdsHkXj_Z0UzywmFFuD-Cw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "DNA mismatch repair protein Msh2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P43246.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:09f87036882744b0b91401f90a592d9c1e801da483ebc9852c4158c594988d85"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P43246"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "934"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P43246.json",
+        "field": "/sequence/length",
+        "digest": "sha256:a8443b1426652157edc23a7c54fb7ad2c7643b5d8c431ceb54bc29341faf7e7c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P43246"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q14134"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42686984%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:a46875ba04b7b71b61d950d935f0ad50b722fc4950d659db0d58c1cdb3c697c5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P43246",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "BoqDe8uu-kRXR653MOp3lBhOn8CFyXuoNDc-dsFsuLwWMHWudKHHtEMgIgilbiEM_cnA2-FL6sh_BKAdda6ICw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:42686984"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42686984%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:a46875ba04b7b71b61d950d935f0ad50b722fc4950d659db0d58c1cdb3c697c5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P43246",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "5T-l2JERNJxtM_1ppGePolPPLfw-dkrBsunYCZtZ2fs6Eqms2i1kaWo-3EPJ28u0B-g0MFtglXIcroSzC4rvCw"
+        }
+      ]
+    }
+  ]
+}
