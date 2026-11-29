@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "AP2A1",
+    "partner_kind": "protein",
+    "partner": "SNCA",
+    "sentence": "We observed direct binding between \u03b1-synuclein and AP2 ( Fig. 3 ) and that the binding of AP2 to the membrane decreased with immunodepletion of \u03b1-synuclein from the cytoplasm ( Fig. 5 ), indicating that their shared pattern of membrane binding is likely due to their interaction ( Fig. 6 )."
+  },
+  {
+    "receptor_gene": "AP2B1",
+    "partner_kind": "protein",
+    "partner": "SNCA",
+    "sentence": "We observed direct binding between \u03b1-synuclein and AP2 ( Fig. 3 ) and that the binding of AP2 to the membrane decreased with immunodepletion of \u03b1-synuclein from the cytoplasm ( Fig. 5 ), indicating that their shared pattern of membrane binding is likely due to their interaction ( Fig. 6 )."
+  },
+  {
+    "receptor_gene": "AP2M1",
+    "partner_kind": "protein",
+    "partner": "SNCA",
+    "sentence": "We observed direct binding between \u03b1-synuclein and AP2 ( Fig. 3 ) and that the binding of AP2 to the membrane decreased with immunodepletion of \u03b1-synuclein from the cytoplasm ( Fig. 5 ), indicating [that] their shared pattern of membrane binding is likely due to their interaction ( Fig. 6 )."
+  },
+  {
+    "receptor_gene": "AP2S1",
+    "partner_kind": "protein",
+    "partner": "SNCA",
+    "sentence": "We observed direct binding between \u03b1-synuclein and AP2 ( Fig. 3 ) and that the binding of AP2 to the membrane decreased with immunodepletion of \u03b1-synuclein from the cytoplasm ( Fig. 5 ), indicating that their shared pattern of membrane binding is likely due to their interaction ( Fig. 6 )."
+  }
+]

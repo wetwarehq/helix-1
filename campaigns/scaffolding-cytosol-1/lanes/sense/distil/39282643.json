@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "GRB2",
+    "partner_kind": "protein",
+    "partner": "SOS1",
+    "sentence": "In this study, we employed solution NMR spectroscopy to investigate the interactions of the full-length GRB2 with proline-rich motifs (PRMs) derived from ten potential GRB2-binding sites in SOS1, as well as a peptide from a phosphorylation site of EGFR."
+  },
+  {
+    "receptor_gene": "GRB2",
+    "partner_kind": "protein",
+    "partner": "EGFR",
+    "sentence": "In this study, we employed solution NMR spectroscopy to investigate the interactions of the full-length GRB2 with proline-rich motifs (PRMs) derived from ten potential GRB2-binding sites in SOS1, as well as a peptide from a phosphorylation site of EGFR."
+  }
+]

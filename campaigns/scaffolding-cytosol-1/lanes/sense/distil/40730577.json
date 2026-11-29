@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "ANKZF1",
+    "partner_kind": "protein",
+    "partner": "PRKN",
+    "sentence": "ANKZF1 physically interacts with Parkin and LC3 during mitochondrial proteotoxic or depolarization stress."
+  },
+  {
+    "receptor_gene": "ANKZF1",
+    "partner_kind": "protein",
+    "partner": "MAP1LC3B",
+    "sentence": "ANKZF1 physically interacts with Parkin and LC3 during mitochondrial proteotoxic or depolarization stress."
+  }
+]

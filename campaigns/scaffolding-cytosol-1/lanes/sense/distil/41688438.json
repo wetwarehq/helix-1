@@ -1,0 +1,32 @@
+[
+  {
+    "receptor_gene": "ANK3",
+    "partner_kind": "protein",
+    "partner": "ITPR1",
+    "sentence": "Importantly, in the co-IP samples, the amount of InsP3R1 pulled down from the Ank3 E35a \u2212/\u2212 cerebellum showed a 77% reduction compared with that from WT ( p = 0.003; n = 4 per group; paired t-test), confirming a reduced interaction between AnkG and InsP3R1 in the absence of the E35a microexon (Fig. 5a)."
+  },
+  {
+    "receptor_gene": "ANK3",
+    "partner_kind": "protein",
+    "partner": "ITPR1",
+    "sentence": "While the levels of the mini-gene and InsP3R1 expression were comparable in the input samples, the UPA-DD mini-gene without E35a pulled down only ~30% of InsP3R1 relative to its counterpart containing E35a (p = 0.0046; n = 3 per group; paired t-test; Fig. 5d)."
+  },
+  {
+    "receptor_gene": "ANK3",
+    "partner_kind": "protein",
+    "partner": "ITPR1",
+    "sentence": "Our co-IP experiments demonstrated that the inclusion of E35a facilitates high-affinity interaction between AnkG and the NCX1/NKA/InsP3R complex, as we demonstrated through comparison between WT and Ank3 E35a \u2212/\u2212 cerebellar tissues or by the study of N2a cells overexpressing fragments of different Ank3 isoforms (Fig. 5 )."
+  },
+  {
+    "receptor_gene": "ANK3",
+    "partner_kind": "protein",
+    "partner": "ATP1A1",
+    "sentence": "Our co-IP experiments demonstrated that the inclusion of E35a facilitates high-affinity interaction between AnkG and the NCX1/NKA/InsP3R complex, as we demonstrated through comparison between WT and Ank3 E35a \u2212/\u2212 cerebellar tissues or by the study of N2a cells overexpressing fragments of different Ank3 isoforms (Fig. 5 )."
+  },
+  {
+    "receptor_gene": "ANK3",
+    "partner_kind": "protein",
+    "partner": "SLC8A1",
+    "sentence": "Our co-IP experiments demonstrated that the inclusion of E35a facilitates high-affinity interaction between AnkG and the NCX1/NKA/InsP3R complex, as we demonstrated through comparison between WT and Ank3 E35a \u2212/\u2212 cerebellar tissues or by the study of N2a cells overexpressing fragments of different Ank3 isoforms (Fig. 5 )."
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "AP1M1",
+    "partner_kind": "protein",
+    "partner": "ATP7A",
+    "sentence": "We confirmed our mass-spectrometric finding, where we detected \u00b51A subunit of AP-1 in ATP7A as well as ATP7B complexes ( Fig. 4D ), by a co-immunoprecipitation assay ( Fig. S4B )."
+  },
+  {
+    "receptor_gene": "AP1M1",
+    "partner_kind": "protein",
+    "partner": "ATP7B",
+    "sentence": "We confirmed our mass-spectrometric finding, where we detected \u00b51A subunit of AP-1 in ATP7A as well as ATP7B complexes ( Fig. 4D ), by a co-immunoprecipitation assay ( Fig. S4B )."
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "TOM1",
+    "partner_kind": "protein",
+    "partner": "UBC",
+    "sentence": "Unlike K48-linked di-ubiquitin, TOM1 was able to bind K63-linked di-ubiquitin, and the G307D variant did not significantly alter this binding ( Fig. S6 )."
+  },
+  {
+    "receptor_gene": "TOLLIP",
+    "partner_kind": "chemical",
+    "partner": "phosphatidylinositol 3-phosphate",
+    "sentence": "As expected, TOM1 WT significantly reduced TOLLIP binding to PtdIns3P ( Fig. 2B )."
+  }
+]

@@ -1,0 +1,117 @@
+{
+  "rna": {
+    "id": "uniprot:Q15007",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Pre-mRNA-splicing regulator WTAP"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q15007.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:0ea965ad561abd248b35d4319e1be2978918465b2d3e1ec1b1d8eb4b22a4c798"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q15007"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "396"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q15007.json",
+          "field": "/sequence/length",
+          "digest": "sha256:3c1b7053f0edd447b778edbc0ad8359b0fa892d69857d9bd5e6b19007bb3f01e"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q15007"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:P42224"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40424294%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:a88407882528c59c5a50f79e932ffea6c40183fe5a14e548b20bd667ea7755ba"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q15007",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "H0xd21Y4pGsSNnexvYVhFANVR_4cxDaboyKHYOFs2pshf_UXjEcUyssfRzCDkYNM8XcxzotjxIIdbfnndnMWCg"
+          }
+        ]
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:Q86U44"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40424294%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:a88407882528c59c5a50f79e932ffea6c40183fe5a14e548b20bd667ea7755ba"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q15007",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "WR__wmSSEdLbHyZch7yBigaZM8oI66YVGO9y5LPP-ygC_DdHprvlUP5ivK2xO1eLc0L5Nka42XGQOjYXQVoQCA"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:40424294"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40424294%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:a88407882528c59c5a50f79e932ffea6c40183fe5a14e548b20bd667ea7755ba"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q15007",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "Wo3bOnLt7fipe-U4MYXMmMcLckA5HpmxjRqfG0cYTbJaOZJsT0PQZIDQj-eX7V_6P4Y8BbOJN3IcChBN8qEtAg"
+          }
+        ]
+      }
+    ],
+    "key": "4af31643484149cc88b8c1df8b1425b3",
+    "nonce": "57ad246647c314ea31e5b9339e13e8e46a76aa96eb4a34cbbf4f42869393029d",
+    "expires": "2026-11-29T05:07:05.533Z"
+  },
+  "status": 503,
+  "root": null,
+  "receipt": null,
+  "body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q15007\"}"
+}

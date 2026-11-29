@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "AP2B1",
+    "partner_kind": "protein",
+    "partner": "HSPA1A",
+    "sentence": "Co\u2010immunoprecipitation assays qualitatively confirmed the association between HSPA1A and AP2B1 in mouse hippocampal tissues, with representative blots showing an apparently stronger association after KA treatment and a weaker association after B9 administration (Figure 3G)."
+  },
+  {
+    "receptor_gene": "AP2B1",
+    "partner_kind": "protein",
+    "partner": "OGT",
+    "sentence": "AP2B1 was found to associate with OGT, and KA reduced both the AP2B1\u2013OGT interaction and AP2B1-specific O\u2010GlcNAcylation."
+  }
+]

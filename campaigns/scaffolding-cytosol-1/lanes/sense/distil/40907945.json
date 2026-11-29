@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "LRP8",
+    "partner_kind": "protein",
+    "partner": "IQGAP1",
+    "sentence": "ApoE3 prompts IQGAP1 recruitment to the exocyst complex, and ApoER2 interaction with IQGAP1 is necessary for the recruitment."
+  },
+  {
+    "receptor_gene": "LRP8",
+    "partner_kind": "protein",
+    "partner": "DAB2",
+    "sentence": "Also in contrast to wild-type ApoER2, neither the NPVA mutant or the \u039459 mutant ApoER2 were capable of recruiting Dab-2 or IQGAP1 to the receptor in response to ApoE3 (Figure 4H,I)."
+  }
+]

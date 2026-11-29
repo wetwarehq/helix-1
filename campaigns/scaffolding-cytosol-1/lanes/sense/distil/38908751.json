@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "TNFRSF11A",
+    "partner_kind": "protein",
+    "partner": "TRAF6",
+    "sentence": "Importantly, RANK and TRAF6 interacted in the absence of RANKL stimulation."
+  },
+  {
+    "receptor_gene": "YWHAZ",
+    "partner_kind": "protein",
+    "partner": "TRAF6",
+    "sentence": "Mechanistically, 14-3-3\u03b6 interacts with TRAF6, an essential component of the RANKL receptor complex."
+  }
+]

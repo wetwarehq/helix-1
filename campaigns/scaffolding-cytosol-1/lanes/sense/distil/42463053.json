@@ -1,0 +1,32 @@
+[
+  {
+    "receptor_gene": "AP1M1",
+    "partner_kind": "protein",
+    "partner": "SLC35D3",
+    "sentence": "Immunoprecipitation (IP) assays revealed that SLC35D3 associated with the endogenous \u03bc1 (AP1M1), \u03bc2 (AP2M1), and \u03bc3 (AP3M1) subunits of the AP-1, AP-2, and AP-3 adaptor complexes, respectively."
+  },
+  {
+    "receptor_gene": "AP2M1",
+    "partner_kind": "protein",
+    "partner": "SLC35D3",
+    "sentence": "Immunoprecipitation (IP) assays revealed that SLC35D3 associated with the endogenous \u03bc1 (AP1M1), \u03bc2 (AP2M1), and \u03bc3 (AP3M1) subunits of the AP-1, AP-2, and AP-3 adaptor complexes, respectively."
+  },
+  {
+    "receptor_gene": "AP3M1",
+    "partner_kind": "protein",
+    "partner": "SLC35D3",
+    "sentence": "Immunoprecipitation (IP) assays revealed that SLC35D3 associated with the endogenous \u03bc1 (AP1M1), \u03bc2 (AP2M1), and \u03bc3 (AP3M1) subunits of the AP-1, AP-2, and AP-3 adaptor complexes, respectively."
+  },
+  {
+    "receptor_gene": "DTNBP1",
+    "partner_kind": "protein",
+    "partner": "SLC35D3",
+    "sentence": "In HEK293 cells, the association between SLC35D3 and subunits from the two distinct protein complexes, specifically Dysbindin of BLOC-1 and AP3M1 of AP-3, was identified ( Fig. 5 A )."
+  },
+  {
+    "receptor_gene": "AP3M1",
+    "partner_kind": "protein",
+    "partner": "DTNBP1",
+    "sentence": "Dysbindin associated with both SLC35D3 and AP3M1, suggesting these three proteins and their associated protein complexes may form a macro-complex during endosomal trafficking ( Fig. 5 B )."
+  }
+]

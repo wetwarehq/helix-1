@@ -1,0 +1,32 @@
+[
+  {
+    "receptor_gene": "AP2B1",
+    "partner_kind": "chemical",
+    "partner": "PtdIns(4,5)P2",
+    "sentence": "In the presence of AP2, simultaneous colocalization in the lateral optical plane of PtdIns(4,5)P 2 and AP2 demonstrates the preference binding of AP2 with PtdIns(4,5)P 2."
+  },
+  {
+    "receptor_gene": "AP2B1",
+    "partner_kind": "protein",
+    "partner": "CLTC",
+    "sentence": "However, in the presence of AP2 containing the native clathrin binding site in its \u03b22-hinge, clathrin could only bind after the AP2 had associated to the TGN cargo\u2014and PtdIns(4,5)P 2 \u2014presenting membrane (Fig. 6A, B )."
+  },
+  {
+    "receptor_gene": "AP2B1",
+    "partner_kind": "protein",
+    "partner": "TGOLN2",
+    "sentence": "Assuming independent binding sites for PtdIns(4,5)P 2 and for cargo on AP2, the removal of the PtdIns(4,5)P 2 binding effect results in an equilibrium-derived K D = 24.5 \u00b1 1.6 nM and 75 \u00b1 9 nM, for TGN38 and for CD4, respectively (Fig. 2F , Table 1 )."
+  },
+  {
+    "receptor_gene": "AP2B1",
+    "partner_kind": "protein",
+    "partner": "CD4",
+    "sentence": "Assuming independent binding sites for PtdIns(4,5)P 2 and for cargo on AP2, the removal of the PtdIns(4,5)P 2 binding effect results in an equilibrium-derived K D = 24.5 \u00b1 1.6 nM and 75 \u00b1 9 nM, for TGN38 and for CD4, respectively (Fig. 2F , Table 1 )."
+  },
+  {
+    "receptor_gene": "AP2B1",
+    "partner_kind": "protein",
+    "partner": "CLTC",
+    "sentence": "In the absence of AP2, clathrin did not associate with the membrane."
+  }
+]

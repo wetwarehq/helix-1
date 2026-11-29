@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "AMBRA1",
+    "partner_kind": "protein",
+    "partner": "DYNLL1",
+    "sentence": "As expected, the levels of AMBRA1/DLC1 binding were decreased in the AMBRA1 TAT mutant cells compared to AMBRA1 WT overexpressing cells ( Fig. 1B )."
+  },
+  {
+    "receptor_gene": "AMBRA1",
+    "partner_kind": "protein",
+    "partner": "DDB1",
+    "sentence": "In addition, we confirmed that the interaction between AMBRA1 and DDB1 was reduced \u223c0.5 fold in the AMBRA1 WD40 overexpressing cells compared to the AMBRA1 WT overexpressing cells using CoIP ( Fig. 2B )."
+  }
+]

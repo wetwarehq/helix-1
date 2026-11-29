@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "SQSTM1",
+    "partner_kind": "protein",
+    "partner": "MAP1LC3B",
+    "sentence": "We clearly observed an interaction between His\u2010p62/SQSTM1 A/A and GST\u2010LC3B (Figure 2b )."
+  },
+  {
+    "receptor_gene": "SQSTM1",
+    "partner_kind": "chemical",
+    "partner": "XRK3F2",
+    "sentence": "The de\u2010stabilization of the ZZ\u2010domain by XRK3F2 thus indicated to us that the compound binds to the ZZ\u2010domain and affected its folding."
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "TICAM2",
+    "partner_kind": "chemical",
+    "partner": "P7",
+    "sentence": "The results demonstrate a direct interaction between P7 and GST-TRAM (2\u2013100 aa) ( Fig 8A and C ), and P7 and GST-TIRAP ( Fig 8B and C )."
+  },
+  {
+    "receptor_gene": "TIRAP",
+    "partner_kind": "chemical",
+    "partner": "P7",
+    "sentence": "The results demonstrate a direct interaction between P7 and GST-TRAM (2\u2013100 aa) ( Fig 8A and C ), and P7 and GST-TIRAP ( Fig 8B and C )."
+  },
+  {
+    "receptor_gene": "TIRAP",
+    "partner_kind": "chemical",
+    "partner": "P7",
+    "sentence": "The P7 interaction could be mapped to the TIR domain of TIRAP (87\u2013160 aa), whereas P7 did not bind GST or GST-TIRAP (30\u201374 aa) ( Fig 8B and C )."
+  }
+]

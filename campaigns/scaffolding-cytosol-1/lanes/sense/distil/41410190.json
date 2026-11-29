@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "SH2B1",
+    "partner_kind": "protein",
+    "partner": "IRS1",
+    "sentence": "Furthermore, the GST pull\u2010down assay demonstrated a direct interaction between SH2B1 and IRS1 proteins (Figure S3B )."
+  },
+  {
+    "receptor_gene": "SH2B1",
+    "partner_kind": "protein",
+    "partner": "JAK2",
+    "sentence": "Co\u2010IP assay revealed an interaction between SH2B1 and IRS1 proteins, as well as between SH2B1 and positive control JAK2 (a known binding partner of SH2B1) in NSCLC cells (Figure S3A )."
+  }
+]

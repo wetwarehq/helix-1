@@ -1,0 +1,32 @@
+{
+  "rna": {
+    "id": "pmid:38924398",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "KIBRA anchoring the action of PKMζ maintains the persistence of memory."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38924398%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:dec7e7d7f3e8de4bbd45d5da0e5e9780223794c0226b871b1dcafca133dfd845"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:38924398"
+      }
+    ],
+    "key": "beb7d9795a524469add7df8c7a99dfbe",
+    "nonce": "cf17aa0cfe6803660565fde57048cf2bb50aea112ec48d8b15ec13624e490f2b",
+    "expires": "2026-11-29T05:15:24.383Z"
+  },
+  "status": 503,
+  "root": null,
+  "receipt": null,
+  "body": "{\"code\":\"unavailable\",\"id\":\"pmid:38924398\"}"
+}

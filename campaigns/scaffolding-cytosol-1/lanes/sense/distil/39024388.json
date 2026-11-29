@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "RACK1",
+    "partner_kind": "protein",
+    "partner": "STAT3",
+    "sentence": "Co-immunoprecipitation (Co-IP) analysis further confirmed endogenous conjugation of RACK1 with STAT3 in CD4 + T cells from WT mice, which was absent in the RACK1-deficient cells at day 5 p.i. ( Fig 5A )."
+  }
+]

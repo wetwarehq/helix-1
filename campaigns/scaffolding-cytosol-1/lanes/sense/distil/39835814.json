@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "CLTC",
+    "partner_kind": "protein",
+    "partner": "RNASEK",
+    "sentence": "In addition, the correlation between RNASEK and clathrin was also demonstrated by the GST affinity\u2013isolation assay, showing that RNASEK was directly bound to CLTC and CLTA ( Fig. 6C and D )."
+  },
+  {
+    "receptor_gene": "CLTA",
+    "partner_kind": "protein",
+    "partner": "RNASEK",
+    "sentence": "In addition, the correlation between RNASEK and clathrin was also demonstrated by the GST affinity\u2013isolation assay, showing that RNASEK was directly bound to CLTC and CLTA ( Fig. 6C and D )."
+  },
+  {
+    "receptor_gene": "EPS15",
+    "partner_kind": "protein",
+    "partner": "RNASEK",
+    "sentence": "We further investigated the interaction between EPS15 and RNASEK by GST affinity\u2013isolation assay and immunofluorescence assay, finding that RNASEK directly bound with EPS15 ( Fig. 7B and E )."
+  }
+]

@@ -1,0 +1,94 @@
+{
+  "rna": {
+    "id": "uniprot:Q9HAI6",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "TLR adapter interacting with SLC15A4 on the lysosome"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9HAI6.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:2d8d34100dc747876437e82ae37f69a1e8f5b2e7ef54a4f7e23f5fc144eb7bc4"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9HAI6"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "301"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9HAI6.json",
+          "field": "/sequence/length",
+          "digest": "sha256:c3ea99f86b2f8a74ef4145bb245155ff5f91cd856f287523481c15a1959d5fd1"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9HAI6"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:Q8N697"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37863913%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:41fa7d6dd884f799a7820e63da6159aedb93273dd005bbb4ccc5b2bd4e6ee809"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9HAI6",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "GMWwcbmw2rHH7woAa-br0mN8_kl1exzBSCid6iDCOaViKTrKVW1UFkFqMkoc6myyDT48Hd4TOrlVEbVC_EjlCw"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:37863913"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37863913%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:41fa7d6dd884f799a7820e63da6159aedb93273dd005bbb4ccc5b2bd4e6ee809"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9HAI6",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "XAk7anOvkJoCBkXxvXMB4pC4Kzr3IzuBY-wZmrtopYrRGKheaVvpkLZXXWCmRQh_94EYMULbIhy6AFeCVd9SBQ"
+          }
+        ]
+      }
+    ],
+    "key": "b52c2a375276474bb011a39605c7ec0e",
+    "nonce": "8be4dd4746c4550bc90f8f6875ef0fd6cd92111dd1a5ff173d21455d1d871144",
+    "expires": "2026-11-29T05:12:10.694Z"
+  },
+  "status": 503,
+  "root": null,
+  "receipt": null,
+  "body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q9HAI6\"}"
+}

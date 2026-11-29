@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "MYD88",
+    "partner_kind": "protein",
+    "partner": "MAPK3",
+    "sentence": "The proof-of-concept benzimidazole compound EI-52 (Fig. 1A) exhibits binding to both ERK1 and ERK2, as determined by fluorescence quenching (Fig. 1B), and inhibits ERK1 and ERK2 interaction with MYD88 by HTRF (Fig. 1C)."
+  },
+  {
+    "receptor_gene": "MYD88",
+    "partner_kind": "protein",
+    "partner": "MAPK1",
+    "sentence": "The proof-of-concept benzimidazole compound EI-52 (Fig. 1A) exhibits binding to both ERK1 and ERK2, as determined by fluorescence quenching (Fig. 1B), and inhibits ERK1 and ERK2 interaction with MYD88 by HTRF (Fig. 1C)."
+  }
+]

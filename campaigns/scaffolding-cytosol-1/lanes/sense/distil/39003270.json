@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "SNAP91",
+    "partner_kind": "protein",
+    "partner": "AP2B1",
+    "sentence": "Unexpectedly, we discovered an interaction site between AP180 and the AP2 \u03b22-appendage domain that had not been previously identified and that leads to an interaction orders of magnitude stronger than the other interaction sites within AP180, regardless of the interaction partner (AP2 appendage domains or clathrin heavy chain terminal domain)."
+  },
+  {
+    "receptor_gene": "SNAP91",
+    "partner_kind": "protein",
+    "partner": "AP2A1",
+    "sentence": "Binding between AP180 and AP2\u03b1 thus seems to be remarkably promiscuous, with classical clathrin binding motifs DLL/DLF binding with apparently equal strength as DPF motifs or FxDxF, normally known to bind the AP2 \u03b1- and \u03b22 appendage domains."
+  },
+  {
+    "receptor_gene": "SNAP91",
+    "partner_kind": "protein",
+    "partner": "CLTC",
+    "sentence": "Our data, measured on AP180 segments covering the full IDR, as well as on the AP180 IDR itself, demonstrate that binding of CHC TD to AP180 is promiscuous and involves not only DLL/DLF motifs, but also DPF motifs, normally known to bind AP2\u03b1, or hydrophobic clusters (e.g. around residue 700, Supplementary Fig. 9)."
+  }
+]

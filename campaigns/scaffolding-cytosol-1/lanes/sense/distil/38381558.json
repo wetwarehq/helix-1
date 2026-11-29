@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "TEPSIN",
+    "partner_kind": "protein",
+    "partner": "MAP1LC3B",
+    "sentence": "Biochemical experiments using purified recombinant proteins indicate tepsin directly binds LC3B preferentially over other members of the mammalian ATG8 family."
+  },
+  {
+    "receptor_gene": "TEPSIN",
+    "partner_kind": "protein",
+    "partner": "GABARAP",
+    "sentence": "Tepsin-GST weakly bound GABARAP and showed no detectable binding at either Coomassie or Western blot level to GABARAPL2 in vitro."
+  }
+]

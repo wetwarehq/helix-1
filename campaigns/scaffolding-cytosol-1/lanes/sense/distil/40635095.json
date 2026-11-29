@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "HIF1A",
+    "partner_kind": "protein",
+    "partner": "RAB27A",
+    "sentence": "Using Co-IP and Nanoparticle Tracking Analysis (NTA), we identified HIF-1\u03b1 as a hypoxic adaptor protein that binds to RAB27A, promoting the localization of RAB27A with multivesicular bodies (MVBs)."
+  }
+]

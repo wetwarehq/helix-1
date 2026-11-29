@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "TBKBP1",
+    "partner_kind": "protein",
+    "partner": "MC089",
+    "sentence": "Although no association was detected with TANK, MC089 interacted with TBKBP1 and NAP1 ( Fig. 3b )."
+  },
+  {
+    "receptor_gene": "AZI2",
+    "partner_kind": "protein",
+    "partner": "MC089",
+    "sentence": "Although no association was detected with TANK, MC089 interacted with TBKBP1 and NAP1 ( Fig. 3b )."
+  },
+  {
+    "receptor_gene": "MAVS",
+    "partner_kind": "protein",
+    "partner": "MC089",
+    "sentence": "Although no association was detected with TBK1 or IKK\u03b2, MC089 interacted with IKK\u03b5 and MAVS ( Fig. 3a )."
+  }
+]

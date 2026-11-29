@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "STING1",
+    "partner_kind": "protein",
+    "partner": "STING1",
+    "sentence": "Co-immunoprecipitation in HEK293T cells revealed that STING-\u2206N interacts with STING (Fig. 7 A and B)."
+  },
+  {
+    "receptor_gene": "STING1",
+    "partner_kind": "protein",
+    "partner": "TBK1",
+    "sentence": "Co-expression of STING-\u2206N and TBK1 in HEK293T cells, followed by reciprocal co-immunoprecipitation, confirmed STING-\u2206N\u2019s interaction with TBK1 (Fig. 7 C and D)."
+  },
+  {
+    "receptor_gene": "STING1",
+    "partner_kind": "chemical",
+    "partner": "2\u20323\u2032-cGAMP",
+    "sentence": "Mechanistically, STING-\u2206N interacts with 2\u20323\u2032-cGAMP, STING, and TBK1, sequestering their binding and disrupting the formation of the 2\u20323\u2032-cGAMP-STING and STING-TBK1 complexes."
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "KLHL20",
+    "partner_kind": "protein",
+    "partner": "ZFTA",
+    "sentence": "Interactions between peptides based on a region in the zinc finger translocation associated (ZFTA) protein and the Kelch domain of Kelch\u2010like protein 20 (KLHL20 Kelch ) have been characterised by biosensor analysis, supported by AlphaFold2\u2010based structure predictions of peptides bound to the protein."
+  },
+  {
+    "receptor_gene": "KLHL20",
+    "partner_kind": "protein",
+    "partner": "DAPK1",
+    "sentence": "The interaction between the 21\u2010mer DAPK1 peptide and KLHL20 Kelch was similar (Figure 1A , top right and Figure S1) with K D app estimates of 12 \u00b5M from a global analysis of the sensorgrams using a 1:1 model, and 34 \u00b5M from the steady state analysis of report points (Figure 1B , right)."
+  },
+  {
+    "receptor_gene": "KLHL20",
+    "partner_kind": "protein",
+    "partner": "ZFTA",
+    "sentence": "These confirmed that peptide 1 indeed binds to KLHL20 Kelch (Figure S11) but further experiments were not pursued due to the considerable resources required for production of larger amounts of labelled protein."
+  }
+]

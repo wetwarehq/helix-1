@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "AP2B1",
+    "partner_kind": "protein",
+    "partner": "RAB23",
+    "sentence": "We find that RAB23 interacts with \u03b2-adaptin (AP2\u03b21) subunit of the clathrin adaptor protein 2 (AP-2) complex, suggesting RAB23\u2019s involvement in clathrin-dependent endocytosis at the plasma membrane."
+  },
+  {
+    "receptor_gene": "PICALM",
+    "partner_kind": "protein",
+    "partner": "RAB23",
+    "sentence": "We show that PICALM, which is an endocytic clathrin adaptor protein, interacts with RAB23 (Fig. 3 )."
+  }
+]

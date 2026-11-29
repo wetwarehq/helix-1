@@ -1,0 +1,94 @@
+{
+  "rna": {
+    "id": "uniprot:Q13796",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Protein Shroom2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q13796.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:431d661e66a7234bac0e3f9e2ddd8b26a2f595eb35ce33453e68a6e376127c5d"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q13796"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "1616"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q13796.json",
+          "field": "/sequence/length",
+          "digest": "sha256:ee09198e46224875cf39928511ef2b855895c43ee86d1de894ee82bc7c990afa"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q13796"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:O75508"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40230506%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:8f2af283c20fd848ef2f18aae088e2d4d6e4c515fa2aba38a8ddd6e70094a023"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q13796",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "8YJBhRudFbzU6SdAFzFJUfx_Tk01KBHf7qhL_BcggXpwPT6-6QxG7-PQlJnXeUjKGB2H1EK2YcPYn20g_0CpCg"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:40230506"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40230506%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:8f2af283c20fd848ef2f18aae088e2d4d6e4c515fa2aba38a8ddd6e70094a023"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q13796",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "Ga9Zde4iK07Cgvh2Hqg3grLzIGdPhsctoeXd5KJawAM7JgbHTp2WPaCmL69y3Ujh4h5dbuMstk6ymdPKz8UCCQ"
+          }
+        ]
+      }
+    ],
+    "key": "8845a0df560c4514b7c033d44e524847",
+    "nonce": "d735bd875d8c9872d3081f9580b0ba14e43587ff82258d08a941258846e6d1d3",
+    "expires": "2026-11-29T05:06:20.718Z"
+  },
+  "status": 503,
+  "root": null,
+  "receipt": null,
+  "body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q13796\"}"
+}

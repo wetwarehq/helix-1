@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "MIDN",
+    "partner_kind": "protein",
+    "partner": "PSMD2",
+    "sentence": "Our findings demonstrate that midnolin\u2019s \u03b1Helix-C anchors to the 19S regulatory particle by binding RPN1 (PSMD2), while the coordinated Ubl-Catch domains position substrates at the substrate entrance oligonucleotide- or oligosaccharide-binding (OB) ring of the AAA+ (ATPase associated with diverse cellular activities) ATPase motor."
+  },
+  {
+    "receptor_gene": "MIDN",
+    "partner_kind": "protein",
+    "partner": "PSMD14",
+    "sentence": "Our structures reveal that midnolin binds to the proteasome via the RPN1 subunit by its C-terminal helix, and its ubiquitin-like domain interacts with the RPN11 deubiquitinase in a non-catalytic role."
+  }
+]

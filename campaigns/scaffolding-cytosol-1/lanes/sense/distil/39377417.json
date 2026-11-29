@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "IQGAP1",
+    "partner_kind": "protein",
+    "partner": "TIAM1",
+    "sentence": "As shown in Figure 6a , HA\u2013IQGAP1 indeed interacted with Tiam1\u2013FLAG."
+  },
+  {
+    "receptor_gene": "IQGAP1",
+    "partner_kind": "protein",
+    "partner": "RAC1",
+    "sentence": "In addition, Rac1 (Q61L), capable of binding to IQGAP1 (Figure 6b ), was co\u2010precipitated with Tiam1\u2013FLAG (Figure 6a ), demonstrating the formation of a ternary complex containing Rac1\u2013GTP, IQGAP1, and Tiam1."
+  },
+  {
+    "receptor_gene": "IQGAP1",
+    "partner_kind": "protein",
+    "partner": "AP2A1",
+    "sentence": "As shown in Figure 7a , FLAG\u2013IQGAP1 weakly but significantly interacted with endogenous AP2\u03b1."
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "CRKL",
+    "partner_kind": "protein",
+    "partner": "YAP1",
+    "sentence": "We identified the adaptor protein CRKL ( CRK like proto-oncogene adaptor protein ) as a YAP-exclusive interaction partner that is overexpressed in HCC patients, correlating with a poor prognosis."
+  },
+  {
+    "receptor_gene": "CRKL",
+    "partner_kind": "protein",
+    "partner": "YAP1",
+    "sentence": "Our data illustrate that CRKL not only promoted YAP activity through its binding but also through the induction of YAP transcription by JNK/JUN activation."
+  },
+  {
+    "receptor_gene": "CRK",
+    "partner_kind": "protein",
+    "partner": "YAP1",
+    "sentence": "Proximity ligation assays (PLAs) could also detect the interactions between YAP/TAZ and CRK ( Figure 2 B)."
+  },
+  {
+    "receptor_gene": "CRK",
+    "partner_kind": "protein",
+    "partner": "WWTR1",
+    "sentence": "Proximity ligation assays (PLAs) could also detect the interactions between YAP/TAZ and CRK ( Figure 2 B)."
+  }
+]

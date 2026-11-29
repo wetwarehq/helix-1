@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "SQSTM1",
+    "partner_kind": "protein",
+    "partner": "STING1",
+    "sentence": "Specifically, TRIM21 prevents the interaction between STING and p62/SQSTM1 via TRIM21-mediated K63-linked ubiquitination of p62/SQSTM1, which attenuates the binding of p62/SQSTM1 to STING."
+  }
+]

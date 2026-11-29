@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "TEPSIN",
+    "partner_kind": "protein",
+    "partner": "MAP1LC3B",
+    "sentence": "We observe robust binding between wildtype tepsin-GST (bait) and wild-type LC3B (prey) and no binding between free GST (control) and LC3B ( Fig. 4C )."
+  }
+]

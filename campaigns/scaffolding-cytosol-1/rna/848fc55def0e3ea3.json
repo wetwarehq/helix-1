@@ -1,0 +1,94 @@
+{
+  "rna": {
+    "id": "uniprot:Q9BZE9",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Tether containing UBX domain for GLUT4"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9BZE9.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:59e473b5b5026cd1ddafde36821d63793fdf78fe8ab12a1e2ffc4b97e28bb558"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9BZE9"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "553"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9BZE9.json",
+          "field": "/sequence/length",
+          "digest": "sha256:d40fbd13d527595c47eacbf0d7c87d256139d9d45261c25c2840d30a4756495b"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9BZE9"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:P55072"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36656859%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:7ea9f51c68ed39fadb1bf236a982a212bd69497e5dd635cc10d668bca84a4ffc"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9BZE9",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "7cc0xlYekD9gfTohXRT_6MiwqOp2HeUG2UFg9TYf9onEkCp44g3hVzJlRpO19EG6jSH3u-XmzGg5E_GN3wvEAA"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:36656859"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36656859%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:7ea9f51c68ed39fadb1bf236a982a212bd69497e5dd635cc10d668bca84a4ffc"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9BZE9",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "9Ccb93j8acHzMJPUWbVORIbz-sYxa8p_fTTDImitoBoajYMYzcIRE6nlHpx-9o1MfL_Nvt8SVBnlpD-BKpVSCg"
+          }
+        ]
+      }
+    ],
+    "key": "7aa5d7d4e0c1437bae74a4989aac419d",
+    "nonce": "405bda5505c967dafdfdda8eec4c13a4662b053c6c279799aa9e3ce1d42ac636",
+    "expires": "2026-11-29T05:10:58.936Z"
+  },
+  "status": 503,
+  "root": null,
+  "receipt": null,
+  "body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q9BZE9\"}"
+}

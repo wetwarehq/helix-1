@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "GLP1R",
+    "partner_kind": "protein",
+    "partner": "AP2M1",
+    "sentence": "We show that GLP-1R internalizes mainly by a \u03b2arr-independent mechanism involving the direct binding of the clathrin adaptor protein complex-2 to the receptor."
+  },
+  {
+    "receptor_gene": "GLP1R",
+    "partner_kind": "protein",
+    "partner": "AP2M1",
+    "sentence": "The motif TSSLSS in the proximal region of the C-terminal region of GLP-1R is involved in the direct interaction with AP2 (Fig. 6)."
+  }
+]

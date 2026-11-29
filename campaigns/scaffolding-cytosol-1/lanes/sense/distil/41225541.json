@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "TRIM16",
+    "partner_kind": "protein",
+    "partner": "HSP90AA1",
+    "sentence": "HSP90\u03b1 interacts with adaptor protein TRIM16, and was recruited to the R-SNARE protein SEC22B on the surface of secretory autophagosome membrane for secretion."
+  }
+]

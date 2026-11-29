@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "CACYBP",
+    "partner_kind": "protein",
+    "partner": "CDK1",
+    "sentence": "Our study demonstrates that CACYBP directly interacts with CDK1, as shown by co-IP assays."
+  }
+]

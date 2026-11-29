@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "TRAF2",
+    "partner_kind": "protein",
+    "partner": "FASN",
+    "sentence": "These results indicate that TRAF2, through direct interaction with FASN, inhibits its degradation via the proteasomal pathway, thereby upregulating FASN protein expression at the post-translational level."
+  }
+]

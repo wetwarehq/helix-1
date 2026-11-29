@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "MET",
+    "partner_kind": "protein",
+    "partner": "AP2M1",
+    "sentence": "The results in Fig. 3 B show that AP2M1 can interact with the indicated cellular receptors."
+  },
+  {
+    "receptor_gene": "CD109",
+    "partner_kind": "protein",
+    "partner": "AP2M1",
+    "sentence": "The results in Fig. 3 B show that AP2M1 can interact with the indicated cellular receptors."
+  },
+  {
+    "receptor_gene": "EGFR",
+    "partner_kind": "protein",
+    "partner": "AP2M1",
+    "sentence": "The results in Fig. 3 B show +that AP2M1 can interact with the indicated cellular receptors."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "receptor_gene": "SQSTM1",
+    "partner_kind": "protein",
+    "partner": "CHEK2",
+    "sentence": "Coimmunoprecipitation (co-IP) analysis further confirmed the association of endogenous p62 with CHK2, and this interaction was enhanced in cells exposed to H 2 O 2 ( Fig. 2, A and B )."
+  },
+  {
+    "receptor_gene": "SQSTM1",
+    "partner_kind": "protein",
+    "partner": "CHEK2",
+    "sentence": "The forkhead-associated (FHA) domain (residues 115 to 175 amino acids) of CHK2 was sufficient to bind p62 ( Fig. 2, C and D )."
+  },
+  {
+    "receptor_gene": "SQSTM1",
+    "partner_kind": "protein",
+    "partner": "CHEK2",
+    "sentence": "Our results showed that the KIR domain (residues 346 to 384 amino acids) of p62 is required for the interaction with CHK2 ( Fig. 2, E to G )."
+  },
+  {
+    "receptor_gene": "SQSTM1",
+    "partner_kind": "protein",
+    "partner": "KEAP1",
+    "sentence": "We found that p62 WT showed enhanced binding to Keap1, while the p62 S349 mutant did not."
+  },
+  {
+    "receptor_gene": "SQSTM1",
+    "partner_kind": "protein",
+    "partner": "KEAP1",
+    "sentence": "Co-IP experiments revealed that CHK2 knockdown suppressed the association between p62 and Keap1, while also eliminating p62 S349 phosphorylation in H 2 O 2 -treated HCT116 cells ( Fig. 3A )."
+  }
+]

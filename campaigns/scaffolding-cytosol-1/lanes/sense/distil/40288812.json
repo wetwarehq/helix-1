@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "STAP1",
+    "partner_kind": "protein",
+    "partner": "LCK",
+    "sentence": "iSP1 suppressed TCR-mediated cell proliferation ( Fig. 2F ) and STAP-1\u2013LCK/STAP-1\u2013ITK interaction ( Fig. 2G )."
+  },
+  {
+    "receptor_gene": "STAP1",
+    "partner_kind": "protein",
+    "partner": "ITK",
+    "sentence": "iSP1 suppressed TCR-mediated cell proliferation ( Fig. 2F ) and STAP-1\u2013LCK/STAP-1\u2013ITK interaction ( Fig. 2G )."
+  }
+]

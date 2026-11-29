@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "ARRB2",
+    "partner_kind": "protein",
+    "partner": "AP2B1",
+    "sentence": "Both the WT- and the non-Ub mutant of arrestin3 (K11/12R) interacted with \u03b22 adaptin (Figure 8C)."
+  },
+  {
+    "receptor_gene": "ARRB2",
+    "partner_kind": "protein",
+    "partner": "CLTC",
+    "sentence": "Co-immunoprecipitation experiments revealed that WT-arrestin3, which could exist both in Ub form or non-Ub form, interacted with both CHC and Cav1 (Figure 8A, left three lanes), suggesting its role in both CME and caveolar endocytosis."
+  },
+  {
+    "receptor_gene": "ARRB2",
+    "partner_kind": "protein",
+    "partner": "CAV1",
+    "sentence": "Co-immunoprecipitation experiments revealed that WT-arrestin3, which could exist both in Ub form or non-Ub form, interacted with both CHC and Cav1 (Figure 8A, left three lanes), suggesting its role in both CME and caveolar endocytosis."
+  },
+  {
+    "receptor_gene": "ARRB2",
+    "partner_kind": "protein",
+    "partner": "MDM2",
+    "sentence": "Conversely, GRK2 knockdown decreased arrestin3 ubiquitination and reduced the interaction between arrestin3 and Mdm2."
+  }
+]

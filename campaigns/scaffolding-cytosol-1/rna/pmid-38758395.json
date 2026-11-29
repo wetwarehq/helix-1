@@ -1,0 +1,32 @@
+{
+  "rna": {
+    "id": "pmid:38758395",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Autophagy initiation triggers p150<sup>Glued</sup>-AP-2β interaction on the lysosomes and facilitates their transport."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38758395%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:7dc60df3b313e0747372043c7a1480ca121f2bb4c4dec8e646c334e2710c662f"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:38758395"
+      }
+    ],
+    "key": "4c38047ffb824fc7bfc0edd26b8b7be9",
+    "nonce": "790b8776b968dba0f27c2be48a7198b4e7274011c768f43f36811b14ebb3dc32",
+    "expires": "2026-11-29T05:14:59.887Z"
+  },
+  "status": 400,
+  "root": null,
+  "receipt": null,
+  "body": "{\"code\":\"bad_predicate\",\"id\":\"pmid:38758395\"}"
+}

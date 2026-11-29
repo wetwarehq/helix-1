@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "SLC26A4",
+    "partner_kind": "protein",
+    "partner": "AP2M1",
+    "sentence": "Together, these results indicate that the \u03bc2 subunit of the clathrin adaptor AP-2 complex can interact with SLC26A4-Ct in yeast and human cultured cells."
+  },
+  {
+    "receptor_gene": "SLC26A4",
+    "partner_kind": "protein",
+    "partner": "IQGAP1",
+    "sentence": "We also identified 24 clones of IQGAP1 in our Y2H screen, including at least 8 independent clones."
+  }
+]

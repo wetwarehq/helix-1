@@ -1,0 +1,38 @@
+[
+  {
+    "receptor_gene": "GRB2",
+    "partner_kind": "protein",
+    "partner": "PDGFRB",
+    "sentence": "The GRB2 SH2 domain has been found to directly bind to PDGF \u03b2-receptor in vitro and in vivo ( Figure 4 a) [ 65 ]."
+  },
+  {
+    "receptor_gene": "GRB2",
+    "partner_kind": "protein",
+    "partner": "PRR14",
+    "sentence": "Researchers have demonstrated that PRR14 can directly bind to GRB2 and activate the PI3K/mTOR signaling pathway [ 131 ]."
+  },
+  {
+    "receptor_gene": "GRB2",
+    "partner_kind": "protein",
+    "partner": "GAB2",
+    "sentence": "GRB2 binds to Gab2 by recognizing a specific RxxP consensus sequence of Gab2, within a proline-rich region encompassing residues 503 to 524 of Gab2, through its c-SH3 [ 127 , 128 ]."
+  },
+  {
+    "receptor_gene": "GRB2",
+    "partner_kind": "protein",
+    "partner": "MET",
+    "sentence": "The SH2 domain of GRB2 directly interacts with phosphorylated Tyr1356 in c-Met or indirectly through the adapter protein Gab1 ( Figure 4 d) [ 90 ]."
+  },
+  {
+    "receptor_gene": "GRB2",
+    "partner_kind": "protein",
+    "partner": "SRC",
+    "sentence": "In addition, GRB2 was demonstrated to be able to bind to Src using both its n-SH3 and SH2 domains mechanistically ( Figure 4 e) [ 97 ]."
+  },
+  {
+    "receptor_gene": "GRB2",
+    "partner_kind": "protein",
+    "partner": "PTEN",
+    "sentence": "The interaction of GRB2 with PTEN has been identified in facilitating the nuclear translocation of GRB2 [ 34 ]."
+  }
+]

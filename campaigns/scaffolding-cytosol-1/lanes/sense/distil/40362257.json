@@ -1,0 +1,32 @@
+[
+  {
+    "receptor_gene": "CRK",
+    "partner_kind": "protein",
+    "partner": "BCAR1",
+    "sentence": "The SH2 domains of Crk and CrkL bind to phosphotyrosine residues found within the YxxP motifs of the substrate domain of p130Cas [15, 30]."
+  },
+  {
+    "receptor_gene": "BCAR1",
+    "partner_kind": "protein",
+    "partner": "PTK2B",
+    "sentence": "p130Cas functions as a scaffold protein for various proteins containing SH2 and SH3 domains, and it forms a stable interaction with PYK2 through the SH3 domain of p130Cas and the C-terminal domain of PYK2."
+  },
+  {
+    "receptor_gene": "BCAR1",
+    "partner_kind": "protein",
+    "partner": "BMX",
+    "sentence": "By binding to the C-terminal region of p130Cas, Bmx/Etk facilitated its phosphorylation and interaction with Crk, thereby augmenting membrane ruffling and haptotactic cell migration."
+  },
+  {
+    "receptor_gene": "CRKL",
+    "partner_kind": "protein",
+    "partner": "SASH1",
+    "sentence": "SASH1, which contains a Src-homology 3 domain, inhibited EMT by engaging with the oncoprotein CrkL in colorectal cancer cells."
+  },
+  {
+    "receptor_gene": "BCAR1",
+    "partner_kind": "protein",
+    "partner": "CFLAR",
+    "sentence": "CFLAR interacted with p130Cas and facilitated the phosphorylation of p130Cas through its DEDs domain, consequently boosting cell migration [76]."
+  }
+]

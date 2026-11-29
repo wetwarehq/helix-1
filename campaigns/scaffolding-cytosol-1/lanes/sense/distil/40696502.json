@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "TIFA",
+    "partner_kind": "protein",
+    "partner": "TRAF2",
+    "sentence": "Although the results presented in this paper establish that TRAF2 and TRAF6 bind to TIFA in entirely different ways, several important questions remain unresolved."
+  },
+  {
+    "receptor_gene": "TIFA",
+    "partner_kind": "protein",
+    "partner": "TRAF6",
+    "sentence": "Although the results presented in this paper establish that TRAF2 and TRAF6 bind to TIFA in entirely different ways, several important questions remain unresolved."
+  }
+]

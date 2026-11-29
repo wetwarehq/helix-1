@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "YWHAZ",
+    "partner_kind": "chemical",
+    "partner": "Thioflavin-T",
+    "sentence": "Both ThT and CR bind cross-\u03b2 sheet structures in amyloid fibrils [ 36 , 38 ], which indicates that there are structural transitions in the 14-3-3 \u03b6 protein during aggregation, which could change 14-3-3 \u03b6 function or interactions with other proteins."
+  },
+  {
+    "receptor_gene": "YWHAZ",
+    "partner_kind": "chemical",
+    "partner": "Congo red",
+    "sentence": "Both ThT and CR bind cross-\u03b2 sheet structures in amyloid fibrils [ 36 , 38 ], which indicates that there are structural transitions in the 14-3-3 \u03b6 protein during aggregation, which could change 14-3-3 \u03b6 function or interactions with other proteins."
+  }
+]

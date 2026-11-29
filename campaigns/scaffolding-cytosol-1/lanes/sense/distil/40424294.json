@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "WTAP",
+    "partner_kind": "protein",
+    "partner": "PPP4C",
+    "sentence": "Through IP assays, we aimed to identify the phosphatases that dephosphorylate WTAP, and found that PPP4 presented the strongest interaction with WTAP ( Figure 2\u2014figure supplement 1A )."
+  },
+  {
+    "receptor_gene": "WTAP",
+    "partner_kind": "protein",
+    "partner": "STAT1",
+    "sentence": "Consistent with the results in cells, the interaction between WTAP and STAT1 was blunted by hex in vitro ( Figure 5\u2014figure supplement 1G )."
+  },
+  {
+    "receptor_gene": "WTAP",
+    "partner_kind": "protein",
+    "partner": "METTL3",
+    "sentence": "We then detected the interaction between WTAP, METTL3, and STAT1 through IP assay and found that the interaction between WTAP, METTL3, and nuclear-translocated STAT1 was enhanced under IFN-\u03b2 stimulation ( Figure 5B , Figure 5\u2014figure supplement 1C )."
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "TLN1",
+    "partner_kind": "protein",
+    "partner": "TNS3",
+    "sentence": "Here, we demonstrate that tensin3 binds to four helical regions (R3, R4, R8, and R11) of talin, the principal integrin activator."
+  },
+  {
+    "receptor_gene": "TLN2",
+    "partner_kind": "protein",
+    "partner": "TNS3",
+    "sentence": "In addition, L702E disrupted tensin3 interactions with both talin1 and talin2 (GFP-TLN1 and GFP-TLN2, Fig. 2 H), and a constitutively active talin (GFP-TLN1-E1770A, Fig. S1 J), demonstrating that the disruption does not depend on the talin activation state."
+  }
+]
