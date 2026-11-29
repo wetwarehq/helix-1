@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Chemical Approaches for Studying the Biology and Pharmacology of Membrane Transporters: The Histidine/Large Amino Acid Transporter SLC7A5 as a Benchmark."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34770970%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:56079031b508f30293d2a321651f6068c6eaa7488e4f08207437149214cc153d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:34770970"
+    }
+  ],
+  "root": "5dd6b52b29fb24211257f3db0f625b6b508b6c790a2031bff945c84aecbed72d"
+}
