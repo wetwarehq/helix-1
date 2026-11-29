@@ -1,0 +1,44 @@
+{
+  "page": "pmid:42539828",
+  "root": "c97d1b624a998f305313592da48166a89b097e9d6281fbdb665c5bfb997ae628",
+  "receipt": {
+    "success": true,
+    "transaction": "c97d1b624a998f305313592da48166a89b097e9d6281fbdb665c5bfb997ae628",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ed85f3abe9631cf2cf9832c38e621c5ef945efea6e65c5229ce7c295870411d7",
+            "id": "pmid:42539828",
+            "root": "c97d1b624a998f305313592da48166a89b097e9d6281fbdb665c5bfb997ae628",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:40:53.225Z"
+          },
+          "sig": "bt4QrYmf0v77n9pAYe9mjtFp1i5NEioCVBxcKO4wWYEjk1zX2PRd5vjl08ung8xz4I-GwBEoRbd_X111ywcXCA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "A brief guideline for the studies of structure-function relationship of ion channels using AlphaFold3."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42539828%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:7cb31568687fd87d65a66e3aacc9944f3fe7390a01703868b4d713fc9c18de5b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42539828"
+    }
+  ]
+}

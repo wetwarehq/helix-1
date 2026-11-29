@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "A brief guideline for the studies of structure-function relationship of ion channels using AlphaFold3."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42539828%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:7cb31568687fd87d65a66e3aacc9944f3fe7390a01703868b4d713fc9c18de5b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42539828"
+    }
+  ],
+  "root": "c97d1b624a998f305313592da48166a89b097e9d6281fbdb665c5bfb997ae628"
+}

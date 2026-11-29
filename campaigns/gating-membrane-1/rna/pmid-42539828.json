@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:42539828",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "A brief guideline for the studies of structure-function relationship of ion channels using AlphaFold3."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42539828%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:7cb31568687fd87d65a66e3aacc9944f3fe7390a01703868b4d713fc9c18de5b"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:42539828"
+      }
+    ],
+    "key": "3733621624c54b2eaecb32e7f346b2d8",
+    "nonce": "93f6b320350efcccd71081006d0b782e080050f3324f359086ab1b291bf047ed",
+    "expires": "2026-11-29T03:45:52.366Z"
+  },
+  "status": 200,
+  "root": "c97d1b624a998f305313592da48166a89b097e9d6281fbdb665c5bfb997ae628",
+  "receipt": {
+    "success": true,
+    "transaction": "c97d1b624a998f305313592da48166a89b097e9d6281fbdb665c5bfb997ae628",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ed85f3abe9631cf2cf9832c38e621c5ef945efea6e65c5229ce7c295870411d7",
+            "id": "pmid:42539828",
+            "root": "c97d1b624a998f305313592da48166a89b097e9d6281fbdb665c5bfb997ae628",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:40:53.225Z"
+          },
+          "sig": "bt4QrYmf0v77n9pAYe9mjtFp1i5NEioCVBxcKO4wWYEjk1zX2PRd5vjl08ung8xz4I-GwBEoRbd_X111ywcXCA"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:42539828`\nname: `A brief guideline for the studies of structure-function relationship of ion channels using AlphaFold3.`\nroot: `c97d1b624a998f305313592da48166a89b097e9d6281fbdb665c5bfb997ae628`\n\n## Facts\n- `pmid:42539828` is named `A brief guideline for the studies of structure-function relationship of ion channels using AlphaFold3.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: c97d1b624a998f305313592da48166a89b097e9d6281fbdb665c5bfb997ae628\nlicence: MIT\n"
+}
