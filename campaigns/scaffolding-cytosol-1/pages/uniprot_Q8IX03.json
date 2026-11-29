@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Protein KIBRA"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8IX03.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:1d362382285b30c316f3d63b9116872b18fcdace63f59374a9d7e359eed418b8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8IX03"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1113"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8IX03.json",
+        "field": "/sequence/length",
+        "digest": "sha256:b7e307660e1611cb42bcb28e4bb4a6465ccb5ec2e028ca4be8b84e8787929a38"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8IX03"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q05513"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38924398%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:1666d086b2f19be8e6e0c1cdf2bf1e8a8d97ea07df2ea320aac09e9d2cd1fd47"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8IX03",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Cnh93QreEp31ygNYbLjCVXK78ZDoPwt_Jh0fsqW332oJqXcBAfLUROYh9-g_jhsK9XzM9KoYtuD5dfZvK8asCA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:38924398"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38924398%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:1666d086b2f19be8e6e0c1cdf2bf1e8a8d97ea07df2ea320aac09e9d2cd1fd47"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8IX03",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "6uwIkTBQ6drrAZtzunCbkkPUU-TtRd1VdtI7BhFXA0bPITGeRlSv8izKRjQgpjlxCnncsZeLu41LpO5GbKSMDA"
+        }
+      ]
+    }
+  ],
+  "root": "9b7ea4297c6aacd29a251a7bc26dc883ad6a5ddc1c5d5c7bc9ca3945dfe9164e"
+}
