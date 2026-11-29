@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Membrane-Based Assembly and Interactions in Immune Receptors."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41865294%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:5deaa8d741e0d93127f741e27741146183e1ddab74a5a7dc0d137696837b47b2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41865294"
+    }
+  ],
+  "root": "5a753610f933a0e9230d5a6fcb618cd52f6b0a54e5168bdf7d2e9fb3b573be15"
+}

@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:41865294",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Membrane-Based Assembly and Interactions in Immune Receptors."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41865294%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:5deaa8d741e0d93127f741e27741146183e1ddab74a5a7dc0d137696837b47b2"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:41865294"
+      }
+    ],
+    "key": "293ad6777ae34c11b647d1ed7003ccb5",
+    "nonce": "ff1203370c4720b8ad599f4a0ed5a8657db88365a2146ea6ce4a7cb3fe935e79",
+    "expires": "2026-11-29T03:07:31.577Z"
+  },
+  "status": 200,
+  "root": "5a753610f933a0e9230d5a6fcb618cd52f6b0a54e5168bdf7d2e9fb3b573be15",
+  "receipt": {
+    "success": true,
+    "transaction": "5a753610f933a0e9230d5a6fcb618cd52f6b0a54e5168bdf7d2e9fb3b573be15",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c92aa276645ceb45be518b783e665810de46370dca49afe982f4a4a951695de3",
+            "id": "pmid:41865294",
+            "root": "5a753610f933a0e9230d5a6fcb618cd52f6b0a54e5168bdf7d2e9fb3b573be15",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:02:40.510Z"
+          },
+          "sig": "BumSyZCXKSArupaSJmTx5vMIKTRCzo0n2QzjqjDCxsDql_6eC5HrXcbh1vm1AaubbXS6-lhfPA3OSQVO2frODg"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:41865294`\nname: `Membrane-Based Assembly and Interactions in Immune Receptors.`\nroot: `5a753610f933a0e9230d5a6fcb618cd52f6b0a54e5168bdf7d2e9fb3b573be15`\n\n## Facts\n- `pmid:41865294` is named `Membrane-Based Assembly and Interactions in Immune Receptors.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 5a753610f933a0e9230d5a6fcb618cd52f6b0a54e5168bdf7d2e9fb3b573be15\nlicence: MIT\n"
+}
