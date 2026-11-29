@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:Q00975",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Voltage-dependent N-type calcium channel subunit alpha-1B"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q00975.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:9f68b3bc58dc4fc9c1851fe483e27a6d55b554acd2df393120c4d103db40b108"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q00975"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "2339"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q00975.json",
+          "field": "/sequence/length",
+          "digest": "sha256:ab7e67e9480cb9aecd206859cd28e942c5647ad85e6e3e5f1fb20783828ed190"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q00975"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:Q16555"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42511986%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:637b9ba85134cc220e85945cf2a85770793bd097e334f7a8d7bee30d5253a03a"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q00975",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "GUytr9L1ve9egS2k3S-d1ypzXHHwURNXBGWhvjDHCRs5c75D6387AqvWk-5k_yppE9eqNrQUPbthpIRw4pnPCw"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:42511986"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42511986%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:637b9ba85134cc220e85945cf2a85770793bd097e334f7a8d7bee30d5253a03a"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q00975",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "M45E2vkM9mrXnJF96SfQ-GdxVxqxdiqVpIHZcATX31Up-1bX71nnSAnsTLLnddPoaIXy9h0g9mua1bvkAvlKDQ"
+          }
+        ]
+      }
+    ],
+    "key": "f36008f9505b4ae89a8f6995c07afe7e",
+    "nonce": "9195aec3008d029a7c06612dc33402553321527d697b274822f1b00d2fd44eac",
+    "expires": "2026-11-29T03:41:21.914Z"
+  },
+  "status": 200,
+  "root": "f0930e6c81b62a8af916f497e04d9033bc57c90e7c0264e0f66db86d447f19b9",
+  "receipt": {
+    "success": true,
+    "transaction": "f0930e6c81b62a8af916f497e04d9033bc57c90e7c0264e0f66db86d447f19b9",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "befe78b2f23dc502ed23673d4305d58ec892b901124c8b167a0852d49de47d16",
+            "id": "uniprot:Q00975",
+            "root": "f0930e6c81b62a8af916f497e04d9033bc57c90e7c0264e0f66db86d447f19b9",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:36:27.069Z"
+          },
+          "sig": "hEzhtflUQFpvOZvHIb6OoO3DHMEVPUZCQ0OjHSkumZLvBLm2Rhg7nDM-CCOgKIAX89UqlCZcQyAVXxaaWf4-BA"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:Q00975`\nname: `Voltage-dependent N-type calcium channel subunit alpha-1B`\nroot: `f0930e6c81b62a8af916f497e04d9033bc57c90e7c0264e0f66db86d447f19b9`\n\n## Facts\n- `uniprot:Q00975` is named `Voltage-dependent N-type calcium channel subunit alpha-1B`\n- `uniprot:Q00975` has length `2339`\n- `uniprot:Q00975` binds [`uniprot:Q16555`](/wiki/uniprot:Q16555)\n- `uniprot:Q00975` cites [`pmid:42511986`](/wiki/pmid:42511986)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: f0930e6c81b62a8af916f497e04d9033bc57c90e7c0264e0f66db86d447f19b9\nlicence: MIT\n"
+}
