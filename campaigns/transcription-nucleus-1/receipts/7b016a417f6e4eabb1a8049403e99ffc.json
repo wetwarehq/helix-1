@@ -1,0 +1,44 @@
+{
+  "page": "pmid:42759661",
+  "root": "86bd813a82e7c6a724a8cb3cb55efde65bd0e40bf060ec8778a21ba610b8fe44",
+  "receipt": {
+    "success": true,
+    "transaction": "86bd813a82e7c6a724a8cb3cb55efde65bd0e40bf060ec8778a21ba610b8fe44",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ff074553da3f02fcd6235e4bd40b64c6618e59003779aac5c571f64d59a2ae66",
+            "id": "pmid:42759661",
+            "root": "86bd813a82e7c6a724a8cb3cb55efde65bd0e40bf060ec8778a21ba610b8fe44",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:29:21.144Z"
+          },
+          "sig": "G5gYrBfiarlf3KJJWCFfLLuYv1VjvLFnu0Ouiukj6z_wWzcnRcMZzuHfNfkzfOSnYkJ-CxEPLv5vpFbUGHgYAg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Molecular mechanism of augmentation of oncogenic activity of MYC by TAF2 in HCC."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42759661%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:c8618ea2db8c21ac37229e5a82096dfc0c78e49231efafc8af55957fedad80fd"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42759661"
+    }
+  ]
+}

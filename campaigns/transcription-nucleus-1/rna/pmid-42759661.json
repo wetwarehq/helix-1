@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:42759661",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Molecular mechanism of augmentation of oncogenic activity of MYC by TAF2 in HCC."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42759661%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:c8618ea2db8c21ac37229e5a82096dfc0c78e49231efafc8af55957fedad80fd"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:42759661"
+      }
+    ],
+    "key": "7b016a417f6e4eabb1a8049403e99ffc",
+    "nonce": "961ac2d2869e695b3191387eec30a825224740028d4506d0cb32da890e60e28e",
+    "expires": "2026-11-29T05:34:20.119Z"
+  },
+  "status": 200,
+  "root": "86bd813a82e7c6a724a8cb3cb55efde65bd0e40bf060ec8778a21ba610b8fe44",
+  "receipt": {
+    "success": true,
+    "transaction": "86bd813a82e7c6a724a8cb3cb55efde65bd0e40bf060ec8778a21ba610b8fe44",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ff074553da3f02fcd6235e4bd40b64c6618e59003779aac5c571f64d59a2ae66",
+            "id": "pmid:42759661",
+            "root": "86bd813a82e7c6a724a8cb3cb55efde65bd0e40bf060ec8778a21ba610b8fe44",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:29:21.144Z"
+          },
+          "sig": "G5gYrBfiarlf3KJJWCFfLLuYv1VjvLFnu0Ouiukj6z_wWzcnRcMZzuHfNfkzfOSnYkJ-CxEPLv5vpFbUGHgYAg"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:42759661`\nname: `Molecular mechanism of augmentation of oncogenic activity of MYC by TAF2 in HCC.`\nroot: `86bd813a82e7c6a724a8cb3cb55efde65bd0e40bf060ec8778a21ba610b8fe44`\n\n## Facts\n- `pmid:42759661` is named `Molecular mechanism of augmentation of oncogenic activity of MYC by TAF2 in HCC.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 86bd813a82e7c6a724a8cb3cb55efde65bd0e40bf060ec8778a21ba610b8fe44\nlicence: MIT\n"
+}
