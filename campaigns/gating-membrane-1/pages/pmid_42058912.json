@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Research progress on pathogenic genes of dilated cardiomyopathy."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42058912%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:9905d929299ba76621ec9e133e8fd5c6861101fda041f066892014c739db1bd4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42058912"
+    }
+  ],
+  "root": "ae8741eaebc59eb0243a3dfd2d2bc7f37901d98ea246885ad290d3b787644563"
+}
