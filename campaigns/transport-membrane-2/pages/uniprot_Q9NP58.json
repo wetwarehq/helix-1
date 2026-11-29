@@ -1,0 +1,175 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "ATP-binding cassette sub-family B member 6"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9NP58.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:aa3da0b893e67cba962f858d78f395118a82157a6f2fba6f5e023af6d81c1d10"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9NP58"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "842"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9NP58.json",
+        "field": "/sequence/length",
+        "digest": "sha256:ac93f3a0fee5afa2d9399d5d0f257dc92bbde89b1e48452e1bfac3c5c1dc99db"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9NP58"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:27609"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37735522%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:23196cf128974d496e1ba993b0563d72700ff705e91522cfdc944d5e60e03bbc"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9NP58",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "2J8P9Sff4fe_EDwGxATWD-ebk_u2GuT0XDhbFkY0WzWP8gkLl3r0LEa8FI4uZkyb-yhAP6ISWqNJE702Km9lBQ"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:16856"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37735522%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:23196cf128974d496e1ba993b0563d72700ff705e91522cfdc944d5e60e03bbc"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9NP58",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "YRINVIZ_qvXed75GjCerVot2LkwuIIioraUp9MV6Vtd_DQso-Lo0nvCMUK857QDaXNuPnZ0Ij6l4ZOnqJsHOBg"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:16247"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37735522%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:23196cf128974d496e1ba993b0563d72700ff705e91522cfdc944d5e60e03bbc"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9NP58",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "VOdoJCN1wSSNbnA9hZkDU6sWO1mmEbhwmaCjQpOQAh0O_OU2Wngp9KQv1UZOkZrC3awYZoKvpQzdeHRsOQ4hBw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:37735522"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37735522%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:23196cf128974d496e1ba993b0563d72700ff705e91522cfdc944d5e60e03bbc"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9NP58",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "xMFF6v_hog1_iDpOUT55MwrRXhjXz7sY5koxFFoIQLq-fWyEtvimqvwkDMyC7szUt4oVBv3rjGr2mnHXCCn2AQ"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:50385"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35950458%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:66dbcb0225325393a4fcc69dd92bbc19b874a1dc905307fd9b117cb1a479102d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9NP58",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "P_qliGE72tDoOKaRmRNYFlQO4axjkSQob9MayPnsCOX48Z_8sUDCZQrGSgOIqWNAFndSBZQ8rkY2NHVsAEumCg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:35950458"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35950458%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:66dbcb0225325393a4fcc69dd92bbc19b874a1dc905307fd9b117cb1a479102d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9NP58",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "B4NQXj657dCA1SyRffvCVGu7H8tVOz08etofH8RclGdHfyj7jpyRuIjWkbFh9z-xYRVvx43cuWyxoj-Yv4nzBg"
+        }
+      ]
+    }
+  ],
+  "root": "57cb4ee46d4938c68c8b9ca8aea7dd1496e5ef33e0979ad3662d4d5458297533"
+}
