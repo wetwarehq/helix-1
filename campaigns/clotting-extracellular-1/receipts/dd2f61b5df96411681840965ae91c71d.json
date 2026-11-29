@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P48307",
+  "root": "98b628f12926feaeb8a412d3387e824e606556f6b3669d41ce4badce65360a67",
+  "receipt": {
+    "success": true,
+    "transaction": "98b628f12926feaeb8a412d3387e824e606556f6b3669d41ce4badce65360a67",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "83eb0fd18f82392a1d73481e1454fba5a37f2ac14f1b65bee9fb9b3c784a94ec",
+            "id": "uniprot:P48307",
+            "root": "98b628f12926feaeb8a412d3387e824e606556f6b3669d41ce4badce65360a67",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T07:19:56.183Z"
+          },
+          "sig": "A-bhw7bgpwpcjBnaQ6e4pJdX-qHCu14P_RgXKNmY7U7cR53vPWxhYEthRO-wNsozcrMQ2i5gjsd1vSnWtoC5BQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Tissue factor pathway inhibitor 2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P48307.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:1fd337ae9e6fb6dda5f13b8eb90f2decd78d76693a6ed62d4c048b8a58fb65db"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P48307"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "235"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P48307.json",
+        "field": "/sequence/length",
+        "digest": "sha256:0a2d643bfd24a028cd236e76575d828424ccffbfa47392bd09d8ca9dc85e2f8d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P48307"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9Y251"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42794639%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:7316ef4b5170254de1cf4265b596340594c65b1fb187e94568384bee851fe1fe"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P48307",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "L1pmRFnsWqK0ybjdQwlx5jvfD_fwJHEQ14cG8DwnI8aD-1VGT89JVCt3FrBhNae3JGq3EKMkKrN-bVvNx9qNDw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:42794639"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42794639%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:7316ef4b5170254de1cf4265b596340594c65b1fb187e94568384bee851fe1fe"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P48307",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "6wCqU-Nyuxn8I0UDotHoZJq1b__s7N6ZoQQPrcqQim6MmovSd3zfw2NvgaYhLG7EzEyUleeFy62L97Gq0GwsBw"
+        }
+      ]
+    }
+  ]
+}
