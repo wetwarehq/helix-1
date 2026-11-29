@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "RAB23 facilitates clathrin-coated nascent vesicle formation at the plasma membrane and modulates cell signaling."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40261407%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:428f30821db961faff710bb175fa1d5db5dee8d271aa7e64ac7881d9cd7da033"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40261407"
+    }
+  ],
+  "root": "a3793b856c5f43111499794abeef791a007b4a39a8e15000f68f1e7d64580c8d"
+}

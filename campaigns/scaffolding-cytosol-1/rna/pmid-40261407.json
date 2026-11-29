@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:40261407",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "RAB23 facilitates clathrin-coated nascent vesicle formation at the plasma membrane and modulates cell signaling."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40261407%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:428f30821db961faff710bb175fa1d5db5dee8d271aa7e64ac7881d9cd7da033"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:40261407"
+      }
+    ],
+    "key": "3efa1c1b7a8d43268b8fc3f372d95906",
+    "nonce": "d1f2b4887d3b92aa3edb042e35ff53045fd91e004e4a34cce3e2f23a1c669262",
+    "expires": "2026-11-29T05:17:39.840Z"
+  },
+  "status": 200,
+  "root": "a3793b856c5f43111499794abeef791a007b4a39a8e15000f68f1e7d64580c8d",
+  "receipt": {
+    "success": true,
+    "transaction": "a3793b856c5f43111499794abeef791a007b4a39a8e15000f68f1e7d64580c8d",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "58663da79237b91c1c3ec03d46c556fddbc18938f2873e27aae9a6ddfdac0922",
+            "id": "pmid:40261407",
+            "root": "a3793b856c5f43111499794abeef791a007b4a39a8e15000f68f1e7d64580c8d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:12:40.550Z"
+          },
+          "sig": "b7yO0tKB8iafl8Krk4SaOQaBE5U-1IHWnjejnL5V1cvo2me4c6f15Knv04JsRezRa5xoDMY_T1v7OGF6kjoMDQ"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:40261407`\nname: `RAB23 facilitates clathrin-coated nascent vesicle formation at the plasma membrane and modulates cell signaling.`\nroot: `a3793b856c5f43111499794abeef791a007b4a39a8e15000f68f1e7d64580c8d`\n\n## Facts\n- `pmid:40261407` is named `RAB23 facilitates clathrin-coated nascent vesicle formation at the plasma membrane and modulates cell signaling.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: a3793b856c5f43111499794abeef791a007b4a39a8e15000f68f1e7d64580c8d\nlicence: MIT\n"
+}
