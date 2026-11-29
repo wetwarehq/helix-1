@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:P30411",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "B2 bradykinin receptor"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P30411.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:1e384218c28dc5c9765d552bf494da0e44b31db358327ed575ededf2f8c6e596"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P30411"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "391"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P30411.json",
+          "field": "/sequence/length",
+          "digest": "sha256:a934c244755c66aebb0d6f9f5687038ffae8f00b00b28b4e17521016393f38b9"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P30411"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "chebi:3165"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35132089%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:cb3248b06069b1c285e945167677b51d906f0f75fae45af26a6b5b5fa649bb9c"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P30411",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "sHWzhFL82Vpavee2gtN6arO9YAE7b37P8r8iI8OuThkBJaw4Tb-uQQIBqM72Vi4rxX2w_f728fJXpEMK1uX3DQ"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:35132089"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35132089%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:cb3248b06069b1c285e945167677b51d906f0f75fae45af26a6b5b5fa649bb9c"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P30411",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "dCxERoGkqs6JKaI0xqz1FgF94jbdq0xTVhupFQ3B2ocBGQna_v4YubLMdgx8c75YAOWs21d8Mh-4zhEmNigzBA"
+          }
+        ]
+      }
+    ],
+    "key": "8a171ee4b3e14d9c988575c95de289a7",
+    "nonce": "29f7fd3a29a70f5849a8e2c47722851efd3e5b2a2da3ad47722b551c522c0137",
+    "expires": "2026-11-29T08:26:18.340Z"
+  },
+  "status": 200,
+  "root": "7c6bed7969a70f421fba6988bb7a7574630a8590282ca0dbae82d6da2956512a",
+  "receipt": {
+    "success": true,
+    "transaction": "7c6bed7969a70f421fba6988bb7a7574630a8590282ca0dbae82d6da2956512a",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b8e2888fd2c0c76efc0f5b19a31584253a41ffd127e2b76b57d13a6111a1c520",
+            "id": "uniprot:P30411",
+            "root": "7c6bed7969a70f421fba6988bb7a7574630a8590282ca0dbae82d6da2956512a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T08:21:26.553Z"
+          },
+          "sig": "TF7pJjE3GAWOT5xszIs4_MiMvlK1ks6MSqKUTAOPQBUeOTnI7_2IGuOJcjhsGpQtD578RypMKmcTuWMv30IGAw"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:P30411`\nname: `B2 bradykinin receptor`\nroot: `7c6bed7969a70f421fba6988bb7a7574630a8590282ca0dbae82d6da2956512a`\n\n## Facts\n- `uniprot:P30411` is named `B2 bradykinin receptor`\n- `uniprot:P30411` has length `391`\n- `uniprot:P30411` binds [`chebi:3165`](/wiki/chebi:3165)\n- `uniprot:P30411` cites [`pmid:35132089`](/wiki/pmid:35132089)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 7c6bed7969a70f421fba6988bb7a7574630a8590282ca0dbae82d6da2956512a\nlicence: MIT\n"
+}

@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "B2 bradykinin receptor"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P30411.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:1e384218c28dc5c9765d552bf494da0e44b31db358327ed575ededf2f8c6e596"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P30411"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "391"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P30411.json",
+        "field": "/sequence/length",
+        "digest": "sha256:a934c244755c66aebb0d6f9f5687038ffae8f00b00b28b4e17521016393f38b9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P30411"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:3165"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35132089%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:cb3248b06069b1c285e945167677b51d906f0f75fae45af26a6b5b5fa649bb9c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P30411",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "sHWzhFL82Vpavee2gtN6arO9YAE7b37P8r8iI8OuThkBJaw4Tb-uQQIBqM72Vi4rxX2w_f728fJXpEMK1uX3DQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:35132089"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35132089%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:cb3248b06069b1c285e945167677b51d906f0f75fae45af26a6b5b5fa649bb9c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P30411",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "dCxERoGkqs6JKaI0xqz1FgF94jbdq0xTVhupFQ3B2ocBGQna_v4YubLMdgx8c75YAOWs21d8Mh-4zhEmNigzBA"
+        }
+      ]
+    }
+  ],
+  "root": "7c6bed7969a70f421fba6988bb7a7574630a8590282ca0dbae82d6da2956512a"
+}
