@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:38886570",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Impact of structural biology and the protein data bank on us fda new drug approvals of low molecular weight antineoplastic agents 2019-2023."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38886570%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:d88ed9fbdadcfc9acfa4c3f49048a37d9736f244ac0092fc98af804c798d70e2"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:38886570"
+      }
+    ],
+    "key": "d3384c9ec7734aec8127b52d08b6b10b",
+    "nonce": "5b8584f30fd87fed9efdc56965d664a2a775dec8bf8476013886891ffbfd3c94",
+    "expires": "2026-11-29T04:34:28.714Z"
+  },
+  "status": 200,
+  "root": "e34cfb82e81c5f0820fe4ab631c5591c24f21bdd3d32386c6d1313b9ffe9a3a0",
+  "receipt": {
+    "success": true,
+    "transaction": "e34cfb82e81c5f0820fe4ab631c5591c24f21bdd3d32386c6d1313b9ffe9a3a0",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d79686d0e0027618585ee7fd6a18ed51232ea23b7c5117affc27e9a6af03d8e8",
+            "id": "pmid:38886570",
+            "root": "e34cfb82e81c5f0820fe4ab631c5591c24f21bdd3d32386c6d1313b9ffe9a3a0",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T04:29:29.412Z"
+          },
+          "sig": "LFjN56rqBVzBYuqPBV1zutFkSF5DlooYkRgXm11XpVnnd4pY0rn35M6f4ZbhQYbLTJOkwNekOagOj37mE_6_Bw"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:38886570`\nname: `Impact of structural biology and the protein data bank on us fda new drug approvals of low molecular weight antineoplastic agents 2019-2023.`\nroot: `e34cfb82e81c5f0820fe4ab631c5591c24f21bdd3d32386c6d1313b9ffe9a3a0`\n\n## Facts\n- `pmid:38886570` is named `Impact of structural biology and the protein data bank on us fda new drug approvals of low molecular weight antineoplastic agents 2019-2023.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: e34cfb82e81c5f0820fe4ab631c5591c24f21bdd3d32386c6d1313b9ffe9a3a0\nlicence: MIT\n"
+}

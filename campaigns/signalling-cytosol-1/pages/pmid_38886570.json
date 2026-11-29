@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Impact of structural biology and the protein data bank on us fda new drug approvals of low molecular weight antineoplastic agents 2019-2023."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38886570%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:d88ed9fbdadcfc9acfa4c3f49048a37d9736f244ac0092fc98af804c798d70e2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38886570"
+    }
+  ],
+  "root": "e34cfb82e81c5f0820fe4ab631c5591c24f21bdd3d32386c6d1313b9ffe9a3a0"
+}
