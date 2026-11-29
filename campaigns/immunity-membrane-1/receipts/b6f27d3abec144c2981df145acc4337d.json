@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40500441",
+  "root": "ccfe7b9e7adadc2674358240dc9afcbfbc5f03bbf6f987b94d2ef415b53a53ed",
+  "receipt": {
+    "success": true,
+    "transaction": "ccfe7b9e7adadc2674358240dc9afcbfbc5f03bbf6f987b94d2ef415b53a53ed",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7cc8e2501b7569cc07df918b0b35ffc5fb62f599450e7d53d8e280e442e1d655",
+            "id": "pmid:40500441",
+            "root": "ccfe7b9e7adadc2674358240dc9afcbfbc5f03bbf6f987b94d2ef415b53a53ed",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T04:06:39.641Z"
+          },
+          "sig": "o3mKMDiWrTYLK8V8EfNHZicA08lrtNqDHbe_HEa1jkKEwq9uNkk77mJoqKJ5xaCOCYxFS7-CWK486MlJor1QAg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "RIFINs displayed on malaria-infected erythrocytes bind KIR2DL1 and KIR2DS1."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40500441%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:d175737c9638350aaee9aa232850734ef75a9582049d360657309781e0855a5d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40500441"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "RIFINs displayed on malaria-infected erythrocytes bind KIR2DL1 and KIR2DS1."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40500441%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:d175737c9638350aaee9aa232850734ef75a9582049d360657309781e0855a5d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40500441"
+    }
+  ],
+  "root": "ccfe7b9e7adadc2674358240dc9afcbfbc5f03bbf6f987b94d2ef415b53a53ed"
+}
