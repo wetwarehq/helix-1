@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Epithelial discoidin domain-containing receptor 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q08345.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:864fe343514cf1c61f07e8385675b614817a923da2be58b7ea1f78cf3c832ffd"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q08345"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "913"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q08345.json",
+        "field": "/sequence/length",
+        "digest": "sha256:1bee34b6262a7777362f96e3dd5635764e820f97bab9772f492397774a38d74a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q08345"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P06213"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34805157%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:300f026052bfcc8c4974888b2d7d1f29f9fdfbe33aadc4fb44fc6d6cb55739f4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q08345",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "NW3bkoHXzRcIaoltTRByQx8ASvcB4Lj8Bxtx8Cnigh5j8ZAYIwXvOR0f8IC1JkTTcicCce8WwCXfGDJCjnlsAg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:34805157"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34805157%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:300f026052bfcc8c4974888b2d7d1f29f9fdfbe33aadc4fb44fc6d6cb55739f4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q08345",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "btf7v6NbwA9Qn9wKjyhGozo6mu1xgu2yPtrZr4IwghlsnDM3-cDw_d9St_OoetBHWGc_-vCvzh84a39myfVLDQ"
+        }
+      ]
+    }
+  ],
+  "root": "1ad635879e6a7d0c72d06a33349def7914b9067597fed116a5e1071d369ca0e3"
+}
