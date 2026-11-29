@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Accurate prediction of protein structures and interactions using a three-track neural network."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34282049%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:7117717bd30781182329b0d2fbfa44b0798c3bceeb9f89a9d691395d3406a346"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:34282049"
+    }
+  ],
+  "root": "356b21c8328d8e82a62a7e8abeaf5009737b8687daeafa75e1aacd90762c4b11"
+}

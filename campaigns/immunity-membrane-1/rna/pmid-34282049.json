@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:34282049",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Accurate prediction of protein structures and interactions using a three-track neural network."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34282049%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:7117717bd30781182329b0d2fbfa44b0798c3bceeb9f89a9d691395d3406a346"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:34282049"
+      }
+    ],
+    "key": "264576bbb782441f8cc9b4df5a3c65a6",
+    "nonce": "156e88990f32fe75a91a51f685c91fccc9b341a7f3c444ca748ba281c1ed5d3a",
+    "expires": "2026-11-29T04:11:03.227Z"
+  },
+  "status": 200,
+  "root": "356b21c8328d8e82a62a7e8abeaf5009737b8687daeafa75e1aacd90762c4b11",
+  "receipt": {
+    "success": true,
+    "transaction": "356b21c8328d8e82a62a7e8abeaf5009737b8687daeafa75e1aacd90762c4b11",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9b0b77b69de270fb6118b8ac99df4088db53f2fbe9f4ad5378910e66f03a1515",
+            "id": "pmid:34282049",
+            "root": "356b21c8328d8e82a62a7e8abeaf5009737b8687daeafa75e1aacd90762c4b11",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T04:06:07.994Z"
+          },
+          "sig": "Q4Rze33_BEgZleeqF2Tkc-ea9kBvn4z2_fMb3egcjesudzEOayvPIoDOSKmM9nlhcoTAcioPhO91FW1ipXRzAw"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:34282049`\nname: `Accurate prediction of protein structures and interactions using a three-track neural network.`\nroot: `356b21c8328d8e82a62a7e8abeaf5009737b8687daeafa75e1aacd90762c4b11`\n\n## Facts\n- `pmid:34282049` is named `Accurate prediction of protein structures and interactions using a three-track neural network.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 356b21c8328d8e82a62a7e8abeaf5009737b8687daeafa75e1aacd90762c4b11\nlicence: MIT\n"
+}
