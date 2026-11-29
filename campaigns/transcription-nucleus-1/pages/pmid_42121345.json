@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "AP-1-Targeting Decoy Oligonucleotides: Mechanisms and Therapeutic Potential as Modulators of Inflammatory Pathways."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42121345%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:3a74d6c18816094fdef362ee6f40549cc8ceba1163a2c61ff3eb7d789a29325b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42121345"
+    }
+  ],
+  "root": "f327cc461f946df529257603fdfb68981d6526e02937e2f67144d4ace633c541"
+}

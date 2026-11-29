@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:42121345",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "AP-1-Targeting Decoy Oligonucleotides: Mechanisms and Therapeutic Potential as Modulators of Inflammatory Pathways."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42121345%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:3a74d6c18816094fdef362ee6f40549cc8ceba1163a2c61ff3eb7d789a29325b"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:42121345"
+      }
+    ],
+    "key": "2f6d08a986e64a77b246b50087c0a78d",
+    "nonce": "e0bf86f991a5ce712d06d6a18426241a9310036803aa38452d113e109ef60610",
+    "expires": "2026-11-29T05:33:54.152Z"
+  },
+  "status": 200,
+  "root": "f327cc461f946df529257603fdfb68981d6526e02937e2f67144d4ace633c541",
+  "receipt": {
+    "success": true,
+    "transaction": "f327cc461f946df529257603fdfb68981d6526e02937e2f67144d4ace633c541",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "96e652cba4d00e40ac176d802adcbfb9d2b23b78aa874ef9b041295d31e6141d",
+            "id": "pmid:42121345",
+            "root": "f327cc461f946df529257603fdfb68981d6526e02937e2f67144d4ace633c541",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:28:54.828Z"
+          },
+          "sig": "4MVKUmIq6kKs0rkpef6WRbiwnnQzbnzvLu_Au0aC48DWAA_z10Ce78ViGOemqZz-hc2_C8yPRLOTMM8lKw67Ag"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:42121345`\nname: `AP-1-Targeting Decoy Oligonucleotides: Mechanisms and Therapeutic Potential as Modulators of Inflammatory Pathways.`\nroot: `f327cc461f946df529257603fdfb68981d6526e02937e2f67144d4ace633c541`\n\n## Facts\n- `pmid:42121345` is named `AP-1-Targeting Decoy Oligonucleotides: Mechanisms and Therapeutic Potential as Modulators of Inflammatory Pathways.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: f327cc461f946df529257603fdfb68981d6526e02937e2f67144d4ace633c541\nlicence: MIT\n"
+}
