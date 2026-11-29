@@ -1,0 +1,129 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Fibroblast growth factor receptor 2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P21802.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:90d8254f36bc77aa9cc50ead51c477687651b2cbbd0c4b1a617e13cf5506229a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P21802"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "821"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P21802.json",
+        "field": "/sequence/length",
+        "digest": "sha256:af5422f824076084bed9b8a09086ac59f0ed8c74eea7b189d2809b198ba1f6ee"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P21802"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:O15520"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40794773%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:1704fa2f0a5497bd1b13550ab54200d3a59876a48b7cc6c9d93c136ca050521a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P21802",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "S0NTVbRs7Zhb9ubluV-DwiUFliuSQfJgsg_9vARI6tWclWeu_GRtaRFZZd9hCcC5p5DCUkkbfufGFblefZs9Cw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:40794773"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40794773%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:1704fa2f0a5497bd1b13550ab54200d3a59876a48b7cc6c9d93c136ca050521a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P21802",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "oAdfz0HMgy7uq_fzbXnvyf3t8Gvc09fqSrFPdu3IjCYdfO8joVgu7lMYxIVoNTH0TJ3PbzLLsyvPsJultWeBDQ"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P62993"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33731760%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:ff8c6299fda87ccf9efb847838caca14d0fb09874f1ae21ea27319e09552d0af"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P21802",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "7Lqxmtz_INq5ey_aVybvlIjgOcck817IWOnuuJbl5dch90chzyeXP5I_ZFLPc-eGLkqwtJJ760bZyncL_WvTDA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:33731760"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33731760%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:ff8c6299fda87ccf9efb847838caca14d0fb09874f1ae21ea27319e09552d0af"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P21802",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "6LOXgh4v10P6DB1B1kszKPcZHgP1hLgAfvkpDkNvKXvwpTs9XnqGDp494jy-CVfGsqA3MMGPvIzY4jy8s3eaBw"
+        }
+      ]
+    }
+  ],
+  "root": "a658220a6674f33646d0d306e70284ef6fcae1bf1ff7185bc2d356101540ff46"
+}

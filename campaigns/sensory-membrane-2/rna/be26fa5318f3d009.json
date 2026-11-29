@@ -1,0 +1,83 @@
+{
+  "rna": {
+    "id": "uniprot:P21802",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "61ddf6824916626582b068d2d6a05fdf0d2a1f4b18389a4ad1443410a95651bb",
+    "append": [
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:P62993"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33731760%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:ff8c6299fda87ccf9efb847838caca14d0fb09874f1ae21ea27319e09552d0af"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P21802",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "7Lqxmtz_INq5ey_aVybvlIjgOcck817IWOnuuJbl5dch90chzyeXP5I_ZFLPc-eGLkqwtJJ760bZyncL_WvTDA"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:33731760"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33731760%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:ff8c6299fda87ccf9efb847838caca14d0fb09874f1ae21ea27319e09552d0af"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P21802",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "6LOXgh4v10P6DB1B1kszKPcZHgP1hLgAfvkpDkNvKXvwpTs9XnqGDp494jy-CVfGsqA3MMGPvIzY4jy8s3eaBw"
+          }
+        ]
+      }
+    ],
+    "key": "c468d39600334c2fb8bf5da7d25cf4ca",
+    "nonce": "a932dd64fb88f075ea0ca8be85e766a5646499dbb0d2f4c68bec2d6d37f8bdb7",
+    "expires": "2026-11-29T08:25:26.471Z"
+  },
+  "status": 200,
+  "root": "a658220a6674f33646d0d306e70284ef6fcae1bf1ff7185bc2d356101540ff46",
+  "receipt": {
+    "success": true,
+    "transaction": "a658220a6674f33646d0d306e70284ef6fcae1bf1ff7185bc2d356101540ff46",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2e410d5a780bf0fb874ff9c2749a648a477c61be9b2e4390ec2e77b93deb6659",
+            "id": "uniprot:P21802",
+            "root": "a658220a6674f33646d0d306e70284ef6fcae1bf1ff7185bc2d356101540ff46",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T08:20:27.219Z"
+          },
+          "sig": "2hlI5knDUDu7v4YMXus73hq1Zy5eYIh3t6m5VtjMda5qYTsMv0V8JEM-aaTOko-fjL-wM4sXLEbQ2nxhxg47Cg"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:P21802`\nname: `Fibroblast growth factor receptor 2`\nroot: `a658220a6674f33646d0d306e70284ef6fcae1bf1ff7185bc2d356101540ff46`\n\n## Facts\n- `uniprot:P21802` is named `Fibroblast growth factor receptor 2`\n- `uniprot:P21802` has length `821`\n- `uniprot:P21802` binds [`uniprot:O15520`](/wiki/uniprot:O15520)\n- `uniprot:P21802` cites [`pmid:40794773`](/wiki/pmid:40794773)\n- `uniprot:P21802` binds [`uniprot:P62993`](/wiki/uniprot:P62993)\n- `uniprot:P21802` cites [`pmid:33731760`](/wiki/pmid:33731760)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: a658220a6674f33646d0d306e70284ef6fcae1bf1ff7185bc2d356101540ff46\nlicence: MIT\n"
+}
