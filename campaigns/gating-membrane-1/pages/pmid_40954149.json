@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "A polycyclic scaffold identified by structure-based drug design effectively inhibits the human P2X7 receptor."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40954149%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:db976aa7d31f184d7fb9608951856168c136a98184222b22eb5dae1b7d247a26"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40954149"
+    }
+  ],
+  "root": "5d3199533f68e3289b8adaffa3a3c705cf831f3e57660dd65d8f31888dbd6f49"
+}

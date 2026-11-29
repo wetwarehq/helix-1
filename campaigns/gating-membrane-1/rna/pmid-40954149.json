@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:40954149",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "A polycyclic scaffold identified by structure-based drug design effectively inhibits the human P2X7 receptor."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40954149%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:db976aa7d31f184d7fb9608951856168c136a98184222b22eb5dae1b7d247a26"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:40954149"
+      }
+    ],
+    "key": "4fced7ccbb724bccb1e7fb7732f5b62e",
+    "nonce": "be254be020b55760eb4c89321a7498a11a6c33cd4d6e55264bfbe9b691a229ad",
+    "expires": "2026-11-29T03:45:16.352Z"
+  },
+  "status": 200,
+  "root": "5d3199533f68e3289b8adaffa3a3c705cf831f3e57660dd65d8f31888dbd6f49",
+  "receipt": {
+    "success": true,
+    "transaction": "5d3199533f68e3289b8adaffa3a3c705cf831f3e57660dd65d8f31888dbd6f49",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "0c45cc27e3e41f8a3f5fa469e16fe7e5c67739dbb6a098a20688a2a07e769f18",
+            "id": "pmid:40954149",
+            "root": "5d3199533f68e3289b8adaffa3a3c705cf831f3e57660dd65d8f31888dbd6f49",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:40:20.792Z"
+          },
+          "sig": "lr7JGEr_MmFxSumrWvdvZM0ykhjFvRsSMxQaYhLDguRgxmvdrYLjLwzY9m-lfMaRB3FLYPa9677vPZmYEe2GBw"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:40954149`\nname: `A polycyclic scaffold identified by structure-based drug design effectively inhibits the human P2X7 receptor.`\nroot: `5d3199533f68e3289b8adaffa3a3c705cf831f3e57660dd65d8f31888dbd6f49`\n\n## Facts\n- `pmid:40954149` is named `A polycyclic scaffold identified by structure-based drug design effectively inhibits the human P2X7 receptor.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 5d3199533f68e3289b8adaffa3a3c705cf831f3e57660dd65d8f31888dbd6f49\nlicence: MIT\n"
+}
