@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:P50443",
+  "root": "be40176cb2bc8a8c2318def93b047e7574f3d2ab3f243cb95f8349e4c445089a",
+  "receipt": {
+    "success": true,
+    "transaction": "be40176cb2bc8a8c2318def93b047e7574f3d2ab3f243cb95f8349e4c445089a",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "48fece73f66dd0a491b22569dfc83cff9354de32aa465d5eb201fc10eb4dc1d5",
+            "id": "uniprot:P50443",
+            "root": "be40176cb2bc8a8c2318def93b047e7574f3d2ab3f243cb95f8349e4c445089a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:19:29.048Z"
+          },
+          "sig": "8W6YIhDEjv7mtJVKQngdQmw9xzazUWw_ta5_U8QweOccakMx55AkG6_PRDq5BDyWP0PajOTj1FLA1g1Cl29ZDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Sulfate transporter"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P50443.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:1bf9b9aff84ab3b510e8a9ac4c0622559fcb83d25116cd5c8f518be2a3f40cd8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P50443"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "739"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P50443.json",
+        "field": "/sequence/length",
+        "digest": "sha256:40962624bfc236888ff8a68a74b0c30166b7245423520bb28196b67f57d5e332"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P50443"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:17996"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38684689%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:75b50664cc79cca1bd7952745660620cd7cc85e4ae37c33b4103dfcc544919cb"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P50443",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "MKRFF8erWa40MTbhRY8rJBU-CIw5Xca8iWrIpIqRAAhOet7N_oLTGMRnUQVlR0DBBuNwhMB2HWLW6IeWR75fDg"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:16189"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38684689%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:75b50664cc79cca1bd7952745660620cd7cc85e4ae37c33b4103dfcc544919cb"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P50443",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "wiCi-tjqfKwJWmL-k1tnaYrcQFLlgtbK8kRgOi-StnNB93WhPNTamieQPRaSt2WXrIqBgACkhxuT-FJ0MQrODA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:38684689"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38684689%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:75b50664cc79cca1bd7952745660620cd7cc85e4ae37c33b4103dfcc544919cb"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P50443",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "wD0OzIKhuMUOMjs6QveKEjP5An1hJQiY76_XOgzfQe62ZlvI_i9nDuAQndCu8VS4S3hzD-hY4zdF4PLrHZ84Ag"
+        }
+      ]
+    }
+  ]
+}
