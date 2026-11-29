@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "A Review of Resistance Mechanisms to Bruton's Kinase Inhibitors in Chronic Lymphocytic Leukemia."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38791284%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:f011e8c100f2b70bbb0248f491cddfe2369f0742930b3cf6f2fba413789b2d2e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38791284"
+    }
+  ],
+  "root": "cc85e63fdb1762a26e67286e14ea41237af75db59e8ccc4139ce0bb16deec104"
+}
