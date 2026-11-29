@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural mechanism of substrate binding and inhibition of human taurine transporter."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41857056%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:43fbc1d91af8b0676eeb287e1cfbd8a66d715a09ce25e233148145e69e707692"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41857056"
+    }
+  ],
+  "root": "66653539f750e89e40bd19076b5392ac6e7756e00d9956c0b1d76180d2c1a921"
+}
