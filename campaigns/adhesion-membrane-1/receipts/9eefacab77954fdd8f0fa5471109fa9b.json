@@ -1,0 +1,44 @@
+{
+  "page": "pmid:31354411",
+  "root": "e29ea9de0d09ad6c137a128814e2b12e5b8abb516c02a97e9ff1ccfdb4e9eb12",
+  "receipt": {
+    "success": true,
+    "transaction": "e29ea9de0d09ad6c137a128814e2b12e5b8abb516c02a97e9ff1ccfdb4e9eb12",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b6e1ee2ae3e77f32c18d64b240c9b8b49a831239888b1f82d0226ca8b26b0e9b",
+            "id": "pmid:31354411",
+            "root": "e29ea9de0d09ad6c137a128814e2b12e5b8abb516c02a97e9ff1ccfdb4e9eb12",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:51:28.977Z"
+          },
+          "sig": "MUySj3493YlNKfhSwgpte8QCxSt67G0xBYtjvgRjdAObyExNuyWNC0sizUSaNEU3FeRE8nNAGHGS77swPxfdDA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Latrophilins: A Neuro-Centric View of an Evolutionary Conserved Adhesion G Protein-Coupled Receptor Subfamily."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31354411%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:d30a92df426982cb68c0d293f529993927de1f47dac9182664c163cd59cae6e2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:31354411"
+    }
+  ]
+}
