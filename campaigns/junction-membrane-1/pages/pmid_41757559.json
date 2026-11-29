@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Loss of VMP1 Impairs Tight Junction Recycling and Aggravates Intestinal Barrier Dysfunction in Inflammatory Bowel Disease."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41757559%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:5ce2d0992612ff50f5cabb63d470cae50468b7d4f0324b126fe9a8a8c7055f13"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41757559"
+    }
+  ],
+  "root": "3a06415968a6bcda21bdbb62e054cf68ce9f1dce992016639f170de2fe5a962b"
+}
