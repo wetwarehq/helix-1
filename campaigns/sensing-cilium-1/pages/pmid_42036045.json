@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Rab8 and TNPO1 function as the ciliary transport adapters for GPCRs."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42036045%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:b0138672f7044bbc45885d65a830b9543f197fe532638ce5ab5ded5b9fda2fcd"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42036045"
+    }
+  ],
+  "root": "75f2e99567679ce9f6e196eb254878708c69b9cf163696054e472db73756337c"
+}
