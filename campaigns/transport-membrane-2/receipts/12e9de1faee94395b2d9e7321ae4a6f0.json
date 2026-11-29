@@ -1,0 +1,44 @@
+{
+  "page": "pmid:35401172",
+  "root": "9c8b67415ddbed1e9209109140ff758adfc6703459aba60a93e05230c1aef070",
+  "receipt": {
+    "success": true,
+    "transaction": "9c8b67415ddbed1e9209109140ff758adfc6703459aba60a93e05230c1aef070",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "57ecf3b7683479cf3ad0e3e7bc5e930faf4a96542c6e020e90114923fb9383ca",
+            "id": "pmid:35401172",
+            "root": "9c8b67415ddbed1e9209109140ff758adfc6703459aba60a93e05230c1aef070",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T08:45:46.768Z"
+          },
+          "sig": "_CQb18Yfi8lbvsTCsf0RolpVlVL4y-xC6jlw8OvwuPR6Zz3hjYarzmbpJF3MVyHcuICedaBZUtBf5Z5ma0G4CA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The Nutraceutical Alliin From Garlic Is a Novel Substrate of the Essential Amino Acid Transporter LAT1 (SLC7A5)."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35401172%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:48d8c4df419c0e0f3ce01088892f7664e1196cdece4f126083215ce8f7b4b6e0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35401172"
+    }
+  ]
+}
