@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "tRNA endonuclease ANKZF1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9H8Y5.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:4f666e3fb879c763756a194196420ddcc527deba51d631d59d219a12d2b6ce83"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9H8Y5"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "726"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9H8Y5.json",
+        "field": "/sequence/length",
+        "digest": "sha256:9dcbe7e30f0bd60827341113108a55f86b604f921e0792418a9810075dbf3d22"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9H8Y5"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:O60260"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40730577%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:e28e8688d4390fcec1fcde70ceeb8bea3160114050a3023afc47d3498ad18221"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9H8Y5",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "rUQbf3wC9gvH77IKj2KgYDC2Jikj4vYtEPMQx2BZrwWc_ZXNP1nSboxuIW4hBEPPepWtvAvbMJmiowbBWPI9DA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:40730577"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40730577%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:e28e8688d4390fcec1fcde70ceeb8bea3160114050a3023afc47d3498ad18221"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9H8Y5",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "jXnGzM5lyBol9e8OFnXsrusdKjcLKFMhy3Jem39D6PZH4XeoEOMc2rYdeaVkPotG4g6b6NUcDe1lsOhncL7aAw"
+        }
+      ]
+    }
+  ],
+  "root": "a995f1fd3b5fed2abc7d0b4092c3339384237ae9e4029d8abfd3d65b33ed03db"
+}
