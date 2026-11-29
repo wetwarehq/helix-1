@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41854080",
+  "root": "7cbc3863011adfe68ff89f94aa5da43ec66cf918fba152f5ab1467ada8ec6548",
+  "receipt": {
+    "success": true,
+    "transaction": "7cbc3863011adfe68ff89f94aa5da43ec66cf918fba152f5ab1467ada8ec6548",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9b9975d76830d40db14dc88fa248447ba8d762c426269e752a9b0c8ab4ddc65e",
+            "id": "pmid:41854080",
+            "root": "7cbc3863011adfe68ff89f94aa5da43ec66cf918fba152f5ab1467ada8ec6548",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T06:28:02.504Z"
+          },
+          "sig": "tHFKwbq2CS1ROT2gNnpn0eiGHZwqAac-mfPRnrQFA-FFrcNy3k49i92-JWdNSwoW6ehj6iqgWQZgAlrH1CeWAA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Regulation of YAP activity by nuclear G-actin binding."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41854080%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:725976c3ffa0d7db4037d39569ed926b7c80282a6cf270ef897c1442998602e9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41854080"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Regulation of YAP activity by nuclear G-actin binding."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41854080%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:725976c3ffa0d7db4037d39569ed926b7c80282a6cf270ef897c1442998602e9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41854080"
+    }
+  ],
+  "root": "7cbc3863011adfe68ff89f94aa5da43ec66cf918fba152f5ab1467ada8ec6548"
+}
