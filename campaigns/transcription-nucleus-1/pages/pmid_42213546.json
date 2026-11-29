@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Molecular determinants of AR-enhancer interaction and cistrome reprogramming in prostate cancer progression."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42213546%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:7c31c1def3da623316346063559f5d3219c7b24768b6d2b70f1574f9b16dd3ac"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42213546"
+    }
+  ],
+  "root": "361f3161f6ad93e7c06a3e6c8ab2b4b8c7d79bd5452cc3538232ba7c59bfb093"
+}
