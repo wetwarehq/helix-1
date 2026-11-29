@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The heterotrimeric kinesin-2 family member KIF3A directly binds to disabled-1 (Dab1)."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38919020%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:ca609fb127d508b192e677022ef46c8ae313d89ba5dabd7e465b442a0c45feb2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38919020"
+    }
+  ],
+  "root": "b5d41e34aee118e527e0e80f729a1906908d77340a5cc54fc5b32cbb2f7b7819"
+}
