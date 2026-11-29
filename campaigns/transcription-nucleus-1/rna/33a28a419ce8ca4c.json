@@ -1,0 +1,138 @@
+{
+  "rna": {
+    "id": "uniprot:P15407",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Fos-related antigen 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P15407.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:09f346b4a101de894b4be6b014c162061b2f59d9c4c1f7689b8721c64def2857"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P15407"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "271"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P15407.json",
+          "field": "/sequence/length",
+          "digest": "sha256:3635a91e3da857f7847f68185a116a5260d2593f3913f6b1b66cc2d75b0d6ec0"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P15407"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:Q15796"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42121345%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:8e63d43c36725a502ede7e7fd9808d51271e305f755db93994ee30686fe889eb"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P15407",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "8tGnWbijxusL0mOeUmTYgifBzOj32R1f1Hk2IvHRrq7tF6gP6c2IiOlNzbfUyPLBypyqme7r9qvuhDSH39wxBg"
+          }
+        ]
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:P84022"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42121345%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:8e63d43c36725a502ede7e7fd9808d51271e305f755db93994ee30686fe889eb"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P15407",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "ngIPLWbtqGHu_3mt8Pd3hKuLQvrQVpPumZuxRnhWMB1ROVK7K0fUdW73jKWIXG1TPafJCcMsWqhwYbIHNNKtBw"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:42121345"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42121345%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:8e63d43c36725a502ede7e7fd9808d51271e305f755db93994ee30686fe889eb"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P15407",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "Kt5AZXW2lkutOguyPSC7M49UIrRIK7QuTyWEXQPUlwdreJf2QN15feDBd8R-TrJVsPfLix2UBTlwK6Idd_4HBA"
+          }
+        ]
+      }
+    ],
+    "key": "c4738fa129404da49d1b3c03d55c304d",
+    "nonce": "78d0ebd1e0f122fb3cd820720835eb9ad7b69a013339bc0d5684b85e67822678",
+    "expires": "2026-11-29T05:33:02.829Z"
+  },
+  "status": 200,
+  "root": "f9e381680289c1515c3ea857b2aca45ca7c9ddc24d979725e26a5a210153697e",
+  "receipt": {
+    "success": true,
+    "transaction": "f9e381680289c1515c3ea857b2aca45ca7c9ddc24d979725e26a5a210153697e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "cf68cba84f39e30824cadcaa2ad9f02c123bcb7bffe01565ef6cc157f79a7c0b",
+            "id": "uniprot:P15407",
+            "root": "f9e381680289c1515c3ea857b2aca45ca7c9ddc24d979725e26a5a210153697e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:28:03.668Z"
+          },
+          "sig": "1s9Ojh9EXNt04mv6yTcgiodbGPVl80KQPaTr_b8VXcbRezb5l9l6grah_afbNUhz91ag2gdFLf5XGTmXecOtAA"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:P15407`\nname: `Fos-related antigen 1`\nroot: `f9e381680289c1515c3ea857b2aca45ca7c9ddc24d979725e26a5a210153697e`\n\n## Facts\n- `uniprot:P15407` is named `Fos-related antigen 1`\n- `uniprot:P15407` has length `271`\n- `uniprot:P15407` binds [`uniprot:Q15796`](/wiki/uniprot:Q15796)\n- `uniprot:P15407` binds [`uniprot:P84022`](/wiki/uniprot:P84022)\n- `uniprot:P15407` cites [`pmid:42121345`](/wiki/pmid:42121345)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: f9e381680289c1515c3ea857b2aca45ca7c9ddc24d979725e26a5a210153697e\nlicence: MIT\n"
+}
