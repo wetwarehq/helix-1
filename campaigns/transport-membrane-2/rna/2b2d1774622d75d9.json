@@ -1,0 +1,83 @@
+{
+  "rna": {
+    "id": "uniprot:P08183",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "87f8bf8af6ae054cd4de0912d2754ec98bb2c1d387931372c31ad8287d4b3cca",
+    "append": [
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "chebi:28748"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32092870%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:b53a99cc5a1b5cd7564c4a159e10867811873a1970609ee24b65d6c653b71387"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P08183",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "IwmcR19c5rLuCgc4DUjMx3zSNL_0JmmB5Coac7HCMvQD1cWnaF7vL40_3fZWqNhtYw7sKCC8gpk7uSzoqFTaDQ"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:32092870"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32092870%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:b53a99cc5a1b5cd7564c4a159e10867811873a1970609ee24b65d6c653b71387"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P08183",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "xfk-wbT2dQxQ8AHls8c98CX3yAEaRpbgXQJYEWXJBHL9VWUaHQlA7Oejc5PVf3K1doPpUdwZWgiQAHJm_M5ABQ"
+          }
+        ]
+      }
+    ],
+    "key": "018077e7fe3e45fab2d24a3f3ed03df7",
+    "nonce": "e13dcc2675a6eda3c6e53b61df4ca2cebcac8bff116dd7cd51626d27477ca696",
+    "expires": "2026-11-29T08:46:53.205Z"
+  },
+  "status": 200,
+  "root": "4ff771dcc6770fff1b92abfd2b2fdb9e87eceecd78a6cf12b625b0568808cce6",
+  "receipt": {
+    "success": true,
+    "transaction": "4ff771dcc6770fff1b92abfd2b2fdb9e87eceecd78a6cf12b625b0568808cce6",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "fb9eeb5a7b9fd6e529d2f3c89a0f50484ad5883f815ba00ba7b1b3240ccb7a5c",
+            "id": "uniprot:P08183",
+            "root": "4ff771dcc6770fff1b92abfd2b2fdb9e87eceecd78a6cf12b625b0568808cce6",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T08:41:56.964Z"
+          },
+          "sig": "ir4UItJ5iDlQ9_J4EyjTR4RKlAMiBt843oRUNqmiz5-f14zNNKWRakoyZQd7j-PmndIiitHY3OeWd6LAVR_jDw"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:P08183`\nname: `ATP-dependent translocase ABCB1`\nroot: `4ff771dcc6770fff1b92abfd2b2fdb9e87eceecd78a6cf12b625b0568808cce6`\n\n## Facts\n- `uniprot:P08183` is named `ATP-dependent translocase ABCB1`\n- `uniprot:P08183` has length `1280`\n- `uniprot:P08183` binds [`chebi:9948`](/wiki/chebi:9948)\n- `uniprot:P08183` binds [`chebi:15422`](/wiki/chebi:15422)\n- `uniprot:P08183` binds [`chebi:16761`](/wiki/chebi:16761)\n- `uniprot:P08183` binds [`chebi:32159`](/wiki/chebi:32159)\n- `uniprot:P08183` cites [`pmid:36904118`](/wiki/pmid:36904118)\n- `uniprot:P08183` cites [`pmid:40240353`](/wiki/pmid:40240353)\n- `uniprot:P08183` cites [`pmid:41282418`](/wiki/pmid:41282418)\n- `uniprot:P08183` binds [`chebi:28748`](/wiki/chebi:28748)\n- `uniprot:P08183` cites [`pmid:32092870`](/wiki/pmid:32092870)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 4ff771dcc6770fff1b92abfd2b2fdb9e87eceecd78a6cf12b625b0568808cce6\nlicence: MIT\n"
+}
