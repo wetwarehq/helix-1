@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41311055",
+  "root": "e2703dabf68cb6e55dcad67807926a69ba1720e0f0ac9df7623d4590faee32eb",
+  "receipt": {
+    "success": true,
+    "transaction": "e2703dabf68cb6e55dcad67807926a69ba1720e0f0ac9df7623d4590faee32eb",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f13d289d9a6793e12a5d82173de1f23ba1c104b0c2cde2354bdcc7f76b31ad3d",
+            "id": "pmid:41311055",
+            "root": "e2703dabf68cb6e55dcad67807926a69ba1720e0f0ac9df7623d4590faee32eb",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T07:20:07.139Z"
+          },
+          "sig": "bHeSGQbhBW39Lj52SCgcEY78nUOzJCP6ZAmqd1Rvf-ilssz8thBuIljpGIRGi4mceqJHfcuh4Bo3_pdS7FBjCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Human Protein Z as the Second Known Heme-Binding Protein from the Endogenous Blood Coagulation Inhibitor System."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41311055%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:b7a5415ebf660022209dfdba757677111f9db7eb4103b8c22f052b660bbeadb8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41311055"
+    }
+  ]
+}
