@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "5-hydroxytryptamine receptor 5A"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P47898.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:3c85300c39edb35ebc8ab3615d748626e1485dbbdf95070a9f3897387479e2c2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P47898"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "357"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P47898.json",
+        "field": "/sequence/length",
+        "digest": "sha256:2ab0ce7632a611e907a40710ff46da13c5ba832f5a402c6f51e15f53d6e8fa0e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P47898"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:48292"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35610220%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:258f498f0933ad659f90bc48af76280b6ba5f82b76414223938dd5b1c3d2305e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P47898",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "saHZlZz4kkVN4Xfphs_06o5Re9PsW_KhYSNpsZJ_nE9UofpEf8MYZsrzg7Jxaow1aKslWSaOe0z_d5893glHBQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:35610220"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35610220%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:258f498f0933ad659f90bc48af76280b6ba5f82b76414223938dd5b1c3d2305e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P47898",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "T5S6y3RqHBUCaWU8DD8HTCkG4c1tdejb3-yV1-ZHGfZUBzViuPdnyXBhbQI7MiloIZ86qjEGBXdNELAadKhjCw"
+        }
+      ]
+    }
+  ],
+  "root": "f5f1489d70947df687fcd86ff4b4e4bf4edfc21338263e5c5d32ba2d8bae170c"
+}
