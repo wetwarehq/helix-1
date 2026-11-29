@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41257349",
+  "root": "ffe46dc847e3e24ccc5f9057047e009cb3ec8b55605b7f398fe7fbe4e9b5d3bd",
+  "receipt": {
+    "success": true,
+    "transaction": "ffe46dc847e3e24ccc5f9057047e009cb3ec8b55605b7f398fe7fbe4e9b5d3bd",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6b2cee581dbc1c926f0cd10179bfe264a02d1e02ae8a36ffdce7bb94aed9657b",
+            "id": "pmid:41257349",
+            "root": "ffe46dc847e3e24ccc5f9057047e009cb3ec8b55605b7f398fe7fbe4e9b5d3bd",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T06:27:27.431Z"
+          },
+          "sig": "27EaiOmh54BfMIkSR7JkBXMeI78eG9nHYXpstlSmnNsGT1agKWV94OjWC1_jcDVEg7ObztkXp05YPKmhobGzCQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Paths to stability - actin regulation of adherens junction mechanics."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41257349%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:07f777335226eb484e52dc638908e449b1432f42dc801198f8f04959a4ef37db"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41257349"
+    }
+  ]
+}
