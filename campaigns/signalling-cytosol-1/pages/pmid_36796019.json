@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Preclinical characterization of pirtobrutinib, a highly selective, noncovalent (reversible) BTK inhibitor."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36796019%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:1f1c3da9db066bee4b153b4a9e1be5dabeb036bae3c33a8c93f2f98cfdfd43d5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36796019"
+    }
+  ],
+  "root": "dcf63a6546105ce05065871e687d16557bd53bec9b8df4553a600ca2263075de"
+}
