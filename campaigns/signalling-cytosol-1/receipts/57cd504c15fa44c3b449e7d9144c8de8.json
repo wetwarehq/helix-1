@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q16539",
+  "root": "12c56952d6b2f7c00248a9d8b4ce4937d956dc413a4162bfcf0675830bb926f6",
+  "receipt": {
+    "success": true,
+    "transaction": "12c56952d6b2f7c00248a9d8b4ce4937d956dc413a4162bfcf0675830bb926f6",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b03d6a4e3c0f6e701912da7e4b37a0f6ecba7cb3a7ff8157d68c4dd9531e8ed3",
+            "id": "uniprot:Q16539",
+            "root": "12c56952d6b2f7c00248a9d8b4ce4937d956dc413a4162bfcf0675830bb926f6",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T04:27:35.655Z"
+          },
+          "sig": "oho8ULKa0LgxZhlocxTZl1vhU09y-hEFmmTCBxO4Jt7bAQd9UFOGGIVBcT5hBL35eoFVM4kW7wi8xvlm_caMDA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Mitogen-activated protein kinase 14"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q16539.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:1ac404f6f56f7246664a7d53353dee2131fc2d8f601c28b3079d188adbbc1c67"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q16539"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "360"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q16539.json",
+        "field": "/sequence/length",
+        "digest": "sha256:838f461c2fa673cec73e6eecdafa88b127802d6cb0a61c53175197a122cb645a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q16539"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:52172"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39739785%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:ed21b08a0cdb8a9a53c519be596e5bc3732d761f00a4ee2e460852cfd3627e7c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q16539",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "PmKyKen9P7k6vR932xbKqfGSDTnh7CyRXdd9c9EufCL741HelzubV-qOAnQKMIZlvZ_nnx9pQXkaZtadaWqSAQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:39739785"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39739785%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:ed21b08a0cdb8a9a53c519be596e5bc3732d761f00a4ee2e460852cfd3627e7c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q16539",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "g5-w2KwOwUhCfvZBLJ9S_dF-DM5sBLMKsFMaFF-0AKlOgyOo4WyEVEptMeL4R29TrrCM-PH7IBkE3eB1cdV0Bg"
+        }
+      ]
+    }
+  ]
+}
