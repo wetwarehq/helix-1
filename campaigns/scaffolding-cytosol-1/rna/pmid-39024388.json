@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:39024388",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "RACK1 enhances STAT3 stability and promotes T follicular helper cell development and function during blood-stage Plasmodium infection in mice."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39024388%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:c88a71b9ddbfb7321b544a7b23db448756229cb7441be485ea8b729530028ef1"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:39024388"
+      }
+    ],
+    "key": "4bd1bf97233545a69cb35e8a489df541",
+    "nonce": "3d1c56c7830324514053a55c48f34acadd412b9fedf495394093984a30e38b86",
+    "expires": "2026-11-29T05:15:52.393Z"
+  },
+  "status": 200,
+  "root": "ceb3ca0a52e5de5cd8a564257abf4d29f900eabe290dbde69aa35ff167bb2102",
+  "receipt": {
+    "success": true,
+    "transaction": "ceb3ca0a52e5de5cd8a564257abf4d29f900eabe290dbde69aa35ff167bb2102",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9d79c3f3d8cf32dd7b18b178b109d4eb62d3796df064d2f9b6c640c26d0192bc",
+            "id": "pmid:39024388",
+            "root": "ceb3ca0a52e5de5cd8a564257abf4d29f900eabe290dbde69aa35ff167bb2102",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:10:59.493Z"
+          },
+          "sig": "i_40NWFAoKrHPVjwX-Fd8NK6dej21e6LvEAsxb1opYtNFowOjGHxm1m9FM4PmzGNTC795QumyugGf2S2VrfaDA"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:39024388`\nname: `RACK1 enhances STAT3 stability and promotes T follicular helper cell development and function during blood-stage Plasmodium infection in mice.`\nroot: `ceb3ca0a52e5de5cd8a564257abf4d29f900eabe290dbde69aa35ff167bb2102`\n\n## Facts\n- `pmid:39024388` is named `RACK1 enhances STAT3 stability and promotes T follicular helper cell development and function during blood-stage Plasmodium infection in mice.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: ceb3ca0a52e5de5cd8a564257abf4d29f900eabe290dbde69aa35ff167bb2102\nlicence: MIT\n"
+}

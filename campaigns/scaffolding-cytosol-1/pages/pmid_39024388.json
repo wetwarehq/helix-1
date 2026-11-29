@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "RACK1 enhances STAT3 stability and promotes T follicular helper cell development and function during blood-stage Plasmodium infection in mice."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39024388%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:c88a71b9ddbfb7321b544a7b23db448756229cb7441be485ea8b729530028ef1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39024388"
+    }
+  ],
+  "root": "ceb3ca0a52e5de5cd8a564257abf4d29f900eabe290dbde69aa35ff167bb2102"
+}
