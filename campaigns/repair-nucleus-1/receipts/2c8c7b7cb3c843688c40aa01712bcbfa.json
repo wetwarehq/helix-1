@@ -1,0 +1,44 @@
+{
+  "page": "pmid:42857607",
+  "root": "fe6c8fda7df66777e2b7b141c3336167fe631a27757101b8ed3ec988c3bb8087",
+  "receipt": {
+    "success": true,
+    "transaction": "fe6c8fda7df66777e2b7b141c3336167fe631a27757101b8ed3ec988c3bb8087",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9d202af688456c1fec6ad75ad41e7237ffbeb28b598d8f132022bfb109006efe",
+            "id": "pmid:42857607",
+            "root": "fe6c8fda7df66777e2b7b141c3336167fe631a27757101b8ed3ec988c3bb8087",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:56:57.245Z"
+          },
+          "sig": "0jGHAmYvXN9C-l_EObRGtoa8gSdSBOs1rkGWsmeP7I86GX4r-VAf4NTdV7LQQk5o9ArC46_YuYfmL6KVqE0UCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Roles of meiotic and mitotic cohesin in stem cell gene regulation and genome stability."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42857607%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:0ce72d644606293f4eca11071b3d3ca9bfda7e02ed742e6a01ce19488288cb7b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42857607"
+    }
+  ]
+}
