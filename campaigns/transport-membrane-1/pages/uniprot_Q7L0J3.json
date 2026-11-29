@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Synaptic vesicle glycoprotein 2A"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q7L0J3.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:7a025087a01ecbbd7c2546cb7f9123b778423fafd4b73d503a5392ebd72a856d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q7L0J3"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "742"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q7L0J3.json",
+        "field": "/sequence/length",
+        "digest": "sha256:ccbcd0d62f439eacea8b0fa4139d934d2782bae1b8046e8764e598dc64a9f421"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q7L0J3"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:133013"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38637505%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:a22db19297f1842322d39ba47a59f05381b78f01039f693fc1e118f41c3134fd"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q7L0J3",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "xxXRkn1ZswNpaLe_UC60jMHb0v3xUbkAs7yImAjK9fsOa4--jj5WJoM4eE1riKRnLDbZ9Sq5emK6pb3ocEBMDw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:38637505"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38637505%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:a22db19297f1842322d39ba47a59f05381b78f01039f693fc1e118f41c3134fd"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q7L0J3",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "gvq07q3Egi57SCsSUg-qpaPnA5NCJhKEBT-NpSnh8mK2vECDGAuUMampQG3XZ03wj4dMlrlvSYG3G2ttIIZLDg"
+        }
+      ]
+    }
+  ],
+  "root": "aa352802ac124649d175cc0859356fc5945ccc418148cdc8f862b848374033fb"
+}
