@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Talin force coupling underlies eukaryotic cell-substrate adhesion."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41353402%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:661b5341444ffc6908ae287497adf6c1dc55c234dee888a16b79f06a49bffb4d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41353402"
+    }
+  ],
+  "root": "4ff9436ef61ec6310331c9fc23af52e704f7d6d5c209b71873cb30cb33575b1e"
+}
