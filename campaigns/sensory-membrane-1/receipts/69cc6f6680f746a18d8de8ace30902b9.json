@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41998130",
+  "root": "306b2417f5c1e79390269818b96b844a7c93e068cbadc007e4ec99bd0841e0e7",
+  "receipt": {
+    "success": true,
+    "transaction": "306b2417f5c1e79390269818b96b844a7c93e068cbadc007e4ec99bd0841e0e7",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "79258d3c1a16319f46524d3afe29ec3b5941aee0e31d700d81f147a31a0511fe",
+            "id": "pmid:41998130",
+            "root": "306b2417f5c1e79390269818b96b844a7c93e068cbadc007e4ec99bd0841e0e7",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:03:08.063Z"
+          },
+          "sig": "Vkhf06sIOl4iHHrzk9fD4QVCUQc0GLbmX6av2DmScbaMbSjc7NlFMh2juBuoIu_Gnec9uJWcpXYGunyp3ErlAQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Integrative structural analysis of the human LRP2-LRPAP1 complex reveals multiple regulatory sites."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41998130%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:0eab3bbf3b342fb1f96c785a31fc18849dc7d05af0a4278ef2e84603953b2b06"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41998130"
+    }
+  ]
+}
