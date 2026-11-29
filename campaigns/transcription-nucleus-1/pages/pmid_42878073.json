@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "IRF2BP2-FOSL2 interaction regulates SOX9-mediated cartilage regeneration in osteoarthritis models."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42878073%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:f019d9721111d00471f0aeeff26867b0834a498595e905772d8b9a8ee42bffb6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42878073"
+    }
+  ],
+  "root": "c0ed40a5824024b4ef494bad15911215c5ec33c95aab60205e63c4075d86d733"
+}
