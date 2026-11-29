@@ -1,0 +1,106 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Clathrin coat assembly protein AP180"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O60641.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:a389c12bd41990fa34276cb98a4f1e8478c38b6e66b7837c4e63cb71c044bf49"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O60641"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "907"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O60641.json",
+        "field": "/sequence/length",
+        "digest": "sha256:c8c9cad7b920b50f713830b8dc55f59fffbbad98335d9f30e0bca8fab5dfeedd"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O60641"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P63010"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39003270%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:024b3749214717288e87a300b690af75840829d74b68f84cccd453a5feaa5e15"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O60641",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "ro3zK9w1gFXbzEQrxxTVV1V-GxGL8O2CzVf_PISsJyvZrUlObGqG8o8xpiiwe5azSLJLwKVNh1a3ygx09xusCQ"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:O95782"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39003270%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:024b3749214717288e87a300b690af75840829d74b68f84cccd453a5feaa5e15"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O60641",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "FtIT_TPgfowgP9PxG52f-utS-3XFqmSPP2EpsY4rmOBR0-NpCcb1CPGCqHvwjk4QJwuSNsUo3fYAv4PbWpkgAA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:39003270"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39003270%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:024b3749214717288e87a300b690af75840829d74b68f84cccd453a5feaa5e15"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O60641",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "MfozkStsdDZVpb-9wBtKa9Xr768hF_OcQOsUvLFOw82gWA_3nmtdHyn8-Z1U3QK9gVu0aWeA7A70siwFSrrjAQ"
+        }
+      ]
+    }
+  ],
+  "root": "305b600feb860201fac08c53b9b858a1b1dd49ff6597fe0d99b949fa96b986c4"
+}
