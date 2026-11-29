@@ -1,0 +1,44 @@
+{
+  "page": "pmid:42677351",
+  "root": "e011d9173882e804d207d7ca55d26a140de4adfae8b95291860862f1b66d46f8",
+  "receipt": {
+    "success": true,
+    "transaction": "e011d9173882e804d207d7ca55d26a140de4adfae8b95291860862f1b66d46f8",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "130aa3714d84e50ed0873a0b2006d951ef23f51f4b39459fda0b21aef1443b75",
+            "id": "pmid:42677351",
+            "root": "e011d9173882e804d207d7ca55d26a140de4adfae8b95291860862f1b66d46f8",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T06:28:38.054Z"
+          },
+          "sig": "45tPV9PVVfdSLdV8pZfDrJ0_ZObE9cY357A7lar4aMH3boDZOCNzpfRK6M68WvAu62RWAkZyYvaZu0AYiDRKDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "CCT8 associates with the MYO10 motor domain and regulates filopodia and breast cancer cell invasion."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42677351%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:edc5d525f149d1c334ad1f39678ee01b72d84ac874886728159d940a66d7f3f6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42677351"
+    }
+  ]
+}
