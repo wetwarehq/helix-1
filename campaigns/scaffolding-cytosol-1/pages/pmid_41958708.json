@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Proliferation and Apoptosis Adaptor Protein 15 (PEA15), a Potential Oncogenic Regulator of VHL and HIF1A Identified through Proteomic Analysis in Hepatocellular Carcinoma."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41958708%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:6c04a34c91ab55aa0e6b8cb61f6968f80676370fd6ef9a6bba32cd6902e18925"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41958708"
+    }
+  ],
+  "root": "7c23272c1523c9d1a0159ccfd44bb9ee6bdc3c828d4dcffe4dae47d11298af32"
+}

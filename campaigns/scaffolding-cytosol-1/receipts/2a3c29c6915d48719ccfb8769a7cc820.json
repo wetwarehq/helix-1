@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41958708",
+  "root": "7c23272c1523c9d1a0159ccfd44bb9ee6bdc3c828d4dcffe4dae47d11298af32",
+  "receipt": {
+    "success": true,
+    "transaction": "7c23272c1523c9d1a0159ccfd44bb9ee6bdc3c828d4dcffe4dae47d11298af32",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "810f149f74fe08296d6526d69f98abd834c1f8ec8b957972604b66760adfbc08",
+            "id": "pmid:41958708",
+            "root": "7c23272c1523c9d1a0159ccfd44bb9ee6bdc3c828d4dcffe4dae47d11298af32",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:14:27.110Z"
+          },
+          "sig": "9Fdewsk5cWJ679I0BN5AQcpnoIIsUcXA9WJRzhs-q0Tjd2-pzNn1TCk-HpHqpLjY4_op-79aYEG8lqCPQcjyCA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Proliferation and Apoptosis Adaptor Protein 15 (PEA15), a Potential Oncogenic Regulator of VHL and HIF1A Identified through Proteomic Analysis in Hepatocellular Carcinoma."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41958708%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:6c04a34c91ab55aa0e6b8cb61f6968f80676370fd6ef9a6bba32cd6902e18925"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41958708"
+    }
+  ]
+}
