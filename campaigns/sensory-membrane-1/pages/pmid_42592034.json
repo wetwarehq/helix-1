@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Rationale of renewed efforts in developing MC4R modulators to treat metabolic disorders."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42592034%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:4e00bbfa5873bd003b691910af69bec40e9d3d42e28925f6508258014f99d63b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42592034"
+    }
+  ],
+  "root": "d957ac98d12ad5eaee4904640537ca37c73e355c4fee2fbaa5db927c00614710"
+}

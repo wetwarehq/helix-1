@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:42592034",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Rationale of renewed efforts in developing MC4R modulators to treat metabolic disorders."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42592034%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:4e00bbfa5873bd003b691910af69bec40e9d3d42e28925f6508258014f99d63b"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:42592034"
+      }
+    ],
+    "key": "6f0b8abcb4b6458ab2d39eea8fd57528",
+    "nonce": "3a9f7beea7a09ca1fbdfeb8ba470534dc5761d07c6992c214a6978210fe105a0",
+    "expires": "2026-11-29T03:09:12.913Z"
+  },
+  "status": 200,
+  "root": "d957ac98d12ad5eaee4904640537ca37c73e355c4fee2fbaa5db927c00614710",
+  "receipt": {
+    "success": true,
+    "transaction": "d957ac98d12ad5eaee4904640537ca37c73e355c4fee2fbaa5db927c00614710",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1716d2c6d77b2eecac1ae4781604012bd5c8122b9d53bb196fe05f3a1ba70b12",
+            "id": "pmid:42592034",
+            "root": "d957ac98d12ad5eaee4904640537ca37c73e355c4fee2fbaa5db927c00614710",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:04:18.656Z"
+          },
+          "sig": "0s1nAe2GrKElZIlgcmO_MRe1O9jMEkfS56iioWvhNmIF9vDYjBelmgP5FFntXAF1dGFmWy8OKTi6fkOvcq4HAg"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:42592034`\nname: `Rationale of renewed efforts in developing MC4R modulators to treat metabolic disorders.`\nroot: `d957ac98d12ad5eaee4904640537ca37c73e355c4fee2fbaa5db927c00614710`\n\n## Facts\n- `pmid:42592034` is named `Rationale of renewed efforts in developing MC4R modulators to treat metabolic disorders.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: d957ac98d12ad5eaee4904640537ca37c73e355c4fee2fbaa5db927c00614710\nlicence: MIT\n"
+}
