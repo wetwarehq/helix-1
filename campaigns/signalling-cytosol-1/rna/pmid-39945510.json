@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:39945510",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Mechanism of dimer selectivity and binding cooperativity of BRAF inhibitors."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39945510%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:be8ff776618dfca8563b02e62f42c413e6e3906f7a7a34a5f4c9638c2ff12741"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:39945510"
+      }
+    ],
+    "key": "180ab4c417fd472fb14ba5623545d629",
+    "nonce": "4efa569b1be4d175691cf71781096a75f324ca018fb65ada1d3f56772ddabd5a",
+    "expires": "2026-11-29T04:34:44.180Z"
+  },
+  "status": 200,
+  "root": "cefd7529c4732cb7d3fd4c30c4daad1765774a80452bf981d0ff22a129a34a25",
+  "receipt": {
+    "success": true,
+    "transaction": "cefd7529c4732cb7d3fd4c30c4daad1765774a80452bf981d0ff22a129a34a25",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "dfcd6aae4c21cbc74938e243e48b1f8228835635fce37f39176a9a05eb3789ba",
+            "id": "pmid:39945510",
+            "root": "cefd7529c4732cb7d3fd4c30c4daad1765774a80452bf981d0ff22a129a34a25",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T04:29:48.225Z"
+          },
+          "sig": "oMLlWklHsUdAGMoYKG__tqF41VKZyxNnetSGX98KRKzLCOn1CpmwQyRtROYp0UkL9c1qukamvoKqeItIt_yyCg"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:39945510`\nname: `Mechanism of dimer selectivity and binding cooperativity of BRAF inhibitors.`\nroot: `cefd7529c4732cb7d3fd4c30c4daad1765774a80452bf981d0ff22a129a34a25`\n\n## Facts\n- `pmid:39945510` is named `Mechanism of dimer selectivity and binding cooperativity of BRAF inhibitors.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: cefd7529c4732cb7d3fd4c30c4daad1765774a80452bf981d0ff22a129a34a25\nlicence: MIT\n"
+}
