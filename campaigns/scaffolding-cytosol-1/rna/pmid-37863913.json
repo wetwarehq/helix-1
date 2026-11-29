@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:37863913",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Structural basis for recruitment of TASL by SLC15A4 in human endolysosomal TLR signaling."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37863913%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:69f681c8595d5441deaf5e9a99b34c16f49db4274ea6eec55135a17be17bc9ad"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:37863913"
+      }
+    ],
+    "key": "864cdc6528c04e3da25d06cea5efb1d8",
+    "nonce": "84f3e5e7b170fac4130193708d84921caf1db2f8153694d1a97ff73a9329c646",
+    "expires": "2026-11-29T05:14:04.302Z"
+  },
+  "status": 200,
+  "root": "1f4e36d52bd16ca3c88cd15d37796dd69c901c4d0f0ffe754ec55043e434f83c",
+  "receipt": {
+    "success": true,
+    "transaction": "1f4e36d52bd16ca3c88cd15d37796dd69c901c4d0f0ffe754ec55043e434f83c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7c89bbac474d1b864c3f34dcae1558426c6f41419b5afa064724dcf00b83ecba",
+            "id": "pmid:37863913",
+            "root": "1f4e36d52bd16ca3c88cd15d37796dd69c901c4d0f0ffe754ec55043e434f83c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:09:08.322Z"
+          },
+          "sig": "8Ou0Tje5SZ-hV-aXe3ZvvFHx6EqgAZ2vD7uthhEG3KHWceietdVpxhL6Ns25GVQtm2Zjl7EOigkchBDUrmttBA"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:37863913`\nname: `Structural basis for recruitment of TASL by SLC15A4 in human endolysosomal TLR signaling.`\nroot: `1f4e36d52bd16ca3c88cd15d37796dd69c901c4d0f0ffe754ec55043e434f83c`\n\n## Facts\n- `pmid:37863913` is named `Structural basis for recruitment of TASL by SLC15A4 in human endolysosomal TLR signaling.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 1f4e36d52bd16ca3c88cd15d37796dd69c901c4d0f0ffe754ec55043e434f83c\nlicence: MIT\n"
+}

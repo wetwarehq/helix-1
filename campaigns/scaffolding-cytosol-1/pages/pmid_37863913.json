@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural basis for recruitment of TASL by SLC15A4 in human endolysosomal TLR signaling."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37863913%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:69f681c8595d5441deaf5e9a99b34c16f49db4274ea6eec55135a17be17bc9ad"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37863913"
+    }
+  ],
+  "root": "1f4e36d52bd16ca3c88cd15d37796dd69c901c4d0f0ffe754ec55043e434f83c"
+}
