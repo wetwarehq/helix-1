@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:42958413",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Fingolimod overcomes cisplatin resistance in esophageal squamous cell carcinoma by targeting NUP54 to disrupt homologous recombination repair."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42958413%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:1259fa868cdea9c0241de77c0e8c675e8aed9c17c6650357ed0bc0b280c62d53"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:42958413"
+      }
+    ],
+    "key": "53b5c2dcedfe4b6f82c332dace67bcb0",
+    "nonce": "b0dfcd394be8999f42973bc6780b8531e217dda86e0d2de01a258f561a17b2b3",
+    "expires": "2026-11-29T06:02:08.925Z"
+  },
+  "status": 200,
+  "root": "70b18d9e2ff805e639c4dc9be9e172d8f9dc87111d53787c41b99285c253ff20",
+  "receipt": {
+    "success": true,
+    "transaction": "70b18d9e2ff805e639c4dc9be9e172d8f9dc87111d53787c41b99285c253ff20",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "18f5e8d672082dc9b4afcc1b295f03aa13434e1676598df550c43cc2db297d0b",
+            "id": "pmid:42958413",
+            "root": "70b18d9e2ff805e639c4dc9be9e172d8f9dc87111d53787c41b99285c253ff20",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:57:09.767Z"
+          },
+          "sig": "IDUfrGeOPEJYeOXo8dr4OY8uQZQLepVbXu1Ae4g3zRshfWRB1duF-ZtJQFWYtu9YUE77BfHAkfGFf4_e0cSqAQ"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:42958413`\nname: `Fingolimod overcomes cisplatin resistance in esophageal squamous cell carcinoma by targeting NUP54 to disrupt homologous recombination repair.`\nroot: `70b18d9e2ff805e639c4dc9be9e172d8f9dc87111d53787c41b99285c253ff20`\n\n## Facts\n- `pmid:42958413` is named `Fingolimod overcomes cisplatin resistance in esophageal squamous cell carcinoma by targeting NUP54 to disrupt homologous recombination repair.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 70b18d9e2ff805e639c4dc9be9e172d8f9dc87111d53787c41b99285c253ff20\nlicence: MIT\n"
+}

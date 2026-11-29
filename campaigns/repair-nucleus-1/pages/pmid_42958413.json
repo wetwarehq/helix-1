@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Fingolimod overcomes cisplatin resistance in esophageal squamous cell carcinoma by targeting NUP54 to disrupt homologous recombination repair."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42958413%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:1259fa868cdea9c0241de77c0e8c675e8aed9c17c6650357ed0bc0b280c62d53"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42958413"
+    }
+  ],
+  "root": "70b18d9e2ff805e639c4dc9be9e172d8f9dc87111d53787c41b99285c253ff20"
+}
