@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36656859",
+  "root": "7e70abdc2ab76c3c935162b7797e92dc3c42ec55fe6bd81b0a0759d38a1ea0cf",
+  "receipt": {
+    "success": true,
+    "transaction": "7e70abdc2ab76c3c935162b7797e92dc3c42ec55fe6bd81b0a0759d38a1ea0cf",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ae52eeded5ecc0c26d9fd501e27da3e5362da889bbebcf8ad6579d4acb9033d7",
+            "id": "pmid:36656859",
+            "root": "7e70abdc2ab76c3c935162b7797e92dc3c42ec55fe6bd81b0a0759d38a1ea0cf",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:08:48.642Z"
+          },
+          "sig": "DlvJc0yl7jYH0BJ_D7Nc2kzsPa9pi65ePp-eP9YNO0Qzt_nj961jBhJJ31UGVN8ekNSea4ktNsGvgLiGZQ4_Aw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural remodeling of AAA+ ATPase p97 by adaptor protein ASPL facilitates posttranslational methylation by METTL21D."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36656859%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:c9556599d39f6b3d36e0888c7204e1176c5cdacf0e5462d994256775eb3d8f30"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36656859"
+    }
+  ]
+}
