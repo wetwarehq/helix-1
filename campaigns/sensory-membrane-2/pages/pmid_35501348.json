@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Activation and allosteric regulation of the orphan GPR88-Gi1 signaling complex."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35501348%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:1b1e9594c13ee1e0b77d7451d15f1d070a357e07be4d50befe85deb1a259a627"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35501348"
+    }
+  ],
+  "root": "2bd19c323bdf3f9a69fd19bbc5d943fdf603947875c86281a121757061e1cc6c"
+}
