@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:42092944",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Recent advances in TMEM16F: structural plasticity, functional versatility, and implications for human diseases."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42092944%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:23616506b8d250a4cbbe0fa13595a80ea89006f5fa8e86632f1efe27211647ea"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:42092944"
+      }
+    ],
+    "key": "affbb6e9bf554f99b16435b12d6721da",
+    "nonce": "5137f66cdd86c9bf994baf4aef2e17749db6e3735651b9083e3f26a73ba69c1e",
+    "expires": "2026-11-29T03:45:33.527Z"
+  },
+  "status": 200,
+  "root": "dcaf3b19ed1750b74e2b2a6c912d832fa853f71a0e259d44730f50843c4edd87",
+  "receipt": {
+    "success": true,
+    "transaction": "dcaf3b19ed1750b74e2b2a6c912d832fa853f71a0e259d44730f50843c4edd87",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "400d542722cef858bc88e48d070155f65e5bed18425134dad2cce4e5e5ebe0ab",
+            "id": "pmid:42092944",
+            "root": "dcaf3b19ed1750b74e2b2a6c912d832fa853f71a0e259d44730f50843c4edd87",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:40:34.427Z"
+          },
+          "sig": "wvtJzaKBVFgFv4LGOFVc5jtvB7jo1YShWLCBjyZU5g5yy4wf7yBWlM5xoEdjsuKwlzfipd45gd1i4T8NjA28AQ"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:42092944`\nname: `Recent advances in TMEM16F: structural plasticity, functional versatility, and implications for human diseases.`\nroot: `dcaf3b19ed1750b74e2b2a6c912d832fa853f71a0e259d44730f50843c4edd87`\n\n## Facts\n- `pmid:42092944` is named `Recent advances in TMEM16F: structural plasticity, functional versatility, and implications for human diseases.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: dcaf3b19ed1750b74e2b2a6c912d832fa853f71a0e259d44730f50843c4edd87\nlicence: MIT\n"
+}

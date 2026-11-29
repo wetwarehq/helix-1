@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Recent advances in TMEM16F: structural plasticity, functional versatility, and implications for human diseases."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42092944%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:23616506b8d250a4cbbe0fa13595a80ea89006f5fa8e86632f1efe27211647ea"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42092944"
+    }
+  ],
+  "root": "dcaf3b19ed1750b74e2b2a6c912d832fa853f71a0e259d44730f50843c4edd87"
+}
