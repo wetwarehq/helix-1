@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:40362257",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "The p130Cas-Crk/CrkL Axis: A Therapeutic Target for Invasive Cancers Unveiled by Collaboration Among p130Cas, Crk, and CrkL."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40362257%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:88f1908dd54da6e170c41b28c5a675ce44849b7c6e2f2c7cdb6276d8da183a90"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:40362257"
+      }
+    ],
+    "key": "08d38c0346dd4347ba866dcb870a5dc2",
+    "nonce": "b18f0534eb42f7fcfa81f28282ce35d7044bac124c85b1e4af4315c24b7bad74",
+    "expires": "2026-11-29T05:17:41.436Z"
+  },
+  "status": 200,
+  "root": "707d0c9d95c1209f9bc8360e891613375198eec77c05d9b59674c8a94f761b97",
+  "receipt": {
+    "success": true,
+    "transaction": "707d0c9d95c1209f9bc8360e891613375198eec77c05d9b59674c8a94f761b97",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d4863d227a6aa11c7f24b8adde2320d07d7272bfce305c1c4b2f90bce30475f0",
+            "id": "pmid:40362257",
+            "root": "707d0c9d95c1209f9bc8360e891613375198eec77c05d9b59674c8a94f761b97",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:12:48.951Z"
+          },
+          "sig": "jnGDAWQssgl-iFrFvWScjk82oxXdOEEyYd0WTk2FI1COJCeD1g_r8FRuYF0TPQyk249up79Ba_bKVgVLojADCA"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:40362257`\nname: `The p130Cas-Crk/CrkL Axis: A Therapeutic Target for Invasive Cancers Unveiled by Collaboration Among p130Cas, Crk, and CrkL.`\nroot: `707d0c9d95c1209f9bc8360e891613375198eec77c05d9b59674c8a94f761b97`\n\n## Facts\n- `pmid:40362257` is named `The p130Cas-Crk/CrkL Axis: A Therapeutic Target for Invasive Cancers Unveiled by Collaboration Among p130Cas, Crk, and CrkL.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 707d0c9d95c1209f9bc8360e891613375198eec77c05d9b59674c8a94f761b97\nlicence: MIT\n"
+}

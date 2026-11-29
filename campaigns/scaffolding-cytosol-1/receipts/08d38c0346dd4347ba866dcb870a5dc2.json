@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40362257",
+  "root": "707d0c9d95c1209f9bc8360e891613375198eec77c05d9b59674c8a94f761b97",
+  "receipt": {
+    "success": true,
+    "transaction": "707d0c9d95c1209f9bc8360e891613375198eec77c05d9b59674c8a94f761b97",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d4863d227a6aa11c7f24b8adde2320d07d7272bfce305c1c4b2f90bce30475f0",
+            "id": "pmid:40362257",
+            "root": "707d0c9d95c1209f9bc8360e891613375198eec77c05d9b59674c8a94f761b97",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:12:48.951Z"
+          },
+          "sig": "jnGDAWQssgl-iFrFvWScjk82oxXdOEEyYd0WTk2FI1COJCeD1g_r8FRuYF0TPQyk249up79Ba_bKVgVLojADCA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The p130Cas-Crk/CrkL Axis: A Therapeutic Target for Invasive Cancers Unveiled by Collaboration Among p130Cas, Crk, and CrkL."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40362257%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:88f1908dd54da6e170c41b28c5a675ce44849b7c6e2f2c7cdb6276d8da183a90"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40362257"
+    }
+  ]
+}
