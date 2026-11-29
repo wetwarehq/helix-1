@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Finely-tuned regulator of DNA repair: FBXW7-185aa may modulate glioblastoma radiosensitization and the tumor immune microenvironment."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41861660%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:22b5e4da1dd2fd33596901c980c6b2fc97f446e90beb3bc2aade01040ed56a75"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41861660"
+    }
+  ],
+  "root": "d70a0027188efb0c38917eb4cd38f54a8d3ef33d87386e7c2e092ded5e071e2d"
+}
