@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Picky ABCG5/G8 and promiscuous ABCG2 - a tale of fatty diets and drug toxicity."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32978801%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:e1d930465431c2a6811d20cebcafbed8ff0246d1f8d0d2cd13d2a755756d4278"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:32978801"
+    }
+  ],
+  "root": "b7aa5d34feca2ed4bbaed946d95fec7f88bc70f2b6ba791af1b2514ecd42038c"
+}
