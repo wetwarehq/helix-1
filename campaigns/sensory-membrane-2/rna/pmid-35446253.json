@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:35446253",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Cryo-EM structure of the human somatostatin receptor 2 complex with its agonist somatostatin delineates the ligand-binding specificity."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35446253%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:f994ac035beba4349898382836abbeb91450117069a980ae3b7c4f0a4ad9548e"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:35446253"
+      }
+    ],
+    "key": "48a14cfd0aaf4a1ca61d76365784a78a",
+    "nonce": "7d383ba6bda205d2f963b79b0dc3d9c6a2b701e47e013024e1d6a6449c6fbc11",
+    "expires": "2026-11-29T08:31:33.405Z"
+  },
+  "status": 200,
+  "root": "080c81c16b999385895a06274ca61b0c934452758eb44d59ef3a380ca4c70deb",
+  "receipt": {
+    "success": true,
+    "transaction": "080c81c16b999385895a06274ca61b0c934452758eb44d59ef3a380ca4c70deb",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9477d1b008f1208d56733e4d49887e56c9878f04184193a889f913e7fd716d26",
+            "id": "pmid:35446253",
+            "root": "080c81c16b999385895a06274ca61b0c934452758eb44d59ef3a380ca4c70deb",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T08:26:42.703Z"
+          },
+          "sig": "TI368pazWOVD9m-oeP8JI-rLW9O_8bMwU_v0mY_JdJIN_jE3C3vCzOWvCzv0El2K8It-UypVG9Unbi95DVgTCg"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:35446253`\nname: `Cryo-EM structure of the human somatostatin receptor 2 complex with its agonist somatostatin delineates the ligand-binding specificity.`\nroot: `080c81c16b999385895a06274ca61b0c934452758eb44d59ef3a380ca4c70deb`\n\n## Facts\n- `pmid:35446253` is named `Cryo-EM structure of the human somatostatin receptor 2 complex with its agonist somatostatin delineates the ligand-binding specificity.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 080c81c16b999385895a06274ca61b0c934452758eb44d59ef3a380ca4c70deb\nlicence: MIT\n"
+}

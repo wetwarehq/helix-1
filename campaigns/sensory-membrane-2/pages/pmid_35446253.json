@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cryo-EM structure of the human somatostatin receptor 2 complex with its agonist somatostatin delineates the ligand-binding specificity."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35446253%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:f994ac035beba4349898382836abbeb91450117069a980ae3b7c4f0a4ad9548e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35446253"
+    }
+  ],
+  "root": "080c81c16b999385895a06274ca61b0c934452758eb44d59ef3a380ca4c70deb"
+}
