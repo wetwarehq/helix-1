@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "T-cell surface antigen CD2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P06729.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:7e5d359ca4938638ba794c626adf50c007bfb8e44e3a6d657827a992bde69b0a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P06729"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "351"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P06729.json",
+        "field": "/sequence/length",
+        "digest": "sha256:04a8708c3a481ced13845a30de522486895de0592222c29326d9139ec2b9df25"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P06729"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P19256"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40181535%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:a160530c189437f4ff462b74dd2e090ee8087695cd9b51f96d522396a53aa867"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P06729",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "HQelcSgj29tR1a_TSZyQNCin-YEzZ4TN_cEbga-OMesrgzdXmaGiVzwK73E6YCz2N-kwgaKlY73xi242EOnCDw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:40181535"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40181535%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:a160530c189437f4ff462b74dd2e090ee8087695cd9b51f96d522396a53aa867"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P06729",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "KKFEdV9EJs1hu6rkJZgRRqpFKth5P8mrKhv0zf3l3RyNaSzvcRp8RSUnVUdv31vIVTU5wJdqGhfvQSTsGcgxDQ"
+        }
+      ]
+    }
+  ],
+  "root": "14ab11b27ced3a7b00d399ab0cca2e526e5fd1929545512f613284cb07aa3bcd"
+}
