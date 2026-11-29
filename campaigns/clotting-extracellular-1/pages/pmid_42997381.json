@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "F7 promotes osteoclast precursor migration and osteoclastic bone resorption."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42997381%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:f5513354f4ba867a5eb78ee5bff666341efc4ffc65b3a1d51349fcbf9bfa3e94"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42997381"
+    }
+  ],
+  "root": "b6dd50e1d7b2d454c38e335975ccde5206bc5c9bbf61a9b9c9d5ec0063f50252"
+}

@@ -1,0 +1,44 @@
+{
+  "page": "pmid:42997381",
+  "root": "b6dd50e1d7b2d454c38e335975ccde5206bc5c9bbf61a9b9c9d5ec0063f50252",
+  "receipt": {
+    "success": true,
+    "transaction": "b6dd50e1d7b2d454c38e335975ccde5206bc5c9bbf61a9b9c9d5ec0063f50252",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "bab0987aca0930d464360d9bdcc602ad3cd2c8c218f97f09155e44aff44506f8",
+            "id": "pmid:42997381",
+            "root": "b6dd50e1d7b2d454c38e335975ccde5206bc5c9bbf61a9b9c9d5ec0063f50252",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T07:20:40.461Z"
+          },
+          "sig": "MO_RFgB7DAKNDhDi4hhQsjz7SK2_5F3ZN3SE7JJ95wYNj_iDqC-hb9_Wy2fAEj5MhNCMu6hqsUILHeRMVZHSDQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "F7 promotes osteoclast precursor migration and osteoclastic bone resorption."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42997381%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:f5513354f4ba867a5eb78ee5bff666341efc4ffc65b3a1d51349fcbf9bfa3e94"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42997381"
+    }
+  ]
+}
