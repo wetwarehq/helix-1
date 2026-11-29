@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "A New Mechanism of Supraventricular Tachycardia: Gene Mutation."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39838659%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:3208f960b52637a5534636dcbb307f72d775a4836e637681cb1a36f5ee82e081"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39838659"
+    }
+  ],
+  "root": "47f5bc70cfa656203ddb0f09f3ef8251587020bcd55cc229b9cfdd1d4ba6c2ad"
+}
