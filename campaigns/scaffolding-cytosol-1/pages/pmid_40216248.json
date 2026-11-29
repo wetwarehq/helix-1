@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "\u03b1-Synuclein interacts directly with AP2 and regulates its binding to synaptic membranes."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40216248%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:5220eea098228e6709bf3edae0ec30c4402ba61e529cacee068a9acb30ad00ad"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40216248"
+    }
+  ],
+  "root": "4ca9f9f3f3347ffd79fd0da8737c61d47230df5a6b0f94e733f49002305f1408"
+}
