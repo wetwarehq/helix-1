@@ -1,0 +1,184 @@
+{
+  "rna": {
+    "id": "uniprot:P07550",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Beta-2 adrenergic receptor"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P07550.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:8f2cfe1f6d7cff51e6877edf767a4382d397b6499393c1485f13ca6a0299f97e"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P07550"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "413"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P07550.json",
+          "field": "/sequence/length",
+          "digest": "sha256:1c49f22f6de9bd15e5e566fa8983be4cfa4709abf0f95edf96dcd3d6249c2649"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P07550"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:P32121"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42538433%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:bfc44265883b4b1f1c28a5794e5f53b36fca6d692cf2c5d4f4dda231060cdda1"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P07550",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "xJPPUkOrY7nkIjm8Cs9VCnKMIdry-og892qrlyYb3fE7kDz6Ni3H2fPQB9bumHlI4vxbP3O_TtF0zWA1X_-uDg"
+          }
+        ]
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:P84996"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42286502%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:2f0c5a6f6a58f51546ed39bf6ab5720358ac72af3cf02c0b87866b473272f6ca"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P07550",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "3mH0dvsnSid0Bw_rBTvlb9yzyMDZX9-g2zKvp9y8en8To07FVHi32w5nbhu-rUSJ7YzSroCIxA02vnKmXV7_BQ"
+          }
+        ]
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:P41595"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42286502%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:2f0c5a6f6a58f51546ed39bf6ab5720358ac72af3cf02c0b87866b473272f6ca"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P07550",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "HyoJ-WWpitR3iw2iR7YjQBFhRS18yzwwNDQ-KgiKEbqNxP0_366i2TrA8a7Yx1zs36mawzMLeyyh0C4zNvddDw"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:42286502"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42286502%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:2f0c5a6f6a58f51546ed39bf6ab5720358ac72af3cf02c0b87866b473272f6ca"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P07550",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "_Zrry63SFktIKJv1EDxLdKmax3mOhXEZ38PElXdlnsmoLz6Q63BbEc5dcD8qye64hm2SyycwzZ2gwrafUqcHBQ"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:42538433"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42538433%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:bfc44265883b4b1f1c28a5794e5f53b36fca6d692cf2c5d4f4dda231060cdda1"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P07550",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "S_k8XluucgVvqRQRu3wOblfVx1UrVXGOuUEIDZlsaiZb55X8eOJHnr5OYDwiZJkPnB4zsB1YVzM97YCCfpfpCQ"
+          }
+        ]
+      }
+    ],
+    "key": "7a1edec87b224454a07bcc75e71d66d3",
+    "nonce": "7e9a2ef4aec2162d1e843a85aae120e84eb05b07a4b1971539ad202bdce2a4c7",
+    "expires": "2026-11-29T03:04:01.621Z"
+  },
+  "status": 200,
+  "root": "703af5c819f80ac1075106369ad7d95fee362e46fa7053a4690e8f140b117aa2",
+  "receipt": {
+    "success": true,
+    "transaction": "703af5c819f80ac1075106369ad7d95fee362e46fa7053a4690e8f140b117aa2",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5b335e01fe58bcce89a5151789923f5a118b9a40b5bd69ae3207cec04215c6e4",
+            "id": "uniprot:P07550",
+            "root": "703af5c819f80ac1075106369ad7d95fee362e46fa7053a4690e8f140b117aa2",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T02:59:03.662Z"
+          },
+          "sig": "KbbHJpw1OUNZA9cAFo69tEaGC8KutFlWe-D2zNzVgKxD_WYOdFjQ_3uYo1w-xRyR8ksr9cTp_zdIEO2MxuFPBg"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:P07550`\nname: `Beta-2 adrenergic receptor`\nroot: `703af5c819f80ac1075106369ad7d95fee362e46fa7053a4690e8f140b117aa2`\n\n## Facts\n- `uniprot:P07550` is named `Beta-2 adrenergic receptor`\n- `uniprot:P07550` has length `413`\n- `uniprot:P07550` binds [`uniprot:P32121`](/wiki/uniprot:P32121)\n- `uniprot:P07550` binds [`uniprot:P84996`](/wiki/uniprot:P84996)\n- `uniprot:P07550` binds [`uniprot:P41595`](/wiki/uniprot:P41595)\n- `uniprot:P07550` cites [`pmid:42286502`](/wiki/pmid:42286502)\n- `uniprot:P07550` cites [`pmid:42538433`](/wiki/pmid:42538433)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 703af5c819f80ac1075106369ad7d95fee362e46fa7053a4690e8f140b117aa2\nlicence: MIT\n"
+}
