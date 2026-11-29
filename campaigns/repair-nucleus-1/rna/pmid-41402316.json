@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:41402316",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Molecular basis of XPF-ERCC1 targeting to SLX4-dependent DNA repair pathways."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41402316%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:a218d4a3d5f3c4c4eff977f608548ce5f0d7244c72f72e97c0506ef7556a7e46"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:41402316"
+      }
+    ],
+    "key": "12edf2af051e4982b21e04d64c125da7",
+    "nonce": "bbf90948fe50c924759a9f4bc64df5669ec2461798ec8ec929d2d0629e51ecef",
+    "expires": "2026-11-29T06:00:31.343Z"
+  },
+  "status": 200,
+  "root": "b4e69c458aba1098a650d22487d7f111579cafed221c826065627efcf5a7e555",
+  "receipt": {
+    "success": true,
+    "transaction": "b4e69c458aba1098a650d22487d7f111579cafed221c826065627efcf5a7e555",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "189c32ba50f5dbddbe50e6f6d15c523b585bb98caf14994b24a81e306b77cf11",
+            "id": "pmid:41402316",
+            "root": "b4e69c458aba1098a650d22487d7f111579cafed221c826065627efcf5a7e555",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:55:32.219Z"
+          },
+          "sig": "x4rXFj-rJBAai6S_ytVZBvPOgFK2JPPELnmj9_wiPtSRK2A3bZFXRP3_RKyCDAzSnfI9Sd181EpyudQzRZKxBw"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:41402316`\nname: `Molecular basis of XPF-ERCC1 targeting to SLX4-dependent DNA repair pathways.`\nroot: `b4e69c458aba1098a650d22487d7f111579cafed221c826065627efcf5a7e555`\n\n## Facts\n- `pmid:41402316` is named `Molecular basis of XPF-ERCC1 targeting to SLX4-dependent DNA repair pathways.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: b4e69c458aba1098a650d22487d7f111579cafed221c826065627efcf5a7e555\nlicence: MIT\n"
+}

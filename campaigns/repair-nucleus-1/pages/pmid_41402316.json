@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Molecular basis of XPF-ERCC1 targeting to SLX4-dependent DNA repair pathways."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41402316%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:a218d4a3d5f3c4c4eff977f608548ce5f0d7244c72f72e97c0506ef7556a7e46"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41402316"
+    }
+  ],
+  "root": "b4e69c458aba1098a650d22487d7f111579cafed221c826065627efcf5a7e555"
+}
