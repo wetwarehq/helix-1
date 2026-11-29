@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Advances in the treatment of relapsed/refractory marginal zone lymphoma."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38333686%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:c447549016d90cbcb5419c8b84b167817b6d9a5fc6b5bf1cf0bc54b15230782e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38333686"
+    }
+  ],
+  "root": "0878c5b0e04c37a9c35d95fd4c4d51f2a596fd4f4c250f7d681d8d50dc4c5eaf"
+}

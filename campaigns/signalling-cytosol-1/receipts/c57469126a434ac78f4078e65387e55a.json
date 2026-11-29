@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38333686",
+  "root": "0878c5b0e04c37a9c35d95fd4c4d51f2a596fd4f4c250f7d681d8d50dc4c5eaf",
+  "receipt": {
+    "success": true,
+    "transaction": "0878c5b0e04c37a9c35d95fd4c4d51f2a596fd4f4c250f7d681d8d50dc4c5eaf",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "138dab7808379bbe343d83efe2b9d4a0335d4909cd9a0313261edf4cf4bf9ec3",
+            "id": "pmid:38333686",
+            "root": "0878c5b0e04c37a9c35d95fd4c4d51f2a596fd4f4c250f7d681d8d50dc4c5eaf",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T04:28:39.068Z"
+          },
+          "sig": "HPuCaEkQ_uNT0ELDXpvREVIDWnP8Vib_IjmObTLXGlpoiNPKV126gk0t21Eq7kCcXbWGE7t7co0oemRHNu8VBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Advances in the treatment of relapsed/refractory marginal zone lymphoma."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38333686%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:c447549016d90cbcb5419c8b84b167817b6d9a5fc6b5bf1cf0bc54b15230782e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38333686"
+    }
+  ]
+}
