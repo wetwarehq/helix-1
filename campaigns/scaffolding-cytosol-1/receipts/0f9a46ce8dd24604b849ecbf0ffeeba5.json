@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q00610",
+  "root": "0fefca4c17747908dcfd0e2ef22f39db840bf9aa5c9e4cdc684a1c1c857c54a5",
+  "receipt": {
+    "success": true,
+    "transaction": "0fefca4c17747908dcfd0e2ef22f39db840bf9aa5c9e4cdc684a1c1c857c54a5",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e01c174c8f158aebfd134b3ec76d91a66089ac070cc4fc60e1380c253a8bf171",
+            "id": "uniprot:Q00610",
+            "root": "0fefca4c17747908dcfd0e2ef22f39db840bf9aa5c9e4cdc684a1c1c857c54a5",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T04:59:57.435Z"
+          },
+          "sig": "rR8HzIBvTL143dW9KGs94qyy09J6cxAzNAoonvI_Ti0jF49wQGXbPNIuePPQlMmZL5qgWFIb5mc6s-GOeuJhBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Clathrin heavy chain 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q00610.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:cf1c79659ae69caa314eb0e7ba7091b2dbf513b8d37ecb65b14e80c07add580e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q00610"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1675"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q00610.json",
+        "field": "/sequence/length",
+        "digest": "sha256:38f13ba4550b60ae975cb2a6efd68b795f4c026ea25b162d316a9d00182cd92d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q00610"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q6P5S7"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39835814%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:1b36e19e6b9a575a693218385037375e057353751ba7786432b177c73ace5344"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q00610",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "3ZCcg3ICmTWz0YQfsPPstcY2ISkQKxwrCjLvXdXnWqwqi0FP-PyUkxPNKyPg2F-rD_2EnoFzeTWD3Y62U1VyCg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:39835814"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39835814%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:1b36e19e6b9a575a693218385037375e057353751ba7786432b177c73ace5344"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q00610",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Vsj-tmsVIj1r84KVwXfYvHg3SkFOJ-Imfd6GBdJmVh7_SGyvNpA0Sn3614vYMj-iMg_TjE5Aow-u0gmv-EVqBg"
+        }
+      ]
+    }
+  ]
+}
