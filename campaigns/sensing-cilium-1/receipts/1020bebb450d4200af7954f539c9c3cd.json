@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:Q9NRR6",
+  "root": "3297c3fec7e4c6a2c7d0c8b4de836a8213e1f21d16e0ec12e66eed8795f16cec",
+  "receipt": {
+    "success": true,
+    "transaction": "3297c3fec7e4c6a2c7d0c8b4de836a8213e1f21d16e0ec12e66eed8795f16cec",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f99fc05381f29897119d111e76a3c818205f20b681947424970337d8c76ba9fb",
+            "id": "uniprot:Q9NRR6",
+            "root": "3297c3fec7e4c6a2c7d0c8b4de836a8213e1f21d16e0ec12e66eed8795f16cec",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T07:41:55.099Z"
+          },
+          "sig": "ZbZYG0h1hsFd03a9Yj91t49Xi3CSuxhfEheloQi9qErB4fa3k8KP10VrCVlPaQSPM34HjAxLlrsLHyG9N3jQDw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Phosphatidylinositol polyphosphate 5-phosphatase type IV"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9NRR6.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:ffb2f4b8bf87c05de9fde5acf984053cce67b233e5dcc3c7cea40cf15cf12c19"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9NRR6"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "644"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9NRR6.json",
+        "field": "/sequence/length",
+        "digest": "sha256:87e50b28705900bb064d1e9df1bd6cf55a7efa01cc16c6cf0703f491a1f13d44"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9NRR6"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q99961"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:43079498%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:e377411143f042cbd186cf9a7882e755de7d8bc24d205c83bb1b14edfeb45c40"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9NRR6",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "qhyS9OcsVqyxf1DEtt2L-OEMuObqi4t4-uxHRy4ux7wyKgVJos6HZbyWs9rsGxbqlTP-EeuWxyBbJVhYwjOWBg"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9Y5X1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:43079498%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:e377411143f042cbd186cf9a7882e755de7d8bc24d205c83bb1b14edfeb45c40"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9NRR6",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "zugkhbRwuGOR_3b1pyFDZscrY2Fi8Ot2_7xtRBsJu_1IHfFjVsqq1snEufGDDwxiy0uOfNtXWPF74lLCkN_QCg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:43079498"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:43079498%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:e377411143f042cbd186cf9a7882e755de7d8bc24d205c83bb1b14edfeb45c40"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9NRR6",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "diCRnQCrWDXNZES575Tpzl7-XFJEFYFWJ0sBdypL-NdMoe5H2jo9M7EpuPIFc_r0Nziu543l-3MTgz0RkykuDg"
+        }
+      ]
+    }
+  ]
+}
