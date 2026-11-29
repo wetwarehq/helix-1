@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9HCU4",
+  "root": "d78dba81ee9b815963f74a50d304de60f85257c0b390380e1698537f4ae453eb",
+  "receipt": {
+    "success": true,
+    "transaction": "d78dba81ee9b815963f74a50d304de60f85257c0b390380e1698537f4ae453eb",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a775e39655e5f064d5562a037936edf86b9c183516ee7f4ba49f897afc6d54be",
+            "id": "uniprot:Q9HCU4",
+            "root": "d78dba81ee9b815963f74a50d304de60f85257c0b390380e1698537f4ae453eb",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:50:00.371Z"
+          },
+          "sig": "9Ncr651TN6rCQKV1bR1utzzlNLgMQCuCk0_PmQV3URlH7TW3cnMnC42G5rB6lRuGciOXQJ4u36qlGpee1urECQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cadherin EGF LAG seven-pass G-type receptor 2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9HCU4.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:42c32d5358536a0bebe3a6f85df31ac009b7ed0dab992be4e3a4be909f0da48b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9HCU4"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "2923"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9HCU4.json",
+        "field": "/sequence/length",
+        "digest": "sha256:4fc02d5fa598200686e7378401008d46866a6916eeff7eea73ea8bc0783d1fab"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9HCU4"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P56704"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42030458%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:c150748d3c936dabf6a609dcfce8bd63064e826c738da98acd19148b096b7979"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9HCU4",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "SHMw6DdKPm2XnYn3IAhaImtBj0xpZrBfoQPVDu3c98aVzZCKLht7AAorwpyUWswZQFLkQ5wFlaW2CfNrWGt3Dw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:42030458"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42030458%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:c150748d3c936dabf6a609dcfce8bd63064e826c738da98acd19148b096b7979"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9HCU4",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "il9hmdeVtpIR7Mh2fvX1Fxa87BwoyN990r6ziasgcZBOckt97AYgH75oOOZEjpmCWt7W2XmESOE7oK_r4To2Bw"
+        }
+      ]
+    }
+  ]
+}
