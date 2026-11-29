@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Methylation of MATCAP by PRMT5 regulates microtubule detyrosination to ensure mitotic fidelity."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41811993%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:ca4422fc767a907b24182282b55179a62170c30f751fad9eb21187126c06f2a1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41811993"
+    }
+  ],
+  "root": "a9385d4b0d26f8670786f79260bc2c0691dd7c268b95084111e2ec898a6bd000"
+}

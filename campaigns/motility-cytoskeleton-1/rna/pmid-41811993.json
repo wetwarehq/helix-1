@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:41811993",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Methylation of MATCAP by PRMT5 regulates microtubule detyrosination to ensure mitotic fidelity."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41811993%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:ca4422fc767a907b24182282b55179a62170c30f751fad9eb21187126c06f2a1"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:41811993"
+      }
+    ],
+    "key": "d508231eabf645c093e4c70e1f4afb27",
+    "nonce": "8b6c8bb0bd9eea8e7406a0f364971ba8a36a046cce9fac69d4cb7db7e9f4bf88",
+    "expires": "2026-11-29T06:32:55.366Z"
+  },
+  "status": 200,
+  "root": "a9385d4b0d26f8670786f79260bc2c0691dd7c268b95084111e2ec898a6bd000",
+  "receipt": {
+    "success": true,
+    "transaction": "a9385d4b0d26f8670786f79260bc2c0691dd7c268b95084111e2ec898a6bd000",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "580301418ff715298d0ed777dc85497687062005f019bcb45e9a28441b14f86e",
+            "id": "pmid:41811993",
+            "root": "a9385d4b0d26f8670786f79260bc2c0691dd7c268b95084111e2ec898a6bd000",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T06:27:57.768Z"
+          },
+          "sig": "FX1VIvNxqgPPk1jetOhNElvbS037nKYT60YffufL4KAC22hRAyaECuBqZrhba-CrnGgIkQvHu0unLQyWIhvpCQ"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:41811993`\nname: `Methylation of MATCAP by PRMT5 regulates microtubule detyrosination to ensure mitotic fidelity.`\nroot: `a9385d4b0d26f8670786f79260bc2c0691dd7c268b95084111e2ec898a6bd000`\n\n## Facts\n- `pmid:41811993` is named `Methylation of MATCAP by PRMT5 regulates microtubule detyrosination to ensure mitotic fidelity.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: a9385d4b0d26f8670786f79260bc2c0691dd7c268b95084111e2ec898a6bd000\nlicence: MIT\n"
+}
