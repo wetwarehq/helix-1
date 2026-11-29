@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41478570",
+  "root": "6497fa529d264066e2893af5eb120e6e0e1754d51d179e2812b4c94f22e9417b",
+  "receipt": {
+    "success": true,
+    "transaction": "6497fa529d264066e2893af5eb120e6e0e1754d51d179e2812b4c94f22e9417b",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d934b4e5a8596bb26e624272fa5d7991f7a126c414ea7894638936792f0e072d",
+            "id": "pmid:41478570",
+            "root": "6497fa529d264066e2893af5eb120e6e0e1754d51d179e2812b4c94f22e9417b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T06:27:39.479Z"
+          },
+          "sig": "jWnz0DH_yPSKv5Toy33AQDmzXJyaWrrLDeueDWLsTBNG7VFyWqJv-YFIrErt17UWemN8gVpA0xrDUKmlKfaRCQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "A revised model of nuclear actin import: Importin 9 competes with cofilin, profilin, and RanGTP for actin binding."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41478570%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:93610b196083005e703c8ab2ac791f1319c0574d1712a1c03e5ceae1cbe2c0d6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41478570"
+    }
+  ]
+}
