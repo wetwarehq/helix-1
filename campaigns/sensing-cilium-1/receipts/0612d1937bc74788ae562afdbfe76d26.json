@@ -1,0 +1,44 @@
+{
+  "page": "pmid:42691060",
+  "root": "5fa4816a516971e3237c1fd9b948f19769e34c41c1925d509acfedc97e30235f",
+  "receipt": {
+    "success": true,
+    "transaction": "5fa4816a516971e3237c1fd9b948f19769e34c41c1925d509acfedc97e30235f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "addbf1ec07e0aed0400f50a9b3fec4ad31bbef8ad6fbed45359f7feccd627f7d",
+            "id": "pmid:42691060",
+            "root": "5fa4816a516971e3237c1fd9b948f19769e34c41c1925d509acfedc97e30235f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T07:43:56.333Z"
+          },
+          "sig": "2uDkosT5K-9kuKhVMgVW1CNKbidRncMaQ6kGgsghtO6xrjQibRSrEou9YDpfrwbhvgsLx9Xny9BKv-gKAQn6DQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Hyperglycemic stress aggravates diabetic retinopathy and nephropathy by promoting cilium disassembly via a deacetylation- and methylation-mediated regulatory mechanism."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42691060%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:07721c5b11dd4d15990ec4ab23da9f86a442b57b01a246b8042c827c90da2536"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42691060"
+    }
+  ]
+}
