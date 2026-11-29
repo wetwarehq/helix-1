@@ -1,0 +1,44 @@
+{
+  "page": "pmid:42271387",
+  "root": "8009e9c1ef668c0fe116ca00a199a1da51f47c2297c511a0868846da2e64f6ba",
+  "receipt": {
+    "success": true,
+    "transaction": "8009e9c1ef668c0fe116ca00a199a1da51f47c2297c511a0868846da2e64f6ba",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b5308dee5d772cb276afd899db4f3146bd01e1184d1f94d76282e4409e2deb9e",
+            "id": "pmid:42271387",
+            "root": "8009e9c1ef668c0fe116ca00a199a1da51f47c2297c511a0868846da2e64f6ba",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T06:28:21.517Z"
+          },
+          "sig": "5qTfcAPmCF1QCKMegoKIJ4YmSz8xUwdHvtXsBU2G27_8b9Ie0u-n1glyKrOaG9oZtXjqHi8VsN6Hi5RH8VSoBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Mechanisms of actin-binding proteins in glycolysis-cytoskeleton coupling."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42271387%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:5554caa12a505af18fcce96b0168e8107045209038a22162197e980f6fa543fb"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42271387"
+    }
+  ]
+}
