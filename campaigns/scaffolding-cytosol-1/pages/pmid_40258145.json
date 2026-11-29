@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Rab32 regulates Golgi structure and cell migration through Protein Kinase A-mediated phosphorylation of Optineurin."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40258145%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:f727fd01c0de4342af7d27b0611767ec3b4eafd72c87fcc9a23e1ac0953ccba2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40258145"
+    }
+  ],
+  "root": "794a31c875f3fa17aff6e18759314513b923a98981b30ba5282cd32ae4983de3"
+}
