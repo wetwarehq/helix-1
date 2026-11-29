@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Glycolytic reprogramming and the EMT drive cervical cancer progression via the NQO1/HIF1\u03b1-SIX1 axis."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42571403%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:57ee3c4a91bc19251cd4c60f32aea7a4e57bd3ed728af0e0211f6ddb4b750c48"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42571403"
+    }
+  ],
+  "root": "98cea22083356dd37d7ebe2b94f6070d1b1a857408c73586c55599128bb4f9a3"
+}
