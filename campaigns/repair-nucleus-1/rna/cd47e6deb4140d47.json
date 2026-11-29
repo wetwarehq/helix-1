@@ -1,0 +1,138 @@
+{
+  "rna": {
+    "id": "uniprot:Q9H9A7",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "RecQ-mediated genome instability protein 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9H9A7.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:1536c32114111da119d0bb056cccf5e9a5b52df9bfbe3af940428be212977c2f"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9H9A7"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "625"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9H9A7.json",
+          "field": "/sequence/length",
+          "digest": "sha256:ad723f42c7aba316d944f19f340ce47d8e0c6fb354d212736ec4782314a6824a"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9H9A7"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:O76064"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41784835%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:d480deb4431b1e4021f17b1d0d7cac0dc8dca1218b14288e086985f64c546a37"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9H9A7",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "8OBHm4BbpwlN20hqct5bCHWZxlifhbjUS5U9WYIuRHe623S8xgvmDcC1hlMfV5KCMO9ywR_4ngMWhoGTJXSIBA"
+          }
+        ]
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:Q8IYW5"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41784835%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:d480deb4431b1e4021f17b1d0d7cac0dc8dca1218b14288e086985f64c546a37"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9H9A7",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "B4h-CWcFf_B7Lew36ddMLyO-gcqyLbdn-vIDxSrL8CUexAD6Js7BtLDcaW4uot0sNNCxvUAH8rOsFYxF03FnDg"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:41784835"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41784835%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:d480deb4431b1e4021f17b1d0d7cac0dc8dca1218b14288e086985f64c546a37"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9H9A7",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "7H0ZVqBS3Nhvl16HxcxReOyGvrbl4BZRmrJdYuaBH96d_0r509392mfiuEvZLIkGxPLnAFqVJSTd_S9qm5fFCg"
+          }
+        ]
+      }
+    ],
+    "key": "e6d9b5b8e59447e089c734511b13cd65",
+    "nonce": "2f93c6caaf598401755b1d6cea25885d8d7949241b85400fb730b444342f93d8",
+    "expires": "2026-11-29T05:58:45.925Z"
+  },
+  "status": 200,
+  "root": "cf0dbfcec9a8e474cf9157918780b83991b625a1628ac4eae8a999ba2e936d57",
+  "receipt": {
+    "success": true,
+    "transaction": "cf0dbfcec9a8e474cf9157918780b83991b625a1628ac4eae8a999ba2e936d57",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "73364b061e44ade5364d64e3a592db86d97a1f10e6e81764b291372f575349bd",
+            "id": "uniprot:Q9H9A7",
+            "root": "cf0dbfcec9a8e474cf9157918780b83991b625a1628ac4eae8a999ba2e936d57",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:53:47.036Z"
+          },
+          "sig": "8qTs8pfYuk274YIcP2vDxMn7fJj5BjeJRexlEjIAKEyQgGgkEct2HBehQ4n1Zyzi1eghcHKz5oRpGaJxz2zfAQ"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:Q9H9A7`\nname: `RecQ-mediated genome instability protein 1`\nroot: `cf0dbfcec9a8e474cf9157918780b83991b625a1628ac4eae8a999ba2e936d57`\n\n## Facts\n- `uniprot:Q9H9A7` is named `RecQ-mediated genome instability protein 1`\n- `uniprot:Q9H9A7` has length `625`\n- `uniprot:Q9H9A7` binds [`uniprot:O76064`](/wiki/uniprot:O76064)\n- `uniprot:Q9H9A7` binds [`uniprot:Q8IYW5`](/wiki/uniprot:Q8IYW5)\n- `uniprot:Q9H9A7` cites [`pmid:41784835`](/wiki/pmid:41784835)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: cf0dbfcec9a8e474cf9157918780b83991b625a1628ac4eae8a999ba2e936d57\nlicence: MIT\n"
+}
