@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Ciliary G-Protein Coupled Receptor Signaling in Polycystic Kidney Disease."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40507782%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:5173035025842f87b7e5a193f04732f6f31c6997eb3fb4810531c08785e2ff49"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40507782"
+    }
+  ],
+  "root": "b102d63ef8f2f9caaa014d9416ebdac695e98cab7e1ecdaa3c34f6a5df91a479"
+}
