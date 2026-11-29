@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:Q06609",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "DNA repair protein RAD51 homolog 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q06609.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:51264b7b6f7acddb073174430ddfa96bbff70048773cded2b9a2aef86a39bb78"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q06609"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "339"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q06609.json",
+          "field": "/sequence/length",
+          "digest": "sha256:fc95ce176603e9e1d1ffee39023b31dd856e00ad030526902604ed2a68a12c4b"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q06609"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "chebi:15422"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41196948%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:f36c545322bb98332f70ccbd669d905064a0347d3a7a9d658f374a06153dd458"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q06609",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "GKQAmnopGXyI6_6LgDkxF95q7cqVHSXqGdB7GTlYLSYip6PhGxI2B4jZL7ugIk7fYT3ID42kvPM29yDTHjqADw"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:41196948"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41196948%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:f36c545322bb98332f70ccbd669d905064a0347d3a7a9d658f374a06153dd458"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q06609",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "_yQI1gLP1ugoUCzcxlL2JKBDfzJTlE3LY64Y7mGI_C5JoFXTXKyFqLkXajAaUxTC_tTRpRxrGtZuyow6j5bdAA"
+          }
+        ]
+      }
+    ],
+    "key": "65f3b1d7117a4e4297defcb9e839234c",
+    "nonce": "111d9bc36b703b0cfdb37ab505986882905fe412fb3a7bc40f970dd4dd5146b7",
+    "expires": "2026-11-29T05:55:27.000Z"
+  },
+  "status": 200,
+  "root": "8dd2dcb6f92b17ea87e94224d69455ad8e81eee66cc139b67cc8c5ae1a98e239",
+  "receipt": {
+    "success": true,
+    "transaction": "8dd2dcb6f92b17ea87e94224d69455ad8e81eee66cc139b67cc8c5ae1a98e239",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9c70dbe47f622f2b9194f166f8bac9e9a020b5bf3dadb36795d5c247edf7276b",
+            "id": "uniprot:Q06609",
+            "root": "8dd2dcb6f92b17ea87e94224d69455ad8e81eee66cc139b67cc8c5ae1a98e239",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:50:27.908Z"
+          },
+          "sig": "RglOCbwRB38ytHfAF-4qA88X_yWwx9pDNwbc0CE9oNCdOqQoSKckvauXtmPAntzIh6XQywHCKlzUuIHIwCrMCA"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:Q06609`\nname: `DNA repair protein RAD51 homolog 1`\nroot: `8dd2dcb6f92b17ea87e94224d69455ad8e81eee66cc139b67cc8c5ae1a98e239`\n\n## Facts\n- `uniprot:Q06609` is named `DNA repair protein RAD51 homolog 1`\n- `uniprot:Q06609` has length `339`\n- `uniprot:Q06609` binds [`chebi:15422`](/wiki/chebi:15422)\n- `uniprot:Q06609` cites [`pmid:41196948`](/wiki/pmid:41196948)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 8dd2dcb6f92b17ea87e94224d69455ad8e81eee66cc139b67cc8c5ae1a98e239\nlicence: MIT\n"
+}
