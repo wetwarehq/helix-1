@@ -1,0 +1,44 @@
+{
+  "page": "pmid:42830315",
+  "root": "c3804416faf1856ae07fdc9673004b10fd9344f2cb656db68ee7675a1bb314b2",
+  "receipt": {
+    "success": true,
+    "transaction": "c3804416faf1856ae07fdc9673004b10fd9344f2cb656db68ee7675a1bb314b2",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "84e70c5c57985c8fdc4a383058ed8795c6d87a18b6421b31c61ee3f4abfe0e15",
+            "id": "pmid:42830315",
+            "root": "c3804416faf1856ae07fdc9673004b10fd9344f2cb656db68ee7675a1bb314b2",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:04:45.379Z"
+          },
+          "sig": "5lYPWVH0-MaSTj7Je6uPITP_pkuruxrX8NqFtfMTppeLVIIVJ84KrXCxP9PWjDo3sp3E0cLPa5gNnZIlcWPeDA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Tuning of AMPA receptor activation by inhibitory auxiliary subunits and epilepsy-associated disease mutations."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42830315%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:7cabdfe10599ded81c5a98db820c9c6e79eb189e90df47c39c96ead4b4b02702"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42830315"
+    }
+  ]
+}

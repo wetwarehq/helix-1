@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Tuning of AMPA receptor activation by inhibitory auxiliary subunits and epilepsy-associated disease mutations."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42830315%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:7cabdfe10599ded81c5a98db820c9c6e79eb189e90df47c39c96ead4b4b02702"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42830315"
+    }
+  ],
+  "root": "c3804416faf1856ae07fdc9673004b10fd9344f2cb656db68ee7675a1bb314b2"
+}
