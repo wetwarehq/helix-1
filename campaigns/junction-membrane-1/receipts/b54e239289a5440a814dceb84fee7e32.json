@@ -1,0 +1,44 @@
+{
+  "page": "pmid:43054077",
+  "root": "5e77cd0b09f50fc6c42e76a88ad268325780b4d098dcc5ca1e44e7c59cae6b5c",
+  "receipt": {
+    "success": true,
+    "transaction": "5e77cd0b09f50fc6c42e76a88ad268325780b4d098dcc5ca1e44e7c59cae6b5c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "805a9f25827953bd08afa098ec39b65d48cdf5d50c168166c3d6ca1e2718e9c9",
+            "id": "pmid:43054077",
+            "root": "5e77cd0b09f50fc6c42e76a88ad268325780b4d098dcc5ca1e44e7c59cae6b5c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T07:54:37.913Z"
+          },
+          "sig": "o9mJ3dqQP99jkQPbH6onsj3KtPdPj-xpf2ZVoELFVWOgKsBd1ZSqyBlT7JP3sUM1xi5W4SC40OPlvxJvdN2KAg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "VRK2 promotes HCC metastasis by enhancing autophagy-mediated degradation of ZO-1."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:43054077%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:6215e33906a2bf14dd88d49c798600de55f59843743ab17a184904c71429154a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:43054077"
+    }
+  ]
+}
