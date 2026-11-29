@@ -115,10 +115,10 @@ class Run:
         if query:
             d = get(f"{EPMC}/search?query={urllib.parse.quote(query)}&format=json&pageSize=1000&resultType=idlist") or {}
             extra = [x["pmid"] for x in d.get("resultList", {}).get("result", []) if x.get("pmid")]
+        pmids += extra
         for kind, a, b in (("references", "referenceList", "reference"), ("citations", "citationList", "citation")):
             d = get(f"{EPMC}/MED/{ex}/{kind}?format=json&pageSize=1000") or {}
             pmids += [x["id"] for x in d.get(a, {}).get(b, []) if x.get("source") == "MED"]
-        pmids += extra
         papers, seen_doi, seen = [], set(), set()
         order = list(dict.fromkeys(pmids))
         core = {}
