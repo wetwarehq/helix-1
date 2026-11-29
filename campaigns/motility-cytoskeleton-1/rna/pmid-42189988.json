@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:42189988",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Genome-wide association mapping and targeted loss of function studies identify &lt;i&gt;Shroom3&lt;/i&gt; as a driver of hyperpolyploidy and ventricular dilation."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42189988%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:24fb7ddf74893c468f337b502363a9c6a61acb466d9cd41e6259aa664d62d1c5"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:42189988"
+      }
+    ],
+    "key": "2bce83b6b84f484ebc5e996f6b19ff9c",
+    "nonce": "b2a51e93097ea097190faa312aafcddfc8ad607c2f75fe1fbf37a992e6f4faf9",
+    "expires": "2026-11-29T06:33:09.967Z"
+  },
+  "status": 200,
+  "root": "16c9b5bd159f9b258838569549e937b14491af300f7cc6d24f8bfbd8b4ec8dd3",
+  "receipt": {
+    "success": true,
+    "transaction": "16c9b5bd159f9b258838569549e937b14491af300f7cc6d24f8bfbd8b4ec8dd3",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2ef9580810dce2781fa961d0647e6c8cf9deea2236c2c18f6c245e402241da5a",
+            "id": "pmid:42189988",
+            "root": "16c9b5bd159f9b258838569549e937b14491af300f7cc6d24f8bfbd8b4ec8dd3",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T06:28:10.737Z"
+          },
+          "sig": "PIalOKMwP5BrJ1bTLZgvouUSGU2Tf4jqLvXjF4-T9l76iVCpnWh3c9_Jabhtz_MJqP3OjDij1lLOAXL0btp8Aw"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:42189988`\nname: `Genome-wide association mapping and targeted loss of function studies identify &lt;i&gt;Shroom3&lt;/i&gt; as a driver of hyperpolyploidy and ventricular dilation.`\nroot: `16c9b5bd159f9b258838569549e937b14491af300f7cc6d24f8bfbd8b4ec8dd3`\n\n## Facts\n- `pmid:42189988` is named `Genome-wide association mapping and targeted loss of function studies identify &lt;i&gt;Shroom3&lt;/i&gt; as a driver of hyperpolyploidy and ventricular dilation.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 16c9b5bd159f9b258838569549e937b14491af300f7cc6d24f8bfbd8b4ec8dd3\nlicence: MIT\n"
+}

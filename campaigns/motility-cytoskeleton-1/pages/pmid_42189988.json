@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Genome-wide association mapping and targeted loss of function studies identify &lt;i&gt;Shroom3&lt;/i&gt; as a driver of hyperpolyploidy and ventricular dilation."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42189988%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:24fb7ddf74893c468f337b502363a9c6a61acb466d9cd41e6259aa664d62d1c5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42189988"
+    }
+  ],
+  "root": "16c9b5bd159f9b258838569549e937b14491af300f7cc6d24f8bfbd8b4ec8dd3"
+}

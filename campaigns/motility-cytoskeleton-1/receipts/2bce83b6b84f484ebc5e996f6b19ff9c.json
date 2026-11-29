@@ -1,0 +1,44 @@
+{
+  "page": "pmid:42189988",
+  "root": "16c9b5bd159f9b258838569549e937b14491af300f7cc6d24f8bfbd8b4ec8dd3",
+  "receipt": {
+    "success": true,
+    "transaction": "16c9b5bd159f9b258838569549e937b14491af300f7cc6d24f8bfbd8b4ec8dd3",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2ef9580810dce2781fa961d0647e6c8cf9deea2236c2c18f6c245e402241da5a",
+            "id": "pmid:42189988",
+            "root": "16c9b5bd159f9b258838569549e937b14491af300f7cc6d24f8bfbd8b4ec8dd3",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T06:28:10.737Z"
+          },
+          "sig": "PIalOKMwP5BrJ1bTLZgvouUSGU2Tf4jqLvXjF4-T9l76iVCpnWh3c9_Jabhtz_MJqP3OjDij1lLOAXL0btp8Aw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Genome-wide association mapping and targeted loss of function studies identify &lt;i&gt;Shroom3&lt;/i&gt; as a driver of hyperpolyploidy and ventricular dilation."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42189988%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:24fb7ddf74893c468f337b502363a9c6a61acb466d9cd41e6259aa664d62d1c5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42189988"
+    }
+  ]
+}
