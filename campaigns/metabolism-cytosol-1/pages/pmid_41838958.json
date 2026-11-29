@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "A Noncanonical RNA-Binding Function of NQO1 Drives Angiogenesis in Esophageal Squamous Cell Carcinoma via Extracellular Vesicle-Mediated AGRN Transfer."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41838958%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:b64c6217e5b3e8067480b8d0bec338dbe26a0672a32ad076aae0dc24f9c750a6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41838958"
+    }
+  ],
+  "root": "f15e8c9776b226ddb19ca550c481a172542dd80d161772acf2d5197304b19cec"
+}
