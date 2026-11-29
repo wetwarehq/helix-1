@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Syntaxin1A in synaptopathies: From molecular mechanisms to therapeutic implications in neurological disorders (Review)."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41993970%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:b9f66b6a37e420be62c7a7fbcd4967218e7c85d030d91df4dd2c91ca67e3361e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41993970"
+    }
+  ],
+  "root": "f2ef9040862c5f71fc94672694d90ce4b3ad2c708be78500db3e85103debfd62"
+}

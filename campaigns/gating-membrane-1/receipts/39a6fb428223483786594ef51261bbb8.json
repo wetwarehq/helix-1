@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41993970",
+  "root": "f2ef9040862c5f71fc94672694d90ce4b3ad2c708be78500db3e85103debfd62",
+  "receipt": {
+    "success": true,
+    "transaction": "f2ef9040862c5f71fc94672694d90ce4b3ad2c708be78500db3e85103debfd62",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9f2f84f75a112273405fcb3e59feb6987fb6d86d0064334ea06d0168575e5d45",
+            "id": "pmid:41993970",
+            "root": "f2ef9040862c5f71fc94672694d90ce4b3ad2c708be78500db3e85103debfd62",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:40:30.738Z"
+          },
+          "sig": "fCp54qQczwzXQmh_eY91tCUPDIu4KNNImZtVupwT8iiWqPlsLaySs543L_3YMcPt4ROg8nG9U6qrTW3pRVv7CQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Syntaxin1A in synaptopathies: From molecular mechanisms to therapeutic implications in neurological disorders (Review)."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41993970%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:b9f66b6a37e420be62c7a7fbcd4967218e7c85d030d91df4dd2c91ca67e3361e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41993970"
+    }
+  ]
+}
