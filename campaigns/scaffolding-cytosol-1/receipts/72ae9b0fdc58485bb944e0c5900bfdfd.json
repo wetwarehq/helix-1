@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q8TDY2",
+  "root": "08458c8b4a0b27eb9ddaa8fd66e83a809ae7218dbbf96021a264fc3cf5f6c82f",
+  "receipt": {
+    "success": true,
+    "transaction": "08458c8b4a0b27eb9ddaa8fd66e83a809ae7218dbbf96021a264fc3cf5f6c82f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "fd564f05d2976ad8e56fc202d4006eea01d75cc4d95f805978d55d08a4e3e002",
+            "id": "uniprot:Q8TDY2",
+            "root": "08458c8b4a0b27eb9ddaa8fd66e83a809ae7218dbbf96021a264fc3cf5f6c82f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:03:31.013Z"
+          },
+          "sig": "Nxq-ozpJa8cLh7fUFp4eObp2XkDvMCyrEetROcWc_ZITQx8P3aFBevP1ZQ7DlFOiQN2utehlHc1hXst8ZL1bDA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "RB1-inducible coiled-coil protein 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8TDY2.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:2e97dbb29495fdbb98264e47647db82280545821462749c4bfbd86586ebe9b2a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8TDY2"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1594"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8TDY2.json",
+        "field": "/sequence/length",
+        "digest": "sha256:8698616a6419549cd9c035d5e250c81c6cefff11ff31c9602bf2ff5aa3e06b7f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8TDY2"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P78371"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39322741%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:aee52d7ca05607224af3d081274d9915ee04386a4f8baf69f0e87a7a85209771"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8TDY2",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "l62r_WC3kCqDu4n21sjgOlr69yewM71w4cLoKzVTzbP8HLEyMvjLxNhxn7pesP2AC27lSh6vcLWP7rEuBHGECg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:39322741"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39322741%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:aee52d7ca05607224af3d081274d9915ee04386a4f8baf69f0e87a7a85209771"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8TDY2",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "lFLJyjZsrg4GTCXQrG5iUvZEi-d185OK2SafZNMk02I8dLaZopFvg2o7zINKDor7rxLkieCce7QYf0G9IDmaBA"
+        }
+      ]
+    }
+  ]
+}
