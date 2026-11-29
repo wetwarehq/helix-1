@@ -1,0 +1,44 @@
+{
+  "page": "pmid:34805157",
+  "root": "53d0255009f68de9e44e8b0efa578c6e8e34de4fad83b47dda26d3c9e6b91816",
+  "receipt": {
+    "success": true,
+    "transaction": "53d0255009f68de9e44e8b0efa578c6e8e34de4fad83b47dda26d3c9e6b91816",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b442a8f7d48fe6cf1f952183ceb7223f8c0ee658aaa8fb32bf2bee36f510a484",
+            "id": "pmid:34805157",
+            "root": "53d0255009f68de9e44e8b0efa578c6e8e34de4fad83b47dda26d3c9e6b91816",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T08:25:41.211Z"
+          },
+          "sig": "qg0Et-9a98dHga-fWxpedT4hvhlWR-Tl0CaaVrRRuoqMVG2o-sAqaeniYa6VYjOdgnD7u3PeAzU23s8yRgAhBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Recent Advances in the Role of Discoidin Domain Receptor Tyrosine Kinase 1 and Discoidin Domain Receptor Tyrosine Kinase 2 in Breast and Ovarian Cancer."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34805157%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:bef7bcc44b453033262127e95379b9aa967b6e1df2f7fd933553d9a57f76e73a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:34805157"
+    }
+  ]
+}
