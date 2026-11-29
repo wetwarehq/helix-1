@@ -1,0 +1,106 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Protein disulfide-isomerase"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P07237.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:fdfe2c51e129890eac3f33570b9d44963ade68f0979af6f1bbc018577857a851"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P07237"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "508"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P07237.json",
+        "field": "/sequence/length",
+        "digest": "sha256:ecac903ea62dc1d5446a88330af0a17ce89c7787e5aaf450113a4a426813e3cc"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P07237"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q96HE7"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41384921%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:f2f530f63631b3c17043f3c07b3c6581fc6c705bc4b79acbd814fc7e4f4b71f5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P07237",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "WdLLwPQBdKAqvb1e13hwmBoeQxrimyN5D81pmXmdQTKTjAh4hzrOzsuhMEPfBu-gheALDN5E3BfS_83HXJetBA"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:O75460"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41384921%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:f2f530f63631b3c17043f3c07b3c6581fc6c705bc4b79acbd814fc7e4f4b71f5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P07237",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Cv1CCzo8UwLgBCYEyLV42d7LqFvSzHZgUi4_8D0z8k1ldEtEGNl0DOHF-OBTMC9YrTOaXFTnPs-qs7n6AJxkDg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41384921"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41384921%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:f2f530f63631b3c17043f3c07b3c6581fc6c705bc4b79acbd814fc7e4f4b71f5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P07237",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "zRklS_2drHJu6yMoPXAavrOY0TQnt4BmGOyo0hS_cTPSzTvzm5YCJjeTPjVYxpQR1UgmYPNL97M0skiiJYJMBw"
+        }
+      ]
+    }
+  ],
+  "root": "6dc0fb91dd1f3886b1f5d9a3fc36f1d027f9b7cb03ca4474613415be1cacc4d9"
+}
