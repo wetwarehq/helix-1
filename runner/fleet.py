@@ -23,6 +23,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 EPMC = "https://www.ebi.ac.uk/europepmc/webservices/rest"
 H = {"Accept": "application/json", "User-Agent": "helix-0-fleet/1"}
+PUSH = os.environ.get("HELIX_PUSH_URL", "origin")
 RECENT = 'OPEN_ACCESS:Y AND PUB_YEAR:[2023 TO 2026] AND SRC:MED AND HAS_FT:Y'
 
 # frontier: function, compartment, the UniProt subcellular-location term a subject must
@@ -201,10 +202,10 @@ def main():
         made = commit_turn(slug, before, a.commits - commits)
         commits += made
         if made:
-            git("push", "-q", "origin", "HEAD:main", check=False)
+            git("push", "-q", PUSH, "HEAD:main", check=False)
         print(f"  {made} commits ({commits} total)", flush=True)
 
-    git("push", "-q", "origin", "HEAD:main", check=False)
+    git("push", "-q", PUSH, "HEAD:main", check=False)
     used = spent(key)
     print(json.dumps({"commits": commits, "spentUSD": used, "hours": round((a.hours * 3600 - (deadline - time.time())) / 3600, 2)}), flush=True)
 
