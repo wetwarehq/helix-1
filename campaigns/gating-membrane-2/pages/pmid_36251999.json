@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Differential interactions of resting, activated, and desensitized states of the \u03b17 nicotinic acetylcholine receptor with lipidic modulators."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36251999%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:7ce5a0cf4694af7b1a8afbf021b47ffcca3d85213f091a17f378a88357fc7305"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36251999"
+    }
+  ],
+  "root": "990eeaa3e35453f4b1adc4a354c0f9c89f16cdd2edb31a33b02caf834833544c"
+}

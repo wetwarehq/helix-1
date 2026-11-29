@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:36251999",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Differential interactions of resting, activated, and desensitized states of the α7 nicotinic acetylcholine receptor with lipidic modulators."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36251999%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:7ce5a0cf4694af7b1a8afbf021b47ffcca3d85213f091a17f378a88357fc7305"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:36251999"
+      }
+    ],
+    "key": "dec819ad06db40b8b9510999a1f162c8",
+    "nonce": "16989bcddd2459a52f06a314ffa9835d85c0afbcead1d7386f09dcb39871d8ed",
+    "expires": "2026-11-29T09:08:42.378Z"
+  },
+  "status": 200,
+  "root": "990eeaa3e35453f4b1adc4a354c0f9c89f16cdd2edb31a33b02caf834833544c",
+  "receipt": {
+    "success": true,
+    "transaction": "990eeaa3e35453f4b1adc4a354c0f9c89f16cdd2edb31a33b02caf834833544c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e483b8de7192ee838364a1af9df0feba473969d34fa1d49a346139101ea8022e",
+            "id": "pmid:36251999",
+            "root": "990eeaa3e35453f4b1adc4a354c0f9c89f16cdd2edb31a33b02caf834833544c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T09:03:49.263Z"
+          },
+          "sig": "tf87lKXVsD44slbxJV0yzBxJJh5NAlEjmW35t7RrHQzlXCmVYdvtQ7EnozatLs8A3IunF1Yuaslav5FgbrIMAw"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:36251999`\nname: `Differential interactions of resting, activated, and desensitized states of the α7 nicotinic acetylcholine receptor with lipidic modulators.`\nroot: `990eeaa3e35453f4b1adc4a354c0f9c89f16cdd2edb31a33b02caf834833544c`\n\n## Facts\n- `pmid:36251999` is named `Differential interactions of resting, activated, and desensitized states of the α7 nicotinic acetylcholine receptor with lipidic modulators.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 990eeaa3e35453f4b1adc4a354c0f9c89f16cdd2edb31a33b02caf834833544c\nlicence: MIT\n"
+}
