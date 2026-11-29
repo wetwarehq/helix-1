@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37373284",
+  "root": "0ba92ac8142ec48c752522338329bda9b7251a6b2fc3c4126c5c836fa2979b87",
+  "receipt": {
+    "success": true,
+    "transaction": "0ba92ac8142ec48c752522338329bda9b7251a6b2fc3c4126c5c836fa2979b87",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "99b801bc92003deb5798e0f22179108975dc5af59e6876e8e6422570c5d8eba8",
+            "id": "pmid:37373284",
+            "root": "0ba92ac8142ec48c752522338329bda9b7251a6b2fc3c4126c5c836fa2979b87",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:09:03.304Z"
+          },
+          "sig": "WwoIIVxj0acuqBtFP-rtjeDwhQ92EJzRF1ccjojlpREQso29O2I4g_KTcLFAIFGRbfvLRe1NreapbzP4bIieAw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Biophysical Characterization of the Binding Mechanism between the MATH Domain of SPOP and Its Physiological Partners."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37373284%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:eb401d12b3a8cf2bd18e7b5a733aa442870e4b446e40b38d6765ca97f34552f6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37373284"
+    }
+  ]
+}
