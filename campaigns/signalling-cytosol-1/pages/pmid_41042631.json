@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Pirtobrutinib in the treatment of chronic lymphocytic leukemia or small lymphocytic lymphoma."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41042631%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:07fae078148bb97bbb1ab589c9574bf7e4dcc855051ee47ef624bb9f071c756b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41042631"
+    }
+  ],
+  "root": "893cf2af1881aa4efd4749077ecc5183ebd323531e65eeeb657c94dad0931f76"
+}
