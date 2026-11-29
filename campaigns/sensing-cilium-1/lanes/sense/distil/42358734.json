@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "DLG1",
+    "partner_kind": "protein",
+    "partner": "ZDHHC5",
+    "sentence": "Our results demonstrated that GFP-DLG1 binds physically and specifically to FLAG-ZDHHC5 ( Figure 2A ), whereas no interaction with MYC-UNC119B was detected in this assay ( Figure 2B )."
+  },
+  {
+    "receptor_gene": "DLG1",
+    "partner_kind": "protein",
+    "partner": "STXBP1",
+    "sentence": "In addition, the IP assays confirmed binding of GFP-DLG1 to two other candidates from our DLG1-BioID2 screen: STXBP1 ( Figure 2B ) and SCAMP3 ( Supplementary Figure S1 )."
+  },
+  {
+    "receptor_gene": "DLG1",
+    "partner_kind": "protein",
+    "partner": "SCAMP3",
+    "sentence": "In addition, the IP assays confirmed binding of GFP-DLG1 to two other candidates from our DLG1-BioID2 screen: STXBP1 ( Figure 2B ) and SCAMP3 ( Supplementary Figure S1 )."
+  },
+  {
+    "receptor_gene": "KIF13B",
+    "partner_kind": "protein",
+    "partner": "SCAMP3",
+    "sentence": "In support of the latter result, SCAMP3 also interacted with GFP-KIF13B ( Supplementary Figure S1 ), a well-described direct interactor of DLG1 and DLG4 ( Asaba et al., 2003 ; Zhu et al., 2016 )."
+  }
+]

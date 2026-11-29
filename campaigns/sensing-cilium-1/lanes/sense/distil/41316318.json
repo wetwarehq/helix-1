@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "TULP3",
+    "partner_kind": "protein",
+    "partner": "ACE2",
+    "sentence": "We show that ACE2 and TULP3 physically associate, and that TULP3 depletion not only removes ACE2 from the ciliary axoneme but also impairs SARS-CoV-2 pseudovirus entry."
+  }
+]

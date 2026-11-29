@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "PTCH1",
+    "partner_kind": "protein",
+    "partner": "SHH",
+    "sentence": "Its canonical pathway begins with Shh, a morphogen that binds to and inactivates its primary receptors, Patched1 (Ptch1) and Patched2 (Ptch2)."
+  },
+  {
+    "receptor_gene": "PTCH2",
+    "partner_kind": "protein",
+    "partner": "SHH",
+    "sentence": "Its canonical pathway begins with Shh, a morphogen that binds to and inactivates its primary receptors, Patched1 (Ptch1) and Patched2 (Ptch2)."
+  }
+]

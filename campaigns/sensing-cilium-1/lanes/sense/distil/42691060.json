@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "HDAC6",
+    "partner_kind": "protein",
+    "partner": "PRMT1",
+    "sentence": "To further validate these findings, we performed GST pull-down assays using recombinant GST-HDAC6 and Flag-PRMT1 proteins, which confirmed the direct interaction between HDAC6 and PRMT1 in vitro ( Fig 3I )."
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "KATNIP",
+    "partner_kind": "protein",
+    "partner": "IFT88",
+    "sentence": "Together, these data demonstrate that JBTS-26 directly binds OSM-5/IFT88, suggesting a mechanism by which JBTS-26 modulates kinesin-II\u2019s association with IFT particles."
+  },
+  {
+    "receptor_gene": "KATNIP",
+    "partner_kind": "protein",
+    "partner": "CFAP20",
+    "sentence": "To further test the potential JBTS-26-CFAP-20 interaction, we performed an in vitro pull-down assay that indicated a direct interaction between JBTS-26 and CFAP-20 (SI Appendix, Fig. S6 A), and used fluorescence lifetime imaging microscopy (FLIM) to examine this interaction in live C. elegans sensory cilia."
+  }
+]

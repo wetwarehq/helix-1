@@ -1,0 +1,38 @@
+[
+  {
+    "receptor_gene": "RAB8A",
+    "partner_kind": "protein",
+    "partner": "ADRB2",
+    "sentence": "We observed that Rab8-TN, but not Rab8-QL, specifically pulled down exogenously expressed ADRB2, DRD2, GPR88, NPY2R, and NMUR1 ( Fig. 2 , B \u2013 F )."
+  },
+  {
+    "receptor_gene": "RAB8A",
+    "partner_kind": "protein",
+    "partner": "DRD2",
+    "sentence": "We observed that Rab8-TN, but not Rab8-QL, specifically pulled down exogenously expressed ADRB2, DRD2, GPR88, NPY2R, and NMUR1 ( Fig. 2 , B \u2013 F )."
+  },
+  {
+    "receptor_gene": "RAB8A",
+    "partner_kind": "protein",
+    "partner": "GPR88",
+    "sentence": "We observed that Rab8-TN, but not Rab8-QL, specifically pulled down exogenously expressed ADRB2, DRD2, GPR88, NPY2R, and NMUR1 ( Fig. 2 , B \u2013 F )."
+  },
+  {
+    "receptor_gene": "RAB8A",
+    "partner_kind": "protein",
+    "partner": "NPY2R",
+    "sentence": "We observed that Rab8-TN, but not Rab8-QL, specifically pulled down exogenously expressed ADRB2, DRD2, GPR88, NPY2R, and NMUR1 ( Fig. 2 , B \u2013 F )."
+  },
+  {
+    "receptor_gene": "RAB8A",
+    "partner_kind": "protein",
+    "partner": "NMUR1",
+    "sentence": "We observed that Rab8-TN, but not Rab8-QL, specifically pulled down exogenously expressed ADRB2, DRD2, GPR88, NPY2R, and NMUR1 ( Fig. 2 , B \u2013 F )."
+  },
+  {
+    "receptor_gene": "TNPO1",
+    "partner_kind": "protein",
+    "partner": "DRD2",
+    "sentence": "Consistent with the first method, GST-TNPO1 pulled down RP2 (positive control) ( 15 ), DRD2, GPR88, NPY2R, and NMUR1, but only in the presence of His-tagged Rab8-TN ( Fig. 2 , G \u2013 I )."
+  }
+]

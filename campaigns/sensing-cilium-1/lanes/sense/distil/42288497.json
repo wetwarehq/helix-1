@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "CCP110",
+    "partner_kind": "protein",
+    "partner": "EHD1",
+    "sentence": "Further biochemical characterization showed an endogenous interaction between EHD1 and CP110 in 293T cells (Fig. 6f)."
+  },
+  {
+    "receptor_gene": "CEP97",
+    "partner_kind": "protein",
+    "partner": "EHD1",
+    "sentence": "Immunoblot analysis of co-immunoprecipitation studies confirmed GFP-CP110 and GFP-CEP97 can interact with HA-tagged EHD1, whereas other ciliogenesis membrane trafficking regulators tested showed weak or negligible interaction with the MC cap proteins (Fig. 6c, d)."
+  }
+]

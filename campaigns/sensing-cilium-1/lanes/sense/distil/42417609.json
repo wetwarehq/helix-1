@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "CCDC108",
+    "partner_kind": "protein",
+    "partner": "MYCBPAP",
+    "sentence": "GST pull-down experiments with purified recombinant proteins from Escherichia coli lysates further confirmed direct interactions among the three C2a proteins ( Figure 3F\u2013H )."
+  },
+  {
+    "receptor_gene": "CCDC108",
+    "partner_kind": "protein",
+    "partner": "CFAP70",
+    "sentence": "GST pull-down experiments with purified recombinant proteins from Escherichia coli lysates further confirmed direct interactions among the three C2a proteins ( Figure 3F\u2013H )."
+  },
+  {
+    "receptor_gene": "MYCBPAP",
+    "partner_kind": "protein",
+    "partner": "CFAP70",
+    "sentence": "GST pull-down experiments with purified recombinant proteins from Escherichia coli lysates further confirmed direct interactions among the three C2a proteins ( Figure 3F\u2013H )."
+  }
+]

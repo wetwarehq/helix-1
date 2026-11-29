@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "PKD2",
+    "partner_kind": "chemical",
+    "partner": "cholesterol",
+    "sentence": "Interaction of PC2 with cholesterol was confirmed in the PC2 WT but not in PC2 L517R (Figs 2A and S3A), demonstrating that Leu517 of PC2 is related to cholesterol binding."
+  },
+  {
+    "receptor_gene": "PKD2",
+    "partner_kind": "protein",
+    "partner": "TULP3",
+    "sentence": "PC2 W414G (mouse PC2 W412G) was able to interact with Tulp3, as well as WT PC2 and PC2 L517R (mouse PC2 L515R) (Figs 4A and S6A)."
+  }
+]

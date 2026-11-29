@@ -1,0 +1,32 @@
+{
+  "rna": {
+    "id": "pmid:41316318",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Primary cilium and TULP3-dependent ciliary targeting of ACE2 in SARS-CoV-2 tropism."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41316318%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:11fe5e4e67f429a7986ab305b088b61a832fe9dee85dca60434aab64d2dd2731"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:41316318"
+      }
+    ],
+    "key": "838af211f07a4727a092eccd975a8160",
+    "nonce": "6e5c0f05123d688588c1978f3ec269293e7fd0da7c75d7e59890b07013dd21e4",
+    "expires": "2026-11-29T07:48:00.543Z"
+  },
+  "status": 503,
+  "root": null,
+  "receipt": null,
+  "body": "{\"code\":\"unavailable\",\"id\":\"pmid:41316318\"}"
+}

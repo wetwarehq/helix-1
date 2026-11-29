@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "PKD1",
+    "partner_kind": "protein",
+    "partner": "PKD2",
+    "sentence": "PC1, an atypical GPCR, and PC2, a TRP channel, form a functional complex within primary cilia, where they regulate calcium influx and mechanosensory signaling."
+  },
+  {
+    "receptor_gene": "PKD2",
+    "partner_kind": "protein",
+    "partner": "PKD1",
+    "sentence": "PC1, an atypical GPCR, and PC2, a TRP channel, form a functional complex within primary cilia, where they regulate calcium influx and mechanosensory signaling."
+  },
+  {
+    "receptor_gene": "SSTR3",
+    "partner_kind": "protein",
+    "partner": "SST",
+    "sentence": "Somatostatin binds to and activates five different GPCRs, SSTR1-5."
+  }
+]

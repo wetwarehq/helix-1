@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "AKAP2",
+    "partner_kind": "protein",
+    "partner": "KIF11",
+    "sentence": "Consistent with the proteomic data, AKAP2 was found to bind several kinesin motor proteins, including KIF11, KIF5B, and KIF2A, along with IFT172, a key component of the intra-flagellar transport subcomplex IFT-B essential for ciliary assembly and cargo transport (Fig. 1 C)."
+  },
+  {
+    "receptor_gene": "AKAP2",
+    "partner_kind": "protein",
+    "partner": "KIF5B",
+    "sentence": "Consistent with the proteomic data, AKAP2 was found to bind several kinesin motor proteins, including KIF11, KIF5B, and KIF2A, along with IFT172, a key component of the intra-flagellar transport subcomplex IFT-B essential for ciliary assembly and cargo transport (Fig. 1 C)."
+  },
+  {
+    "receptor_gene": "AKAP2",
+    "partner_kind": "protein",
+    "partner": "KIF2A",
+    "sentence": "Consistent with the proteomic data, AKAP2 was found to bind several kinesin motor proteins, including KIF11, KIF5B, and KIF2A, along with IFT172, a key component of the intra-flagellar transport subcomplex IFT-B essential for ciliary assembly and cargo transport (Fig. 1 C)."
+  },
+  {
+    "receptor_gene": "AKAP2",
+    "partner_kind": "protein",
+    "partner": "IFT172",
+    "sentence": "Consistent with the proteomic data, AKAP2 was found to bind several kinesin motor proteins, including KIF11, KIF5B, and KIF2A, along with IFT172, a key component of the intra-flagellar transport subcomplex IFT-B essential for ciliary assembly and cargo transport (Fig. 1 C)."
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "SMO",
+    "partner_kind": "chemical",
+    "partner": "cholesterol",
+    "sentence": "SMO binds cholesterol directly through its extracellular cysteine-rich domain, and this binding is sufficient to stabilize an active conformation and initiate downstream signaling."
+  },
+  {
+    "receptor_gene": "SMO",
+    "partner_kind": "protein",
+    "partner": "PRKACA",
+    "sentence": "SMO directly binds and inhibits the catalytic subunit of PKA, thereby reducing local PKA activity and promoting Hh signal transduction."
+  },
+  {
+    "receptor_gene": "GPR161",
+    "partner_kind": "protein",
+    "partner": "PRKAR1A",
+    "sentence": "Conversely, GPR161 binds the regulatory subunit of PKA through a hydrophobic motif in its C-terminal tail, suppressing GLI-mediated transcription in the absence of Hh ligands."
+  }
+]

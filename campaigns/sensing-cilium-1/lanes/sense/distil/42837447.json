@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "DNAAF19",
+    "partner_kind": "protein",
+    "partner": "RUVBL2",
+    "sentence": "Meanwhile, hDNAAF19 L178 and L182 engage a hydrophobic pocket formed by V389, I393, V423, K427, and Y430 of hRUVBL2 ( Fig. 6 )."
+  },
+  {
+    "receptor_gene": "DPCD",
+    "partner_kind": "protein",
+    "partner": "RUVBL2",
+    "sentence": "The structure showed that the linker between the CS and DPCD domains and the loop between \u03b24 and \u03b25 of hDPCD mainly interacts with the external DII domain of hRUVBL2 ( Fig. 7 B )."
+  },
+  {
+    "receptor_gene": "RUVBL1",
+    "partner_kind": "chemical",
+    "partner": "ADP",
+    "sentence": "ADP molecules are present in all six subunits within hRUVBL1 and hRUVBL2 within hDNAAF19\u2013RUVBL1/2, with less occupancies in the subunits A and D of hRUVBL2 ( SI Appendix , Fig. S7 A and E )."
+  },
+  {
+    "receptor_gene": "RUVBL2",
+    "partner_kind": "chemical",
+    "partner": "ADP",
+    "sentence": "ADP molecules are present in all six subunits within hRUVBL1 and hRUVBL2 within hDNAAF19\u2013RUVBL1/2, with less occupancies in the subunits A and D of hRUVBL2 ( SI Appendix , Fig. S7 A and E )."
+  }
+]

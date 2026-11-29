@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "CKAP2L",
+    "partner_kind": "protein",
+    "partner": "TUBB",
+    "sentence": "While GFP was exclusively in the supernatant, GFP-CKAP2L was found primarily in the pellet fraction (Figure 3A), indicating that CKAP2L binds to polymerized microtubules."
+  }
+]

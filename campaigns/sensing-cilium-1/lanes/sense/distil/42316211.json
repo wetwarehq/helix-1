@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "BBS4",
+    "partner_kind": "protein",
+    "partner": "BBS1",
+    "sentence": "The WT, R160Q and E224K variants supported pre-BBSome/BBSome complex formation, with BBS4 efficiently binding BBS8, BBS1, BBS5 and substantial amounts of the core BBSome components (Fig. 4 D-E)."
+  },
+  {
+    "receptor_gene": "BBS4",
+    "partner_kind": "protein",
+    "partner": "TTC8",
+    "sentence": "The WT, R160Q and E224K variants supported pre-BBSome/BBSome complex formation, with BBS4 efficiently binding BBS8, BBS1, BBS5 and substantial amounts of the core BBSome components (Fig. 4 D-E)."
+  },
+  {
+    "receptor_gene": "BBS4",
+    "partner_kind": "protein",
+    "partner": "BBS5",
+    "sentence": "The WT, R160Q and E224K variants supported pre-BBSome/BBSome complex formation, with BBS4 efficiently binding BBS8, BBS1, BBS5 and substantial amounts of the core BBSome components (Fig. 4 D-E)."
+  }
+]

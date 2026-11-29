@@ -1,0 +1,32 @@
+{
+  "rna": {
+    "id": "pmid:42764307",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "CFAP100 forms phase-separated condensates required for ciliary transition zone assembly."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42764307%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:f0a77305f7200191f14bf8c4afa4cad9fbeb776780e5612cd178a32d97f5781c"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:42764307"
+      }
+    ],
+    "key": "83ee4c948f6a475a81ddb7099a570481",
+    "nonce": "9fc6679f5d5f8a506f36ba4e0aff4c14d55b993b3dd37ce5382107aae5f03af6",
+    "expires": "2026-11-29T07:48:59.539Z"
+  },
+  "status": 503,
+  "root": null,
+  "receipt": null,
+  "body": "{\"code\":\"unavailable\",\"id\":\"pmid:42764307\"}"
+}

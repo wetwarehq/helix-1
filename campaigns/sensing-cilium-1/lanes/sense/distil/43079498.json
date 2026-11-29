@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "INPP5E",
+    "partner_kind": "protein",
+    "partner": "YWHAZ",
+    "sentence": "Hence, S85 but not S99 is essential for INPP5E binding to 14-3-3\u03b6."
+  },
+  {
+    "receptor_gene": "INPP5E",
+    "partner_kind": "protein",
+    "partner": "SH3GL1",
+    "sentence": "INPP5E tyrosine phosphorylation did not affect its enzyme activity but was associated with stronger binding to SH3GL1, an endocytic regulator, and SNX9, a phosphoinositide-binding protein involved, like INPP5E, in growth factor-induced ciliary ectovesicle release."
+  },
+  {
+    "receptor_gene": "INPP5E",
+    "partner_kind": "protein",
+    "partner": "SNX9",
+    "sentence": "INPP5E tyrosine phosphorylation did not affect its enzyme activity but was associated with stronger binding to SH3GL1, an endocytic regulator, and SNX9, a phosphoinositide-binding protein involved, like INPP5E, in growth factor-induced ciliary ectovesicle release."
+  }
+]

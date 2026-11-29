@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "CEP76",
+    "partner_kind": "protein",
+    "partner": "CCP110",
+    "sentence": "Immunoblotting with anti-CCP110 and anti-LUZP1 in IP lysates detected both co-IP partners in CEP76-transfected samples but not in negative controls, indicating a direct physical interaction with a CEP76 complex."
+  },
+  {
+    "receptor_gene": "CEP76",
+    "partner_kind": "protein",
+    "partner": "LUZP1",
+    "sentence": "Immunoblotting with anti-CCP110 and anti-LUZP1 in IP lysates detected both co-IP partners in CEP76-transfected samples but not in negative controls, indicating a direct physical interaction with a CEP76 complex."
+  }
+]

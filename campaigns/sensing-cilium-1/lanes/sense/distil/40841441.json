@@ -1,0 +1,32 @@
+[
+  {
+    "receptor_gene": "KIF7",
+    "partner_kind": "protein",
+    "partner": "DYRK3",
+    "sentence": "KIF7 co-precipitated with FLAG-DYRK3-WT, and this interaction was not affected by GSK treatment (Fig. S5G )."
+  },
+  {
+    "receptor_gene": "DYRK3",
+    "partner_kind": "protein",
+    "partner": "KIF7",
+    "sentence": "FLAG and streptavidin pulldowns from cells expressing FLAG-BirA*-DYRK3-WT and FLAG-BirA*-DYRK3-KD confirmed physical and proximity interactions of DYRK3 with KIF7, PCM1, CEP131 and CCDC138, but not with gamma-tubulin (Fig. 1H , Fig. S1E ."
+  },
+  {
+    "receptor_gene": "DYRK3",
+    "partner_kind": "protein",
+    "partner": "PCM1",
+    "sentence": "FLAG and streptavidin pulldowns from cells expressing FLAG-BirA*-DYRK3-WT and FLAG-BirA*-DYRK3-KD confirmed physical and proximity interactions of DYRK3 with KIF7, PCM1, CEP131 and CCDC138, but not with gamma-tubulin (Fig. 1H , Fig. S1E ."
+  },
+  {
+    "receptor_gene": "DYRK3",
+    "partner_kind": "protein",
+    "partner": "CEP131",
+    "sentence": "FLAG and streptavidin pulldowns from cells expressing FLAG-BirA*-DYRK3-WT and FLAG-BirA*-DYRK3-KD confirmed physical and proximity interactions of DYRK3 with KIF7, PCM1, CEP131 and CCDC138, but not with gamma-tubulin (Fig. 1H , Fig. S1E ."
+  },
+  {
+    "receptor_gene": "DYRK3",
+    "partner_kind": "protein",
+    "partner": "CCDC138",
+    "sentence": "FLAG and streptavidin pulldowns from cells expressing FLAG-BirA*-DYRK3-WT and FLAG-BirA*-DYRK3-KD confirmed physical and proximity interactions of DYRK3 with KIF7, PCM1, CEP131 and CCDC138, but not with gamma-tubulin (Fig. 1H , Fig. S1E ."
+  }
+]

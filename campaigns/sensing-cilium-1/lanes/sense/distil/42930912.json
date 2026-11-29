@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "DZIP1",
+    "partner_kind": "protein",
+    "partner": "BRD10",
+    "sentence": "Using an unbiased yeast two-hybrid screen of a human heart cDNA library, we identified BRD10, a previously uncharacterized bromodomain-containing protein, as a DZIP1-interacting partner."
+  }
+]

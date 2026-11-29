@@ -1,0 +1,32 @@
+{
+  "rna": {
+    "id": "pmid:40841441",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Kinase activity of DYRK family members is required for regulating primary cilium length, stability and morphology."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40841441%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:ac26e72efe75cf05717bef91a9fbd53a917db9159db984b9369fe3510812f3de"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:40841441"
+      }
+    ],
+    "key": "6ad3eb45fb6a4930931d6c2878012243",
+    "nonce": "a49b36995438c1a48b3aae29b98fe132c524a34b281078ea6101f1bad506df39",
+    "expires": "2026-11-29T07:47:49.552Z"
+  },
+  "status": 503,
+  "root": null,
+  "receipt": null,
+  "body": "{\"code\":\"unavailable\",\"id\":\"pmid:40841441\"}"
+}

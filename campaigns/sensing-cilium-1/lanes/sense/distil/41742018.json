@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "KIF13B",
+    "partner_kind": "protein",
+    "partner": "PDCD6IP",
+    "sentence": "Using a similar approach we also found that GFP-\u0394motor KIF13B binds physically to exogenously expressed DsRed-ALIX whereas a KIF13B truncation comprising the motor + FHA domain fused to GFP at its C-terminus does not (Fig. 3 b, c)."
+  },
+  {
+    "receptor_gene": "KIF13B",
+    "partner_kind": "protein",
+    "partner": "ITCH",
+    "sentence": "Taken together, our results indicate that KIF13B physically binds to ITCH, which localizes to the ciliary base in a KIF13B-dependent manner."
+  }
+]

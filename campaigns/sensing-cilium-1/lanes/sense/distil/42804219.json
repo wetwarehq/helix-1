@@ -1,0 +1,38 @@
+[
+  {
+    "receptor_gene": "SMO",
+    "partner_kind": "chemical",
+    "partner": "phosphatidylinositol 4-phosphate",
+    "sentence": "PI4P promotes Smo activation and ensures its localization within cilia by directly binding to the Smo C-terminus [ 70 ]."
+  },
+  {
+    "receptor_gene": "SMO",
+    "partner_kind": "chemical",
+    "partner": "cholesterol",
+    "sentence": "Except for PI4P, cholesterol is a key regulatory lipid in the Hh pathway that can directly bind to and activate Smo (Figure 2 ) [ 73 , 74 , 75 ]."
+  },
+  {
+    "receptor_gene": "PKD2",
+    "partner_kind": "chemical",
+    "partner": "cholesterol",
+    "sentence": "Meanwhile, cholesterol directly binds polycystin-2 (PC2), an interaction that is essential for the stable enrichment of PC2 in the primary ciliary membrane."
+  },
+  {
+    "receptor_gene": "PKD2",
+    "partner_kind": "chemical",
+    "partner": "7\u03b2,27-dihydroxycholesterol",
+    "sentence": "Moreover, the ciliary oxysterol 7\u03b2,27-dihydroxycholesterol (7\u03b2,27-DHC) acts as a key regulator of the polycystin ion channel complex, through binding to a cytoplasmic pocket formed by E208 and R581 on PC-2 to gate the channel."
+  },
+  {
+    "receptor_gene": "TULP3",
+    "partner_kind": "chemical",
+    "partner": "phosphatidylinositol 4,5-bisphosphate",
+    "sentence": "TULP3 binds to PI(4,5)P 2 via its C-terminal TUBBY domain, and this interaction enhances the affinity of TULP3 for the ciliary membrane and facilitates the transport of membrane protein cargo into the cilium [ 116 , 117 , 118 , 119 ]."
+  },
+  {
+    "receptor_gene": "PTCH1",
+    "partner_kind": "chemical",
+    "partner": "cholesterol",
+    "sentence": "PTCH1, an inhibitor of Smo, exerts its function by binding cholesterol and reducing cholesterol levels on the membrane."
+  }
+]

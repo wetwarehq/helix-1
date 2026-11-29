@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "KRAS",
+    "partner_kind": "protein",
+    "partner": "PDE6D",
+    "sentence": "The BRETtop value of K-Ras-SI with PDE6D was significantly increased as compared to the wild-type (Fig. 5A) and effectively insensitive to S181-mutations in K-Ras-SI, which in the wild-type context significantly reduce the affinity to PDE6D [ 14 ] (Fig. S5A)."
+  }
+]

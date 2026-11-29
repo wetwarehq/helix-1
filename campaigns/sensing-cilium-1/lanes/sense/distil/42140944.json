@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "TBC1D19",
+    "partner_kind": "protein",
+    "partner": "ARL13B",
+    "sentence": "Interestingly, ARL13B co-immunoprecipitated with GFP-TBC1D19, suggesting that these proteins can interact (Fig. 7b)."
+  },
+  {
+    "receptor_gene": "TBC1D19",
+    "partner_kind": "protein",
+    "partner": "KIAA1841",
+    "sentence": "We also confirmed these interactions through co-immunoprecipitation with GFP-TBC1D19 and immuno-blotting and found that KIAA1841/SANBR was indeed a stable member of this complex (Fig. 1b and S1a)."
+  }
+]
