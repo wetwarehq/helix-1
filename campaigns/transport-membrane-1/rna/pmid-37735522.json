@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:37735522",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "W546 stacking disruption traps the human porphyrin transporter ABCB6 in an outward-facing transient state."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37735522%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:64fff6f3def1194d8ae9a5f1b323be89670b2f60a54a84b311ee534401044cf8"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:37735522"
+      }
+    ],
+    "key": "4f54f17ade2749b3b3d7f368013cf2f8",
+    "nonce": "492a7af3ea19cf21db329660f756432ef454d0c12b7584574a648cd0921354d4",
+    "expires": "2026-11-29T03:27:16.375Z"
+  },
+  "status": 200,
+  "root": "53d5dd335169e100df9b07ec6f55d3224c4123197156689d286130946a3c0d4c",
+  "receipt": {
+    "success": true,
+    "transaction": "53d5dd335169e100df9b07ec6f55d3224c4123197156689d286130946a3c0d4c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f6be668153b98238f598c3b8efff076c05044b9bf3c3f0977157240648278a92",
+            "id": "pmid:37735522",
+            "root": "53d5dd335169e100df9b07ec6f55d3224c4123197156689d286130946a3c0d4c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:22:17.092Z"
+          },
+          "sig": "8PdJmuVbptZkOV1aiRHRuNmKizagcR6_rL-FoU1jIMzfCsgTkK6BuzgmSgqw7Qbscm0YiQnDiNXyf9IhNNxyDw"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:37735522`\nname: `W546 stacking disruption traps the human porphyrin transporter ABCB6 in an outward-facing transient state.`\nroot: `53d5dd335169e100df9b07ec6f55d3224c4123197156689d286130946a3c0d4c`\n\n## Facts\n- `pmid:37735522` is named `W546 stacking disruption traps the human porphyrin transporter ABCB6 in an outward-facing transient state.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 53d5dd335169e100df9b07ec6f55d3224c4123197156689d286130946a3c0d4c\nlicence: MIT\n"
+}

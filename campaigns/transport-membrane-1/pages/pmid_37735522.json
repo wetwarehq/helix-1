@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "W546 stacking disruption traps the human porphyrin transporter ABCB6 in an outward-facing transient state."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37735522%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:64fff6f3def1194d8ae9a5f1b323be89670b2f60a54a84b311ee534401044cf8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37735522"
+    }
+  ],
+  "root": "53d5dd335169e100df9b07ec6f55d3224c4123197156689d286130946a3c0d4c"
+}
