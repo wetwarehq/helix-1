@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:Q9HCS4",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Transcription factor 7-like 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9HCS4.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:5d362809c11b5fed1f87671ccdeef8d3bc5e6f693cf66eef9b771b912669cbb1"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9HCS4"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "588"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9HCS4.json",
+          "field": "/sequence/length",
+          "digest": "sha256:a917ca757ac59f9d568616140c2f72362fc2722ab277e7b5019008f280f17beb"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9HCS4"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:Q9P0U4"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:43006238%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:e16f3a93617a106a426924258b9d0eaaf13e8c447d7aa15fb20904a402edff7d"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9HCS4",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "QlhG6ctpGEG8fZ3Vuy4O3r7nP1MYN_yjCuZhHxmfaOqy8hjDczd3aHBwe03_Z42cYZkHHAnw7n2_WignU8ayBg"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:43006238"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:43006238%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:e16f3a93617a106a426924258b9d0eaaf13e8c447d7aa15fb20904a402edff7d"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9HCS4",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "qe1bs0rivg_UnPIfmaW8MwgHayeWAhmkrDJmF74uBHvxF6F4_tNemq9vtaLYkZCm1c28cYSv-QeWD6-GR_V5DA"
+          }
+        ]
+      }
+    ],
+    "key": "e6adbecc6e6e4b52b8972f6f7bf288ac",
+    "nonce": "e9584770573058ca7ce7d167abc53e4fbdeeed117c2cf630a4ac3f21f2c562b2",
+    "expires": "2026-11-29T05:33:35.679Z"
+  },
+  "status": 200,
+  "root": "88c0a2903be80518c5fb1227cbd00f74d2a41875ecef86d150b35b26e4899296",
+  "receipt": {
+    "success": true,
+    "transaction": "88c0a2903be80518c5fb1227cbd00f74d2a41875ecef86d150b35b26e4899296",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b10effc6ab503b0ad18238b07abda5cfc8b9b3c53cbd953541d250379b286356",
+            "id": "uniprot:Q9HCS4",
+            "root": "88c0a2903be80518c5fb1227cbd00f74d2a41875ecef86d150b35b26e4899296",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:28:36.904Z"
+          },
+          "sig": "Z76XiLxBXRhnUDeaxsGnTm80QNtb5b_0Ck829k4UKyFq_xhdBrWjpeNy1gevpPc924qDjmBkReuP0v_ddqGnBQ"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:Q9HCS4`\nname: `Transcription factor 7-like 1`\nroot: `88c0a2903be80518c5fb1227cbd00f74d2a41875ecef86d150b35b26e4899296`\n\n## Facts\n- `uniprot:Q9HCS4` is named `Transcription factor 7-like 1`\n- `uniprot:Q9HCS4` has length `588`\n- `uniprot:Q9HCS4` binds [`uniprot:Q9P0U4`](/wiki/uniprot:Q9P0U4)\n- `uniprot:Q9HCS4` cites [`pmid:43006238`](/wiki/pmid:43006238)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 88c0a2903be80518c5fb1227cbd00f74d2a41875ecef86d150b35b26e4899296\nlicence: MIT\n"
+}
