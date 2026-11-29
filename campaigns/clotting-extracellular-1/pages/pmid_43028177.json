@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Hemostasis and Beyond: The Diverse Functions of Protein S in Controlling Coagulation, Inflammation, and Cancer."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:43028177%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:0efeb3a4c5f81dfeabc40fcc6e0c0fe88a6bfc44af4679118a26312c3a8c05c4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:43028177"
+    }
+  ],
+  "root": "c27858252c62a73c4c1a79c8833728564dd7e0dee0dd822ee8afaeb129cb578a"
+}
