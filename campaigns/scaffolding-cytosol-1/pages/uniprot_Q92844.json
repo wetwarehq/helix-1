@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "TRAF family member-associated NF-kappa-B activator"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q92844.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:a5abb4c7a4f1fa1371cde92a05bd8042bcb36f28a16cbe1cdcbb75f86a664923"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q92844"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "425"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q92844.json",
+        "field": "/sequence/length",
+        "digest": "sha256:0dfcddb0440e967f05bb68ca09a5e2188b8abc36bfb5b95b83b88be59c42c6e7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q92844"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P49327"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41956989%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:8ba3a41a02beb3aaa17b237aa7c50565ccff22d7b5aca98af3ce89ee2f6281fd"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q92844",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "D8hIvnAOGmGie9fJjcpvGCpENP15Gfr2we4j0qj-IaiWd6PRpxA9aCHIouy3211rplGtu7QJlKr7WWYkOLHiAg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41956989"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41956989%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:8ba3a41a02beb3aaa17b237aa7c50565ccff22d7b5aca98af3ce89ee2f6281fd"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q92844",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "1m4RoDQW9rNmC9pdoE8rN1-WNCRD42K29H-33SZdXgg439EhGDkcuJtGpuwqnhUw3wzYrVX2I1uH1MJDn7yuCg"
+        }
+      ]
+    }
+  ],
+  "root": "4abfa89623f02bbf98464729d561b6bf706ce730da6253aa01ebd4a9b9d6d36e"
+}
