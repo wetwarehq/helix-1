@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:40696502",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "TRAF2 binds to TIFA via a novel motif and contributes to its autophagic degradation."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40696502%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:09d22a032e58fb9047d9658196cb61a03ab090c1aa60351602e9868a665500a3"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:40696502"
+      }
+    ],
+    "key": "af41a9a878404a7c912bc6a748c4a427",
+    "nonce": "24930b9a7855fe8a5038df9a52aaab9a7bef14198cbaf756ccc7f24800d28d8d",
+    "expires": "2026-11-29T05:17:53.365Z"
+  },
+  "status": 200,
+  "root": "645da5e9d7adbd9289d2711b40fe25b7234ea40c3910c2c1e7e9a0abd2a2ebda",
+  "receipt": {
+    "success": true,
+    "transaction": "645da5e9d7adbd9289d2711b40fe25b7234ea40c3910c2c1e7e9a0abd2a2ebda",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5bd53775f15825f295d2ac9f1ac40b038a8c0454d7b058f6a0401ac26dd772b2",
+            "id": "pmid:40696502",
+            "root": "645da5e9d7adbd9289d2711b40fe25b7234ea40c3910c2c1e7e9a0abd2a2ebda",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:13:01.828Z"
+          },
+          "sig": "55lawhNRfFtdcoHquPXXWKOI0kxwsrxbb6-ge5lzWJHnZfjF3BiZwDOimPZ4g0DUkSHjybh2W_SNffugKyOXCA"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:40696502`\nname: `TRAF2 binds to TIFA via a novel motif and contributes to its autophagic degradation.`\nroot: `645da5e9d7adbd9289d2711b40fe25b7234ea40c3910c2c1e7e9a0abd2a2ebda`\n\n## Facts\n- `pmid:40696502` is named `TRAF2 binds to TIFA via a novel motif and contributes to its autophagic degradation.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 645da5e9d7adbd9289d2711b40fe25b7234ea40c3910c2c1e7e9a0abd2a2ebda\nlicence: MIT\n"
+}

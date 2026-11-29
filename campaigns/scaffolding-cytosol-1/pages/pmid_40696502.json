@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "TRAF2 binds to TIFA via a novel motif and contributes to its autophagic degradation."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40696502%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:09d22a032e58fb9047d9658196cb61a03ab090c1aa60351602e9868a665500a3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40696502"
+    }
+  ],
+  "root": "645da5e9d7adbd9289d2711b40fe25b7234ea40c3910c2c1e7e9a0abd2a2ebda"
+}
