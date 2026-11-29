@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Subtype-specific structural features of the hearing loss-associated human P2X2 receptor."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40938707%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:d1ea9abf54b2230a93b9681790d24b2409c573a968171b29608dff926841d8c1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40938707"
+    }
+  ],
+  "root": "9162b35202b38909f1a1dd7b617f1bcb9f45fdbb8a97e4393453e2cac4ce7139"
+}

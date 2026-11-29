@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:40938707",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Subtype-specific structural features of the hearing loss-associated human P2X2 receptor."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40938707%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:d1ea9abf54b2230a93b9681790d24b2409c573a968171b29608dff926841d8c1"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:40938707"
+      }
+    ],
+    "key": "9bfa9bb6c5794b8ea377c8af4c335c2f",
+    "nonce": "840150ac6bb7ffc69487c6d7dd44519e53d4a3d1f3be04ec24cf1fb027275e99",
+    "expires": "2026-11-29T03:45:10.680Z"
+  },
+  "status": 200,
+  "root": "9162b35202b38909f1a1dd7b617f1bcb9f45fdbb8a97e4393453e2cac4ce7139",
+  "receipt": {
+    "success": true,
+    "transaction": "9162b35202b38909f1a1dd7b617f1bcb9f45fdbb8a97e4393453e2cac4ce7139",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ec52d0eaf92c7aa775ffff08206ea51d897f458a7317a0d548843a78913a7e09",
+            "id": "pmid:40938707",
+            "root": "9162b35202b38909f1a1dd7b617f1bcb9f45fdbb8a97e4393453e2cac4ce7139",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:40:14.588Z"
+          },
+          "sig": "6g_rzP-GpSl_8KffjdqOvX0n085YF9O_4ZD-XSJcp8JmGjF1TN7kPZQp1LSiVz0poraNmSiU46GEscd9qjtVCw"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:40938707`\nname: `Subtype-specific structural features of the hearing loss-associated human P2X2 receptor.`\nroot: `9162b35202b38909f1a1dd7b617f1bcb9f45fdbb8a97e4393453e2cac4ce7139`\n\n## Facts\n- `pmid:40938707` is named `Subtype-specific structural features of the hearing loss-associated human P2X2 receptor.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 9162b35202b38909f1a1dd7b617f1bcb9f45fdbb8a97e4393453e2cac4ce7139\nlicence: MIT\n"
+}
