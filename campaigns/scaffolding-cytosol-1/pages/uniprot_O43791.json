@@ -1,0 +1,129 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Speckle-type POZ protein"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O43791.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:878be674f7add96ff1b5a8eb5c8338e749f4d613a62becbe490bd46ec3b566cb"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O43791"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "374"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O43791.json",
+        "field": "/sequence/length",
+        "digest": "sha256:01299ac65733b5a3d774265fbfe8396b8611e5e3321855dbc541cd301e71fe5e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O43791"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:O75367"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38139193%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:f4d84d2b059a9b18448c345e23a1b2031a0fc6c298361f96fd0cf6dc5b0c9fe2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O43791",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "8wwO5ZzMNPTzcp-pFYcPdhOanXpRRojXiADJcEYqL6_5XOtrgZFqJOybN_UrQLUIAm2_LP80Le2wIsojKUGQCQ"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P60484"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37373284%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:3270544a688162fd275c95f9867d8dca96156f60876762b3b73e658c8518aecc"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O43791",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "yGl73fWLt3k00aTJt-qZ7fu86I9pG5aEWSUMqVeoz8s1W2M2VdgRnN9p8SryfISJECUExBBC0FAEkw92JNPfBA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:37373284"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37373284%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:3270544a688162fd275c95f9867d8dca96156f60876762b3b73e658c8518aecc"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O43791",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "m3OSVgXJIv7FNjh90Z3TII7qwsFrerXeJIf45b_NXIyoNMcI2W3gqiNrgo8Z5qyH03zw8aTKO8fMxzSO9iVNDw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:38139193"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38139193%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:f4d84d2b059a9b18448c345e23a1b2031a0fc6c298361f96fd0cf6dc5b0c9fe2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O43791",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Pgkbzs7x1DwFU7_6kaqlTW2AyILbpRbEwe5WttlYMnDqKTTRPDyQr5AmM122wzrfAg3nUMGNJKH-G7nguDECCQ"
+        }
+      ]
+    }
+  ],
+  "root": "4476a0e75c5d87cd285bb9a84d227daef3e73c06caf64ed7fb3f3ae4bc829010"
+}
