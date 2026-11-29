@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P28223",
+  "root": "f2ba935cb6f7bbafbf50217171a60c631fa75842246765332172fd174e02a375",
+  "receipt": {
+    "success": true,
+    "transaction": "f2ba935cb6f7bbafbf50217171a60c631fa75842246765332172fd174e02a375",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "cbb37d927fa9b09452e81a5f0f40006d2c6aa0d0fe2b2737d885aa4827dc126d",
+            "id": "uniprot:P28223",
+            "root": "f2ba935cb6f7bbafbf50217171a60c631fa75842246765332172fd174e02a375",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T02:59:47.749Z"
+          },
+          "sig": "tU-VGMtOgDFmIQBjhzYiPSNdiZMLAUAU4xFpts7MfeWukdf0O67myrM6NCmFBka0_tvEJzsfk_FonutUnJjKDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "5-hydroxytryptamine receptor 2A"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P28223.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:931285a4a29150656b1742483d455af932f0eeb086b66028e78fb5e93230fc85"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P28223"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "471"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P28223.json",
+        "field": "/sequence/length",
+        "digest": "sha256:064c3e311ef63912b0cc91db9681ce2d301c3e76c447febf8faa303de38cc005"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P28223"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:8613"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42754589%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:08535c8cb4c4a8735266f606d9bf295bc79f68c4dcb4cb2b944f065c15800edc"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P28223",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Wf-dclJayJ5qRvyHppWZ2FYAWUa6cPXjxdrwYWUU8CSPl8AowCfQCP_pi2B94lTfiihqGbaMUg4SdwH6EoAzCQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:42754589"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42754589%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:08535c8cb4c4a8735266f606d9bf295bc79f68c4dcb4cb2b944f065c15800edc"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P28223",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "zEqRKmMt-cNXotQb-rfauYopm-7u-_ElHEEot0S9Xt75pLAg77Z3_zzwlRW-rHAxu73wsUvRFty1Ryg3Q_e3Cg"
+        }
+      ]
+    }
+  ]
+}
