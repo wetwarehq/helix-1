@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Epidermal growth factor receptor substrate 15"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P42566.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:051c4cfad439a13bab7316829fcaa65e2b54a22c88c2c198fe66018a9c753004"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P42566"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "896"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P42566.json",
+        "field": "/sequence/length",
+        "digest": "sha256:62f6d46c48c7d9ff3d09a408d0ec880f167a5dc9c8fd343a4e56e96318349583"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P42566"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q6P5S7"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39835814%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:1b36e19e6b9a575a693218385037375e057353751ba7786432b177c73ace5344"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P42566",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "oH-5AKJO48RfuJXcWUXCCQxCxfNbN8B9o19OENZfE2ukdSHX0w9QaKJPy9frvu-d7IjR8SkX0_TqK6ICHXGpDQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:39835814"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39835814%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:1b36e19e6b9a575a693218385037375e057353751ba7786432b177c73ace5344"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P42566",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "OlEKB-HB9ajfH_ub8GxvRRdkOnCxlqMIybbzZtsYoXQiLQ5pi-eEg8T5rqBUGMVNtOe_1uwabCcgbZ0rSIhkDg"
+        }
+      ]
+    }
+  ],
+  "root": "2ad32f4ad327a60fb3f17ed90967e5d23b12c7da8f38ff660689e14f5febe2dc"
+}
