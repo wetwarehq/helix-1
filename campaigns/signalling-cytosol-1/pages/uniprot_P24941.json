@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cyclin-dependent kinase 2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P24941.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:3f8dd9b5542dfef4726c9c9f04c5845dd6e07bddc41c3ab251fe5b72c4446d92"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P24941"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "298"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P24941.json",
+        "field": "/sequence/length",
+        "digest": "sha256:76ebdb6d45c61ca12e622118cc90939ade672adf7890aa2b246405d4884dd75a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P24941"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q5MJ70"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42658044%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:c58f93b22fa30126cd5133bef3f140e98a211e0677bff08ec3aa1c4afd174233"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P24941",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "wU7CrpxIeMZdMLfD8ZmahMa31HnB0BrHW1-DH0baOpS3H8EnTB0YktNJ-5982SzqbXhOmaRzpd9GKJxg5cn3AA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:42658044"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42658044%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:c58f93b22fa30126cd5133bef3f140e98a211e0677bff08ec3aa1c4afd174233"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P24941",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "o5eU4GKK8rvc_inIIZumyMXRUX34RxJKeyiVEXUN3-dkq-Yf_I2kS8clNMtLB7gk0cSz3WvAkqlU2GtzjDWRAg"
+        }
+      ]
+    }
+  ],
+  "root": "45c7eaaf0bdc40e29940aa7736f23a854ddcef413d254083e9a4ff66a29d0d66"
+}

@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:P24941",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Cyclin-dependent kinase 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P24941.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:3f8dd9b5542dfef4726c9c9f04c5845dd6e07bddc41c3ab251fe5b72c4446d92"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P24941"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "298"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P24941.json",
+          "field": "/sequence/length",
+          "digest": "sha256:76ebdb6d45c61ca12e622118cc90939ade672adf7890aa2b246405d4884dd75a"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P24941"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:Q5MJ70"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42658044%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:c58f93b22fa30126cd5133bef3f140e98a211e0677bff08ec3aa1c4afd174233"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P24941",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "wU7CrpxIeMZdMLfD8ZmahMa31HnB0BrHW1-DH0baOpS3H8EnTB0YktNJ-5982SzqbXhOmaRzpd9GKJxg5cn3AA"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:42658044"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42658044%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:c58f93b22fa30126cd5133bef3f140e98a211e0677bff08ec3aa1c4afd174233"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P24941",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "o5eU4GKK8rvc_inIIZumyMXRUX34RxJKeyiVEXUN3-dkq-Yf_I2kS8clNMtLB7gk0cSz3WvAkqlU2GtzjDWRAg"
+          }
+        ]
+      }
+    ],
+    "key": "538dccb1768341dfb97684f28cd14c72",
+    "nonce": "36e967297b81d4c977e20405bdd101ff9f6c621b316e91d68f2f73ea0b0f0e42",
+    "expires": "2026-11-29T04:27:55.423Z"
+  },
+  "status": 200,
+  "root": "45c7eaaf0bdc40e29940aa7736f23a854ddcef413d254083e9a4ff66a29d0d66",
+  "receipt": {
+    "success": true,
+    "transaction": "45c7eaaf0bdc40e29940aa7736f23a854ddcef413d254083e9a4ff66a29d0d66",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a3c8bcb302baf767b177025bd640abbcc03c3723d94d6e7e7faadc36e3174aff",
+            "id": "uniprot:P24941",
+            "root": "45c7eaaf0bdc40e29940aa7736f23a854ddcef413d254083e9a4ff66a29d0d66",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T04:22:56.624Z"
+          },
+          "sig": "Jfoyg5ClUxjTAi1cjg5BwRGyuIUtzpE4FosxWoNtJcsB83aKvdzOAQ5fLqRhw6Fm8s2POoqViDXmvVML76cGDw"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:P24941`\nname: `Cyclin-dependent kinase 2`\nroot: `45c7eaaf0bdc40e29940aa7736f23a854ddcef413d254083e9a4ff66a29d0d66`\n\n## Facts\n- `uniprot:P24941` is named `Cyclin-dependent kinase 2`\n- `uniprot:P24941` has length `298`\n- `uniprot:P24941` binds [`uniprot:Q5MJ70`](/wiki/uniprot:Q5MJ70)\n- `uniprot:P24941` cites [`pmid:42658044`](/wiki/pmid:42658044)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 45c7eaaf0bdc40e29940aa7736f23a854ddcef413d254083e9a4ff66a29d0d66\nlicence: MIT\n"
+}
