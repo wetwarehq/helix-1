@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "KCNA3",
+    "partner_kind": "chemical",
+    "partner": "PAP-1",
+    "sentence": "PAP\u20101 inhibited K V 1.3 with use dependence by binding to the residues exposed in the C\u2010type inactivated state conformation of the K V 1.3 channel."
+  },
+  {
+    "receptor_gene": "KCNA3",
+    "partner_kind": "chemical",
+    "partner": "benzamide 3g",
+    "sentence": "Reversible, saturable and time\u2010dependent binding of benzamide 3g to K V 1.3 occurred when two molecules of inhibitor interacted with one channel tetramer between the conformational changes of the C\u2010type inactivation."
+  },
+  {
+    "receptor_gene": "KCNA3",
+    "partner_kind": "chemical",
+    "partner": "[ 3 H]C20\u201029 dihydrocorreolide (diTC)",
+    "sentence": "The correolide (tritium\u2010labeled) analog [ 3 H]C20\u201029 dihydrocorreolide (diTC; Figures 9 , 4a ) inhibited K V 1.3 with a K d of 11 nM in a specific, saturable, and reversible way, with one binding site per K V 1.3 tetramer."
+  }
+]

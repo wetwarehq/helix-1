@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "SCNN1B",
+    "partner_kind": "chemical",
+    "partner": "phosphatidylinositol 4,5-bisphosphate",
+    "sentence": "We have identified 2 PIP 2 binding sites in the N-terminus of ENaC \u03b2 and \u03b3 with a high concentration of basic residues."
+  },
+  {
+    "receptor_gene": "SCNN1G",
+    "partner_kind": "chemical",
+    "partner": "phosphatidylinositol 4,5-bisphosphate",
+    "sentence": "We have identified 2 PIP 2 binding sites in the N-terminus of ENaC \u03b2 and \u03b3 with a high concentration of basic residues."
+  }
+]

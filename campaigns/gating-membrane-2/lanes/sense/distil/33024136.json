@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "GLRA1",
+    "partner_kind": "chemical",
+    "partner": "glycine",
+    "sentence": "Here, we characterized the conformational states of the \u03b11 GlyR upon binding of glycine and taurine by microscale thermophoresis expressed in HEK293 cells and Xenopus oocytes after solubilization in amphipathic styrene-maleic acid copolymer nanodiscs."
+  },
+  {
+    "receptor_gene": "GLRA1",
+    "partner_kind": "chemical",
+    "partner": "taurine",
+    "sentence": "Here, we characterized the conformational states of the \u03b11 GlyR upon binding of glycine and taurine by microscale thermophoresis expressed in HEK293 cells and Xenopus oocytes after solubilization in amphipathic styrene-maleic acid copolymer nanodiscs."
+  }
+]

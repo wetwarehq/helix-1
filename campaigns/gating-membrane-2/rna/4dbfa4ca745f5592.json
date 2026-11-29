@@ -1,0 +1,94 @@
+{
+  "rna": {
+    "id": "uniprot:Q4KMQ2",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Anoctamin-6"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q4KMQ2.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:0b200d782ecc01d950611088f22269f5e8af336073ff46f9a7aacf7d676f9eaa"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q4KMQ2"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "910"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q4KMQ2.json",
+          "field": "/sequence/length",
+          "digest": "sha256:39e18a493b913441c12fac89a09f24958e5da0ff6f3300c80c5359f36e3223aa"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q4KMQ2"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "chebi:24636"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33346788%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:db4fcdc9df6a44a367b0336d039120395d27120f9175a49be8cc4dc5533b9f4f"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q4KMQ2",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "Cam-9SHI7wjAEc7Rpbe0KVMh5HuFIfzz7-Lqrq3OeBrulzSt0djcD2Dsw7PlmFunKIwL-_M3U-zKrt6Wf2FBCw"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:33346788"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33346788%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:db4fcdc9df6a44a367b0336d039120395d27120f9175a49be8cc4dc5533b9f4f"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q4KMQ2",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "dVdf8eR53X3z2VElAapKYY6Ssd6k5QyN02azH-8faK0aDDLItSCiMngKk3lN6uKYj5NbRjD1nl8x1LTvBDsoAQ"
+          }
+        ]
+      }
+    ],
+    "key": "bd415c7f347c47ce9fa78e7344acfe23",
+    "nonce": "2ec7ff70c06f978114fa34d6be00651b478d71bed436e8ebedec2e2d247abd7d",
+    "expires": "2026-11-29T09:05:18.563Z"
+  },
+  "status": 503,
+  "root": null,
+  "receipt": null,
+  "body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q4KMQ2\"}"
+}

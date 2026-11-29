@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "ORAI1",
+    "partner_kind": "protein",
+    "partner": "STIM1",
+    "sentence": "At the level of Orai1, we reported that a region in loop2 contributes via direct coupling to a segment in STIM1 (\u03b13) to transmit the gating signal to the pore region [ 60 ]."
+  },
+  {
+    "receptor_gene": "ORAI3",
+    "partner_kind": "protein",
+    "partner": "STIM1",
+    "sentence": "Furthermore, STIM1 proteins showed strong interaction with the Orai3 peptide as well as the Orai3 channel, which was completely inhibited only by a double point mutation of the leucine residues (L282D/L285D)."
+  },
+  {
+    "receptor_gene": "ORAI1",
+    "partner_kind": "protein",
+    "partner": "AKAP5",
+    "sentence": "AKAP79 is bound to the N-terminus of Orai1 in the region of aa39\u201359 [ 152 ]."
+  }
+]

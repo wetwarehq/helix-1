@@ -1,0 +1,62 @@
+{
+  "rna": {
+    "id": "uniprot:P36544",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "503a349704c20014a27aa8e252b5a617f7e60a674d6d5088c14b661575f5a724",
+    "append": [
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "chebi:16113"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36251999%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:78bdaf4e4d8901de92de57b46a0511550164799b4e6d3ee77e0eb4d72badf1d3"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P36544",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "8R22LXosDfD73Jmiw1j0Sov35uwIZ9i__KSEUrccPK1-vrUOm_2Ae3dXR6-m-bjunGv9qUDJtYkRtYc2i2XLCg"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:36251999"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36251999%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:78bdaf4e4d8901de92de57b46a0511550164799b4e6d3ee77e0eb4d72badf1d3"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P36544",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "cocm4a4x0XHS36uN_d7kq4Mq2LExgnXpQ1LTNF0AIS_Pn0970U6x6QFPpN3NslFUkMPUymi-a8OwjBgAxowhDg"
+          }
+        ]
+      }
+    ],
+    "key": "4563f0a7a7de4e959d57ff84b59ed3fb",
+    "nonce": "b75d01aa2fb09615b49710bd4f5e9d8c19e47a13a8dd5dc7a879581376486abe",
+    "expires": "2026-11-29T09:03:39.251Z"
+  },
+  "status": 503,
+  "root": null,
+  "receipt": null,
+  "body": "{\"code\":\"unavailable\",\"id\":\"uniprot:P36544\"}"
+}

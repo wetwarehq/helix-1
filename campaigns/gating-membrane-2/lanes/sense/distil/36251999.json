@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "CHRNA7",
+    "partner_kind": "chemical",
+    "partner": "cholesterol",
+    "sentence": "We used molecular simulations to assign functional states to recent cryogenic electron microscopy structures and to quantify calcium permeation through the activated state, while cholesterol binds to a specific site in the desensitized state."
+  },
+  {
+    "receptor_gene": "CHRNA7",
+    "partner_kind": "chemical",
+    "partner": "PNU-120596",
+    "sentence": "An intersubunit transmembrane site was implicated in selective binding of either PNU-120596 in the activated state or cholesterol in the desensitized state."
+  }
+]

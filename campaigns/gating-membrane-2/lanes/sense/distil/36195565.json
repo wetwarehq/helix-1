@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "MCU",
+    "partner_kind": "protein",
+    "partner": "SMDT1",
+    "sentence": "In the MCU and EMRE complex structure, four EMREs are bound to the tetrameric MCU, which means that the MCU and EMRE are bound at a ratio of 1:1 ( Fig. 3A ) ( 41 )."
+  },
+  {
+    "receptor_gene": "MCU",
+    "partner_kind": "protein",
+    "partner": "MICU1",
+    "sentence": "In this structure, MICU1 is bound to the Asp ring formed by the Asp of the DxxE motif in the MCU through ionic interactions, so that MICU1 physically makes a closed form of the MCU holo-complex."
+  }
+]

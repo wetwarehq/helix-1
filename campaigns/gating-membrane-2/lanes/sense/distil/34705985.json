@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "ASIC3",
+    "partner_kind": "chemical",
+    "partner": "ibuprofen",
+    "sentence": "Although its effect on ASIC3 is marginal, it suppresses ASIC1a\u2014 another ASIC subunit\u2014because the ibuprofen-binding site in ASIC3 has different amino acids than ASIC1a."
+  }
+]

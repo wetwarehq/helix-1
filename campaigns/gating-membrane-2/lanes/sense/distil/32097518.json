@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "KCNN4",
+    "partner_kind": "chemical",
+    "partner": "senicapoc",
+    "sentence": "This experiment indicates that the developed fluorescently labeled ligands bind to the same region of the K Ca 3.1 channel as senicapoc does."
+  },
+  {
+    "receptor_gene": "KCNN4",
+    "partner_kind": "chemical",
+    "partner": "compound 25",
+    "sentence": "Since all the binding regions were blocked with senicapoc, the fluorescently labeled probes 25 and 26 were no longer able to bind specifically to the K Ca 3.1 channel."
+  },
+  {
+    "receptor_gene": "KCNN4",
+    "partner_kind": "chemical",
+    "partner": "compound 26",
+    "sentence": "Since all the binding regions were blocked with senicapoc, the fluorescently labeled probes 25 and 26 were no longer able to bind specifically to the K Ca 3.1 channel."
+  }
+]

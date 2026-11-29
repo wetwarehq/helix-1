@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "CACNA1C",
+    "partner_kind": "protein",
+    "partner": "JPH2",
+    "sentence": "JPH2, which binds to Ca V 1.2 and RYR2 channels ( Feng et al., 2020 ; Gross et al., 2021 ; van Oort et al., 2011 ), is hypothesized to provide a molecular bridge between the jSR and T-tubules."
+  },
+  {
+    "receptor_gene": "RYR2",
+    "partner_kind": "protein",
+    "partner": "JPH2",
+    "sentence": "JPH2, which binds to Ca V 1.2 and RYR2 channels ( Feng et al., 2020 ; Gross et @al., 2021 ; van Oort et al., 2011 ), is hypothesized to provide a molecular bridge between the jSR and T-tubules."
+  },
+  {
+    "receptor_gene": "CACNA1C",
+    "partner_kind": "protein",
+    "partner": "BIN1",
+    "sentence": "Microtubules are likely anchored to the sarcolemma by the protein BIN1, which binds Ca V 1.2 channels and promotes their clustering ( De La Mata et al., 2019 ; Hong et al., 2010 )."
+  }
+]

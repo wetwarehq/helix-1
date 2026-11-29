@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "GRIN1",
+    "partner_kind": "protein",
+    "partner": "GRIN2B",
+    "sentence": "In the open state (and partially also in the RAA state) the Arg695 residue of the lower GluN1 LBD lobe formed a double salt bridge with Asp786 of the upper GluN2B LBD lobe and the Glu522 residue of the upper GluN1 LBD lobe."
+  },
+  {
+    "receptor_gene": "GRIN2B",
+    "partner_kind": "chemical",
+    "partner": "glutamate",
+    "sentence": "The observed changes in the Asp\u2013Arg\u2013Glu salt bridges were a consequence of the binding and unbinding of the negatively charged glutamate ligand to the GluN2B LBD binding cavity."
+  }
+]

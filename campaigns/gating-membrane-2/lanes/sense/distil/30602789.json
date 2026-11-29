@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "GABRA1",
+    "partner_kind": "chemical",
+    "partner": "phosphatidylinositol 4,5-bisphosphate",
+    "sentence": "Unexpectedly, each GABA A R pentamer harbours two phosphatidylinositol 4,5-bisphosphate (PIP2) molecules, whose head groups occupy positively-charged pockets in the intracellular juxtamembrane regions of \u03b11-subunits."
+  },
+  {
+    "receptor_gene": "GABRB3",
+    "partner_kind": "chemical",
+    "partner": "GABA",
+    "sentence": "The agonist GABA binds at the two interfaces between adjacent \u03b2 + and \u03b1 \u2013 subunits ( Extended Data Fig. 9a )."
+  },
+  {
+    "receptor_gene": "GABRA1",
+    "partner_kind": "protein",
+    "partner": "Mb38",
+    "sentence": "Unlike the complex we previously reported in the presence of excess Nb38 7 , Mb38 was added to lower concentrations and is bound only at a single, presumably higher affinity site: the \u03b11 + /\u03b23 \u2013 interface in the receptor ECD ( Fig. 1 a-e , Extended Data Fig. 5 and Supplementary Information )."
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "rna": {
+    "id": "pmid:36195565",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Structural basis of Ca<sup>2+</sup> uptake by mitochondrial calcium uniporter in mitochondria: a brief review."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36195565%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:6de48f1b83e823df090a2833848935e81f2a1573914a0be0b259ae371ce16c74"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:36195565"
+      }
+    ],
+    "key": "80ff31c4cc9449ec86266473852180e3",
+    "nonce": "d5c62c1e29245c53841bc43b0048837708a7b13123f3df5c4ad6a832079fc2fd",
+    "expires": "2026-11-29T09:08:36.762Z"
+  },
+  "status": 400,
+  "root": null,
+  "receipt": null,
+  "body": "{\"code\":\"bad_predicate\",\"id\":\"pmid:36195565\"}"
+}

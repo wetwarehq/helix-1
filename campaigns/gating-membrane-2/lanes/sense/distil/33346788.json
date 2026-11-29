@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "ANO6",
+    "partner_kind": "chemical",
+    "partner": "Ca2+",
+    "sentence": "Within the physiological [Ca 2+ ] i range, the protonation state of the primary Ca 2+ -binding sites influences Ca 2+ binding and regulates TMEM16F activation."
+  },
+  {
+    "receptor_gene": "ANO6",
+    "partner_kind": "chemical",
+    "partner": "proton",
+    "sentence": "As E667Q still requires Ca 2+ binding to the primary Ca 2+ binding sites to be activated, our findings in E667Q thus further support that protons and [Ca 2+ ] i compete to bind to the primary Ca 2+ binding sites to control TMEM16F activation."
+  }
+]

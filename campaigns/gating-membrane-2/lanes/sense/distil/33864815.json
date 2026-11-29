@@ -1,0 +1,32 @@
+[
+  {
+    "receptor_gene": "KCNA1",
+    "partner_kind": "protein",
+    "partner": "FS48",
+    "sentence": "Thus, FS48, just as TEA, suppressed Kv1.1 by binding to the pore and occluding it."
+  },
+  {
+    "receptor_gene": "KCNA1",
+    "partner_kind": "chemical",
+    "partner": "TEA",
+    "sentence": "Thus, FS48, just as TEA, suppressed Kv1.1 by binding to the pore and occluding it."
+  },
+  {
+    "receptor_gene": "KCNA1",
+    "partner_kind": "protein",
+    "partner": "FS48",
+    "sentence": "The concentration-dependent effect of FS48 binding Kv1.1\u20131.3 was verified at concentrations ranging from 10 nM to 100 \u03bcM."
+  },
+  {
+    "receptor_gene": "KCNA2",
+    "partner_kind": "protein",
+    "partner": "FS48",
+    "sentence": "The concentration-dependent effect of FS48 binding Kv1.1\u20131.3 was verified at concentrations ranging from 10 nM to 100 \u03bcM."
+  },
+  {
+    "receptor_gene": "KCNA3",
+    "partner_kind": "protein",
+    "partner": "FS48",
+    "sentence": "The concentration-dependent effect of FS48 binding Kv1.1\u20131.3 was verified at concentrations ranging from 10 nM to 100 \u03bcM."
+  }
+]

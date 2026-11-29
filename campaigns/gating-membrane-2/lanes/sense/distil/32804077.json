@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "MCOLN1",
+    "partner_kind": "chemical",
+    "partner": "ML-SA1",
+    "sentence": "The phyto-cannabinoid cannabidiol (CBD) was identified in this pocket in structures of rat TRPV2 (Pumroy et al., 2019), and the agonist ML-SA1 was found in the corresponding location in human TRPML1 (Fine et al., 2018; Schmiege et al., 2017; Figure 9\u2014figure supplement 1)."
+  },
+  {
+    "receptor_gene": "TRPV3",
+    "partner_kind": "chemical",
+    "partner": "2-aminoethoxydiphenyl borate",
+    "sentence": "The 2-APB-binding sites identified in cryo-EM structures of mouse and human TRPV3 and rat and human TRPV6 channels are noteworthy because this ligand functions as either an activator or inhibitor for many different TRP channels and was observed at three distinct sites, designated sites 1\u20133 (Figure 9; Singh et al., 2018a; Singh et al., 2018c; Zubcevic et al., 2019a)."
+  },
+  {
+    "receptor_gene": "TRPV6",
+    "partner_kind": "chemical",
+    "partner": "2-aminoethoxydiphenyl borate",
+    "sentence": "The 2-APB-binding sites identified in cryo-EM structures of mouse and human TRPV3 and rat and human TRPV6 channels are noteworthy because this ligand functions as either an activator or inhibitor for many different TRP channels and was observed at three distinct sites, designated sites 1\u20133 (Figure 9; Singh et al., 2018a; Singh et al., 2018c; Zubcevic et al., 2019a)."
+  }
+]

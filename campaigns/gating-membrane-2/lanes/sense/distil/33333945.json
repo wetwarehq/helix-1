@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "ORAI1",
+    "partner_kind": "protein",
+    "partner": "ATP2C2",
+    "sentence": "In the breast cancer cell line MCF-7, the accessory protein secretory pathway Ca 2+ -ATPase 2 (SPCA2) [ 254 ], conventionally operating as a Golgi Ca 2+ pump, has been identified to directly interact with the Orai1 channel at the cell surface [ 254 ]."
+  },
+  {
+    "receptor_gene": "ORAI1",
+    "partner_kind": "protein",
+    "partner": "STIM1",
+    "sentence": "Biochemical assays revealed an interaction of STIM1 C- and Orai1 N-terminal fragments, which was reduced upon deletion or single point mutation within the N-terminus [ 140 , 169 ]."
+  },
+  {
+    "receptor_gene": "ORAI1",
+    "partner_kind": "chemical",
+    "partner": "Synta66",
+    "sentence": "We recently demonstrated that Synta66 binding requires residues at the extracellular side of Orai1 close to TM1, TM3 and the extracellular loop regions."
+  }
+]
