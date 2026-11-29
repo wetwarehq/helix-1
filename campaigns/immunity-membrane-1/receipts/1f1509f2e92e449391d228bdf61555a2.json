@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9NZC2",
+  "root": "5e40d8b1aa2ac353e462e939360902438a5bc3a4b284e45487857da2f998a9d1",
+  "receipt": {
+    "success": true,
+    "transaction": "5e40d8b1aa2ac353e462e939360902438a5bc3a4b284e45487857da2f998a9d1",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ec64da08a4248a2587473825d3d54918228cb3fc16bd5b58adf18fa0972923cc",
+            "id": "uniprot:Q9NZC2",
+            "root": "5e40d8b1aa2ac353e462e939360902438a5bc3a4b284e45487857da2f998a9d1",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T04:05:28.813Z"
+          },
+          "sig": "pgZfwjwX7jvQ7hLZMKyyjoyZg4_a5me-g8kABFKtGlR4JJo3t6Gsq9cfdEe1KYuLfPqDuV5MU4AXnRH0si06BA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Triggering receptor expressed on myeloid cells 2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9NZC2.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:af74e77ee0cfc6d0656f8ff72c530cdfc7b7efc34f0e2760af547b44828af58f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9NZC2"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "230"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9NZC2.json",
+        "field": "/sequence/length",
+        "digest": "sha256:a0eaec5a55dc2f5b2ba523018adc485ff620b9d83509b9f37186a7716e438d21"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9NZC2"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:28815"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39159814%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:fb6976612d79917795320b276c5eeda97605769babc7c11fddc7b2f9226c322e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9NZC2",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "lfwzVgUn37VH9QBb77hqqWVUivkb7q9_6qMQeV9ZLscbG75n5ejsRN-y7lRIR3AAZ60tCLS7d3ow3wX6p5S5Bw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:39159814"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39159814%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:fb6976612d79917795320b276c5eeda97605769babc7c11fddc7b2f9226c322e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9NZC2",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "xH8YtdhAdq1XjNLyLqlSnARBV-lF9DoJuvVypAph9tK1v_qRdVhOoiz4BQdY12Avn80g8GwLmTR9T3lnFEHrDw"
+        }
+      ]
+    }
+  ]
+}

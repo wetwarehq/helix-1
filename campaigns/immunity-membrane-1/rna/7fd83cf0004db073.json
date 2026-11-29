@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:Q9NZC2",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Triggering receptor expressed on myeloid cells 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9NZC2.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:af74e77ee0cfc6d0656f8ff72c530cdfc7b7efc34f0e2760af547b44828af58f"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9NZC2"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "230"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9NZC2.json",
+          "field": "/sequence/length",
+          "digest": "sha256:a0eaec5a55dc2f5b2ba523018adc485ff620b9d83509b9f37186a7716e438d21"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9NZC2"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "chebi:28815"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39159814%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:fb6976612d79917795320b276c5eeda97605769babc7c11fddc7b2f9226c322e"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9NZC2",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "lfwzVgUn37VH9QBb77hqqWVUivkb7q9_6qMQeV9ZLscbG75n5ejsRN-y7lRIR3AAZ60tCLS7d3ow3wX6p5S5Bw"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:39159814"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39159814%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:fb6976612d79917795320b276c5eeda97605769babc7c11fddc7b2f9226c322e"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9NZC2",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "xH8YtdhAdq1XjNLyLqlSnARBV-lF9DoJuvVypAph9tK1v_qRdVhOoiz4BQdY12Avn80g8GwLmTR9T3lnFEHrDw"
+          }
+        ]
+      }
+    ],
+    "key": "1f1509f2e92e449391d228bdf61555a2",
+    "nonce": "abbaeed35fd525ffaf827462d3a87a8ff7ff2cd2bb7c2abf52692c38421a25fd",
+    "expires": "2026-11-29T04:10:27.771Z"
+  },
+  "status": 200,
+  "root": "5e40d8b1aa2ac353e462e939360902438a5bc3a4b284e45487857da2f998a9d1",
+  "receipt": {
+    "success": true,
+    "transaction": "5e40d8b1aa2ac353e462e939360902438a5bc3a4b284e45487857da2f998a9d1",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ec64da08a4248a2587473825d3d54918228cb3fc16bd5b58adf18fa0972923cc",
+            "id": "uniprot:Q9NZC2",
+            "root": "5e40d8b1aa2ac353e462e939360902438a5bc3a4b284e45487857da2f998a9d1",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T04:05:28.813Z"
+          },
+          "sig": "pgZfwjwX7jvQ7hLZMKyyjoyZg4_a5me-g8kABFKtGlR4JJo3t6Gsq9cfdEe1KYuLfPqDuV5MU4AXnRH0si06BA"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:Q9NZC2`\nname: `Triggering receptor expressed on myeloid cells 2`\nroot: `5e40d8b1aa2ac353e462e939360902438a5bc3a4b284e45487857da2f998a9d1`\n\n## Facts\n- `uniprot:Q9NZC2` is named `Triggering receptor expressed on myeloid cells 2`\n- `uniprot:Q9NZC2` has length `230`\n- `uniprot:Q9NZC2` binds [`chebi:28815`](/wiki/chebi:28815)\n- `uniprot:Q9NZC2` cites [`pmid:39159814`](/wiki/pmid:39159814)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 5e40d8b1aa2ac353e462e939360902438a5bc3a4b284e45487857da2f998a9d1\nlicence: MIT\n"
+}
