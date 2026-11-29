@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:P47914",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Large ribosomal subunit protein eL29"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P47914.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:e61b0291cbf705a4c248434b1f6506fefd0f8d87375908dbf6542a0f83fff1ec"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P47914"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "159"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P47914.json",
+          "field": "/sequence/length",
+          "digest": "sha256:ff2ccb6ba423d356bd549ed4bfb76e96976a0dcde05a09996a1cdb9f83422ec4"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P47914"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:P30419"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41577716%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:733cc1b47ed243ac38e1c3726a8259750f4e5a14ea9e4d366daf94c52c4f6e79"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P47914",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "ydMIOMM-tP1wS8EYGZFXJ6V_3yiL4RasZ9m-0f9KhAg_f7w7UnoTLgVG07sFXv5YT_Tb1obiFxf-dG0MCx79Dw"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:41577716"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41577716%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:733cc1b47ed243ac38e1c3726a8259750f4e5a14ea9e4d366daf94c52c4f6e79"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P47914",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "LPD_xXv2nqUu0GrKpWAy4NBxUaiaCjxOlhAVgjte9E1HlpPnbdg-TBhjoPq8BbrQUxY7zTYL-DKjQ2p0pJh6Aw"
+          }
+        ]
+      }
+    ],
+    "key": "d8dc2ba4c25c4c379a1412a5690ce9c7",
+    "nonce": "6cc81f627796c493cc42b0831bc8156464ac6b647f7f5c18954fd545b8f6ff91",
+    "expires": "2026-11-29T06:11:29.081Z"
+  },
+  "status": 200,
+  "root": "b8acf26c959eb57607e8cc4e7694412ff72f91bfa19edf01371e582b12cac3be",
+  "receipt": {
+    "success": true,
+    "transaction": "b8acf26c959eb57607e8cc4e7694412ff72f91bfa19edf01371e582b12cac3be",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "67c67b90c5f35c670301c7d288982826375e6f48e51bbeba11bd6f30e9af8005",
+            "id": "uniprot:P47914",
+            "root": "b8acf26c959eb57607e8cc4e7694412ff72f91bfa19edf01371e582b12cac3be",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T06:06:31.641Z"
+          },
+          "sig": "ZDwTizjEAJfj8_Z4Q6lcVprBCoPeSbbz9B3863tqHGQvJMDrCB2ocZmVKBRtwJnM9LQY1I0gp3jGHZIiMbolAQ"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:P47914`\nname: `Large ribosomal subunit protein eL29`\nroot: `b8acf26c959eb57607e8cc4e7694412ff72f91bfa19edf01371e582b12cac3be`\n\n## Facts\n- `uniprot:P47914` is named `Large ribosomal subunit protein eL29`\n- `uniprot:P47914` has length `159`\n- `uniprot:P47914` binds [`uniprot:P30419`](/wiki/uniprot:P30419)\n- `uniprot:P47914` cites [`pmid:41577716`](/wiki/pmid:41577716)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: b8acf26c959eb57607e8cc4e7694412ff72f91bfa19edf01371e582b12cac3be\nlicence: MIT\n"
+}
