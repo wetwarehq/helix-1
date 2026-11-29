@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "A novel snake venom C-type lectin-like protein modulates blood coagulation by targeting von Willebrand factor and coagulation factor IX."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39362926%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:564bd8bd411838924d6bb98cb1a51927f51fddc121372d20b80bcdabec1ec6cd"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39362926"
+    }
+  ],
+  "root": "a29d13d1912d40cbc7d01975549655532b71f684e44c64a8c8eff2232b19b85c"
+}
