@@ -1,0 +1,161 @@
+{
+  "rna": {
+    "id": "uniprot:Q9GZQ6",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Neuropeptide FF receptor 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9GZQ6.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:ce15f73f9a3d671462838ef74335cb5fb721b3c6f0305089f3dee280296cd743"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9GZQ6"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "430"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9GZQ6.json",
+          "field": "/sequence/length",
+          "digest": "sha256:fed88b40aba63cac05eadd5db0088c036005ec235c7be6fd87d656946b733332"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9GZQ6"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:O15130"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42181706%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:11087ddab5b088ac75dea2e561c9388377590e5c6066f735aa4b2e55679d9f8f"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9GZQ6",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "UuIcsJaOs0kYSV8VqT-hXc3IVvAeb93g84vS02rS_QJIzr9F2MPyV8-JgDEk9Kyfn0rbpv95uXXSZ-xhyp90Bw"
+          }
+        ]
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:Q9HCQ7"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42181706%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:11087ddab5b088ac75dea2e561c9388377590e5c6066f735aa4b2e55679d9f8f"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9GZQ6",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "9KG3t58B2yRXoZd2jw-WTBSU3Sb2D7ISbFZ_unb7AvTw5WBs9H-Y6hCdha72L5ocVV2Iit2vZmwB7IkzHK2ECw"
+          }
+        ]
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "chebi:69579"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42181706%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:11087ddab5b088ac75dea2e561c9388377590e5c6066f735aa4b2e55679d9f8f"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9GZQ6",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "zMFh54UQlkEY_snoj5IwY6J6oN4xYw0onkVMZp28Z5SDt7RboJGBdqab2PkF5xrTe6srhEVU70UqPLNbW60_CA"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:42181706"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42181706%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:11087ddab5b088ac75dea2e561c9388377590e5c6066f735aa4b2e55679d9f8f"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9GZQ6",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "gbHW2a4ldOj1I_hb0KeGq6Oh1-5e9_Uhpikxyi6UInhJR7-U8IY1Bdky-dkzEdH2AKCXZSKZWVOxn-9HPZ_dAQ"
+          }
+        ]
+      }
+    ],
+    "key": "579c9555e2b44dba998de8be7a619161",
+    "nonce": "7eb3130b0f7456df7dfd47117397d725eaaaf21a098461a52c5f9e70c113b628",
+    "expires": "2026-11-29T03:07:13.238Z"
+  },
+  "status": 200,
+  "root": "0b8d7d5e5822dce3f440442844c7a6476c11fd0b1510fa09a7761cd3b4e11007",
+  "receipt": {
+    "success": true,
+    "transaction": "0b8d7d5e5822dce3f440442844c7a6476c11fd0b1510fa09a7761cd3b4e11007",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "494359af7a67e621a1628d2ccb82bb5fc6ff12f4717af3574f734651579b842b",
+            "id": "uniprot:Q9GZQ6",
+            "root": "0b8d7d5e5822dce3f440442844c7a6476c11fd0b1510fa09a7761cd3b4e11007",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:02:14.399Z"
+          },
+          "sig": "w2_G6B39lZ5TTedQRUPePYQUbn3DS2L35lByroyNI6jJnW52qwqNLDrAZoZ_Z-eT66sPtQ8wXFLsiFSrjcA8Cw"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:Q9GZQ6`\nname: `Neuropeptide FF receptor 1`\nroot: `0b8d7d5e5822dce3f440442844c7a6476c11fd0b1510fa09a7761cd3b4e11007`\n\n## Facts\n- `uniprot:Q9GZQ6` is named `Neuropeptide FF receptor 1`\n- `uniprot:Q9GZQ6` has length `430`\n- `uniprot:Q9GZQ6` binds [`uniprot:O15130`](/wiki/uniprot:O15130)\n- `uniprot:Q9GZQ6` binds [`uniprot:Q9HCQ7`](/wiki/uniprot:Q9HCQ7)\n- `uniprot:Q9GZQ6` binds [`chebi:69579`](/wiki/chebi:69579)\n- `uniprot:Q9GZQ6` cites [`pmid:42181706`](/wiki/pmid:42181706)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 0b8d7d5e5822dce3f440442844c7a6476c11fd0b1510fa09a7761cd3b4e11007\nlicence: MIT\n"
+}
