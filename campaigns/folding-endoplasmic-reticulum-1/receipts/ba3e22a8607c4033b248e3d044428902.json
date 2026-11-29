@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41640098",
+  "root": "6c522f6d5a103e68d90df03bc4ac47a5a2db0645450350329aebceac31271dad",
+  "receipt": {
+    "success": true,
+    "transaction": "6c522f6d5a103e68d90df03bc4ac47a5a2db0645450350329aebceac31271dad",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d09acb8f394a0e92ccf0cda7658355082058cccd320943946aedf131458bbfb9",
+            "id": "pmid:41640098",
+            "root": "6c522f6d5a103e68d90df03bc4ac47a5a2db0645450350329aebceac31271dad",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T06:53:24.987Z"
+          },
+          "sig": "-0lJVNvP8KjR0CyZsejkwCKK4UKiHqTaQNS_-NtQIZruJnOYSxKCxC7NUcxkmDcGPQbY3rXOETkhE1hYOq46Dw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Proteostasis of organelles in aging and disease."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41640098%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:11b2935e1b2e305660376aafc98bc40c7b01cc650796f1eb5be58c33168f691e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41640098"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Proteostasis of organelles in aging and disease."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41640098%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:11b2935e1b2e305660376aafc98bc40c7b01cc650796f1eb5be58c33168f691e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41640098"
+    }
+  ],
+  "root": "6c522f6d5a103e68d90df03bc4ac47a5a2db0645450350329aebceac31271dad"
+}
