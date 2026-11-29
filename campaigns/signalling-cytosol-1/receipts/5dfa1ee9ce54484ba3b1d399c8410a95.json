@@ -1,0 +1,44 @@
+{
+  "page": "pmid:43001912",
+  "root": "50ff5f85d6046b7fc1d660b7f70a3882c1f060e2bbecec5ab880fa2ca124c299",
+  "receipt": {
+    "success": true,
+    "transaction": "50ff5f85d6046b7fc1d660b7f70a3882c1f060e2bbecec5ab880fa2ca124c299",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "60ae3416df087629ce37737d0b7994a38f86e6ecc11d7bccfef6f2220ed2c95a",
+            "id": "pmid:43001912",
+            "root": "50ff5f85d6046b7fc1d660b7f70a3882c1f060e2bbecec5ab880fa2ca124c299",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T04:32:23.666Z"
+          },
+          "sig": "3Tpgm9GFZK2NeKGie4Xn0LQIYZIGKCUYxHUT7HauRhsK4YeFuiihraetgNDdKkAN19x28hXdBGuwMiZKDg-XDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Kinase Inhibitors can Change Protonation or Tautomeric State upon Binding."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:43001912%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:17b6458f8d66b4273e128c3882cd405d8efa8ed05cc814e6590688490351f967"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:43001912"
+    }
+  ]
+}
