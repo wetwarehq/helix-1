@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Single-Molecule Fluorescence Imaging Reveals GABAB Receptor Aggregation State Changes."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35127643%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:bcf64056dc8b87d50048c6db6ca23c18c96bab9e450b3be94e8beb7abb44a931"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35127643"
+    }
+  ],
+  "root": "3bc2dc61b75be7537cd2ae379b3355cdc83b7fea0232f7715abc3633b2572b4c"
+}
