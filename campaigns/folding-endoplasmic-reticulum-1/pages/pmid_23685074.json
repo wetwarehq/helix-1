@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "A pH-regulated quality control cycle for surveillance of secretory protein assembly."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:23685074%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:d3dc81af1417ec7d0fe44b1e982f9d00f43343968b7e9f86973c572e616e2cda"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:23685074"
+    }
+  ],
+  "root": "65a8c7a4370c0282acf2c57d8dfcbbfab4d349311ab59ded1d31082a52f7ed4a"
+}
