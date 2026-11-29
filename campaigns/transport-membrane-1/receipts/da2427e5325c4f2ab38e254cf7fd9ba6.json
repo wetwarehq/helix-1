@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38684689",
+  "root": "03d15e8ccac3271a5194c9800437c4187a6eb017252ea295cd1c8d9579e74ac6",
+  "receipt": {
+    "success": true,
+    "transaction": "03d15e8ccac3271a5194c9800437c4187a6eb017252ea295cd1c8d9579e74ac6",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5f7494033b36eb69ab761b06c860e455859bd92e67a44cd46b323564ec5f7f2e",
+            "id": "pmid:38684689",
+            "root": "03d15e8ccac3271a5194c9800437c4187a6eb017252ea295cd1c8d9579e74ac6",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:22:40.312Z"
+          },
+          "sig": "k5QDdWCC82YFRUcgo-kcmk4t0zzgBiNJNpOB4N_jffk-oHO-MPEBtUgoLSssTdNlMhqRIEqSCWPHR-YlDSOpBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Substrate binding plasticity revealed by Cryo-EM structures of SLC26A2."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38684689%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:bde671b898e345127a0f2f72935e651fadfb89ee09c4ca688447ecf76bcd2df1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38684689"
+    }
+  ]
+}

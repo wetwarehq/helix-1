@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:38684689",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Substrate binding plasticity revealed by Cryo-EM structures of SLC26A2."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38684689%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:bde671b898e345127a0f2f72935e651fadfb89ee09c4ca688447ecf76bcd2df1"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:38684689"
+      }
+    ],
+    "key": "da2427e5325c4f2ab38e254cf7fd9ba6",
+    "nonce": "23ccab78677eefb8635a0a56571fb0eb2cc978ec6f8d724c0cdb12b5c969849b",
+    "expires": "2026-11-29T03:27:31.151Z"
+  },
+  "status": 200,
+  "root": "03d15e8ccac3271a5194c9800437c4187a6eb017252ea295cd1c8d9579e74ac6",
+  "receipt": {
+    "success": true,
+    "transaction": "03d15e8ccac3271a5194c9800437c4187a6eb017252ea295cd1c8d9579e74ac6",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5f7494033b36eb69ab761b06c860e455859bd92e67a44cd46b323564ec5f7f2e",
+            "id": "pmid:38684689",
+            "root": "03d15e8ccac3271a5194c9800437c4187a6eb017252ea295cd1c8d9579e74ac6",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:22:40.312Z"
+          },
+          "sig": "k5QDdWCC82YFRUcgo-kcmk4t0zzgBiNJNpOB4N_jffk-oHO-MPEBtUgoLSssTdNlMhqRIEqSCWPHR-YlDSOpBA"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:38684689`\nname: `Substrate binding plasticity revealed by Cryo-EM structures of SLC26A2.`\nroot: `03d15e8ccac3271a5194c9800437c4187a6eb017252ea295cd1c8d9579e74ac6`\n\n## Facts\n- `pmid:38684689` is named `Substrate binding plasticity revealed by Cryo-EM structures of SLC26A2.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 03d15e8ccac3271a5194c9800437c4187a6eb017252ea295cd1c8d9579e74ac6\nlicence: MIT\n"
+}

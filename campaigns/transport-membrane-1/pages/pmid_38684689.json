@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Substrate binding plasticity revealed by Cryo-EM structures of SLC26A2."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38684689%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:bde671b898e345127a0f2f72935e651fadfb89ee09c4ca688447ecf76bcd2df1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38684689"
+    }
+  ],
+  "root": "03d15e8ccac3271a5194c9800437c4187a6eb017252ea295cd1c8d9579e74ac6"
+}
