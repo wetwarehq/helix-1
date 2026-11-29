@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:Q13315",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Serine-protein kinase ATM"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q13315.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:4d4db18575e89af25f5da13d53342315080ceeaaeee9d79762420e4a0d368411"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q13315"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "3056"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q13315.json",
+          "field": "/sequence/length",
+          "digest": "sha256:7199a648b588394f21deed6d6c87a8a9ced37ec2856f643104acc033cb66791d"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q13315"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:Q9H7Z6"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42472105%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:388513945d5f877acbd17eb7a6da695f7f6fc2b6a5ee1e864a70f3aa0f6a8a77"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q13315",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "3qoDpssmwxNwd3esSwDkeZo3YwBiPcQkDXykSvT--ZY0oCRkj6xut9xvNUnmsoikI2ms_XgTTRMWOq_xhtp1BQ"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:42472105"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42472105%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:388513945d5f877acbd17eb7a6da695f7f6fc2b6a5ee1e864a70f3aa0f6a8a77"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q13315",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "RDtkVllxb--Y3gCibt82FYEGVa5Z7kOk2lXBPaRD8y61ghpC4pWGV7TRGA-VEXeLQPe6bSMvIsRiQhT4PnCgDw"
+          }
+        ]
+      }
+    ],
+    "key": "706de40a7f6148519efd09ccb0f7641d",
+    "nonce": "3d1e8089654e9b849bc20b6d5c3f48c377cc08d34b62789c71795bf18a176ffd",
+    "expires": "2026-11-29T05:55:46.021Z"
+  },
+  "status": 200,
+  "root": "61e56461e7a490e97718b79d1aacc466c04265c08a03bb3d321ebbc5192326fb",
+  "receipt": {
+    "success": true,
+    "transaction": "61e56461e7a490e97718b79d1aacc466c04265c08a03bb3d321ebbc5192326fb",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "45b457e8d41733c837f9fb04f6a5bf52a95fd867fdc9a186e89fa47d3c619862",
+            "id": "uniprot:Q13315",
+            "root": "61e56461e7a490e97718b79d1aacc466c04265c08a03bb3d321ebbc5192326fb",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:50:56.819Z"
+          },
+          "sig": "mkV4y61Iqe0UV3u6MKh2vI6knqyCn4v6Fe0ijPyaue6IcqkbUVIBC5-DRYIas_YDg7EffBjl8EytHtJ7ISYeAQ"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:Q13315`\nname: `Serine-protein kinase ATM`\nroot: `61e56461e7a490e97718b79d1aacc466c04265c08a03bb3d321ebbc5192326fb`\n\n## Facts\n- `uniprot:Q13315` is named `Serine-protein kinase ATM`\n- `uniprot:Q13315` has length `3056`\n- `uniprot:Q13315` binds [`uniprot:Q9H7Z6`](/wiki/uniprot:Q9H7Z6)\n- `uniprot:Q13315` cites [`pmid:42472105`](/wiki/pmid:42472105)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 61e56461e7a490e97718b79d1aacc466c04265c08a03bb3d321ebbc5192326fb\nlicence: MIT\n"
+}

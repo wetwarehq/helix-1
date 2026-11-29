@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Serine-protein kinase ATM"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q13315.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:4d4db18575e89af25f5da13d53342315080ceeaaeee9d79762420e4a0d368411"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q13315"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "3056"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q13315.json",
+        "field": "/sequence/length",
+        "digest": "sha256:7199a648b588394f21deed6d6c87a8a9ced37ec2856f643104acc033cb66791d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q13315"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9H7Z6"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42472105%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:388513945d5f877acbd17eb7a6da695f7f6fc2b6a5ee1e864a70f3aa0f6a8a77"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q13315",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "3qoDpssmwxNwd3esSwDkeZo3YwBiPcQkDXykSvT--ZY0oCRkj6xut9xvNUnmsoikI2ms_XgTTRMWOq_xhtp1BQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:42472105"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42472105%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:388513945d5f877acbd17eb7a6da695f7f6fc2b6a5ee1e864a70f3aa0f6a8a77"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q13315",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "RDtkVllxb--Y3gCibt82FYEGVa5Z7kOk2lXBPaRD8y61ghpC4pWGV7TRGA-VEXeLQPe6bSMvIsRiQhT4PnCgDw"
+        }
+      ]
+    }
+  ],
+  "root": "61e56461e7a490e97718b79d1aacc466c04265c08a03bb3d321ebbc5192326fb"
+}
