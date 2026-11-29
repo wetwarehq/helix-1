@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structures and General Transport Mechanisms by the Major Facilitator Superfamily (MFS)."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33886296%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:cfdce0141b60c6b10617edd73407282a71a7de4488f78df04e548a2119886b19"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:33886296"
+    }
+  ],
+  "root": "75550f040e496fe26b8399f6382188642bb94ff0b8f364b728f6e930b9fb6961"
+}
