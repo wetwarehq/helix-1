@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Microtubule-associated tyrosine carboxypeptidase 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q68EN5.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:b7e48e33dd54c18b4bc0056fbc2678f0591d528e71c1866b50dea19ca1e71fe2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q68EN5"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "471"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q68EN5.json",
+        "field": "/sequence/length",
+        "digest": "sha256:064c3e311ef63912b0cc91db9681ce2d301c3e76c447febf8faa303de38cc005"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q68EN5"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:O14744"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41811993%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:c086020b79c82795bf5dec93957ddb437f755668f8012bfcb62216d3c9a3ed3e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q68EN5",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "1G78z-SJdeZQsTmvpUv8oUiylROsLor2AvJZpw06wM-RIG2votea2SZS1_xyK1dRUk211v6ItiaPmHeWrr4HBA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41811993"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41811993%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:c086020b79c82795bf5dec93957ddb437f755668f8012bfcb62216d3c9a3ed3e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q68EN5",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "SaLXyOTfokipihCzYcB0OfG_eyk-65GELM2BrEm5qnXmCOGwJTjtYxzHPmi9rUnvIdFjn3tw78fDOSW6GwHICg"
+        }
+      ]
+    }
+  ],
+  "root": "3f22739a60604e3020840c817ff4c6d041046feaed2efd6d50e693de70b59b3a"
+}
