@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q14524",
+  "root": "4137cc9270ffa596a3836cc5c74986e59febcf5fd7ae7984cbc27ac7e23205b5",
+  "receipt": {
+    "success": true,
+    "transaction": "4137cc9270ffa596a3836cc5c74986e59febcf5fd7ae7984cbc27ac7e23205b5",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "65e8f5b5f3b110592757bce77f1738554986d3c3ebdeb8b8147e2d38cd550fd7",
+            "id": "uniprot:Q14524",
+            "root": "4137cc9270ffa596a3836cc5c74986e59febcf5fd7ae7984cbc27ac7e23205b5",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:37:47.915Z"
+          },
+          "sig": "jyz7mTnXJG1UCJ0penS3DmVvCzZK-3Po9_sUVPi0FHESlCuLYN3gacAw0SSZNkrDSirsC9uOLXmLKLTQ7YMYDw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Sodium channel protein type 5 subunit alpha"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q14524.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:5030ecfb2a970b84ba995da60b5a89b6076ef52d46005ffc25cc682dfe26eec3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q14524"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "2016"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q14524.json",
+        "field": "/sequence/length",
+        "digest": "sha256:da6e2f539726fabd1f8cd7c9469a22b36769137975b28abc65fe2dc29e659b77"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q14524"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:85078"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41331039%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:84ae5464cd23048cfbca2c002640f01ac1d4676bb69d2515a1000b1e0bb65e82"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q14524",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "alaHYDlg5J1PrntMrkqAo4KcwIFOt0JC9hGdJGyz2UeTBEUdDUAiZLk4Xky5WZaL7S7gdvISRqsxiff61q5eDg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41331039"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41331039%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:84ae5464cd23048cfbca2c002640f01ac1d4676bb69d2515a1000b1e0bb65e82"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q14524",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "k6lwiAPqH-BhePTKP1WbU6-jO9sJMLKgm4x9h5af7kZFez23HQaByHLN0lDg0U6_ze4jdjErMjfvLaeRYIqaBg"
+        }
+      ]
+    }
+  ]
+}
