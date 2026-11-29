@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:Q9UNQ0",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Broad substrate specificity ATP-binding cassette transporter ABCG2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9UNQ0.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:05c954b0c732263d2db389a19cde511ff23863e6aa6fad2b9f94917985ffd588"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9UNQ0"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "655"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9UNQ0.json",
+          "field": "/sequence/length",
+          "digest": "sha256:9f6cb78c09b22a1a10564f6be4a1784327a42ff11a10a31d355435db59f44710"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9UNQ0"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "chebi:5885"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38004460%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:3d52b3ac071106522beab7602c9dc3a9fcd92c37de25fe6eeb7899f97568453f"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9UNQ0",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "t905m912u2ncvzMVFZMIEMqRf_TU9ZGxg8MdeJWcTmEcAmpgj7vPU_wWWc6V8YmYAjwoDWwFCjiZgwhRuPbpAQ"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:38004460"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38004460%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:3d52b3ac071106522beab7602c9dc3a9fcd92c37de25fe6eeb7899f97568453f"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9UNQ0",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "NSqEaBkFqEEaxep7QC5fZu53yOLAigq5LTicKFfAuxCjx_pe7BhuNYaYcgczkw0M5yAfj5oB1QQiETIIKBpwAw"
+          }
+        ]
+      }
+    ],
+    "key": "5296f89b6e414c21b8202295be8de5a3",
+    "nonce": "64a03ae0fdd9614ceff6418c354c700e48d599d35c93defe9f523b26e9d98934",
+    "expires": "2026-11-29T03:26:35.669Z"
+  },
+  "status": 200,
+  "root": "0bb2e422a8430ea0b59d210fdc29f477e09220efb6f1a47f5239b38800058684",
+  "receipt": {
+    "success": true,
+    "transaction": "0bb2e422a8430ea0b59d210fdc29f477e09220efb6f1a47f5239b38800058684",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "41dd93725f3493386f4f56f320adcfa2ca358fd84ccb3f6382dda1f9fa1f8f9b",
+            "id": "uniprot:Q9UNQ0",
+            "root": "0bb2e422a8430ea0b59d210fdc29f477e09220efb6f1a47f5239b38800058684",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:21:44.397Z"
+          },
+          "sig": "Zx5YE66bSsRlo1_LRCYIITUrNksvUQdg4GeqF-Qjg-j42aY1KVQxJRX0-EG3OMwA59O7_0ffRMYuu9Rsl70rAg"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:Q9UNQ0`\nname: `Broad substrate specificity ATP-binding cassette transporter ABCG2`\nroot: `0bb2e422a8430ea0b59d210fdc29f477e09220efb6f1a47f5239b38800058684`\n\n## Facts\n- `uniprot:Q9UNQ0` is named `Broad substrate specificity ATP-binding cassette transporter ABCG2`\n- `uniprot:Q9UNQ0` has length `655`\n- `uniprot:Q9UNQ0` binds [`chebi:5885`](/wiki/chebi:5885)\n- `uniprot:Q9UNQ0` cites [`pmid:38004460`](/wiki/pmid:38004460)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 0bb2e422a8430ea0b59d210fdc29f477e09220efb6f1a47f5239b38800058684\nlicence: MIT\n"
+}
