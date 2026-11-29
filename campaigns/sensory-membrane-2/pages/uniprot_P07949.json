@@ -1,0 +1,106 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Proto-oncogene tyrosine-protein kinase receptor Ret"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P07949.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:8f434fd828859799d53bd124355c9f5e0d1484deb4fc951e26272b1a96ca2788"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P07949"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1114"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P07949.json",
+        "field": "/sequence/length",
+        "digest": "sha256:793a84a351bd364d2f0323b67b39407711e54bc4748c439fb32734538ef8dd15"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P07949"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P56159"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35985422%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:1dbeb460fcec9d742426cc47658e19f9abafb0a7b0e744d5d717c767bb2944fb"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P07949",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "5mPjnVdYCortcZwAsMG9WA-0IESF4sXD1h6itX-L9ejhlVFSjX35PlVUZZ_pQI5BhdxhYPCItFUHzOcRYnuMDw"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q6UXV0"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35985422%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:1dbeb460fcec9d742426cc47658e19f9abafb0a7b0e744d5d717c767bb2944fb"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P07949",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "VkKgXiaeSfV89-oxYoaQOFAW9Zz4vnnG5FrB7NJFOMWTUtUiRwCx6W6ILifTOzW-jHgVx02Hwc6ZJj_CN_-yAA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:35985422"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35985422%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:1dbeb460fcec9d742426cc47658e19f9abafb0a7b0e744d5d717c767bb2944fb"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P07949",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "q9tldOsBkrwsU8Gny3VGucAt4McKHisE8aoRtsdgsZmJz3ojc3BDIJr9mXhUE_o95HIT-ds19GgOKyEgo_BcCQ"
+        }
+      ]
+    }
+  ],
+  "root": "f8f3c7ee3b43528aa01085c8e48fa109b3984bf7484767e195900456acce707a"
+}
