@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:41719405",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "RAD51C-XRCC3 complex regulates FANCM-mediated R-loop resolution to safeguard genome integrity."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41719405%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:cf096719ca748577f6a5fabcae23775094c5f48a7ca2b2d554881dc410be87ad"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:41719405"
+      }
+    ],
+    "key": "0c74b1c274bf45c8bc19847c6429651d",
+    "nonce": "43dfb0df563634399cd1922dabf301f15bee42247b77b9bb43c39199aa696fd2",
+    "expires": "2026-11-29T06:00:45.628Z"
+  },
+  "status": 200,
+  "root": "f79b2dc767a43baa513fa2217b3b0c26c22b17f726925a57c5af27460f06897f",
+  "receipt": {
+    "success": true,
+    "transaction": "f79b2dc767a43baa513fa2217b3b0c26c22b17f726925a57c5af27460f06897f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "26c98146bb38d846ddb13e2e3927475a4cfa237a1c0a5fb7fa670fd8e6e730f8",
+            "id": "pmid:41719405",
+            "root": "f79b2dc767a43baa513fa2217b3b0c26c22b17f726925a57c5af27460f06897f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:55:46.578Z"
+          },
+          "sig": "Apak7Gz3sNAshfeVBEdn8n21V2md7bENNDNa6PucY5bdl8-9jVtKmySYdc8xWe0Eg0pyWNyQMSoZbiysWviqCA"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:41719405`\nname: `RAD51C-XRCC3 complex regulates FANCM-mediated R-loop resolution to safeguard genome integrity.`\nroot: `f79b2dc767a43baa513fa2217b3b0c26c22b17f726925a57c5af27460f06897f`\n\n## Facts\n- `pmid:41719405` is named `RAD51C-XRCC3 complex regulates FANCM-mediated R-loop resolution to safeguard genome integrity.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: f79b2dc767a43baa513fa2217b3b0c26c22b17f726925a57c5af27460f06897f\nlicence: MIT\n"
+}

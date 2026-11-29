@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "RAD51C-XRCC3 complex regulates FANCM-mediated R-loop resolution to safeguard genome integrity."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41719405%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:cf096719ca748577f6a5fabcae23775094c5f48a7ca2b2d554881dc410be87ad"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41719405"
+    }
+  ],
+  "root": "f79b2dc767a43baa513fa2217b3b0c26c22b17f726925a57c5af27460f06897f"
+}
