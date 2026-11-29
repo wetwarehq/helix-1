@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "G protein-coupled receptor 88"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9GZN0.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:04b776f53bde6312f25aedc2ee3df11a8044d3944a2572e4745cafe7c6a43439"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9GZN0"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "384"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9GZN0.json",
+        "field": "/sequence/length",
+        "digest": "sha256:37b73510175057c633ebe4beb0a34917fa2a0696432db43a4eeb2c3ff83a4c3b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9GZN0"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P63096"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35501348%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:129e6a714d8753f8bf47382bfa50515a5b08b8c30a4ec5f0518b1e319121122d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9GZN0",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "BenEYvZLVoc_m59gfYR2qMxFjxq8KcbHEuGYVynn-eveyArzb-fdx7rAvY2INZFpQL3vL7yjzR7b3Eg9vdf6Aw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:35501348"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35501348%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:129e6a714d8753f8bf47382bfa50515a5b08b8c30a4ec5f0518b1e319121122d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9GZN0",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "zjbz--hVPrDL5lV0YsUvkD7YT7JXfPfNHxlRsVU4a9XJW4vHIVmF1qtTJjXXxVJEB1Qws4R2q3AJJBXtp6s0CQ"
+        }
+      ]
+    }
+  ],
+  "root": "eec9758c7ec3a4ee8488470de9082e1c651cc408fc1ac7f869ef72655cefa944"
+}
