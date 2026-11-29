@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Breast cancer type 1 susceptibility protein"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P38398.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:636fd65d665bf55abdb22a3f2a0ccd2149f63135100bf4c6d246b9560d744d56"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P38398"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1863"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P38398.json",
+        "field": "/sequence/length",
+        "digest": "sha256:9b5173ba93decd311f89513f060a62d652ec189f0dba97db15c2a07787add029"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P38398"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P24928"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41354346%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:675d234a9ec2e10de481fa2045ae5d12e3b6fb18145d7ba40be4bf72084a1d6c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P38398",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "T4d2Sb02wT5Q_o0o2PC7Cf_7B0w0e5vynJHSJRyNVcZM32nEzqBoKrRpJKVHeChp1qf75VwFse07MIDrJv8PDA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41354346"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41354346%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:675d234a9ec2e10de481fa2045ae5d12e3b6fb18145d7ba40be4bf72084a1d6c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P38398",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "jNj-b6W_akfpnrQx-P3SHujXQx1xQD7Au3MyYoz5e8Ed9ZgLanbYpJJGpfrvMz6NciVtanSCTR_WeVa7eMKxBQ"
+        }
+      ]
+    }
+  ],
+  "root": "015478406930adce60fec6f339acd31bc3c1b0b3726c9b6f28ce83f5a901ad33"
+}

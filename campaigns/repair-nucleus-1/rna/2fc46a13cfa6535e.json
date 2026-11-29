@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:P38398",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Breast cancer type 1 susceptibility protein"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P38398.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:636fd65d665bf55abdb22a3f2a0ccd2149f63135100bf4c6d246b9560d744d56"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P38398"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "1863"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P38398.json",
+          "field": "/sequence/length",
+          "digest": "sha256:9b5173ba93decd311f89513f060a62d652ec189f0dba97db15c2a07787add029"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P38398"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:P24928"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41354346%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:675d234a9ec2e10de481fa2045ae5d12e3b6fb18145d7ba40be4bf72084a1d6c"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P38398",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "T4d2Sb02wT5Q_o0o2PC7Cf_7B0w0e5vynJHSJRyNVcZM32nEzqBoKrRpJKVHeChp1qf75VwFse07MIDrJv8PDA"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:41354346"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41354346%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:675d234a9ec2e10de481fa2045ae5d12e3b6fb18145d7ba40be4bf72084a1d6c"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P38398",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "jNj-b6W_akfpnrQx-P3SHujXQx1xQD7Au3MyYoz5e8Ed9ZgLanbYpJJGpfrvMz6NciVtanSCTR_WeVa7eMKxBQ"
+          }
+        ]
+      }
+    ],
+    "key": "565d67aa7cd14d8c8b56830877171c99",
+    "nonce": "d063eb19b2b75ff6dfa24f2ea6c3f4582902a83344c03507b55fc3f8a86ec954",
+    "expires": "2026-11-29T05:54:00.592Z"
+  },
+  "status": 200,
+  "root": "015478406930adce60fec6f339acd31bc3c1b0b3726c9b6f28ce83f5a901ad33",
+  "receipt": {
+    "success": true,
+    "transaction": "015478406930adce60fec6f339acd31bc3c1b0b3726c9b6f28ce83f5a901ad33",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6bbac54b0ccbc578e4d7a18d35916b7f30f4d8681246cb29cc3b4d8b57f406f7",
+            "id": "uniprot:P38398",
+            "root": "015478406930adce60fec6f339acd31bc3c1b0b3726c9b6f28ce83f5a901ad33",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:49:04.708Z"
+          },
+          "sig": "kGb9XwKKdxzldwnf4XH27nan1IIX07DYlv2qGZmqoDqXTVbVbiYZdvuu7ninHR-kPIZesiB9zP6_wH52TnrCAA"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:P38398`\nname: `Breast cancer type 1 susceptibility protein`\nroot: `015478406930adce60fec6f339acd31bc3c1b0b3726c9b6f28ce83f5a901ad33`\n\n## Facts\n- `uniprot:P38398` is named `Breast cancer type 1 susceptibility protein`\n- `uniprot:P38398` has length `1863`\n- `uniprot:P38398` binds [`uniprot:P24928`](/wiki/uniprot:P24928)\n- `uniprot:P38398` cites [`pmid:41354346`](/wiki/pmid:41354346)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 015478406930adce60fec6f339acd31bc3c1b0b3726c9b6f28ce83f5a901ad33\nlicence: MIT\n"
+}
