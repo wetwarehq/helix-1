@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41208896",
+  "root": "79842a08483a17cf5ad4a098cf1302d8d59cee66a129875730179ba6a8abe812",
+  "receipt": {
+    "success": true,
+    "transaction": "79842a08483a17cf5ad4a098cf1302d8d59cee66a129875730179ba6a8abe812",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a12fa0fb5b914c27fdf69ccd57cffbae44a782e1c79e819d0e61208d2774e493",
+            "id": "pmid:41208896",
+            "root": "79842a08483a17cf5ad4a098cf1302d8d59cee66a129875730179ba6a8abe812",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:55:13.289Z"
+          },
+          "sig": "4yAYrOQw1TSpNoaheHrMbNxbqseqkpLGI1ySV6GP8EhyhG7RwtlAPedGKeSyPyVUyffSZfgqCzC5KzsLEJDpAw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Disrupting DDB2-DNA Interaction by Lapatinib Enhances Chemotherapy Sensitivity."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41208896%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:8ad9547737e939f86b48e9d60faac2b8bf8e05a2b268f46f373fa25a91e5bb8d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41208896"
+    }
+  ]
+}
