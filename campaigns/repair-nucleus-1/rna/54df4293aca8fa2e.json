@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:P51532",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 4"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P51532.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:aceacc5647fb8892c50e995cd151ee64c4545dec81b238ffaa834d1e2dbc8958"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P51532"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "1647"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P51532.json",
+          "field": "/sequence/length",
+          "digest": "sha256:920232613e4a67a07d6c99b7974dbcd6765ee171da73e4961e1499a05a1f471b"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P51532"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:Q13127"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42750032%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:14bb91bab6ad76fb7555c6158ddbb0bf2e340296365410e89e5ffa3452ef2dda"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P51532",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "a11suIZSItk6OwSy2D9yhw7jZSUUsgE0AS1rv3PtQ7sEVIVSzDLYgWIk9xpFtFq5B9I5EL6D4bLMRplrlMSmDw"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:42750032"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42750032%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:14bb91bab6ad76fb7555c6158ddbb0bf2e340296365410e89e5ffa3452ef2dda"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P51532",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "NI8m_fVMVX2U1mUPj6756WKq4t1AMdQ-6ODOVjxqQksRvGqXmzRnBRTiElst9vGsUcedaMEiBWN_rBL3ZgkPBg"
+          }
+        ]
+      }
+    ],
+    "key": "172a13f162c24d7ea135347989743cd9",
+    "nonce": "0a1b70c04c24dee6a4975b160fde0f505375d92071bce8e56e6aa72abf537db4",
+    "expires": "2026-11-29T05:54:41.592Z"
+  },
+  "status": 200,
+  "root": "81a4a922067cfd17131909d8d5e08c81c6cf93e730c2533ee0ff6a9754f455ff",
+  "receipt": {
+    "success": true,
+    "transaction": "81a4a922067cfd17131909d8d5e08c81c6cf93e730c2533ee0ff6a9754f455ff",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "53cbcb1f4f5962ea702e38b1f31e5c101dcc774baba6c0c55ebe25737b606d7c",
+            "id": "uniprot:P51532",
+            "root": "81a4a922067cfd17131909d8d5e08c81c6cf93e730c2533ee0ff6a9754f455ff",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:49:42.604Z"
+          },
+          "sig": "Az9av4nL0PjMnGBLoo_d_HibQMmW_SpqAP3MLdH6Q0AC5mRV4eY8OtiJ8IE1AbL1kVKZ-UECZgsBkcNlGfLoBg"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:P51532`\nname: `SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 4`\nroot: `81a4a922067cfd17131909d8d5e08c81c6cf93e730c2533ee0ff6a9754f455ff`\n\n## Facts\n- `uniprot:P51532` is named `SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 4`\n- `uniprot:P51532` has length `1647`\n- `uniprot:P51532` binds [`uniprot:Q13127`](/wiki/uniprot:Q13127)\n- `uniprot:P51532` cites [`pmid:42750032`](/wiki/pmid:42750032)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 81a4a922067cfd17131909d8d5e08c81c6cf93e730c2533ee0ff6a9754f455ff\nlicence: MIT\n"
+}
