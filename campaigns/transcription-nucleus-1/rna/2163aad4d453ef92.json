@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:O95863",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Zinc finger protein SNAI1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/O95863.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:a0615ee07b241ce222c940ba101a2471cb9a73ce29462b6ab36793d45cd135f0"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:O95863"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "264"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/O95863.json",
+          "field": "/sequence/length",
+          "digest": "sha256:bba58959c32abe688d9cb5222b97de973002a67c412d6a8c8d2a79ac692f32b7"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:O95863"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:O60341"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42376816%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:a560f7fd539c341560c104f0a63a900cfbf88021538ab6e995212602084066bc"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:O95863",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "b-5jdWYCvvdAqCJNup_Gb4-W1qEyzuJlIgVrdfMypKbLb-Ooj8r1z1KofsyjiF5vzQD5kKa7oAlsVQDcmxHrCQ"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:42376816"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42376816%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:a560f7fd539c341560c104f0a63a900cfbf88021538ab6e995212602084066bc"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:O95863",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "s0i8W6j1zuJLKquaknyRXs6qcI1dJOM3bmkdzTJSxd0yfuddjH4-FWEYmV7ZnICRJ8I5JqTuRrFOUYVA_7YWDA"
+          }
+        ]
+      }
+    ],
+    "key": "badf062e7d8c4ef2a97c42c439372fb8",
+    "nonce": "98d3f056c4c5deafb7db22cc7c21959996d1c5865b677105d9e6c11a3c99e4fd",
+    "expires": "2026-11-29T05:32:03.000Z"
+  },
+  "status": 200,
+  "root": "efa6f38d797a1c420101005a300c3a39687ac807d6d1dd0730642e627c1eef41",
+  "receipt": {
+    "success": true,
+    "transaction": "efa6f38d797a1c420101005a300c3a39687ac807d6d1dd0730642e627c1eef41",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6d072399409d347d6e61ee6eb7a9ed4a3854a9d991ab7a607f0ac6e46862476d",
+            "id": "uniprot:O95863",
+            "root": "efa6f38d797a1c420101005a300c3a39687ac807d6d1dd0730642e627c1eef41",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:27:04.132Z"
+          },
+          "sig": "Y6ouke5kpwu7P89iCfrfzifrbPpPzc7TmKaZxKPKs-ATfPkdwg25E6iP-9HfLMPTmMjBLPbXkh2W0ZzZSm7XAQ"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:O95863`\nname: `Zinc finger protein SNAI1`\nroot: `efa6f38d797a1c420101005a300c3a39687ac807d6d1dd0730642e627c1eef41`\n\n## Facts\n- `uniprot:O95863` is named `Zinc finger protein SNAI1`\n- `uniprot:O95863` has length `264`\n- `uniprot:O95863` binds [`uniprot:O60341`](/wiki/uniprot:O60341)\n- `uniprot:O95863` cites [`pmid:42376816`](/wiki/pmid:42376816)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: efa6f38d797a1c420101005a300c3a39687ac807d6d1dd0730642e627c1eef41\nlicence: MIT\n"
+}
