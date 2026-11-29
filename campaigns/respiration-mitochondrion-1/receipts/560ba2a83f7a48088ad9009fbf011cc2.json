@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41366202",
+  "root": "baacc0ee169568434eddf18e56bb39a9bb9e2fc0feedefbe2f011d1791775a78",
+  "receipt": {
+    "success": true,
+    "transaction": "baacc0ee169568434eddf18e56bb39a9bb9e2fc0feedefbe2f011d1791775a78",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "75452b4c3a103605289af7c781be91af781ee5e1a70c930bc3fe87ca3db817e5",
+            "id": "pmid:41366202",
+            "root": "baacc0ee169568434eddf18e56bb39a9bb9e2fc0feedefbe2f011d1791775a78",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T06:32:47.006Z"
+          },
+          "sig": "u6stPfpoQ5kmVWRO1Jbo_nI39kUICSmBMQrCrBftvFeN79COCqlDVdWB-QQyj1b7-oUI-gSWUheDrorN47rXBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The role of mitochondrial-associated endoplasmic reticulum membranes (MAMs) in diabetic microvascular complications: a review."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41366202%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:70522a893e262665f74eec88e27b36d1ef42abc26cd4ac90b93d81eb79470714"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41366202"
+    }
+  ]
+}

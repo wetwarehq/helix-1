@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:41366202",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "The role of mitochondrial-associated endoplasmic reticulum membranes (MAMs) in diabetic microvascular complications: a review."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41366202%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:70522a893e262665f74eec88e27b36d1ef42abc26cd4ac90b93d81eb79470714"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:41366202"
+      }
+    ],
+    "key": "560ba2a83f7a48088ad9009fbf011cc2",
+    "nonce": "1a56493088c36a917f2931acc16f7b19535a3384c8345fd96f734cbbbca4ae13",
+    "expires": "2026-11-29T06:37:45.934Z"
+  },
+  "status": 200,
+  "root": "baacc0ee169568434eddf18e56bb39a9bb9e2fc0feedefbe2f011d1791775a78",
+  "receipt": {
+    "success": true,
+    "transaction": "baacc0ee169568434eddf18e56bb39a9bb9e2fc0feedefbe2f011d1791775a78",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "75452b4c3a103605289af7c781be91af781ee5e1a70c930bc3fe87ca3db817e5",
+            "id": "pmid:41366202",
+            "root": "baacc0ee169568434eddf18e56bb39a9bb9e2fc0feedefbe2f011d1791775a78",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T06:32:47.006Z"
+          },
+          "sig": "u6stPfpoQ5kmVWRO1Jbo_nI39kUICSmBMQrCrBftvFeN79COCqlDVdWB-QQyj1b7-oUI-gSWUheDrorN47rXBQ"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:41366202`\nname: `The role of mitochondrial-associated endoplasmic reticulum membranes (MAMs) in diabetic microvascular complications: a review.`\nroot: `baacc0ee169568434eddf18e56bb39a9bb9e2fc0feedefbe2f011d1791775a78`\n\n## Facts\n- `pmid:41366202` is named `The role of mitochondrial-associated endoplasmic reticulum membranes (MAMs) in diabetic microvascular complications: a review.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: baacc0ee169568434eddf18e56bb39a9bb9e2fc0feedefbe2f011d1791775a78\nlicence: MIT\n"
+}
