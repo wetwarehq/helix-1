@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Serine/threonine-protein kinase B-raf"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P15056.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:dbc4cbb6f51408f8d4621f139e0fc3708985349de1beadec672368575fc944ee"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P15056"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "766"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P15056.json",
+        "field": "/sequence/length",
+        "digest": "sha256:04222ea3e14cb1209b9726defe3efce5196b7afa0a959854a30401be41f4026d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P15056"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:167662"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39945510%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:2ac3c14e1e49087e13d7e67cae45045247f7b39d6ca9e3f47470646ac8cafcaf"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P15056",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "o3j_KQ6IDR8fRmp8YTMRvZ51xJat7sykB3mryHMxqggR4kSwASixILB6JbXOpJoWrvrJ_pHt5cgVj1JXLJdTBw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:39945510"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39945510%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:2ac3c14e1e49087e13d7e67cae45045247f7b39d6ca9e3f47470646ac8cafcaf"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P15056",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "ImNezJdfbkcMIjbGYJXP9KabrW2xsJh8iQVQJ00PwjUy3SjHKjNqlVA6S3UEreTmGwFhwCRGyZDlv_GwDgEECA"
+        }
+      ]
+    }
+  ],
+  "root": "7d74936aede37bc5de3569a95718610f461e03c7cc10642d722a8e4abdc7f8c0"
+}
