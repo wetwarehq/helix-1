@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:39159814",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "TREM2 on microglia cell surface binds to and forms functional binary complexes with heparan sulfate modified with 6-O-sulfation and iduronic acid."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39159814%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:996eba044c6988b510965421f9702cc2e0e2e0b8675742f566cdd9b8b5f9e432"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:39159814"
+      }
+    ],
+    "key": "2c497d1c17e24a18aa22491f7b144399",
+    "nonce": "c60329410f2837bafca334b94fd31ec3a59bc0b8e6ad5296aa3623681f72d785",
+    "expires": "2026-11-29T04:11:31.181Z"
+  },
+  "status": 200,
+  "root": "ccbc998ea85d83f865fa53343675da0eb7585debb39083060a133ec970026fff",
+  "receipt": {
+    "success": true,
+    "transaction": "ccbc998ea85d83f865fa53343675da0eb7585debb39083060a133ec970026fff",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "04fc4254aafc45217c032af4f7771e1c4ebc67c7f1342f5d6d8168e331718dfe",
+            "id": "pmid:39159814",
+            "root": "ccbc998ea85d83f865fa53343675da0eb7585debb39083060a133ec970026fff",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T04:06:31.854Z"
+          },
+          "sig": "ZOmLN85RNkF7pKHHpW_1DB2Wgy2fa_NzkVPnKB-M5sERbs5BMu5HRwsMYWlwHhKppucVvZaR6M1N2q8DYn2lDQ"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:39159814`\nname: `TREM2 on microglia cell surface binds to and forms functional binary complexes with heparan sulfate modified with 6-O-sulfation and iduronic acid.`\nroot: `ccbc998ea85d83f865fa53343675da0eb7585debb39083060a133ec970026fff`\n\n## Facts\n- `pmid:39159814` is named `TREM2 on microglia cell surface binds to and forms functional binary complexes with heparan sulfate modified with 6-O-sulfation and iduronic acid.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: ccbc998ea85d83f865fa53343675da0eb7585debb39083060a133ec970026fff\nlicence: MIT\n"
+}

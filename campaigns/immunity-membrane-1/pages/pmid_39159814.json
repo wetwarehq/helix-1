@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "TREM2 on microglia cell surface binds to and forms functional binary complexes with heparan sulfate modified with 6-O-sulfation and iduronic acid."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39159814%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:996eba044c6988b510965421f9702cc2e0e2e0b8675742f566cdd9b8b5f9e432"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39159814"
+    }
+  ],
+  "root": "ccbc998ea85d83f865fa53343675da0eb7585debb39083060a133ec970026fff"
+}
