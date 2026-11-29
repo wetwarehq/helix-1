@@ -1,0 +1,184 @@
+{
+  "rna": {
+    "id": "uniprot:P98164",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Low-density lipoprotein receptor-related protein 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P98164.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:19fe0d303daaaf0796d9126e4a1b2a2b0379623e7cd173faf2a80793c334251f"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P98164"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "4655"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P98164.json",
+          "field": "/sequence/length",
+          "digest": "sha256:4014e91c398f3fe2460fe3e9b49cf13a2ebb3de09ab332a612ff0508b06e87f0"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P98164"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:P30533"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41998130%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:ac15a52fdf295627bb9c972f1e882a8638455a7c1189b2c16147dbcfd80d85e9"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P98164",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "E6Kpor4FL9MT8_mzKRQoFWOOawxX57E4CWc7TSndDfBiPr0ZBiRtw5QD7TC0TxipzzvT2_zL9I2ByFF96fyWAw"
+          }
+        ]
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:P01266"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41998130%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:ac15a52fdf295627bb9c972f1e882a8638455a7c1189b2c16147dbcfd80d85e9"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P98164",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "uUX_hloaCdNdyQ2qjqJR7LYzBkQB69X0rwg8ozL3PJtyKXKxYcvaV1wLQPEVgU35g5cEyOAfy78p6K8Y20fsDg"
+          }
+        ]
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:O14745"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42008627%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:b3304013655dcf1f604ab0243db33b57619aae3048b2c23ac8a7aadcc9cf287b"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P98164",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "aIEscIpMPWuJLewyDluJL0vl1J3tOrzT4t8h6KCKZStJqxYn0GBKj26k-ypDeXzwe_1jKM5lwh-Z1bTxg0RgCQ"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:41998130"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41998130%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:ac15a52fdf295627bb9c972f1e882a8638455a7c1189b2c16147dbcfd80d85e9"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P98164",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "z7-az0Et19cDaSm7vsgQ6MSLwlxCGH1pMTPhRgLDF88QAUgFKaIl8lxVVSS068Nxk8YUsahvjoSTiRxuwmCeDg"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:42008627"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42008627%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:b3304013655dcf1f604ab0243db33b57619aae3048b2c23ac8a7aadcc9cf287b"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P98164",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "otwvdyqizmtZ80J14L_-X6z6QbJGYWnaV27m4gNVdDo2kw62xtQT-idfMmhht__N7cD5GM-muyRbCLQh-iIABw"
+          }
+        ]
+      }
+    ],
+    "key": "c35465b7fe5a48d7946d41b34e66e0fd",
+    "nonce": "88ce62ae7f8562f1fb939241de7b4e5a4c9c03be8da5207f424ad96eacf878eb",
+    "expires": "2026-11-29T03:06:03.925Z"
+  },
+  "status": 200,
+  "root": "b7ba7093edc3c0c68a21e4cfabac19e00a7379916f3cb8e847a99d34d65812b7",
+  "receipt": {
+    "success": true,
+    "transaction": "b7ba7093edc3c0c68a21e4cfabac19e00a7379916f3cb8e847a99d34d65812b7",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7478c61b6a9698e63e422dac71fe28f669d658fb4cc7b0114f3d19a1cdc7b5f2",
+            "id": "uniprot:P98164",
+            "root": "b7ba7093edc3c0c68a21e4cfabac19e00a7379916f3cb8e847a99d34d65812b7",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:01:13.766Z"
+          },
+          "sig": "_6md2MUOAq-cmbaephU5xTH_lHmkXdif4fjazjkGZBOIfPZk_7jY8kJqq6VY-LHCWbCkss3AJeaGrzw26_6oCg"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:P98164`\nname: `Low-density lipoprotein receptor-related protein 2`\nroot: `b7ba7093edc3c0c68a21e4cfabac19e00a7379916f3cb8e847a99d34d65812b7`\n\n## Facts\n- `uniprot:P98164` is named `Low-density lipoprotein receptor-related protein 2`\n- `uniprot:P98164` has length `4655`\n- `uniprot:P98164` binds [`uniprot:P30533`](/wiki/uniprot:P30533)\n- `uniprot:P98164` binds [`uniprot:P01266`](/wiki/uniprot:P01266)\n- `uniprot:P98164` binds [`uniprot:O14745`](/wiki/uniprot:O14745)\n- `uniprot:P98164` cites [`pmid:41998130`](/wiki/pmid:41998130)\n- `uniprot:P98164` cites [`pmid:42008627`](/wiki/pmid:42008627)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: b7ba7093edc3c0c68a21e4cfabac19e00a7379916f3cb8e847a99d34d65812b7\nlicence: MIT\n"
+}
