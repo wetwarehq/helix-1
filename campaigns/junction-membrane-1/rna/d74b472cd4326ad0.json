@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:Q16625",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Occludin"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q16625.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:cd82dc9afbbc81aa6e605ef9babf546e3b358d004ba579616fb34cda25379bb6"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q16625"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "522"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q16625.json",
+          "field": "/sequence/length",
+          "digest": "sha256:a9346b0068335c634304afa5de1d51232a80966775613d8c1c5a0f6d231c8b1a"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q16625"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:Q96QK1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41757559%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:f394cd6dc9df7ebdece2caeb2d2144e47d55e8b6a9e426e62f4c4b78b4ed86ce"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q16625",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "vwnedqTB6x9lMkiW9aNI7xyQ6_4Z-JDD83csxxa9jgjRkZmDGQTSj-AQpVx4rSEUQS3wc-iTjC-erndy9TGvBQ"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:41757559"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41757559%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:f394cd6dc9df7ebdece2caeb2d2144e47d55e8b6a9e426e62f4c4b78b4ed86ce"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q16625",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "UGm7UUHwzgFfu5i0t9Ad1cAaVcmyxtClgUWaCRKNWozec8ImzAlPvIyhBL2YxsRFiNLZx29ed7czkVsIKKjNAg"
+          }
+        ]
+      }
+    ],
+    "key": "92473dbca4834b78a0c609ae588a9eec",
+    "nonce": "b7944e29628fb801490cab347a900feb82c1c97e484d8ad246c590af80b89790",
+    "expires": "2026-11-29T07:58:54.143Z"
+  },
+  "status": 200,
+  "root": "98976744169df8fae58fd9108fd95b0196605b95662e8ba8f133c9962de80398",
+  "receipt": {
+    "success": true,
+    "transaction": "98976744169df8fae58fd9108fd95b0196605b95662e8ba8f133c9962de80398",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "31f88666aa3215902173ae229325f254a0731fdd76ae07abb9378d168352dcf0",
+            "id": "uniprot:Q16625",
+            "root": "98976744169df8fae58fd9108fd95b0196605b95662e8ba8f133c9962de80398",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T07:53:54.977Z"
+          },
+          "sig": "30HTDy6zCWndhAQaIaqbV-iMRha_dJfvH8WSi65LZV8wfL00Hf2FtUThDOgx862zrFHUERB-_NzIMS5DLXyIDQ"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:Q16625`\nname: `Occludin`\nroot: `98976744169df8fae58fd9108fd95b0196605b95662e8ba8f133c9962de80398`\n\n## Facts\n- `uniprot:Q16625` is named `Occludin`\n- `uniprot:Q16625` has length `522`\n- `uniprot:Q16625` binds [`uniprot:Q96QK1`](/wiki/uniprot:Q96QK1)\n- `uniprot:Q16625` cites [`pmid:41757559`](/wiki/pmid:41757559)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 98976744169df8fae58fd9108fd95b0196605b95662e8ba8f133c9962de80398\nlicence: MIT\n"
+}
