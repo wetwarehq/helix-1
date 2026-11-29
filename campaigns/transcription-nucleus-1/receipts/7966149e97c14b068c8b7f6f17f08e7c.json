@@ -1,0 +1,44 @@
+{
+  "page": "pmid:42626966",
+  "root": "399577303aeb4a2784d2826417cba2045e22fc54414465759d12cea7bf35f584",
+  "receipt": {
+    "success": true,
+    "transaction": "399577303aeb4a2784d2826417cba2045e22fc54414465759d12cea7bf35f584",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b58bd88bee380760e8a2e4c87aedda2098d4972dfa3397edfa01c915c2e2e304",
+            "id": "pmid:42626966",
+            "root": "399577303aeb4a2784d2826417cba2045e22fc54414465759d12cea7bf35f584",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:29:16.946Z"
+          },
+          "sig": "ULHD_BGCnoRSZkmJt4ugFj4LJ1k0ziuNKM657ewEKJ4QkwL99bnLFqHYlRXkfBab9WtgmuFQL16mVEnYZQD0BQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "BHLHE40 and ChREBP associate with hepatic enhancer clusters containing PPAR\u03b1, RXR\u03b1, and HNF4 nuclear receptors."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42626966%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:e9a81e0cd1a7430e143a9470638ce7f59aca4963e36ea804624934ee04f74f0b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42626966"
+    }
+  ]
+}
