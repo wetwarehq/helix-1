@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:41384921",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Endoplasmic Reticulum Redoxome: Protein Folding and Beyond."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41384921%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:5e008ec63afa56c34e188c894bc871d937f90a179e415266d1ff300d10204961"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:41384921"
+      }
+    ],
+    "key": "987ebe583ac04b74b86b5a91508b3c0a",
+    "nonce": "10c0cc907968880eee2d742ce3757a2644f9d4807d47895d82af800fc7bfbef6",
+    "expires": "2026-11-29T06:58:13.067Z"
+  },
+  "status": 200,
+  "root": "c853d95ab6b883baf4dbaf771350cf314f3046e6f3d80cab65e3027364fc08aa",
+  "receipt": {
+    "success": true,
+    "transaction": "c853d95ab6b883baf4dbaf771350cf314f3046e6f3d80cab65e3027364fc08aa",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "aef81386178fe106a3f88b00b22cc25ae432d17f9f4ee9add519ece9b56de727",
+            "id": "pmid:41384921",
+            "root": "c853d95ab6b883baf4dbaf771350cf314f3046e6f3d80cab65e3027364fc08aa",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T06:53:16.965Z"
+          },
+          "sig": "KkAfLmyMV7pAKwx-1SrSedGMVpo8jBWYW9IcnkwmohNVFaJ8rSH1bnwENfGwbk835MKhw8xk3WDWEYinTA38Bw"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:41384921`\nname: `Endoplasmic Reticulum Redoxome: Protein Folding and Beyond.`\nroot: `c853d95ab6b883baf4dbaf771350cf314f3046e6f3d80cab65e3027364fc08aa`\n\n## Facts\n- `pmid:41384921` is named `Endoplasmic Reticulum Redoxome: Protein Folding and Beyond.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: c853d95ab6b883baf4dbaf771350cf314f3046e6f3d80cab65e3027364fc08aa\nlicence: MIT\n"
+}

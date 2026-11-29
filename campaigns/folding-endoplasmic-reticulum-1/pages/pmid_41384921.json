@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Endoplasmic Reticulum Redoxome: Protein Folding and Beyond."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41384921%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:5e008ec63afa56c34e188c894bc871d937f90a179e415266d1ff300d10204961"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41384921"
+    }
+  ],
+  "root": "c853d95ab6b883baf4dbaf771350cf314f3046e6f3d80cab65e3027364fc08aa"
+}
