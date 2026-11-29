@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Sequestosome-1/p62 Mediates TLR4-Induced Inflammatory Program in Dendritic Cells Under Normoxic and Hypoxic Conditions."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41326849%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:a1ab8cc9e95cdda2265c5abeb6fdfca609999411892a42c1a65f84eaafbf7726"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41326849"
+    }
+  ],
+  "root": "510dce9eb9251388ba0cd799e36f2fde4b9bb5767ed594521ee9b614f40ce875"
+}
