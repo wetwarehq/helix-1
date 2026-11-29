@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:42313871",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Modeling hERG Channel Liability: From Structural Insight to Highly Accurate Qualitative and Quantitative Models."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42313871%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:600d6271750a831037a641961b16b36078efebbedf334161cc4f08e47c9b1966"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:42313871"
+      }
+    ],
+    "key": "c0e4cb2b759d44779b3020a6201be140",
+    "nonce": "f82ad3582fb9e6c9d22a50fbec060274b121778f17381e46e6cb29dd2bace998",
+    "expires": "2026-11-29T03:45:39.257Z"
+  },
+  "status": 200,
+  "root": "30f28bd9d61472cd7652e24d144098eb2789f1cc3b0ff0c338c303874eb7eb91",
+  "receipt": {
+    "success": true,
+    "transaction": "30f28bd9d61472cd7652e24d144098eb2789f1cc3b0ff0c338c303874eb7eb91",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6c02c2b7e43ffdd9b9a1dfda589e318b70f0e1a7cddea999c57d34094c18d86e",
+            "id": "pmid:42313871",
+            "root": "30f28bd9d61472cd7652e24d144098eb2789f1cc3b0ff0c338c303874eb7eb91",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:40:42.464Z"
+          },
+          "sig": "B7mSd0OPqeLFeMttNGv_25pRh0xWJZLTJ5SPUlBYXmRYnxHMz1ddnp01NB-KY71i0QQNmx_9epfF4xTdeFZZBQ"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:42313871`\nname: `Modeling hERG Channel Liability: From Structural Insight to Highly Accurate Qualitative and Quantitative Models.`\nroot: `30f28bd9d61472cd7652e24d144098eb2789f1cc3b0ff0c338c303874eb7eb91`\n\n## Facts\n- `pmid:42313871` is named `Modeling hERG Channel Liability: From Structural Insight to Highly Accurate Qualitative and Quantitative Models.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 30f28bd9d61472cd7652e24d144098eb2789f1cc3b0ff0c338c303874eb7eb91\nlicence: MIT\n"
+}

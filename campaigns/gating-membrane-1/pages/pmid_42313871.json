@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Modeling hERG Channel Liability: From Structural Insight to Highly Accurate Qualitative and Quantitative Models."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42313871%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:600d6271750a831037a641961b16b36078efebbedf334161cc4f08e47c9b1966"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42313871"
+    }
+  ],
+  "root": "30f28bd9d61472cd7652e24d144098eb2789f1cc3b0ff0c338c303874eb7eb91"
+}
