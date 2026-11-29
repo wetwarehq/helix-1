@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:O00213",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Amyloid beta precursor protein binding family B member 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/O00213.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:be247a0979ebdf3695033938d0afb6c6f0a82a1b884aa78e9335d1f9f6bfbe13"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:O00213"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "710"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/O00213.json",
+          "field": "/sequence/length",
+          "digest": "sha256:4ec24a2d7f1dfae1f98882eabf0400cd9483dd2de78b926b625c46e8787f3816"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:O00213"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:Q14457"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39857327%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:ed11ce4b1e8f1f541bdf31a4808dc34c9843a2596f9a3e5751009d4ed0474ea6"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:O00213",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "GZ2oSt4WgjRh7bLmFZwomK-_r-Zt-6EoA26WzLJS35cw3Iz6-cK1KLbZ01jmcUgFudndZGhx40NMSXWUvAsPBQ"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:39857327"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39857327%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:ed11ce4b1e8f1f541bdf31a4808dc34c9843a2596f9a3e5751009d4ed0474ea6"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:O00213",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "UjT-5vC49WYMRsXvw3ozN1tJdSY4QBjq30ej5x_hWccSV-Lgv5WxeRsvd5U58n8tQ1y3E0WgIPd15cmTSvnWBQ"
+          }
+        ]
+      }
+    ],
+    "key": "df59f31c41ad48a9a387f00493b2768a",
+    "nonce": "c0a47e6c69bdde1c92ef51a10da1d4426b5ce64058e248a91554c37b715c070a",
+    "expires": "2026-11-29T04:59:40.911Z"
+  },
+  "status": 200,
+  "root": "ea7d33bd645032f406f32cd188ae4fe137f2ce69c43ab24b2176f8eae26df1d5",
+  "receipt": {
+    "success": true,
+    "transaction": "ea7d33bd645032f406f32cd188ae4fe137f2ce69c43ab24b2176f8eae26df1d5",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a4158469ea51ec9600564c7fa0d5c4ce224127272ecb964f67cf7d64baaa4833",
+            "id": "uniprot:O00213",
+            "root": "ea7d33bd645032f406f32cd188ae4fe137f2ce69c43ab24b2176f8eae26df1d5",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T04:54:43.237Z"
+          },
+          "sig": "2yovw-L2QR0s6RRV7TTGuburaINnpUlVPuHX0aeUP6KsMJ3h_Lp3yAtIWlVbr8XOb-7_YzHyM1U6iKK7JgWCAA"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:O00213`\nname: `Amyloid beta precursor protein binding family B member 1`\nroot: `ea7d33bd645032f406f32cd188ae4fe137f2ce69c43ab24b2176f8eae26df1d5`\n\n## Facts\n- `uniprot:O00213` is named `Amyloid beta precursor protein binding family B member 1`\n- `uniprot:O00213` has length `710`\n- `uniprot:O00213` binds [`uniprot:Q14457`](/wiki/uniprot:Q14457)\n- `uniprot:O00213` cites [`pmid:39857327`](/wiki/pmid:39857327)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: ea7d33bd645032f406f32cd188ae4fe137f2ce69c43ab24b2176f8eae26df1d5\nlicence: MIT\n"
+}
