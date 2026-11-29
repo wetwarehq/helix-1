@@ -1,0 +1,24 @@
+{
+  "turns": [
+    {
+      "turn": 1,
+      "papers": 73,
+      "needs": 6,
+      "corroborated": 4,
+      "sealed": 15,
+      "pace": 15,
+      "spentUSD": 0.308,
+      "modelCalls": 45,
+      "models": {
+        "distil": "google/gemini-3.5-flash",
+        "read": "anthropic/claude-sonnet-5.5"
+      }
+    }
+  ],
+  "total": {
+    "sealed": 15,
+    "pace": 15,
+    "spentUSD": 0.308,
+    "modelCalls": 45
+  }
+}

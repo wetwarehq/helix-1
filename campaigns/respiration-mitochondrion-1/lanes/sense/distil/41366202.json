@@ -1,0 +1,38 @@
+[
+  {
+    "receptor_gene": "VDAC1",
+    "partner_kind": "protein",
+    "partner": "RTN1",
+    "sentence": "And this phenomenon is caused by the physical interaction of RTN1A with VDAC1 and mitochondrial hexokinase-1 [ 155 ]."
+  },
+  {
+    "receptor_gene": "HK1",
+    "partner_kind": "protein",
+    "partner": "RTN1",
+    "sentence": "And this phenomenon is caused by the physical interaction of RTN1A with VDAC1 and mitochondrial hexokinase-1 [ 155 ]."
+  },
+  {
+    "receptor_gene": "RMDN3",
+    "partner_kind": "protein",
+    "partner": "OSBPL5",
+    "sentence": "Furthermore, PTPIP51 can also attach to oxysterol-binding protein-related protein 5/8 (ORP5/8) to encourage the transport of phosphatidylserine [ 39 ]."
+  },
+  {
+    "receptor_gene": "RMDN3",
+    "partner_kind": "protein",
+    "partner": "VAPB",
+    "sentence": "Vesicle-associated membrane protein-associated protein B (VAPB) enriched in the ER and mitochondrial-resident protein tyrosine phosphatase interacting protein 51 (PTPIP51) interact to constitute the VAPB-PTPIP51 complex to assist with the transport and balance of Ca 2+ [ 38 ];"
+  },
+  {
+    "receptor_gene": "MFN2",
+    "partner_kind": "chemical",
+    "partner": "phosphatidylserine",
+    "sentence": "In the study of Mar\u00eda Isabel et al, it was verified that MFN2 could bind to PS specifically and transport it to the mitochondria [ 72 ]."
+  },
+  {
+    "receptor_gene": "VDAC1",
+    "partner_kind": "chemical",
+    "partner": "metformin",
+    "sentence": "Minjeong et al. discovered that metformin facilitates autophagy by binding to the MAMs anchor protein VDAC1 and disrupting the integrity of the IP3R-GRP75-VDAC1 complex [ 135 ]."
+  }
+]
