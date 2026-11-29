@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Transcription factor Fra-1 reprograms androgen receptor chromatin binding and super-enhancers in osteoblast differentiation."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42914027%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:6afecb16151ec14d4bc3ecbde194801ae5717ae235bcdf88c911e57d3a3756c9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42914027"
+    }
+  ],
+  "root": "5c305aa7690a86495bc6c45cca84b3c7db0dcfa72dd191da2bfec1c7665ce0cb"
+}
