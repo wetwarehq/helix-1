@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The potential of pirtobrutinib in multiple B-cell malignancies."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35747462%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:66dbc1709553406962b5ac2a13dccea2332c3330aba9c17a914dc40124790ef6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35747462"
+    }
+  ],
+  "root": "5e4aef8687f3accfaa6151d510399176c0bb05547aab9e57280a4257bfdd8f58"
+}

@@ -1,0 +1,44 @@
+{
+  "page": "pmid:35747462",
+  "root": "5e4aef8687f3accfaa6151d510399176c0bb05547aab9e57280a4257bfdd8f58",
+  "receipt": {
+    "success": true,
+    "transaction": "5e4aef8687f3accfaa6151d510399176c0bb05547aab9e57280a4257bfdd8f58",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d48666c7e3be695cf32a36a85ff1d30f87b46569a53e882ccebbc48d856bc002",
+            "id": "pmid:35747462",
+            "root": "5e4aef8687f3accfaa6151d510399176c0bb05547aab9e57280a4257bfdd8f58",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T04:28:17.265Z"
+          },
+          "sig": "Czq3_8OvFoALfwEmZxEGW_8pSU9j6GHXomqpMfhg-l4UJlmH0plkYhM_sHrcnQ98cmp4KihLx-vvEgZpGh8YAw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The potential of pirtobrutinib in multiple B-cell malignancies."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35747462%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:66dbc1709553406962b5ac2a13dccea2332c3330aba9c17a914dc40124790ef6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35747462"
+    }
+  ]
+}
