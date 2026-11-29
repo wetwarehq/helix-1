@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:31894001",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Development of therapeutic antibodies for the treatment of diseases."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31894001%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:91318fde7c0b81d4442501e49771c4a8fc6481bf72ab809135a10e3771a68ab2"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:31894001"
+      }
+    ],
+    "key": "e280e15285ca4daaa116e41e1a0d3629",
+    "nonce": "ac33d0cb3c14d91b223e60a0b44a470d5cb2a08bece6e0380755cc4807e129c1",
+    "expires": "2026-11-29T04:10:57.362Z"
+  },
+  "status": 200,
+  "root": "6c3fc2a87bd9829746334892af262cef213ff887c9edaaef3e1d6bdd9b0555e0",
+  "receipt": {
+    "success": true,
+    "transaction": "6c3fc2a87bd9829746334892af262cef213ff887c9edaaef3e1d6bdd9b0555e0",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d855028e9f833f89766895601a3cca1aa499cb598b86ea7ceb17bf25ade01014",
+            "id": "pmid:31894001",
+            "root": "6c3fc2a87bd9829746334892af262cef213ff887c9edaaef3e1d6bdd9b0555e0",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T04:05:58.069Z"
+          },
+          "sig": "OXhLWqfSx9tzyD_fYMD5SFAfIQWYaJBaZSn-v3zCqlKbuLdlK0g071vpas3SPYCygQixn3WgWdxhlUSPnZM6AQ"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:31894001`\nname: `Development of therapeutic antibodies for the treatment of diseases.`\nroot: `6c3fc2a87bd9829746334892af262cef213ff887c9edaaef3e1d6bdd9b0555e0`\n\n## Facts\n- `pmid:31894001` is named `Development of therapeutic antibodies for the treatment of diseases.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 6c3fc2a87bd9829746334892af262cef213ff887c9edaaef3e1d6bdd9b0555e0\nlicence: MIT\n"
+}
