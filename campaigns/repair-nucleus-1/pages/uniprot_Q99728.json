@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "BRCA1-associated RING domain protein 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q99728.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:5c14d209c667ce1a9daf8cced8bd9b6c66b33c2135cb76326c39fcd29a6c9f31"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99728"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "777"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q99728.json",
+        "field": "/sequence/length",
+        "digest": "sha256:eaf89db7108470dc3f6b23ea90618264b3e8f8b6145371667c4055e9c5ce9f52"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99728"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P24928"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41354346%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:675d234a9ec2e10de481fa2045ae5d12e3b6fb18145d7ba40be4bf72084a1d6c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99728",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "ebR561ledEsp6ms46rEXZqhKt2BmfxSem2UwdnIANf-wvjSl9Y1-jgOjD3Y2kktZiNO81qhI8skV_GZ8r4tPDA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41354346"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41354346%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:675d234a9ec2e10de481fa2045ae5d12e3b6fb18145d7ba40be4bf72084a1d6c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99728",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "YJpTvk940riVubgo_cK6ArdbSoY-zl75owURh1PR5Yai1iaXNMl05Yo9OhcIz5OBFUNC23lTHbjJgStNu0BMCg"
+        }
+      ]
+    }
+  ],
+  "root": "310609cb746f2c61be95078429443a1b56f1ca1e0f5cd3b5ce9046c4c1d5edfe"
+}
