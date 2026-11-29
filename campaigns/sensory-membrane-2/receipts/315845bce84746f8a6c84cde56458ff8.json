@@ -1,0 +1,44 @@
+{
+  "page": "pmid:35857509",
+  "root": "2d81a753e755aabdea1fa0736acba1b397b53537ff7064da1b68ca86d1f62116",
+  "receipt": {
+    "success": true,
+    "transaction": "2d81a753e755aabdea1fa0736acba1b397b53537ff7064da1b68ca86d1f62116",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8d19fea7269d831ee90bef53a52d7a44efc0eed78e8ab82e7e51444a838cbc1d",
+            "id": "pmid:35857509",
+            "root": "2d81a753e755aabdea1fa0736acba1b397b53537ff7064da1b68ca86d1f62116",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T08:27:12.881Z"
+          },
+          "sig": "gX5saDh2aGiEFv8lYgx2eUkEbetAdUxZZ6UTTw3CgMddEapatlGKccHA0bqJewoqOhhFwGdi7MouDRJnKwnkBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structures of atypical chemokine receptor 3 reveal the basis for its promiscuity and signaling bias."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35857509%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:77a1a72b45474e0b523256e4efdf4e0b92ea30ad8421fd97f925309f3f7e6060"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35857509"
+    }
+  ]
+}
