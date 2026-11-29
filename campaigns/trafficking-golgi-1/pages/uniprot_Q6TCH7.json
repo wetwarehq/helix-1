@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Progestin and adipoQ receptor family member 3"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q6TCH7.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:6e3b254bc64f32bb4bd9b7c5075328d9dd6448ec0e1bcbe8052d9ad8a40ec427"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q6TCH7"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "311"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q6TCH7.json",
+        "field": "/sequence/length",
+        "digest": "sha256:20e9c64c05a54d199610fb7e38135361324b5ed5dcf39c23afe9b48926c07376"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q6TCH7"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:O94979"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41111917%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:358a14b6ef6889755870c0b9091b8f05423c53bf7d2c8aa5f4d2a221b789208d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q6TCH7",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "HxHjqkma0MvIGZC5hEm1PjNoHlT-ybTFhuUYjcfCEUXzhW17VCxZLSnbsi4l80zimQo5CarVUB4OW9YdENPwCA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41111917"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41111917%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:358a14b6ef6889755870c0b9091b8f05423c53bf7d2c8aa5f4d2a221b789208d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q6TCH7",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "-VMyMIZ9rPsW4nSckrur5dbZAbG92lbwiaLrEjJ5DEjVckWC06vLpbME7es5DaNv1-SjBmExUvy0LWfvSO92Aw"
+        }
+      ]
+    }
+  ],
+  "root": "bdddbaeb8030a798cc622e2761faecfc145b4b3598eb7d0d1f018ea59f63c289"
+}
