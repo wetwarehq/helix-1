@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Hepatitis B virus X protein stabilizes TPM1 to epigenetically inhibit ALDH2 and drive liver cancer progression."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42975690%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:8cfc70046dee2dc44fc8ff4230cd364a0f8164acc59e9b7c8329d139298f4df2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42975690"
+    }
+  ],
+  "root": "adefa228e91f0ac9443dc8f83bfdf7aea73a372d2492793c2001e697e1f72da2"
+}
