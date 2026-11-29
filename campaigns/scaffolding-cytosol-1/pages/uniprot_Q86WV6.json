@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Stimulator of interferon genes protein"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q86WV6.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:f6161474548df995f0c5e1512ea1eb439c880bfbb02d69abec8201df73252ff8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q86WV6"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "379"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q86WV6.json",
+        "field": "/sequence/length",
+        "digest": "sha256:64c212df34c66e6fe9fccbfebc8899c10584cfa1669c42a175d65db073b13bc0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q86WV6"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:75988"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41550929%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:51bb10ff360bd3e3ecb9d6a29e5a7ea45359c0f8ce1e486f7c883b91f4f07cac"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q86WV6",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "2KmwsOecOF3M2u9o58BPTHPYTjmX3IsasyEMDmrsJ2_LdvbG74EekMk_p7FgwzUsXuwCSD3dGuI7k6-viUWECw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41550929"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41550929%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:51bb10ff360bd3e3ecb9d6a29e5a7ea45359c0f8ce1e486f7c883b91f4f07cac"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q86WV6",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "7tQdBA0p4HQm1dJaqtxzQ7p2CJ3tai65VV-V7QVP300AREE0AQFMJp-2DSSj0OCzwyCU4CC-lnAVg4mWBAJgDA"
+        }
+      ]
+    }
+  ],
+  "root": "96d55eb5f851e367c37c7aee7d293213f9d37b8836a8010c878eeccdbce6146a"
+}

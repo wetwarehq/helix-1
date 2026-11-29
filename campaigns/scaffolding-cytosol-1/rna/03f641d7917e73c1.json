@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:Q86WV6",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Stimulator of interferon genes protein"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q86WV6.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:f6161474548df995f0c5e1512ea1eb439c880bfbb02d69abec8201df73252ff8"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q86WV6"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "379"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q86WV6.json",
+          "field": "/sequence/length",
+          "digest": "sha256:64c212df34c66e6fe9fccbfebc8899c10584cfa1669c42a175d65db073b13bc0"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q86WV6"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "chebi:75988"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41550929%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:51bb10ff360bd3e3ecb9d6a29e5a7ea45359c0f8ce1e486f7c883b91f4f07cac"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q86WV6",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "2KmwsOecOF3M2u9o58BPTHPYTjmX3IsasyEMDmrsJ2_LdvbG74EekMk_p7FgwzUsXuwCSD3dGuI7k6-viUWECw"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:41550929"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41550929%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:51bb10ff360bd3e3ecb9d6a29e5a7ea45359c0f8ce1e486f7c883b91f4f07cac"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q86WV6",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "7tQdBA0p4HQm1dJaqtxzQ7p2CJ3tai65VV-V7QVP300AREE0AQFMJp-2DSSj0OCzwyCU4CC-lnAVg4mWBAJgDA"
+          }
+        ]
+      }
+    ],
+    "key": "2f8b9502922e40ad9fe3a668df9a597c",
+    "nonce": "32874c3263976947072d6167609ce32f41f79d9e2720d890faad6a62718f25fd",
+    "expires": "2026-11-29T05:08:03.896Z"
+  },
+  "status": 200,
+  "root": "96d55eb5f851e367c37c7aee7d293213f9d37b8836a8010c878eeccdbce6146a",
+  "receipt": {
+    "success": true,
+    "transaction": "96d55eb5f851e367c37c7aee7d293213f9d37b8836a8010c878eeccdbce6146a",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2298f219b108272f536471b93616ea7a5a8245926e6edd6540f4d4cbc7239181",
+            "id": "uniprot:Q86WV6",
+            "root": "96d55eb5f851e367c37c7aee7d293213f9d37b8836a8010c878eeccdbce6146a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:03:11.773Z"
+          },
+          "sig": "kbSW6odWqj3MSG81WLM1_FITzdj0Fp-L-XNtRjupQktmgYoAlEXnGRAxKyzu4Ajd-l37d-wed5dpFb-KUgTyAg"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:Q86WV6`\nname: `Stimulator of interferon genes protein`\nroot: `96d55eb5f851e367c37c7aee7d293213f9d37b8836a8010c878eeccdbce6146a`\n\n## Facts\n- `uniprot:Q86WV6` is named `Stimulator of interferon genes protein`\n- `uniprot:Q86WV6` has length `379`\n- `uniprot:Q86WV6` binds [`chebi:75988`](/wiki/chebi:75988)\n- `uniprot:Q86WV6` cites [`pmid:41550929`](/wiki/pmid:41550929)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 96d55eb5f851e367c37c7aee7d293213f9d37b8836a8010c878eeccdbce6146a\nlicence: MIT\n"
+}
