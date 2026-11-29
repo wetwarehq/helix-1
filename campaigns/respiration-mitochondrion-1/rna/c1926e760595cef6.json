@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:P19367",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Hexokinase-1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P19367.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:687eb4f2468cb86703644ab18e7dbf9e3ed5ffb11b315ce1d540f3f44ddea9ad"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P19367"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "917"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P19367.json",
+          "field": "/sequence/length",
+          "digest": "sha256:c4ed8e89485d94f74489c8120a6734bb7a9ebdd906328e22a7d89a79be6513cf"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P19367"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:Q16799"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41366202%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:c7889ae9b747ff4e01fefee473a64725d442def874761d74989175964132a0b0"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P19367",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "5slsQiDWzdUQzE7dA1D9VZ77CDvv0pumPAHgyr9ePV6Fc_H0cSZUwGINXIblByKsLWt12haEADtLtJK-lGHdBQ"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:41366202"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41366202%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:c7889ae9b747ff4e01fefee473a64725d442def874761d74989175964132a0b0"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P19367",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "k-w6_ixOUQi8X5DNYVcDwkuqvbAy-C6REycMjZx1DuuhOg-EdQwYu-BpD8zrk8p2Ph0XcQoLUBDbIJAPad3GDw"
+          }
+        ]
+      }
+    ],
+    "key": "dc304ebcf1434f0798e0dd72c0aecf59",
+    "nonce": "3c413965b0f8604eea63aae2f497dd7eb4ae4c153c0ff763837bbd1c606962ae",
+    "expires": "2026-11-29T06:37:23.478Z"
+  },
+  "status": 200,
+  "root": "2c36e4386349df1e3ea9b252b45c394e531d54da3cd2aaddd2c2e4f8f4a7f52c",
+  "receipt": {
+    "success": true,
+    "transaction": "2c36e4386349df1e3ea9b252b45c394e531d54da3cd2aaddd2c2e4f8f4a7f52c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "bd8b4a18d04b237c6956aaf93ccaf5cc56170623d66491cc16f58916b66b9352",
+            "id": "uniprot:P19367",
+            "root": "2c36e4386349df1e3ea9b252b45c394e531d54da3cd2aaddd2c2e4f8f4a7f52c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T06:32:29.688Z"
+          },
+          "sig": "BXLBmWjHIXTADlxO_HsVXn1cyUzqNM3q1tTAYSFewvXDySq3vnyL-3bI-P6R_B0savq58JKqD54x8AeMeFOGDw"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:P19367`\nname: `Hexokinase-1`\nroot: `2c36e4386349df1e3ea9b252b45c394e531d54da3cd2aaddd2c2e4f8f4a7f52c`\n\n## Facts\n- `uniprot:P19367` is named `Hexokinase-1`\n- `uniprot:P19367` has length `917`\n- `uniprot:P19367` binds [`uniprot:Q16799`](/wiki/uniprot:Q16799)\n- `uniprot:P19367` cites [`pmid:41366202`](/wiki/pmid:41366202)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 2c36e4386349df1e3ea9b252b45c394e531d54da3cd2aaddd2c2e4f8f4a7f52c\nlicence: MIT\n"
+}
