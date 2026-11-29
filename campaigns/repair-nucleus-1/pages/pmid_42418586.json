@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Moonlighting role of meiotic SYCP1 in breast cancer: A chromatin-bound regulator of DNA repair, transcription, and drug resistance."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42418586%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:481bcbfe3a482412c5c9e222cf1960c384719aea35cc8c498bb7d799ee1dfd30"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42418586"
+    }
+  ],
+  "root": "b76a2e5eeca59b40d8088a1ce416946147a6b69c2b5afb3822cf98fb2a936fb2"
+}

@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:42418586",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Moonlighting role of meiotic SYCP1 in breast cancer: A chromatin-bound regulator of DNA repair, transcription, and drug resistance."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42418586%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:481bcbfe3a482412c5c9e222cf1960c384719aea35cc8c498bb7d799ee1dfd30"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:42418586"
+      }
+    ],
+    "key": "db25cb837d9342bfae3aa0e70ce038c6",
+    "nonce": "beb7710fbefb545b03472254a05fc9c1543f132f3dfffd2d6476c96a9f44fbe3",
+    "expires": "2026-11-29T06:01:15.144Z"
+  },
+  "status": 200,
+  "root": "b76a2e5eeca59b40d8088a1ce416946147a6b69c2b5afb3822cf98fb2a936fb2",
+  "receipt": {
+    "success": true,
+    "transaction": "b76a2e5eeca59b40d8088a1ce416946147a6b69c2b5afb3822cf98fb2a936fb2",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "bc1fe6a68ad26926c621f52fa0f40a257974d2e7a201ed9de2cf58e78a01a21d",
+            "id": "pmid:42418586",
+            "root": "b76a2e5eeca59b40d8088a1ce416946147a6b69c2b5afb3822cf98fb2a936fb2",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:56:17.148Z"
+          },
+          "sig": "6U3K13dOZGMwLquqUFdkeQYbmdrib6S5sE7Xm-6R2d-p5-tIK7_6KH1G85IekDZm-LrjUombMkYfwfd9tb_yBA"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:42418586`\nname: `Moonlighting role of meiotic SYCP1 in breast cancer: A chromatin-bound regulator of DNA repair, transcription, and drug resistance.`\nroot: `b76a2e5eeca59b40d8088a1ce416946147a6b69c2b5afb3822cf98fb2a936fb2`\n\n## Facts\n- `pmid:42418586` is named `Moonlighting role of meiotic SYCP1 in breast cancer: A chromatin-bound regulator of DNA repair, transcription, and drug resistance.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: b76a2e5eeca59b40d8088a1ce416946147a6b69c2b5afb3822cf98fb2a936fb2\nlicence: MIT\n"
+}
