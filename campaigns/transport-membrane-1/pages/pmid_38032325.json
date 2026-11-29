@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Probing binding and occlusion of substrate in the human creatine transporter-1 by computation and mutagenesis."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38032325%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:7a47d4fe0f9fb990078f8e82adf3f013a88be26e19ee23393c9722dca327400c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38032325"
+    }
+  ],
+  "root": "d5d2db68769a65bba3935c9374cdc24b2affbb81e5475c59da714d954740f0de"
+}
