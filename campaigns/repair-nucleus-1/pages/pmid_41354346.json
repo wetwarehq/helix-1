@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Distinct mechanisms of recognition of phosphorylated RNAPII C-terminal domain by BRCT repeats of the BRCA1-BARD1 complex."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41354346%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:9951f4047704b191bdcabe3d936bfdc1a5fd00786029bee39e444e125afe0f78"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41354346"
+    }
+  ],
+  "root": "91e09ed71914964646d75ecaccbae046763ef5b38aca4327bf80ba308429cc13"
+}
