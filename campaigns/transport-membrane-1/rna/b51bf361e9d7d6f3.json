@@ -1,0 +1,138 @@
+{
+  "rna": {
+    "id": "uniprot:P33527",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "ATP-binding cassette sub-family C member 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P33527.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:5e1c98bce01774f55b2531b188c374ea84405f08a86f2e51d0ecb24028f213c0"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P33527"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "1531"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P33527.json",
+          "field": "/sequence/length",
+          "digest": "sha256:f1294f35f19846cd012506eadcc13ecda95eb7ddc6c661bc1b9402c4b00eb703"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P33527"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "chebi:28445"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41290683%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:9346d5ab824024e360e4e3421e0179867f4c0e1f1035726ac97b719535db8bb9"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P33527",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "gqUOn1KhW13pNWN6gJjD5idja1iriLZifc9QG_e9f_7Xsc8MbXBm5qPaheCKA6LLmdTw5wAp3p1vaUtmYfQYCQ"
+          }
+        ]
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "chebi:9948"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41290683%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:9346d5ab824024e360e4e3421e0179867f4c0e1f1035726ac97b719535db8bb9"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P33527",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "6rXRUhPFL9yvJ6ilCpzZ-s_oGjDHe-eGRwX8YhVjnJMTCBKfHI3CADnIGub5nR1pYKyLJugSVo12YfSJsajEBQ"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:41290683"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41290683%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:9346d5ab824024e360e4e3421e0179867f4c0e1f1035726ac97b719535db8bb9"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P33527",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "1Eo4MAKUiv6yQcwRMNOUy-aEOGrtc4YcA0t9XTw-rzbVsfEs4ry4lpttr3oN-KVOuFydjcoCt0fO7w9zOHKoCw"
+          }
+        ]
+      }
+    ],
+    "key": "f75ff0e48a8c4393aea233771f59f1c5",
+    "nonce": "6c8b9cdb4487d3650e2d1888be249dc81baaa4c0ffd8fa28e117eb7a4fa2d9a0",
+    "expires": "2026-11-29T03:24:07.158Z"
+  },
+  "status": 200,
+  "root": "bab5a55676b0c13efdbb533560823a0152d14ab115df0bbb9de48bb49fb35926",
+  "receipt": {
+    "success": true,
+    "transaction": "bab5a55676b0c13efdbb533560823a0152d14ab115df0bbb9de48bb49fb35926",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d43f38fb140bf275f6a89100e6a49f88a897b1d65307873fd60efccd42b913a3",
+            "id": "uniprot:P33527",
+            "root": "bab5a55676b0c13efdbb533560823a0152d14ab115df0bbb9de48bb49fb35926",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:19:08.269Z"
+          },
+          "sig": "eKkz4wADGse8RirLEZzSFMY08u-mbZOpouXTAfilS4imznrycC4qGHfY08LFGPSj1KDwzl_Lq4F-CUH1_G4SCw"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:P33527`\nname: `ATP-binding cassette sub-family C member 1`\nroot: `bab5a55676b0c13efdbb533560823a0152d14ab115df0bbb9de48bb49fb35926`\n\n## Facts\n- `uniprot:P33527` is named `ATP-binding cassette sub-family C member 1`\n- `uniprot:P33527` has length `1531`\n- `uniprot:P33527` binds [`chebi:28445`](/wiki/chebi:28445)\n- `uniprot:P33527` binds [`chebi:9948`](/wiki/chebi:9948)\n- `uniprot:P33527` cites [`pmid:41290683`](/wiki/pmid:41290683)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: bab5a55676b0c13efdbb533560823a0152d14ab115df0bbb9de48bb49fb35926\nlicence: MIT\n"
+}
