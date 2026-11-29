@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:Q96B67",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Arrestin domain-containing protein 3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q96B67.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:6c8675af5120ddbd1798193deb2e2f32bc5f711a7f17745f653584540fdd1cf7"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q96B67"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "414"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q96B67.json",
+          "field": "/sequence/length",
+          "digest": "sha256:8111eb1556229541d7d2720a51203037e78ee57fb2e407e0da4a805473dab7af"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q96B67"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:O00308"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37223976%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:bdf182658dc66db5a5ea15ad744b6ecae2d5401ded560ba1bcb18b0fd874c40c"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q96B67",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "550xyphzM3shrW4ET_i8vXK2aq1tBanYfyo2Znjc_IJ2wQdUz4hQ8XP-RFIFRiZDzjFMmbNoGkwcPdJUUMpDDg"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:37223976"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37223976%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:bdf182658dc66db5a5ea15ad744b6ecae2d5401ded560ba1bcb18b0fd874c40c"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q96B67",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "5G1j61gveob_U4fmE3zcbudcaQ7tHoIYWDcYY6TF0IghA50MlgrJbYvRPxAMu-GKwyB95oL6OSU2LS-dGbQACQ"
+          }
+        ]
+      }
+    ],
+    "key": "69ffed824b29464d846c87b54b201892",
+    "nonce": "47ef74e5b6c3518270ce6d9f64cf5d994150d3464df4b988e9364663fc513440",
+    "expires": "2026-11-29T05:08:43.087Z"
+  },
+  "status": 200,
+  "root": "570bc9b64c9ca0298394af254317c6d204471d28fdbc5e11b96016bd7d0ef95f",
+  "receipt": {
+    "success": true,
+    "transaction": "570bc9b64c9ca0298394af254317c6d204471d28fdbc5e11b96016bd7d0ef95f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "18071610cb6f8a8471d1dcba4451be2325d2d202f9bb29ccb5fb7bcfeff31bcd",
+            "id": "uniprot:Q96B67",
+            "root": "570bc9b64c9ca0298394af254317c6d204471d28fdbc5e11b96016bd7d0ef95f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:03:44.054Z"
+          },
+          "sig": "_wNtEeQuXvDK0jpj0qfNPe3Z7YyIE-1kwRvYaEgpHhglpab6sP7pIczrv9Ze2z6jwQV49d0_9VhLxJJLDBJYBA"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:Q96B67`\nname: `Arrestin domain-containing protein 3`\nroot: `570bc9b64c9ca0298394af254317c6d204471d28fdbc5e11b96016bd7d0ef95f`\n\n## Facts\n- `uniprot:Q96B67` is named `Arrestin domain-containing protein 3`\n- `uniprot:Q96B67` has length `414`\n- `uniprot:Q96B67` binds [`uniprot:O00308`](/wiki/uniprot:O00308)\n- `uniprot:Q96B67` cites [`pmid:37223976`](/wiki/pmid:37223976)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 570bc9b64c9ca0298394af254317c6d204471d28fdbc5e11b96016bd7d0ef95f\nlicence: MIT\n"
+}
