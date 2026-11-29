@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Signal transducer and activator of transcription 3"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P40763.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:5c49e1d5f92efaa3745baac7b07068e2c81b2d7aaeea5f3f471efcb0dcf6331b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P40763"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "770"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P40763.json",
+        "field": "/sequence/length",
+        "digest": "sha256:ca0cec7f60085f0289aaea5cbfbdd84ad2ba05148de121075dab1c636682a566"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P40763"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:65457"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42196224%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:151bd13902c03099783eea1fb29698e18670bbb06bec10bd3a67c9242391f33d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P40763",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "FzMeKCQb2p7xZnbWF-8njxOsC2SoSvBptsqcT1ocWwRtgkbZu4zcMO7zJOECNe9XwFhMy62KUxzXeVxk7b3KCw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:42196224"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42196224%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:151bd13902c03099783eea1fb29698e18670bbb06bec10bd3a67c9242391f33d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P40763",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "jUUSskOSwKqeNMXwOS-fgsY9Os9nWGPUpXURy-KEn8XFmDkUqZUJlXKhAysSEMPQDsG7Tmo_luwmSK3C89ABDA"
+        }
+      ]
+    }
+  ],
+  "root": "f12af9e3cdd36b95d9de2458096655a713091b5523b7589995523dccc5da9ef9"
+}
