@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "NTRK1",
+    "partner_kind": "protein",
+    "partner": "NGF",
+    "sentence": "In this assay we expressed TrkA in HEK293 cells and quantified the binding of TrkA to NGF by using an NGF attached with biotin (NGF-biotin is functional as it induces TrkA activation and PC12 cells differentiation, Figures S2 A and S2B) and a streptavidin-Cy2 fluorophore (see STAR Methods )."
+  }
+]

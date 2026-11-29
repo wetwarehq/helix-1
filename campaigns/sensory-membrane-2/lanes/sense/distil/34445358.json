@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "DRD2",
+    "partner_kind": "chemical",
+    "partner": "spiperone",
+    "sentence": "Although the dopamine receptor ligand spiperone can migrate through the outer membrane and bind to the dopamine receptor integrated in the inner membrane ( Figure 1 ), some ligands might not be able to reach the periplasmatic space due to their size or charge."
+  },
+  {
+    "receptor_gene": "DRD3",
+    "partner_kind": "chemical",
+    "partner": "NMP130",
+    "sentence": "To confirm that the binding of NMP130 to the D3wt receptor was specific, we analyzed if the D3 ligand haloperidol [ 34 ] can displace NMP130."
+  },
+  {
+    "receptor_gene": "DRD3",
+    "partner_kind": "chemical",
+    "partner": "haloperidol",
+    "sentence": "Using FACS, we could show that a 4000-fold excess of non-fluorescent haloperidol led to a strong reduction of the fluorescence at 525 nm indicating displacement of NMP130 ( Figure S5 )."
+  },
+  {
+    "receptor_gene": "DRD3",
+    "partner_kind": "chemical",
+    "partner": "spiperone",
+    "sentence": "However, the K D -value doubled from 0.52 \u00b1 0.24 nM to 1.0 \u00b1 0.14 indicating a negative impact of L119W on the [ 3 H]spiperone binding affinity."
+  }
+]

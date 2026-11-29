@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "SSTR2",
+    "partner_kind": "protein",
+    "partner": "SST",
+    "sentence": "At the bottom of the ligand-binding pocket, Trp9 of SST-14 interacts with SSTR2 via a hydrophobic pocket formed by Ile177, Phe208, Thr212, and Phe272 from TM4\u20136 helices ( Figure 2C )."
+  },
+  {
+    "receptor_gene": "SSTR2",
+    "partner_kind": "protein",
+    "partner": "GNAI1",
+    "sentence": "In the structure, the C-terminal helix of G\u03b1i1 is inserted inside of the seven transmembrane (TM) helices forming hydrophobic interactions with TM 5\u20137 helices ( Figure 1B ), and scFv16 interacts with the N-terminal helix of G\u03b1i1 and a loop protruding from G\u03b21, stabilizing the structures."
+  }
+]

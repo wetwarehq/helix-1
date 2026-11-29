@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "P2RY6",
+    "partner_kind": "chemical",
+    "partner": "UDP",
+    "sentence": "Our study revealed that R103 and R287 contact the phosphate and glyceryl moieties of UDP and PGE 2 \u2010G, respectively."
+  },
+  {
+    "receptor_gene": "P2RY6",
+    "partner_kind": "chemical",
+    "partner": "PGE 2 \u2010G",
+    "sentence": "Our study revealed that R103 and R287 contact the phosphate and glyceryl moieties of UDP and PGE 2 \u2010G, respectively."
+  }
+]

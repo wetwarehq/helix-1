@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "F2RL1",
+    "partner_kind": "chemical",
+    "partner": "AZ3451",
+    "sentence": "Besides the polar interactions, AZ3451 forms van der Waals (vdW) interactions with F154 3.31 , L203 4.54 , W199 4.50 , Y210 4.61 , and L123 2.52 with a vdW energy below \u22123 kcal/mol."
+  },
+  {
+    "receptor_gene": "C5AR1",
+    "partner_kind": "chemical",
+    "partner": "NDT9513727",
+    "sentence": "In addition, NDT9513727 forms vdW interactions with W213 5.49 , L125 3.41 , L209 5.45 , L163 4.52 , P214 5.50 , T129 3.45 , and V159 4.48 with the vdW energy below \u22122 kcal/mol."
+  },
+  {
+    "receptor_gene": "GCGR",
+    "partner_kind": "chemical",
+    "partner": "MK-0893",
+    "sentence": "Unlike the two above ligands, the hydrophilic atoms of MK-0893 have strong electrostatic interactions with several residues: R346 6.37b , K405 8.48b , N404 8.47b , K349 6.40b , and S350 6.41b with the electrostatic energy in the range of [\u221280.1, \u221210.6] kcal/mol ( Figure 3 B and Table S14 )."
+  }
+]

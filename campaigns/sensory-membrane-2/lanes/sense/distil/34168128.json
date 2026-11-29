@@ -1,0 +1,32 @@
+[
+  {
+    "receptor_gene": "FZD6",
+    "partner_kind": "chemical",
+    "partner": "BODIPY-cyclopamine",
+    "sentence": "Interestingly, there were no differences between BODIPY-cyclopamine association to HiBiT-FZD 6 and HiBIT-FZD 6 P 6.43 F (pK d \u00b1 SD = 6.45 \u00b1 0.23 vs. 6.28 \u00b1 0.20, P = 0.5945)."
+  },
+  {
+    "receptor_gene": "FZD5",
+    "partner_kind": "protein",
+    "partner": "DVL2",
+    "sentence": "DVL2 recruitment to FZD 5 and FZD 6 was significantly reduced by the P 6.43 F mutation suggesting that the bent TM6 conformation plays a role in the receptor-DVL-complex formation (Fig. 5b )."
+  },
+  {
+    "receptor_gene": "FZD6",
+    "partner_kind": "protein",
+    "partner": "DVL2",
+    "sentence": "DVL2 recruitment to FZD 5 and FZD 6 was significantly reduced by the P 6.43 F mutation suggesting that the bent TM6 conformation plays a role in the receptor-DVL-complex formation (Fig. 5b )."
+  },
+  {
+    "receptor_gene": "FZD7",
+    "partner_kind": "protein",
+    "partner": "DVL2",
+    "sentence": "The DVL2 recruitment to FZD 7 and FZD 4 and their corresponding P 6.43 F mutants, however, were similar (Fig. 5b , Supplementary Fig. 11 )."
+  },
+  {
+    "receptor_gene": "FZD4",
+    "partner_kind": "protein",
+    "partner": "DVL2",
+    "sentence": "The DVL2 recruitment to FZD 7 and FZD 4 and their corresponding P 6.43 F mutants, however, were similar (Fig. 5b , Supplementary Fig. 11 )."
+  }
+]

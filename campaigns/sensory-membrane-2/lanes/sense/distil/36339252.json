@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "AGTR1",
+    "partner_kind": "chemical",
+    "partner": "ginsenoside Rg1",
+    "sentence": "Ginsenoside Rg1 and rosmarinic acid were screened from the herbal extract and proved to bind with AT 1 R through the allosteric and orthosteric sites of the receptor, respectively."
+  },
+  {
+    "receptor_gene": "AGTR1",
+    "partner_kind": "chemical",
+    "partner": "rosmarinic acid",
+    "sentence": "Ginsenoside Rg1 and rosmarinic acid were screened from the herbal extract and proved to bind with AT 1 R through the allosteric and orthosteric sites of the receptor, respectively."
+  }
+]

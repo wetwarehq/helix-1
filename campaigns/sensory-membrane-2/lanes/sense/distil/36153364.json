@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "ADORA2A",
+    "partner_kind": "chemical",
+    "partner": "ZMA241385",
+    "sentence": "We predicted the dissociation rate constant (koff) values and the corresponding RT values of the ZMA241385 and NECA ligands that bind to the A2A AR of the GPCR protein family."
+  },
+  {
+    "receptor_gene": "ADORA2A",
+    "partner_kind": "chemical",
+    "partner": "NECA",
+    "sentence": "We predicted the dissociation rate constant (koff) values and the corresponding RT values of the ZMA241385 and NECA ligands that bind to the A2A AR of the GPCR protein family."
+  }
+]

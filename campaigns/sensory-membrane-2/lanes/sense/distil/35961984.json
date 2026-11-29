@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "S1PR5",
+    "partner_kind": "chemical",
+    "partner": "ONO-5430608",
+    "sentence": "In this article, we present the crystal structure of S1P 5 in complex with a selective inverse agonist ONO-5430608 25 determined by serial femtosecond crystallography (SFX) and analyze it alongside structure-activity relationship data from cell-based functional assays using extensive mutagenesis, molecular docking, molecular dynamics, and AlphaFold simulations."
+  }
+]

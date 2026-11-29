@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "ADORA2A",
+    "partner_kind": "chemical",
+    "partner": "ZM241385",
+    "sentence": "The high-resolution crystal structure of the A2AR with antagonist ZM241385 (PDB code 4EIY [12]) was used as receptor starting structure for the inactive state, whereas the same receptor in complex with agonist NECA (PDB code 2YDV [31]) was used for the active (like) state."
+  },
+  {
+    "receptor_gene": "ADORA2A",
+    "partner_kind": "chemical",
+    "partner": "NECA",
+    "sentence": "The high-resolution crystal structure of the A2AR with antagonist ZM241385 (PDB code 4EIY [12]) was used as receptor starting structure for the inactive state, whereas the same receptor in complex with agonist NECA (PDB code 2YDV [31]) was used for the active (like) state."
+  },
+  {
+    "receptor_gene": "ADORA2A",
+    "partner_kind": "chemical",
+    "partner": "LUF5833",
+    "sentence": "During the preparation of this manuscript, a new crystal structure of compound LUF5833 in complex with the inactive conformation of the A2A AR was published [33]."
+  },
+  {
+    "receptor_gene": "ADORA2A",
+    "partner_kind": "chemical",
+    "partner": "LUF5833",
+    "sentence": "The structure also demonstrates that the partial agonist LUF5833 can actually bind to the inactive conformation of the receptor, which supports the line of reasoning of this study."
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "GABBR1",
+    "partner_kind": "protein",
+    "partner": "GABBR2",
+    "sentence": "Because GBR1 stayed in the endoplasmic reticulum after expression and it could only dock on the membrane as a heterodimer after binding with GBR2, each single fluorescent spot on the cell membrane would represent a GABAB receptor heterodimer or its aggregates."
+  },
+  {
+    "receptor_gene": "GABBR2",
+    "partner_kind": "protein",
+    "partner": "GABBR2",
+    "sentence": "This indicated that GBR2 itself could be docked on the membrane and formed a homodimer."
+  }
+]

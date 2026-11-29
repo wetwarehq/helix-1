@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "GRIN2B",
+    "partner_kind": "protein",
+    "partner": "CAMK2A",
+    "sentence": "This experiment demonstrates that calcium-calmodulin binding is required for catalytic-domain separation and subsequent NR2B binding."
+  }
+]

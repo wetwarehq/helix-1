@@ -1,0 +1,32 @@
+{
+  "rna": {
+    "id": "pmid:36477694",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Membrane-mediated interaction of non-conventional snake three-finger toxins with nicotinic acetylcholine receptors."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36477694%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:51c44aba74297c0c503bd6560964b63223ada7073847941ef267baa4530b2cdc"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:36477694"
+      }
+    ],
+    "key": "8b4715e5b2804b3f9bf0806d2e6f0cc8",
+    "nonce": "61a2edfad0ea7073f7b5084ca7d510a077f1536298dcabb38621f0b5222439be",
+    "expires": "2026-11-29T08:34:10.464Z"
+  },
+  "status": 503,
+  "root": null,
+  "receipt": null,
+  "body": "{\"code\":\"unavailable\",\"id\":\"pmid:36477694\"}"
+}

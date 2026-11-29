@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "BDKRB2",
+    "partner_kind": "chemical",
+    "partner": "bradykinin",
+    "sentence": "In our determined B2R-G q structures, both ligands bradykinin and kallidin adopted S-shaped conformations with their C-termini inserting deeply into the orthosteric binding pocket and their N-termini extending to the extracellular side (Fig. 2 )."
+  },
+  {
+    "receptor_gene": "BDKRB2",
+    "partner_kind": "chemical",
+    "partner": "kallidin",
+    "sentence": "In our determined B2R-G q structures, both ligands bradykinin and kallidin adopted S-shaped conformations with their C-termini inserting deeply into the orthosteric binding pocket and their N-termini extending to the extracellular side (Fig. 2 )."
+  }
+]

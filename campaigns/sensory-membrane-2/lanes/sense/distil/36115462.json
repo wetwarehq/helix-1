@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "P2RX7",
+    "partner_kind": "protein",
+    "partner": "CALM1",
+    "sentence": "ITC data confirmed the interaction between Ca 2+ -CaM and the P2X7BD and revealed binding in the low micromolar range ( Fig. 2 B and Table S1 )."
+  },
+  {
+    "receptor_gene": "P2RX7",
+    "partner_kind": "chemical",
+    "partner": "guanosine diphosphate",
+    "sentence": "GDP binds to P2X7BD with a K d of 2.6 \u03bcM \u00b1 0.2 \u03bcM as measured by ITC (n = 3, Fig. 3 E )."
+  }
+]

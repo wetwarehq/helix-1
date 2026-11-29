@@ -1,0 +1,32 @@
+[
+  {
+    "receptor_gene": "IGF1R",
+    "partner_kind": "protein",
+    "partner": "IGF1",
+    "sentence": "IGF-I interacts with IGF-1R domains L1 and CR and with IR domain FnIII-1 and the IR \u03b1CT segment (Figure 3A)."
+  },
+  {
+    "receptor_gene": "INSR",
+    "partner_kind": "protein",
+    "partner": "IGF1",
+    "sentence": "IGF-I interacts with IGF-1R domains L1 and CR and with IR domain FnIII-1 and the IR \u03b1CT segment (Figure 3A)."
+  },
+  {
+    "receptor_gene": "INSR",
+    "partner_kind": "protein",
+    "partner": "IGF1R",
+    "sentence": "The IR \u03b1CT segment engages IGF-I via strictly conserved residues His710 (\u2261 IGF-1R His697) and Phe714 (\u2261 IGF-1R Phe701) but engages the IGF-1R domain L1 via less-strictly conserved residues Phe701 (\u2261 IGF-1R Tyr688), Phe705 (\u2261 IGF-1R Phe692), Tyr708 (\u2261 IGF-1R Phe695), Leu709 (\u2261 IGF-1R Leu696), Val712 (\u2261 IGF-1R Ser699), and Val713 (\u2261 IGF-1R Ile700)."
+  },
+  {
+    "receptor_gene": "INSR",
+    "partner_kind": "protein",
+    "partner": "IGF1",
+    "sentence": "The IR \u03b1CT segment engages IGF-I via strictly conserved residues His710 (\u2261 IGF-1R His697) and Phe714 (\u2261 IGF-1R Phe701) but engages the IGF-1R domain L1 via less-strictly conserved residues Phe701 (\u2261 IGF-1R Tyr688), Phe705 (\u2261 IGF-1R Phe692), Tyr708 (\u2261 IGF-1R Phe695), Leu709 (\u2261 IGF-1R Leu696), Val712 (\u2261 IGF-1R Ser699), and Val713 (\u2261 IGF-1R Ile700)."
+  },
+  {
+    "receptor_gene": "INSR",
+    "partner_kind": "protein",
+    "partner": "IGF1R",
+    "sentence": "The IR \u03b1CT segment also engages HybZip IR domain FnIII-1 and HybZip IGF-1R domain L2 (Figure 4B)."
+  }
+]

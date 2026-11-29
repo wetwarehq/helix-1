@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "ADORA1",
+    "partner_kind": "chemical",
+    "partner": "LUF7909",
+    "sentence": "Hence, LUF7909 behaves as a partial agonist that binds covalently, with high affinity and selectivity toward the A 1 AR."
+  },
+  {
+    "receptor_gene": "ADORA1",
+    "partner_kind": "chemical",
+    "partner": "LUF7746",
+    "sentence": "To this end, our group recently developed LUF7746: a partial agonist for the A 1 AR equipped with an electrophilic fluorosulfonyl group, which facilitated covalent binding to the A 1 AR ( Figure 1 A)."
+  }
+]

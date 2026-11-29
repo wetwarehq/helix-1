@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "EGFR",
+    "partner_kind": "chemical",
+    "partner": "curcumin",
+    "sentence": "The equilibrium constants (K D ) indicate that the three curcumin-type compounds were bound to EGFR and NF-\u03baB (Figure 4)."
+  },
+  {
+    "receptor_gene": "EGFR",
+    "partner_kind": "chemical",
+    "partner": "N-(3-nitrophenylpyrazole) curcumin",
+    "sentence": "The equilibrium constants (K D ) indicate that the three curcumin-type compounds were bound to EGFR and NF-\u03baB (Figure 4)."
+  },
+  {
+    "receptor_gene": "EGFR",
+    "partner_kind": "chemical",
+    "partner": "curcumin derivative 1A9",
+    "sentence": "The equilibrium constants (K D ) indicate that the three curcumin-type compounds were bound to EGFR and NF-\u03baB (Figure 4)."
+  }
+]

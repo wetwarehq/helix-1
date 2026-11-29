@@ -1,0 +1,32 @@
+{
+  "rna": {
+    "id": "pmid:34445358",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Optimizing the Expression of Human Dopamine Receptors in <i>Escherichia coli</i>."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34445358%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:037debc93d024d9ad5214fa0662d496a1e04f3de66c8e35d8071af0692f46ae2"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:34445358"
+      }
+    ],
+    "key": "c77f6caf94f64a468b12421b2267f047",
+    "nonce": "fde142344ac293da5272e12126adab1d329863361a9652f9c0ac500d36ea83d1",
+    "expires": "2026-11-29T08:30:39.192Z"
+  },
+  "status": 400,
+  "root": null,
+  "receipt": null,
+  "body": "{\"code\":\"bad_predicate\",\"id\":\"pmid:34445358\"}"
+}

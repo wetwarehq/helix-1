@@ -1,0 +1,32 @@
+{
+  "rna": {
+    "id": "pmid:36115462",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "New insights into P2X7 receptor regulation: Ca<sup>2+</sup>-calmodulin and GDP bind to the soluble P2X7 ballast domain."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36115462%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:2ab2d2b83a16a7e17983635728f20f2e9d4fcabc0a155b8aa54013f9eff4d990"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:36115462"
+      }
+    ],
+    "key": "cdd9b93e4ca846c58023960990a57251",
+    "nonce": "3c35397c1984bce458cbba6cce76f99f5133d788c7a8e54b3a31fbfcf10c2b66",
+    "expires": "2026-11-29T08:32:25.211Z"
+  },
+  "status": 400,
+  "root": null,
+  "receipt": null,
+  "body": "{\"code\":\"bad_predicate\",\"id\":\"pmid:36115462\"}"
+}

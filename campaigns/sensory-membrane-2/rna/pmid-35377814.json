@@ -1,0 +1,32 @@
+{
+  "rna": {
+    "id": "pmid:35377814",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "GPCR large-amplitude dynamics by <sup>19</sup>F-NMR of aprepitant bound to the neurokinin 1 receptor."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35377814%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:72f846b131960237eec7f84b58cf66a4bd9ba81697bc51549bca79dfa883de54"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:35377814"
+      }
+    ],
+    "key": "fd15ab869e9d4dc99e9f8c7d1ab3aebf",
+    "nonce": "58fa852e63ea6a4a9642e59888b93998878cd5fbf051f020c7490bca4cb38e13",
+    "expires": "2026-11-29T08:31:29.604Z"
+  },
+  "status": 400,
+  "root": null,
+  "receipt": null,
+  "body": "{\"code\":\"bad_predicate\",\"id\":\"pmid:35377814\"}"
+}

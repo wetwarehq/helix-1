@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "DDR1",
+    "partner_kind": "protein",
+    "partner": "INSR",
+    "sentence": "Insulin receptor (IR-A) and insulin-like growth factor (IGF-I) can bind directly with DDRs, with IGF-I-DDR heterodimer activity independent of collagen binding."
+  },
+  {
+    "receptor_gene": "DDR1",
+    "partner_kind": "protein",
+    "partner": "IGF1",
+    "sentence": "Insulin receptor (IR-A) and insulin-like growth factor (IGF-I) can bind directly with DDRs, with IGF-I-DDR heterodimer activity independent of collagen binding."
+  },
+  {
+    "receptor_gene": "DDR2",
+    "partner_kind": "protein",
+    "partner": "INSR",
+    "sentence": "Insulin receptor (IR-A) and insulin-like growth factor (IGF-I) can bind directly with DDRs, with IGF-I-DDR heterodimer activity independent of collagen binding."
+  },
+  {
+    "receptor_gene": "DDR2",
+    "partner_kind": "protein",
+    "partner": "IGF1",
+    "sentence": "Insulin receptor (IR-A) and insulin-like growth factor (IGF-I) can bind directly with DDRs, with IGF-I-DDR heterodimer activity independent of collagen binding."
+  }
+]

@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "GRM1",
+    "partner_kind": "chemical",
+    "partner": "FITM-Cy3",
+    "sentence": "Confocal live imaging clearly showed that FITM-Cy3 visualizes surface mGlu1 with a dissociation constant (Kd) of 6.8 nM in HEK293 cells (Supplementary Fig. 5), and FITM-Cy3 clarified that surface expression of the N264H mutant was comparable to that of WT mGlu1 (Fig. 3f)."
+  }
+]

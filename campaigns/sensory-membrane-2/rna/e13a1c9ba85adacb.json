@@ -1,0 +1,94 @@
+{
+  "rna": {
+    "id": "uniprot:Q13467",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Frizzled-5"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q13467.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:3651775055ca0593fe1e8ca8aff6ca2c6d8ca21e711823323375dfecfd6fc045"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q13467"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "585"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q13467.json",
+          "field": "/sequence/length",
+          "digest": "sha256:c403741c4121989ac12c0829be88b8bec6f27b270f3cf8a7be3fe72cba473897"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q13467"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:O14641"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34168128%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:71b3d284a2e54485fdc532840c00be1266b621aa1a78a74d5fbfd02308d4a676"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q13467",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "W48YywQFI1lz27UPr_GwziCScxGrC6jurvLiURVojyKtEki-eRT8D8SgU23YeARgrr-v26LnYPfAw_p48gI8BQ"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:34168128"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34168128%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:71b3d284a2e54485fdc532840c00be1266b621aa1a78a74d5fbfd02308d4a676"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q13467",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "2HL0yfLzP1wZFEOoZXSmO5eGqdZVCD5Y9j4KSpfwtqMz708KWEluUmxZZrrHfTcqDI9u-7fuTboYFEj8QvC4DA"
+          }
+        ]
+      }
+    ],
+    "key": "34941e9673f2492b8591525980ba7bc3",
+    "nonce": "3a5c54fb978b44a6fb29e8eb16c5c2087a21eda43f9395fa3b872eeba58cb958",
+    "expires": "2026-11-29T08:29:16.023Z"
+  },
+  "status": 503,
+  "root": null,
+  "receipt": null,
+  "body": "{\"code\":\"unavailable\",\"id\":\"uniprot:Q13467\"}"
+}

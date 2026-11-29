@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "GHSR",
+    "partner_kind": "chemical",
+    "partner": "MK-0677",
+    "sentence": "Our binding assays using [ 35 S]MK-0677 showed that MK-0677 and GHS-25 are competitive inhibitors, binding to human GHS-R1a with IC 50 values at 0.3 and 5.6 nmol/L, respectively, which is consistent with the modestly lower functional activity of MK-0677 (EC 50 at 1.1 nmol/L) compared to GHS-25 (EC 50 at 7.7 nmol/ L) in cells stably expressing hGHS-R1a and aequorin."
+  },
+  {
+    "receptor_gene": "GHSR",
+    "partner_kind": "chemical",
+    "partner": "GHS-25",
+    "sentence": "Our binding assays using [ 35 S]MK-0677 showed that MK-0677 and GHS-25 are competitive inhibitors, binding to human GHS-R1a with IC 50 values at 0.3 and 5.6 nmol/L, respectively, which is consistent with the modestly lower functional activity of MK-0677 (EC 50 at 1.1 nmol/L) compared to GHS-25 (EC 50 at 7.7 nmol/ L) in cells stably expressing hGHS-R1a and aequorin."
+  }
+]

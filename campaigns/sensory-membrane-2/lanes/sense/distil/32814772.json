@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "GHSR",
+    "partner_kind": "chemical",
+    "partner": "Compound 21",
+    "sentence": "Binding assays using [ 3 H]-Compound 21 confirmed that Compound 21 binds to the ghrelin receptor construct, although the binding affinity of the construct (dissociation constant, K d = 17.2 \u00b1 7.1 nM) was lower than that of the WT ghrelin receptor ( K d = 4.42 \u00b1 0.76 nM) (Supplementary Fig. 3d )."
+  }
+]

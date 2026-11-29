@@ -1,0 +1,38 @@
+[
+  {
+    "receptor_gene": "AGTR2",
+    "partner_kind": "chemical",
+    "partner": "Isopropyl((3\u2019-((1H-1,2,4-triazol-1-yl)methyl)-5-isobutyl-[1,1\u2032-biphenyl]-2-yl)sulfonyl)carbamate",
+    "sentence": "The compounds 8d , 8h , 8i , 8j , 8l , and 9h exhibited moderate selectivity and affinity for the AT 2 receptor."
+  },
+  {
+    "receptor_gene": "AGTR2",
+    "partner_kind": "chemical",
+    "partner": "Isopropyl((3'-((1H-1,2,4-triazol-1-yl)methyl)-5-butyl-[1,1\u2032-biphenyl]-2-yl)sulfonyl)carbamate",
+    "sentence": "The compounds 8d , 8h , 8i , 8j , 8l , and 9h exhibited moderate selectivity and affinity for the AT 2 receptor."
+  },
+  {
+    "receptor_gene": "AGTR2",
+    "partner_kind": "chemical",
+    "partner": "N-((3'-((1H-1,2,4-triazol-1-yl)methyl)-5-butoxy-[1,1\u2032-biphenyl]-2-yl)sulfonyl)pentanamide",
+    "sentence": "The compounds 8d , 8h , 8i , 8j , 8l , and 9h exhibited moderate selectivity and affinity for the AT 2 receptor."
+  },
+  {
+    "receptor_gene": "AGTR2",
+    "partner_kind": "chemical",
+    "partner": "Butyl((3'-((1H-1,2,4-triazol-1-yl)methyl)-5-butoxy-[1,1\u2032-biphenyl]-2-yl)sulfonyl)carbamate",
+    "sentence": "The compounds 8d , 8h , 8i , 8j , 8l , and 9h exhibited moderate selectivity and affinity for the AT 2 receptor."
+  },
+  {
+    "receptor_gene": "AGTR2",
+    "partner_kind": "chemical",
+    "partner": "Isopropyl((3'-((1H-1,2,4-triazol-1-yl)methyl)-5-butoxy-[1,1\u2032-biphenyl]-2-yl)sulfonyl)carbamate",
+    "sentence": "The compounds 8d , 8h , 8i , 8j , 8l , and 9h exhibited moderate selectivity and affinity for the AT 2 receptor."
+  },
+  {
+    "receptor_gene": "AGTR2",
+    "partner_kind": "chemical",
+    "partner": "Isopropyl((3'-((1H-pyrazol-1-yl)methyl)-5-butyl-[1,1\u2032-biphenyl]-2-yl)sulfonyl)carbamate",
+    "sentence": "The compounds 8d , 8h , 8i , 8j , 8l , and 9h exhibited moderate selectivity and affinity for the AT 2 receptor."
+  }
+]

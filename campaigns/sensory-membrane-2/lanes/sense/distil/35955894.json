@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "EGFR",
+    "partner_kind": "protein",
+    "partner": "EGF",
+    "sentence": "The results clearly showed that at lower temperatures (16 \u00b0C and 25 \u00b0C), EGF-induced internalization of EGFR-GFP was abolished even though the binding of EGF to EGFR was not affected at 25 \u00b0C ( Figure S5B ) and the corresponding brightness maps were uniform with a constant average brightness after EGF treatment ( Figure S5B,C )."
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "AGTR2",
+    "partner_kind": "chemical",
+    "partner": "TAMRA-AngII",
+    "sentence": "When we treated cells with increasing concentrations of the AT2 receptor antagonist PD 123319 in a competition binding assay, we were able to see a reduction in the BRET signal, indicating displacement of TAMRA-AngII binding to Nluc-AT2."
+  },
+  {
+    "receptor_gene": "AGTR2",
+    "partner_kind": "chemical",
+    "partner": "PD 123319",
+    "sentence": "When we treated cells with increasing concentrations of the AT2 receptor antagonist PD 123319 in a competition binding assay, we were able to see a reduction in the BRET signal, indicating displacement of TAMRA-AngII binding to Nluc-AT2."
+  }
+]

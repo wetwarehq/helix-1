@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "GPR35",
+    "partner_kind": "chemical",
+    "partner": "lodoxamide",
+    "sentence": "Among these basic residues, only R240 6.58 directly contacts lodoxamide by constituting a salt bridge with the 2-oxoacetic acid of the ligand."
+  },
+  {
+    "receptor_gene": "GPR35",
+    "partner_kind": "protein",
+    "partner": "GNA13",
+    "sentence": "In addition, the side chain of the conserved D364 (\u201314) constitutes a stabilizing salt bridge with R201 5.68 of GPR35."
+  }
+]

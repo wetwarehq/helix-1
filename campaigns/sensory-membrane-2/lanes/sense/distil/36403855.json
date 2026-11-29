@@ -1,0 +1,38 @@
+[
+  {
+    "receptor_gene": "MR1",
+    "partner_kind": "chemical",
+    "partner": "ethylvanillin",
+    "sentence": "Both upregulated MR1 on the surface of C1R.MR1 cells and the crystal structure of a MAIT cell T cell receptor\u2013MR1\u2013ethylvanillin complex revealed that ethylvanillin formed a Schiff base with K43 of MR1 and was buried within the A\u02b9-pocket."
+  },
+  {
+    "receptor_gene": "MR1",
+    "partner_kind": "chemical",
+    "partner": "vanillin",
+    "sentence": "Vanillin and ethylvanillin were found to have low affinities for MR1 with IC 50 : 300 to 350 \u03bcM categorizing them as weak ligands ( Fig. 5 A )."
+  },
+  {
+    "receptor_gene": "MR1",
+    "partner_kind": "chemical",
+    "partner": "5-OP-RU",
+    "sentence": "Within this category, the most potent MAIT cell activator 5-OP-RU exhibited by far the highest affinity (IC 50 \u223c 4 nM) followed by its analogs (JYM72, 2\u2032D-5-OP-RU, and 3\u2032D-5-OP-RU) with an \u223c 5- to 30-fold decrease in affinity relative to 5-OP-RU."
+  },
+  {
+    "receptor_gene": "MR1",
+    "partner_kind": "chemical",
+    "partner": "6-FP",
+    "sentence": "Other well-characterized strong upregulators of MR1 cell surface expression, 6-FP and Ac-6-FP, also exhibited high affinity (IC 50 \u223c 110 and 40 nM respectively) for MR1 that was similar to the 5-OP-RU\u2013based analogs even though 6-FP and Ac-6FP are pterin rather than uracil derivatives and bind differently to MR1."
+  },
+  {
+    "receptor_gene": "MR1",
+    "partner_kind": "chemical",
+    "partner": "Ac-6-FP",
+    "sentence": "Other well-characterized strong upregulators of MR1 cell surface expression, 6-FP and Ac-6-FP, also exhibited high affinity (IC 50 \u223c 110 and 40 nM respectively) for MR1 that was similar to the 5-OP-RU\u2013based analogs even though 6-FP and Ac-6FP are pterin rather than uracil derivatives and bind differently to MR1."
+  },
+  {
+    "receptor_gene": "MR1",
+    "partner_kind": "chemical",
+    "partner": "HMB",
+    "sentence": "Conversely, the benzaldehyde-derived ligand HMB did form a Schiff base with MR1, albeit exhibiting a \u2018weak\u2019 binding affinity (IC 50 \u223c 750 \u03bcM) due to the limited number of hydrogen bonds and VDW interactions ( 16 )."
+  }
+]

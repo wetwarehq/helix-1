@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "FGFR2",
+    "partner_kind": "protein",
+    "partner": "GRB2",
+    "sentence": "Binding of the adaptor protein, growth factor receptor-bound protein 2 (GRB2) to FGFR2 prevents full activation and recruitment of downstream signalling effector proteins in the absence of extracellular stimulation."
+  },
+  {
+    "receptor_gene": "FGFR2",
+    "partner_kind": "protein",
+    "partner": "FGF9",
+    "sentence": "The binding of FGF9 up-regulates the kinase activity of the receptor leading to dissociation of GRB2 from FGFR2 16 (Fig. 3 A-C)."
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "FFAR1",
+    "partner_kind": "chemical",
+    "partner": "TAK-875",
+    "sentence": "With respect to the lipid GPCRs, the structure of the human free fatty acid receptor 1 (FFA1; GPR40) complexed with TAK-875, an ago-allosteric modulator, shows the ligand bound to a unique non-canonical site, wedged between TMs 3, 4, and 5 and capped by ECL2 (Figure 4K)."
+  },
+  {
+    "receptor_gene": "CNR1",
+    "partner_kind": "chemical",
+    "partner": "ORG27569",
+    "sentence": "Shao et al. [55] solved the crystal structure of another lipid receptor, Cannabinoid receptor 1 (CB1), bound to ORG27569."
+  }
+]

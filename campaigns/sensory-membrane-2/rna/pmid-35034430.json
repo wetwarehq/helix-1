@@ -1,0 +1,32 @@
+{
+  "rna": {
+    "id": "pmid:35034430",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Mapping the Binding Sites of UDP and Prostaglandin E2 Glyceryl Ester in the Nucleotide Receptor P2Y<sub>6</sub>."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35034430%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:af69d9d39468be724d943f3c0243c1565d260b7de201f25030ca15ee153b864c"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:35034430"
+      }
+    ],
+    "key": "c6aca9c57e6c4dabac331f841f204691",
+    "nonce": "77992be654ab1ab90659d110be1399ffaa0c2f69b4807e514e8a15c0c9a03434",
+    "expires": "2026-11-29T08:30:51.623Z"
+  },
+  "status": 400,
+  "root": null,
+  "receipt": null,
+  "body": "{\"code\":\"bad_predicate\",\"id\":\"pmid:35034430\"}"
+}

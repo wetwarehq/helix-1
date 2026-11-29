@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "ADORA2A",
+    "partner_kind": "chemical",
+    "partner": "NECA",
+    "sentence": "The binding affinity of NECA for the wild-type and 11 mutant A 2A ARs was determined with radioligand-heterologous-displacement experiments."
+  },
+  {
+    "receptor_gene": "ADORA2A",
+    "partner_kind": "chemical",
+    "partner": "ZM241385",
+    "sentence": "Radioligand-homologous-displacement experiments were performed to determine the affinity of ZM241385 and the receptor expression levels of wild-type and 11 mutant A 2A ARs ( Table 1 )."
+  }
+]

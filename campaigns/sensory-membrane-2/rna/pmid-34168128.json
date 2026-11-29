@@ -1,0 +1,32 @@
+{
+  "rna": {
+    "id": "pmid:34168128",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Residue 6.43 defines receptor function in class F GPCRs."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34168128%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:d7fb789c22fdafc4e0a786eb7b6d6964810b66d5a46f73160fc92837be3ce0ed"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:34168128"
+      }
+    ],
+    "key": "4254400884b84d7fbba0f98f1fb1603c",
+    "nonce": "6cd146771f4fe074dba5367a6bfbdb4e2f682b1020b58910867b5fe7b16df8f7",
+    "expires": "2026-11-29T08:30:18.846Z"
+  },
+  "status": 503,
+  "root": null,
+  "receipt": null,
+  "body": "{\"code\":\"unavailable\",\"id\":\"pmid:34168128\"}"
+}

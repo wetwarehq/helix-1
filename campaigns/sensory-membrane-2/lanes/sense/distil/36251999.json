@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "CHRNA7",
+    "partner_kind": "chemical",
+    "partner": "cholesterol",
+    "sentence": "In simulations of the desensitized state, CHOL interacted extensively (>75% occupancy) with residue M253 (15\u2032) in the pore-lining M2 helix in the desensitized state, via a cavity at the subunit interface (Fig. 5 A and D)."
+  },
+  {
+    "receptor_gene": "CHRNA7",
+    "partner_kind": "chemical",
+    "partner": "PNU-120596",
+    "sentence": "Specifically, PNU bound to the activated-state structure preferentially assumed a pose 8 \u00c5 from M2 residue M253 and 5 \u00c5 from M3 residue T278 (center-of-mass distance), whereas interactions in other states sampled a wider range of poses."
+  },
+  {
+    "receptor_gene": "CHRNA7",
+    "partner_kind": "chemical",
+    "partner": "PNU-120596",
+    "sentence": "Although this site was visited with lower occupancy than the intersubunit site, PNU appeared to prefer an associated pose 5 \u00c5 from M1 residue S222 and 6 \u00c5 from M3 residue T273 in the activated state, in contrast to more distant and diffuse interactions in other states (Fig. 6 C)."
+  }
+]

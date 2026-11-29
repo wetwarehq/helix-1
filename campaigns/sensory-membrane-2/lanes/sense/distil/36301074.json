@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "GRIN1",
+    "partner_kind": "chemical",
+    "partner": "D-serine",
+    "sentence": "Surprisingly, we observed D-serine binding to both GluN1 and GluN2A LBDs, suggesting that D-serine competes with glutamate for binding to GluN2A."
+  },
+  {
+    "receptor_gene": "GRIN2A",
+    "partner_kind": "chemical",
+    "partner": "D-serine",
+    "sentence": "Surprisingly, we observed D-serine binding to both GluN1 and GluN2A LBDs, suggesting that D-serine competes with glutamate for binding to GluN2A."
+  }
+]

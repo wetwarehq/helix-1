@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "CHRM4",
+    "partner_kind": "chemical",
+    "partner": "UR-CG072",
+    "sentence": "Next, the ligand-binding kinetics of UR-CG072 and UR-MK342 to the M 4 receptor were studied."
+  },
+  {
+    "receptor_gene": "CHRM4",
+    "partner_kind": "chemical",
+    "partner": "UR-MK342",
+    "sentence": "Next, the ligand-binding kinetics of UR-CG072 and UR-MK342 to the M 4 receptor were studied."
+  }
+]

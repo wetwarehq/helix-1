@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "ADORA2A",
+    "partner_kind": "chemical",
+    "partner": "NECA",
+    "sentence": "In contrast, spectra of the A 2A AR ternary complex and the complex with the agonist NECA were highly similar, showing a significant overlap of the majority of signals (Figure 2)."
+  },
+  {
+    "receptor_gene": "ADORA2A",
+    "partner_kind": "chemical",
+    "partner": "ZM241385",
+    "sentence": "The 2D TROSY spectrum of A 2A AR in the ternary complex was distinctly different from the TROSY spectrum of A 2A AR in complex with the antagonist ZM241385 (Figure S2)."
+  }
+]

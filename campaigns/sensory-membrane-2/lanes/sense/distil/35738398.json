@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "ITGAM",
+    "partner_kind": "protein",
+    "partner": "C3",
+    "sentence": "After having confirmed that the \u03b1I domain and C3d form a complex stable during SEC analysis and eluting at 10.6 ml ( Figs. 1 D and S1 ), we tested the effect of hCD11bNb1 on the interaction."
+  },
+  {
+    "receptor_gene": "ITGAM",
+    "partner_kind": "protein",
+    "partner": "C3",
+    "sentence": "As expected, the receptor and iC3b formed a monomeric 1:1 complex in agreement with our recent SEC and small-angle X-ray scattering analysis of the complex ( 11 )."
+  },
+  {
+    "receptor_gene": "ITGB2",
+    "partner_kind": "protein",
+    "partner": "C3",
+    "sentence": "As expected, the receptor and iC3b formed a monomeric 1:1 complex in agreement with our recent SEC and small-angle X-ray scattering analysis of the complex ( 11 )."
+  }
+]

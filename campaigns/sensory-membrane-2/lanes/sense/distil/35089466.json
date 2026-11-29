@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "EGFR",
+    "partner_kind": "protein",
+    "partner": "SFTPD",
+    "sentence": "We have reported that SP-D directly binds to the N-glycans of EGFR, and downregulates the binding of EGF to EGFR and downstream signaling in human lung adenocarcinoma cells [17, 24]."
+  },
+  {
+    "receptor_gene": "EGFR",
+    "partner_kind": "protein",
+    "partner": "EGF",
+    "sentence": "We previously reported that the loss of \u03b11,6-fucosylation of N-glycans of EGFR reduces the binding of EGF to EGFR, and subsequent downstream signaling [30]."
+  }
+]

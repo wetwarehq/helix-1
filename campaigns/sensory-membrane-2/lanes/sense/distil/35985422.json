@@ -1,0 +1,32 @@
+[
+  {
+    "receptor_gene": "RET",
+    "partner_kind": "protein",
+    "partner": "GDNF",
+    "sentence": "As expected, we found that RET WT forms a stable 2:2:2 tripartite complex with GDNF/GFR\u03b11, as indicated by the formation of a major band that migrates more slowly than any of its components ( Fig. 2 A )."
+  },
+  {
+    "receptor_gene": "RET",
+    "partner_kind": "protein",
+    "partner": "GFRA1",
+    "sentence": "As expected, we found that RET WT forms a stable 2:2:2 tripartite complex with GDNF/GFR\u03b11, as indicated by the formation of a major band that migrates more slowly than any of its components ( Fig. 2 A )."
+  },
+  {
+    "receptor_gene": "GFRAL",
+    "partner_kind": "protein",
+    "partner": "GDF15",
+    "sentence": "Fc-GDF15 (15 \u03bcM) was first immobilized on anti-hIgG Fc capture biosensors (Fort\u00e9Bio) and the biosensors bound with Fc-GDF15 were then saturated by binding to GFRAL (3 \u03bcM)."
+  },
+  {
+    "receptor_gene": "RET",
+    "partner_kind": "protein",
+    "partner": "GDF15",
+    "sentence": "We also observe and describe a unique \u201ctwin-butterfly\u201d conformation of GDF15/GFRAL binding to RET C634R ECD in a mechanism that differs from that of the RET WT complexes and that of RET C634R /GDNF/GFR\u03b11, forming a dodecameric tripartite complex."
+  },
+  {
+    "receptor_gene": "RET",
+    "partner_kind": "protein",
+    "partner": "GFRAL",
+    "sentence": "We also observe and describe a unique \u201ctwin-butterfly\u201d conformation of GDF15/GFRAL binding to RET C634R ECD in a mechanism that differs from that of the RET WT complexes and that of RET C634R /GDNF/GFR\u03b11, forming a dodecameric tripartite complex."
+  }
+]

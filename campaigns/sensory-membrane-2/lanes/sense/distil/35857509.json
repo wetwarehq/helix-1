@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "ACKR3",
+    "partner_kind": "protein",
+    "partner": "CXCL12",
+    "sentence": "The unexpected orientation of CXCL12 enables the \u03b21 strand of the chemokine (26-LKILN-30) to form a parallel \u03b2-strand interaction with N-terminal residues 28-VVDTVMC-34 of ACKR3."
+  },
+  {
+    "receptor_gene": "ACKR3",
+    "partner_kind": "chemical",
+    "partner": "CCX662",
+    "sentence": "In each of the three structures, CCX662 binds in the orthosteric pocket, with its core occupying a similar volume as the first few residues of CXCL12 LRHQ ( Fig. 4C )."
+  },
+  {
+    "receptor_gene": "ACKR3",
+    "partner_kind": "chemical",
+    "partner": "cholesterol",
+    "sentence": "Density likely corresponding to cholesteryl hemisuccinate (CHS) was observed in shallow pockets on the membrane-spanning domain of the receptor ( Fig. 1A , fig. S5A, and movie S1) and was modeled as cholesterol."
+  }
+]

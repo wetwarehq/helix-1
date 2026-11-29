@@ -1,0 +1,32 @@
+{
+  "rna": {
+    "id": "pmid:35610220",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Structural insights into the ligand binding and G<sub>i</sub> coupling of serotonin receptor 5-HT<sub>5A</sub>."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35610220%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:8a89a43da39fd07f2f65b72ec4679354a861bd6eec245a8f98a5c72364f2c436"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:35610220"
+      }
+    ],
+    "key": "f35ab812476d4ce1816027c7105e5bb8",
+    "nonce": "49fe30ce2ba5176b670367059971fb348975a4826a4df8a09da2d148aea8d11e",
+    "expires": "2026-11-29T08:32:00.585Z"
+  },
+  "status": 400,
+  "root": null,
+  "receipt": null,
+  "body": "{\"code\":\"bad_predicate\",\"id\":\"pmid:35610220\"}"
+}

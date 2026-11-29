@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "LTB4R",
+    "partner_kind": "chemical",
+    "partner": "leukotriene B4",
+    "sentence": "We identified a direct polar interaction between N268 7.36 and the C1 carboxyl group of LTB4, and a cluster of water molecules that connect LTB4 to the key polar residues of the receptor."
+  },
+  {
+    "receptor_gene": "LTB4R",
+    "partner_kind": "protein",
+    "partner": "GNAI1",
+    "sentence": "In addition, R218 6.32 interacts with the backbone carbonyl of C351 G.H5.23, T53 2.39 interacts with the backbone carbonyl of D350 G.H5.22 of G\u03b1i, and the T130 4.38 of ICL2 makes a direct interaction with the E28 G.HN.52 of the \u03b1N of G\u03b1i (Fig. 4b)."
+  },
+  {
+    "receptor_gene": "LTB4R",
+    "partner_kind": "protein",
+    "partner": "GNAI1",
+    "sentence": "For instance, the G290 7.58 of the TM7-H8 kink makes a hydrogen bond interaction with the backbone carbonyl of L353 G.H5.25 of G\u03b1i (Fig. 4a)."
+  }
+]

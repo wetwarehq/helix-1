@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "LDLR",
+    "partner_kind": "protein",
+    "partner": "Tcn\u03b1",
+    "sentence": "However, if the dot-blot assays were performed followed by 1-Ethyl-3-[3-dimethylaminopropyl] carbodiimide hydrochloride (EDC) cross-link 28, obvious signals for LRP1 CII /LDLR LA binding to membrane immobilized Tcn\u03b1 were detected (Supplementary Fig. 2d )."
+  },
+  {
+    "receptor_gene": "LRP1",
+    "partner_kind": "protein",
+    "partner": "Tcn\u03b1",
+    "sentence": "Keep, if the dot-blot assays were performed followed by 1-Ethyl-3-[3-dimethylaminopropyl] carbodiimide hydrochloride (EDC) cross-link 28, obvious signals for LRP1 CII /LDLR LA binding to membrane immobilized Tcn\u03b1 were detected (Supplementary Fig. 2d )."
+  }
+]

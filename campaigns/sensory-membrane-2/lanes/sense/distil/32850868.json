@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "EGFR",
+    "partner_kind": "protein",
+    "partner": "EGF",
+    "sentence": "Quantitative prediction of ligand binding to different receptor species revealed that EGF binds to receptor monomers and dimers in an expression-level dependent manner without significant recruitment of monomers to dimers upon EGF stimulation below the phase transition temperature of the membrane."
+  }
+]

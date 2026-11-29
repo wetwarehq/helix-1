@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "EGFR",
+    "partner_kind": "protein",
+    "partner": "EGF",
+    "sentence": "When solubilized with 1.0% Triton X-100, in contrast, a large fraction of the full-length EGFR adopted a monomeric structure, which upon EGF binding, became dimeric."
+  },
+  {
+    "receptor_gene": "EGFR",
+    "partner_kind": "protein",
+    "partner": "SHC1",
+    "sentence": "To monitor the activation of the receptor by ligand binding in vivo , we also expressed the Shc1 adaptor protein fused with GFP (GFP-Shc1) in the modified HeLa cell, which upon the receptor phosphorylation, is recruited to the cell surface by interacting with the receptor\u2019s phosphortyrosine residues."
+  }
+]

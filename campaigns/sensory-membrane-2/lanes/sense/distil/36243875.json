@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "HRH3",
+    "partner_kind": "chemical",
+    "partner": "PF-03654746",
+    "sentence": "Here we report the crystal structure of human histamine receptor H 3 R bound to an antagonist PF-03654746 at 2.6 \u00c5 resolution."
+  },
+  {
+    "receptor_gene": "HRH3",
+    "partner_kind": "chemical",
+    "partner": "cholesterol",
+    "sentence": "In our structure, the electron density of a cholesterol molecule is observed around TM1 and TM7 of H 3 R (Fig. 2c)."
+  }
+]

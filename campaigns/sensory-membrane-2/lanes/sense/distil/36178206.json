@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "CMKLR1",
+    "partner_kind": "protein",
+    "partner": "RARRES2",
+    "sentence": "The full\u2010length TAMRA\u2010labeled ChemS157 can be displaced with the native protein ChemS157 at Nluc\u2010CMKLR1 with a K i of 31.8 nM (Figure 6 A)."
+  },
+  {
+    "receptor_gene": "GPR1",
+    "partner_kind": "protein",
+    "partner": "RARRES2",
+    "sentence": "Displacement at Nluc\u2010GPR1 with full\u2010length chemerin leads to an even lower K i value of 9.3 nM (Figure 6 B)."
+  },
+  {
+    "receptor_gene": "GPR1",
+    "partner_kind": "chemical",
+    "partner": "chemerin-9",
+    "sentence": "The labeled TAMRA\u2010C9 was displaced at the GPR1 with a K i value of 15 nM and shows a specific binding of the C9 to the receptor."
+  }
+]

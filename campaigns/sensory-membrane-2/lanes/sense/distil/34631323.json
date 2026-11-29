@@ -1,0 +1,38 @@
+[
+  {
+    "receptor_gene": "ADRB2",
+    "partner_kind": "chemical",
+    "partner": "epinephrine",
+    "sentence": "The crystal structures used were of the \u03b22 adrenergic receptor bound to the agonist, epinephrine (PDB 4ldo), the agonist, BI-167107 (PDB 3p0g), the inverse agonist, carazolol (PDB 2rh1), and the inverse agonist, ICI 118,551 (PDB 3ny8)."
+  },
+  {
+    "receptor_gene": "ADRB2",
+    "partner_kind": "chemical",
+    "partner": "BI-167107",
+    "sentence": "The crystal structures used were of the \u03b22 adrenergic receptor bound to the agonist, epinephrine (PDB 4ldo), the agonist, BI-167107 (PDB 3p0g), the inverse agonist, carazolol (PDB 2rh1), and the inverse agonist, ICI 118,551 (PDB 3ny8)."
+  },
+  {
+    "receptor_gene": "ADRB2",
+    "partner_kind": "chemical",
+    "partner": "carazolol",
+    "sentence": "The crystal structures used were of the \u03b22 adrenergic receptor bound to the agonist, epinephrine (PDB 4ldo), the agonist, BI-167107 (PDB 3p0g), the inverse agonist, carazolol (PDB 2rh1), and the inverse agonist, ICI 118,551 (PDB 3ny8)."
+  },
+  {
+    "receptor_gene": "ADORA2A",
+    "partner_kind": "chemical",
+    "partner": "adenosine",
+    "sentence": "The crystal structures used were of the A2A adenosine receptor bound to the agonist, adenosine (PDB 2ydo), the agonist, CGS21680 (PDB 4ug2), the inverse agonist, ZM241385 (PDB 5k2a), and the inverse agonist, compound 12X (PDB 5iub)."
+  },
+  {
+    "receptor_gene": "ADORA2A",
+    "partner_kind": "chemical",
+    "partner": "CGS21680",
+    "sentence": "The crystal structures used were of the A2A adenosine receptor bound to the agonist, adenosine (PDB 2ydo), the agonist, CGS21680 (PDB 4ug2), the inverse agonist, ZM241385 (PDB 5k2a), and the inverse agonist, compound 12X (PDB 5iub)."
+  },
+  {
+    "receptor_gene": "ADORA2A",
+    "partner_kind": "chemical",
+    "partner": "ZM241385",
+    "sentence": "The crystal structures used were of the A2A adenosine receptor bound to the agonist, adenosine (PDB 2ydo), the agonist, CGS21680 (PDB 4ug2), the inverse agonist, ZM241385 (PDB 5k2a), and the inverse agonist, compound 12X (PDB 5iub)."
+  }
+]

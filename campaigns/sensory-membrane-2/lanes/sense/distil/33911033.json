@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "P2RY2",
+    "partner_kind": "chemical",
+    "partner": "truncated c37_8-40",
+    "sentence": "A series of biochemical and cell-based analyses indicated that truncated c37_8-40 binds to an allosteric site and conditionally exhibits agonist and PAM functions depending on whether the ligand UTP is prebound to the receptor ( Fig. 4 C )."
+  },
+  {
+    "receptor_gene": "P2RY2",
+    "partner_kind": "chemical",
+    "partner": "UTP",
+    "sentence": "A series of biochemical and cell-based analyses indicated that truncated c37_8-40 binds to an allosteric site and conditionally exhibits agonist and PAM functions depending on whether the ligand UTP is prebound to the receptor ( Fig. 4 C )."
+  }
+]

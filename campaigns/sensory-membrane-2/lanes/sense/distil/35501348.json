@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "GPR88",
+    "partner_kind": "chemical",
+    "partner": "(1 R , 2 R )-2-PCCA",
+    "sentence": "The majority of the contacts between 2-PCCA and GPR88 are mediated by hydrophobic interactions(Fig. 2f, g)."
+  },
+  {
+    "receptor_gene": "GPR88",
+    "partner_kind": "protein",
+    "partner": "GNAI1",
+    "sentence": "Another polar interface is observed between ICL2 of GPR88 and the \u03b1N helix of Gi1, where the two glutamines in ICL2 (Q154 and Q150) form hydrogen-bonding interactions with the two charged residues E28 G.HN.52 and R32 G.hns1.03 , respectively (Fig. 5e )."
+  }
+]

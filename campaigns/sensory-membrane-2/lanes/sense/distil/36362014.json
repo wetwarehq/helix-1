@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "CNR2",
+    "partner_kind": "chemical",
+    "partner": "AM10257",
+    "sentence": "The N-terminal helix of the CB2-R interacting with antagonist AM10257 sits over the orthosteric pocket and does not have direct involvement in antagonist binding."
+  },
+  {
+    "receptor_gene": "CNR2",
+    "partner_kind": "chemical",
+    "partner": "[35S] GTP (gamma)S",
+    "sentence": "EC21a also stimulated the [35S] GTP (gamma)S subunit which binds to CB2-R."
+  }
+]

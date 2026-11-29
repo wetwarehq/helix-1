@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "CHRNA7",
+    "partner_kind": "protein",
+    "partner": "WTX",
+    "sentence": "The binding parameters of WTX (IC 50 = 26 \u00b1 4 \u00b5M, nH = 1.5 \u00b1 0.3, Fig. 6b and Supplementary Fig. 9 ) were also close to the reported IC 50 values (15\u201347 \u00b5M) 23 , 24 ."
+  },
+  {
+    "receptor_gene": "CHRNA7",
+    "partner_kind": "protein",
+    "partner": "\u03b1-bungarotoxin",
+    "sentence": "The binding parameters of unlabeled \u03b1-Bgtx measured in this system (IC 50 = 3.2 \u00b1 0.4 nM, nH = 2.1 \u00b1 0.6, Fig. 6a ) were close to the K i values (0.35\u20133.5 nM) reported in the literature 22 ."
+  }
+]

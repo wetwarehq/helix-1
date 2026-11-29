@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "ADORA2A",
+    "partner_kind": "chemical",
+    "partner": "CGS-21680",
+    "sentence": "Specifically, contacts between Trp246 6.48 and Ile274 7.39 , which have been implicated in agonist binding, and CGS-21680 increased in the presence of the linker."
+  },
+  {
+    "receptor_gene": "ADORA2A",
+    "partner_kind": "chemical",
+    "partner": "cholesterol",
+    "sentence": "We also investigated interactions between A 2A R dimer and membrane and showed that Trp129 4.50 , which was shown to be part of the cholesterol consensus motif, of agonist-bound A 2A R made close contacts with a cholesterol molecule in the presence of the linker in one of the replicates [57] (See SI Fig. 9 )."
+  },
+  {
+    "receptor_gene": "ADORA2A",
+    "partner_kind": "chemical",
+    "partner": "bivalent ligand",
+    "sentence": "Specifically, side chains of Thr68 2.56 and Asp261 6.63 /Ser263 6.65 , which are located on ECL1 and ECL3, respectively made hydrogen bonds with nitrogen atoms located on the linker."
+  }
+]
