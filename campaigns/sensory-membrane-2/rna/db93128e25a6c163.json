@@ -1,0 +1,83 @@
+{
+  "rna": {
+    "id": "uniprot:Q9HC97",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "ab7026bcb997c0ea6076d1b6cf9232f942e03816e97bd9ca33b2e7cc2d5b30df",
+    "append": [
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:Q14344"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36543774%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:15cc38dd997782fa882327ed06ef1ea25e656d96480959b647ce517991bab3f0"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9HC97",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "gxZjxgRhS-9dMb4OJSh3dLXnB09rOi7E4-mYAfepVXG3Yzvqo4KwvmBiorof6VRBmvDG5cFTG11eJ3w-wbzJDQ"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:36543774"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36543774%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:15cc38dd997782fa882327ed06ef1ea25e656d96480959b647ce517991bab3f0"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9HC97",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "f_6eVJ256_qzheKzr32TWPCFZSAWrPPu8ABeh17daSGqN48-ZTbE_vVeKx-MXPMVSeioFiYf6N5fiuLlPRYrBg"
+          }
+        ]
+      }
+    ],
+    "key": "c1fe287daf3f4f38bbfedffa6fd47c00",
+    "nonce": "53c4c3a4b81a7759f16c7dc55f030134a6c880f61bf5f751704ab98434dac03e",
+    "expires": "2026-11-29T08:29:47.888Z"
+  },
+  "status": 200,
+  "root": "01d5b3015eb1500543612334eccfad24d9f96402454d2c3f3b6d65c234b7704f",
+  "receipt": {
+    "success": true,
+    "transaction": "01d5b3015eb1500543612334eccfad24d9f96402454d2c3f3b6d65c234b7704f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "358f14aaa6175235cd4e26497de7ebac4dd17e7d5e38bea41b816d7df2fa13a9",
+            "id": "uniprot:Q9HC97",
+            "root": "01d5b3015eb1500543612334eccfad24d9f96402454d2c3f3b6d65c234b7704f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T08:24:48.725Z"
+          },
+          "sig": "ymsNJf5NZBB9aSQTcaxoyhGzD3oAhyDtTQX-8CYpMZ4PbBFeiDGC-PZZUzFhbYVTdq0cW7LCoK_fwI6D4_ifBQ"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:Q9HC97`\nname: `G protein-coupled receptor 35`\nroot: `01d5b3015eb1500543612334eccfad24d9f96402454d2c3f3b6d65c234b7704f`\n\n## Facts\n- `uniprot:Q9HC97` is named `G protein-coupled receptor 35`\n- `uniprot:Q9HC97` has length `309`\n- `uniprot:Q9HC97` binds [`chebi:18344`](/wiki/chebi:18344)\n- `uniprot:Q9HC97` cites [`pmid:37644823`](/wiki/pmid:37644823)\n- `uniprot:Q9HC97` binds [`uniprot:Q14344`](/wiki/uniprot:Q14344)\n- `uniprot:Q9HC97` cites [`pmid:36543774`](/wiki/pmid:36543774)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 01d5b3015eb1500543612334eccfad24d9f96402454d2c3f3b6d65c234b7704f\nlicence: MIT\n"
+}

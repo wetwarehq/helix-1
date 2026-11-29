@@ -1,0 +1,129 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "G protein-coupled receptor 35"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9HC97.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:75e1126f465e6ee92ba6b141aabc6cd90299866b5e4eaceade337bc51024de29"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9HC97"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "309"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9HC97.json",
+        "field": "/sequence/length",
+        "digest": "sha256:43c727ee4fc7250574d2ef90cfa16626388a10e1b30d36ece1c272953ad2ed9e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9HC97"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:18344"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37644823%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:78c260c05f4d259ffd584f85fe1d1f17497e1fa5c69f7a86e60268ecb7224a25"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9HC97",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "wsgMMm1oShR-muX-04tHHj-2i0SpvZkxt-gh380r9LY2RGyt3gg90UbIT1nE8haiUlMT20MnHSSQr5AESA69Dg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:37644823"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37644823%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:78c260c05f4d259ffd584f85fe1d1f17497e1fa5c69f7a86e60268ecb7224a25"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9HC97",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "5u8ryOyUE1PZSYp0QTxaB5ag3g4DG5755_-CGq6qiRpt1PAN21_cMaic9Gwnd-tp6iCE-wu83z10u5lu0d4IAQ"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q14344"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36543774%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:15cc38dd997782fa882327ed06ef1ea25e656d96480959b647ce517991bab3f0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9HC97",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "gxZjxgRhS-9dMb4OJSh3dLXnB09rOi7E4-mYAfepVXG3Yzvqo4KwvmBiorof6VRBmvDG5cFTG11eJ3w-wbzJDQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:36543774"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36543774%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:15cc38dd997782fa882327ed06ef1ea25e656d96480959b647ce517991bab3f0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9HC97",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "f_6eVJ256_qzheKzr32TWPCFZSAWrPPu8ABeh17daSGqN48-ZTbE_vVeKx-MXPMVSeioFiYf6N5fiuLlPRYrBg"
+        }
+      ]
+    }
+  ],
+  "root": "01d5b3015eb1500543612334eccfad24d9f96402454d2c3f3b6d65c234b7704f"
+}
