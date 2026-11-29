@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Proto-oncogene tyrosine-protein kinase ROS"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P08922.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:6518aa292ccb497ec863af9879cda447e9ffe3f6210f64cdc9f5ba7e7b906f24"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P08922"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "2347"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P08922.json",
+        "field": "/sequence/length",
+        "digest": "sha256:954f95d35f507b3ad2f9263fedd7612d76fe099b5c06b440c45da24f8c92786f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P08922"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q99435"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41698918%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:482e1ee4b06c3fcd84a6caae02f408d8152a608e9b881fd971bdc379a4216188"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P08922",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "UkVLHIqIxM_YNDXIPHHxtz8UWBjcHryjTlwfAXsCAReeScfG73gBy4myc-aHDNUg1WGuolsknlL6BURZZDIlAg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41698918"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41698918%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:482e1ee4b06c3fcd84a6caae02f408d8152a608e9b881fd971bdc379a4216188"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P08922",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "HfOgbScG5-93eaJWM2icEPKRR-w9mJuhcJf94Z5k4Xkriq_kMkmx6930kMWzhdQyHwsRetZQUnWIcMtYn4AxAg"
+        }
+      ]
+    }
+  ],
+  "root": "7a6b5b94b16ddda166aaab0b24366159c927298edd8d576cd2f20c4efdfaf6ff"
+}

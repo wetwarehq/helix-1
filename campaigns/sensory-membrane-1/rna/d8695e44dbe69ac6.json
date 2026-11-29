@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:P08922",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Proto-oncogene tyrosine-protein kinase ROS"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P08922.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:6518aa292ccb497ec863af9879cda447e9ffe3f6210f64cdc9f5ba7e7b906f24"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P08922"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "2347"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P08922.json",
+          "field": "/sequence/length",
+          "digest": "sha256:954f95d35f507b3ad2f9263fedd7612d76fe099b5c06b440c45da24f8c92786f"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P08922"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:Q99435"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41698918%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:482e1ee4b06c3fcd84a6caae02f408d8152a608e9b881fd971bdc379a4216188"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P08922",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "UkVLHIqIxM_YNDXIPHHxtz8UWBjcHryjTlwfAXsCAReeScfG73gBy4myc-aHDNUg1WGuolsknlL6BURZZDIlAg"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:41698918"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41698918%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:482e1ee4b06c3fcd84a6caae02f408d8152a608e9b881fd971bdc379a4216188"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P08922",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "HfOgbScG5-93eaJWM2icEPKRR-w9mJuhcJf94Z5k4Xkriq_kMkmx6930kMWzhdQyHwsRetZQUnWIcMtYn4AxAg"
+          }
+        ]
+      }
+    ],
+    "key": "b570d94c2a5146d3b22a595bed01deba",
+    "nonce": "8527c585dc6aaa45fc626bff66f1a409313904482b8c339fdc0cf91b70671b5f",
+    "expires": "2026-11-29T03:04:17.813Z"
+  },
+  "status": 200,
+  "root": "7a6b5b94b16ddda166aaab0b24366159c927298edd8d576cd2f20c4efdfaf6ff",
+  "receipt": {
+    "success": true,
+    "transaction": "7a6b5b94b16ddda166aaab0b24366159c927298edd8d576cd2f20c4efdfaf6ff",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "0d9ee713a56dcdc4e4bb7666d8c5384f2b82eeb1b39c52a2d56371909104bc64",
+            "id": "uniprot:P08922",
+            "root": "7a6b5b94b16ddda166aaab0b24366159c927298edd8d576cd2f20c4efdfaf6ff",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T02:59:19.006Z"
+          },
+          "sig": "NplW2Q_DQVOOyD-Fx4MytJKkVUvr3lr9ioCdqi-UmNMXEnZJz2Q9oeSOEbReF2S4xTJiFLTRdmP0K7-5zwiyDA"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:P08922`\nname: `Proto-oncogene tyrosine-protein kinase ROS`\nroot: `7a6b5b94b16ddda166aaab0b24366159c927298edd8d576cd2f20c4efdfaf6ff`\n\n## Facts\n- `uniprot:P08922` is named `Proto-oncogene tyrosine-protein kinase ROS`\n- `uniprot:P08922` has length `2347`\n- `uniprot:P08922` binds [`uniprot:Q99435`](/wiki/uniprot:Q99435)\n- `uniprot:P08922` cites [`pmid:41698918`](/wiki/pmid:41698918)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 7a6b5b94b16ddda166aaab0b24366159c927298edd8d576cd2f20c4efdfaf6ff\nlicence: MIT\n"
+}
