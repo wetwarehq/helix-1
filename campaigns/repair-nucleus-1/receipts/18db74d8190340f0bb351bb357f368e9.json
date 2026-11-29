@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41309571",
+  "root": "285e61ad64b6da280036e52019c91247a80023786efb8a678018f8145fe4b995",
+  "receipt": {
+    "success": true,
+    "transaction": "285e61ad64b6da280036e52019c91247a80023786efb8a678018f8145fe4b995",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6211d403c0f3a979110c2d13f55827f12c0510171c5b5f82733323f275d55b63",
+            "id": "pmid:41309571",
+            "root": "285e61ad64b6da280036e52019c91247a80023786efb8a678018f8145fe4b995",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:55:28.516Z"
+          },
+          "sig": "eY__SG9hDgEe_exXbZiSiTjiCKZSsoy1VMcoQg6-2OjSdmlOhK24Uxh1MeBzRqGVLD6SHNfmdsZ10blSsHZ8BA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The CIP2A-TOPBP1 axis facilitates mitotic DNA repair via MiDAS and MMEJ."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41309571%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:712e7665476128b836c171caacc651db9fd0d59d190b7c076dc9f7384a5cde5b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41309571"
+    }
+  ]
+}
