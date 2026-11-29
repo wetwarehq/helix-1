@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40967438",
+  "root": "bd2dfc25a7b70d3c7e4a25521c3a5c651e9763e501f466620e8036477a12ec4c",
+  "receipt": {
+    "success": true,
+    "transaction": "bd2dfc25a7b70d3c7e4a25521c3a5c651e9763e501f466620e8036477a12ec4c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2e4a6e9656050bb058062c2a337a0f2c6ee7d14a33e57d56a8267964214f4f4a",
+            "id": "pmid:40967438",
+            "root": "bd2dfc25a7b70d3c7e4a25521c3a5c651e9763e501f466620e8036477a12ec4c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:23:31.677Z"
+          },
+          "sig": "cs0O9fw9yIwJgx22VRCtDBpFQH8TobMY5kyan_5Vp0xis6_Q4J6WSc3BJojmS3dPnxpjvkiA2xAKt-RHTPtxCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "An amino acid transporter in the small intestine mediates basolateral efflux of plant-derived nicotianamine iron complexes."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40967438%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:f70cb7a3c9acbff1cb587ae18d7ea36bb4c9b542c9c80b2fa02294151a6d269b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40967438"
+    }
+  ]
+}
