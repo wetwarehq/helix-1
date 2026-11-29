@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41331039",
+  "root": "bbc162ef485f443c1484b13e2d9a900d6262e3071fb1d73b710ebe440714a40e",
+  "receipt": {
+    "success": true,
+    "transaction": "bbc162ef485f443c1484b13e2d9a900d6262e3071fb1d73b710ebe440714a40e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "3f2c8a128db15c7bdf0da79d59bf198eb8844409be07c2482807068cc971de61",
+            "id": "pmid:41331039",
+            "root": "bbc162ef485f443c1484b13e2d9a900d6262e3071fb1d73b710ebe440714a40e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:40:25.655Z"
+          },
+          "sig": "Wu03WSeJJnmty-DGh3Jiqpk2EUBXmHDC7JOQAl9UrO7T3Jva_Jy2qD_rF-PXASxDiZRSJrRVYgQgn9FaPz6JAA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Multiscale computational analysis reveals enhanced allosteric modulation of Nav1.5 by dual binding of dapagliflozin and ertugliflozin."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41331039%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:4771d404eb6b8e7146b02c02da352655547c1353b734288f1a279799fca2e3d3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41331039"
+    }
+  ]
+}
