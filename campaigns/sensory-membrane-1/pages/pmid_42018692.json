@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Quantitative Mapping of Nanoscale EGFR-Grb2 Assemblies by DNA-PAINT."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42018692%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:c0b7e3f54ece400c3d2b1da4b10a1f4a32a3af13543369cc3ee205438470cf1f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42018692"
+    }
+  ],
+  "root": "ea3922b0216556a7651bb8f71bd06ed90b15d5449641d9fa680033c253eb8fcc"
+}

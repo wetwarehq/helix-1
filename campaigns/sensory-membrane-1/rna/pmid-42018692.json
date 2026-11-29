@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:42018692",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Quantitative Mapping of Nanoscale EGFR-Grb2 Assemblies by DNA-PAINT."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42018692%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:c0b7e3f54ece400c3d2b1da4b10a1f4a32a3af13543369cc3ee205438470cf1f"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:42018692"
+      }
+    ],
+    "key": "dd79eb0f9d014a20b50e28b156a7440f",
+    "nonce": "108fa453322f9b7cc9210fea5a24fadc9ab387a6a444e04e21c7d291a2e7b3c3",
+    "expires": "2026-11-29T03:08:20.241Z"
+  },
+  "status": 200,
+  "root": "ea3922b0216556a7651bb8f71bd06ed90b15d5449641d9fa680033c253eb8fcc",
+  "receipt": {
+    "success": true,
+    "transaction": "ea3922b0216556a7651bb8f71bd06ed90b15d5449641d9fa680033c253eb8fcc",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a595527f44c3f2da75750994177e3237f5eca85ee8b3cab64e7ec3e31b249585",
+            "id": "pmid:42018692",
+            "root": "ea3922b0216556a7651bb8f71bd06ed90b15d5449641d9fa680033c253eb8fcc",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:03:21.011Z"
+          },
+          "sig": "tZKeJ7HD3q0uOUAPtR9MvvkbjF2S3P_EEsHYsJwAJCVN0NOuA8umwC5QURkQAUWNJMu3buKj9SsMCpc9eBikBA"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:42018692`\nname: `Quantitative Mapping of Nanoscale EGFR-Grb2 Assemblies by DNA-PAINT.`\nroot: `ea3922b0216556a7651bb8f71bd06ed90b15d5449641d9fa680033c253eb8fcc`\n\n## Facts\n- `pmid:42018692` is named `Quantitative Mapping of Nanoscale EGFR-Grb2 Assemblies by DNA-PAINT.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: ea3922b0216556a7651bb8f71bd06ed90b15d5449641d9fa680033c253eb8fcc\nlicence: MIT\n"
+}
