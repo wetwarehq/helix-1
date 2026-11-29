@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41984107",
+  "root": "ebb2441f7355246934e3e566453d6a5e991f2e622439592f90e8320d1141013e",
+  "receipt": {
+    "success": true,
+    "transaction": "ebb2441f7355246934e3e566453d6a5e991f2e622439592f90e8320d1141013e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "0660eefd0a79e121dfa557088e03a5ae22a21759b7f0215dd79e4c9016446872",
+            "id": "pmid:41984107",
+            "root": "ebb2441f7355246934e3e566453d6a5e991f2e622439592f90e8320d1141013e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T07:20:23.033Z"
+          },
+          "sig": "Qr_82XFKnUlOM9qnV4kwXVskNqypjzzXwreCC1IszVvKDqrdJBQK8pp3wrKg2anociTJ-NhAVyhtdbTftbYzDw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Inhibiting thromboinflammation with a designed peptide that blocks the IL-1\u03b2-FXIa axis uncouples antithrombosis from bleeding risk."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41984107%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:0b868235c66dd888b8721e97c95f5cd6a3c6256eb60860bab8eea33626b6f1ce"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41984107"
+    }
+  ]
+}
