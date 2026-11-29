@@ -1,0 +1,138 @@
+{
+  "rna": {
+    "id": "uniprot:Q9BXW9",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Fanconi anemia group D2 protein"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9BXW9.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:8aaa48ac2ddd1032f18f36d79908bfe58de13ddd4d00524760e59e294e8f7e50"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9BXW9"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "1451"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9BXW9.json",
+          "field": "/sequence/length",
+          "digest": "sha256:2a3d253e5273a3e67096224cca77d84c7fc096b0515320989df59d4b177636fe"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9BXW9"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "chebi:9160"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41505257%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:85930805b5d3c79dde4489c3cb3bfe5d780cd6dc0685d356e808f8302a6fe699"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9BXW9",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "6WoKkeDyCwJeTNrhFHNPBa-jASVX2i6gHOPj9B5c59EQgOEJvCRpF20yZT961X6WRQhcxRbIoMxiZuYJx9BqCA"
+          }
+        ]
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "chebi:4705"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41505257%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:85930805b5d3c79dde4489c3cb3bfe5d780cd6dc0685d356e808f8302a6fe699"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9BXW9",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "cZ5k9mDYsofDSg0bM1dPI9Sl-rV4NrKGKlSvWmnY-pz1_hAie9qURla7hl0OXSV7fr4TvFcuZ1Wz6z3cEUCkBA"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:41505257"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41505257%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:85930805b5d3c79dde4489c3cb3bfe5d780cd6dc0685d356e808f8302a6fe699"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9BXW9",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "hIwLvbrTHfmjIQESortMJVlSLc0ao9UG3VuXCU6cXYQ7U3Q3TYjCLFNOeUJ4KA-apMkKgictnrEEPoo_T9rUBQ"
+          }
+        ]
+      }
+    ],
+    "key": "9897689ae2ef47069acb5a3a991ad2bc",
+    "nonce": "3ece3782995227d88865b6eaea0b11c55c572f9ecc54d92dbd1bdf93978ad8e3",
+    "expires": "2026-11-29T05:58:23.502Z"
+  },
+  "status": 200,
+  "root": "6a0d460461f0b3c3cd0ef4e1620603077ffae8de0d2bfa3f27c29bf08e9c1224",
+  "receipt": {
+    "success": true,
+    "transaction": "6a0d460461f0b3c3cd0ef4e1620603077ffae8de0d2bfa3f27c29bf08e9c1224",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d179b8d4b42de55b06bfa3a09900c3dd8e8ee909d4acae160af6573ba846e16a",
+            "id": "uniprot:Q9BXW9",
+            "root": "6a0d460461f0b3c3cd0ef4e1620603077ffae8de0d2bfa3f27c29bf08e9c1224",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:53:24.417Z"
+          },
+          "sig": "uN27ed2G7m0BO-aQP6JXBcPxumW5O8CAvOebMrGz1eXSc_huNG1F8mmtPHVs8l_cK-iBLnK-YSzjjbS2Wg4MDA"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:Q9BXW9`\nname: `Fanconi anemia group D2 protein`\nroot: `6a0d460461f0b3c3cd0ef4e1620603077ffae8de0d2bfa3f27c29bf08e9c1224`\n\n## Facts\n- `uniprot:Q9BXW9` is named `Fanconi anemia group D2 protein`\n- `uniprot:Q9BXW9` has length `1451`\n- `uniprot:Q9BXW9` binds [`chebi:9160`](/wiki/chebi:9160)\n- `uniprot:Q9BXW9` binds [`chebi:4705`](/wiki/chebi:4705)\n- `uniprot:Q9BXW9` cites [`pmid:41505257`](/wiki/pmid:41505257)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 6a0d460461f0b3c3cd0ef4e1620603077ffae8de0d2bfa3f27c29bf08e9c1224\nlicence: MIT\n"
+}
