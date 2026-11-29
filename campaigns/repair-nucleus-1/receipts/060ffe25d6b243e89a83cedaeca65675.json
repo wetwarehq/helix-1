@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q92889",
+  "root": "527d022de13d312c01d7f9bf77a8ddcd17e0ad72690ed87fe948591c1ca58796",
+  "receipt": {
+    "success": true,
+    "transaction": "527d022de13d312c01d7f9bf77a8ddcd17e0ad72690ed87fe948591c1ca58796",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ff99b01a84c96e2a2f8f522ac396547a3d0e53d1128f81774daa8bd394cd1798",
+            "id": "uniprot:Q92889",
+            "root": "527d022de13d312c01d7f9bf77a8ddcd17e0ad72690ed87fe948591c1ca58796",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:52:58.189Z"
+          },
+          "sig": "tAZRfSR9X2U-P2LCy3OiekD-R54m3mF3Z4sdJqVDXT5BpNkva-5Uo6QQ8cr7yPj798w9T5Vlc7SPyWv0GrRRAA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "DNA repair endonuclease XPF"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q92889.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:529232c72b3b9a6a11575aaa2fa8afc89b3ebca6826892b39634f5211458a073"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q92889"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "916"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q92889.json",
+        "field": "/sequence/length",
+        "digest": "sha256:953815689985e39a762284426cd5884050ea56b7001aa332b18d44d8df0ba478"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q92889"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q5VYV7"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41402316%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:38249b230df43f92374706be00ecb53b5eaf3b2f172092cd53c56b56077a8ab8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q92889",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "s5Wz3nqsDHu0T6AA-m816Rzru3V-0gGDvkR82xHIp6KfIgZQhTmGU2dEJLY6KUxKzCePj8ohxgS3tJzlnhoKAw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41402316"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41402316%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:38249b230df43f92374706be00ecb53b5eaf3b2f172092cd53c56b56077a8ab8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q92889",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "1CTr0osY9MadqabqMIr13JjXmd-nraGv0WMvNvT_fN6ZR7WhiMrnG_nbPlIhPgMN5eHHHg3X53LreKhfwrKLDQ"
+        }
+      ]
+    }
+  ]
+}
