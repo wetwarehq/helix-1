@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:42621184",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "The Y105 phosphosite between the SH3.1 and SH3.2 domains of Nck1 regulates its binding to CD3ϵ."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42621184%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:369d2ef6e744b6670c3c2ce961848d87e3427fdc40e77726c94036b96e9bc8de"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:42621184"
+      }
+    ],
+    "key": "ccb3f5ae8a114537921bd66cf5b5e1f5",
+    "nonce": "9d6e9ffe2675500ec3f92fa446cf5b379d0f216d383e6eb89cd905a09de0bf04",
+    "expires": "2026-11-29T03:09:28.834Z"
+  },
+  "status": 200,
+  "root": "d257e19502a100f5d642d851f42c79b905c783fdf095f8fb07dcb4ec738382c2",
+  "receipt": {
+    "success": true,
+    "transaction": "d257e19502a100f5d642d851f42c79b905c783fdf095f8fb07dcb4ec738382c2",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6a71c7c1f0de91cd4393e60637667c5f65e36bba0e7cfd1a6339504a7db7d037",
+            "id": "pmid:42621184",
+            "root": "d257e19502a100f5d642d851f42c79b905c783fdf095f8fb07dcb4ec738382c2",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:04:29.675Z"
+          },
+          "sig": "yO-CrioMf53Dsjl7oPslstdt1IXc1boK3gC4QE5xYsl1oz7A5FM-F5wYERQK1yJAy-5iRgq0g74QX8Z8P8OvDg"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:42621184`\nname: `The Y105 phosphosite between the SH3.1 and SH3.2 domains of Nck1 regulates its binding to CD3ϵ.`\nroot: `d257e19502a100f5d642d851f42c79b905c783fdf095f8fb07dcb4ec738382c2`\n\n## Facts\n- `pmid:42621184` is named `The Y105 phosphosite between the SH3.1 and SH3.2 domains of Nck1 regulates its binding to CD3ϵ.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: d257e19502a100f5d642d851f42c79b905c783fdf095f8fb07dcb4ec738382c2\nlicence: MIT\n"
+}
