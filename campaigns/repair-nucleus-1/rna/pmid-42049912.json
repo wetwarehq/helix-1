@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:42049912",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "RYBP regulates selective genomic binding of TrxG and PcG components in embryonic stem cell fate control."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42049912%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:f131b5444d65076c90463b2d8bb7ebe044dc9d406ef837026c02e7f057268497"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:42049912"
+      }
+    ],
+    "key": "2fd64a0cf1c04fba88c2f8c351711b82",
+    "nonce": "566da37c674d5e4f661696274a12b45d4b44e82e46b54a3c3ced051a4f0f0117",
+    "expires": "2026-11-29T06:01:01.681Z"
+  },
+  "status": 200,
+  "root": "cf4500f875d31d06c3c3400a7819b75b5acc5ef211dc9fcd6d91b11e27fa8642",
+  "receipt": {
+    "success": true,
+    "transaction": "cf4500f875d31d06c3c3400a7819b75b5acc5ef211dc9fcd6d91b11e27fa8642",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "52ee03d367e398b0777283cb6a5511a3f728412afeeeb641744b4ecbda65fb49",
+            "id": "pmid:42049912",
+            "root": "cf4500f875d31d06c3c3400a7819b75b5acc5ef211dc9fcd6d91b11e27fa8642",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:56:03.545Z"
+          },
+          "sig": "N7i_l7cvPxAmYpdVgV5wdAJW7kMOWnWNBujCRq2rBTopIsk4aerPIMSAvk68A8jIGWyJYLfrIZAJwdIksJbhCg"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:42049912`\nname: `RYBP regulates selective genomic binding of TrxG and PcG components in embryonic stem cell fate control.`\nroot: `cf4500f875d31d06c3c3400a7819b75b5acc5ef211dc9fcd6d91b11e27fa8642`\n\n## Facts\n- `pmid:42049912` is named `RYBP regulates selective genomic binding of TrxG and PcG components in embryonic stem cell fate control.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: cf4500f875d31d06c3c3400a7819b75b5acc5ef211dc9fcd6d91b11e27fa8642\nlicence: MIT\n"
+}
