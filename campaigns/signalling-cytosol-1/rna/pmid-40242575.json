@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:40242575",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Comprehensive Characterization of Bruton's Tyrosine Kinase Inhibitor Specificity, Potency, and Biological Effects: Insights into Covalent and Noncovalent Mechanistic Signatures."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40242575%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:fb04bc25fd9032fd1c5aebdd990ee8a268867112237a5295ae75627b78b90f26"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:40242575"
+      }
+    ],
+    "key": "2e1c657012524e03a46095b424c8a47b",
+    "nonce": "d144660f91f41fa6d91167d62ba7ec19e69aae14dc9b19b1c2a058b6ee510313",
+    "expires": "2026-11-29T04:34:52.308Z"
+  },
+  "status": 200,
+  "root": "23fce72b38da74e7cbe9799291d8e1f98b221e2de34dff023a5630d5a11da1b8",
+  "receipt": {
+    "success": true,
+    "transaction": "23fce72b38da74e7cbe9799291d8e1f98b221e2de34dff023a5630d5a11da1b8",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "eb3708601acb26f8a3b0feae5b95f28c3ab87e9c2c1bc46861dde930fa84fa36",
+            "id": "pmid:40242575",
+            "root": "23fce72b38da74e7cbe9799291d8e1f98b221e2de34dff023a5630d5a11da1b8",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T04:29:56.631Z"
+          },
+          "sig": "HJNFiIVt1ryJ9Q8cuhHQE5Vt-OtvoskjiVaeXSgOWQ4t6dyruvi4AwmuWNSE_6QGHregWaplnrrdc6injr4lAA"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:40242575`\nname: `Comprehensive Characterization of Bruton's Tyrosine Kinase Inhibitor Specificity, Potency, and Biological Effects: Insights into Covalent and Noncovalent Mechanistic Signatures.`\nroot: `23fce72b38da74e7cbe9799291d8e1f98b221e2de34dff023a5630d5a11da1b8`\n\n## Facts\n- `pmid:40242575` is named `Comprehensive Characterization of Bruton's Tyrosine Kinase Inhibitor Specificity, Potency, and Biological Effects: Insights into Covalent and Noncovalent Mechanistic Signatures.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 23fce72b38da74e7cbe9799291d8e1f98b221e2de34dff023a5630d5a11da1b8\nlicence: MIT\n"
+}
