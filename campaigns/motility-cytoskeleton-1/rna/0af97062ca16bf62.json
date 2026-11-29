@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:Q9HD67",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Unconventional myosin-X"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9HD67.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:9123e115ecf0af4651e1d8519227463d2abe4d171c096b694508d697de2879b5"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9HD67"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "2058"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9HD67.json",
+          "field": "/sequence/length",
+          "digest": "sha256:e22e9c22f92b827381bb3826905aca3a2d11db572514d2e842161d5b18396040"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9HD67"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:P50990"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42677351%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:ab9d4fbf345674094557641b92b03bde43d86750b7ad95232935fce274efd594"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9HD67",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "CbCjvax1nuFkV8Wsl6xL5abUOa2Evf-dmN3UaGd8jGAPfLHUi3xDXzxV24eT6CfQ981Tb1QHizzdQOzeneGyCQ"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:42677351"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42677351%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:ab9d4fbf345674094557641b92b03bde43d86750b7ad95232935fce274efd594"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9HD67",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "QTlu95n4-RJVUFZHOjN9T0d_zJ2KZfo_rfU4J-mjzp3qYxHJP7cm0VMFKCq4ALENfGp59_LNAjiV2MwOLILYCQ"
+          }
+        ]
+      }
+    ],
+    "key": "c1dbf957ead640e2ab7b8f29281e9884",
+    "nonce": "7887459b55ba40e16f515bb9d45d7b0edc352fdad72dfc0edc252c6dbd3bde7b",
+    "expires": "2026-11-29T06:31:26.531Z"
+  },
+  "status": 200,
+  "root": "559cf60c0cccd0a9ee62e75eb38cd350689c937c2da556739e4e8704f3780ac9",
+  "receipt": {
+    "success": true,
+    "transaction": "559cf60c0cccd0a9ee62e75eb38cd350689c937c2da556739e4e8704f3780ac9",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d1d8d9cdf91f0a880e975069bc513097895c28f2434607da597509ce94cd1e8a",
+            "id": "uniprot:Q9HD67",
+            "root": "559cf60c0cccd0a9ee62e75eb38cd350689c937c2da556739e4e8704f3780ac9",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T06:26:35.416Z"
+          },
+          "sig": "cSmeDMWcER-4D2azK5z0pwIXhA79zr4UDf3fGRtDgLD5D_1MEuM_g0aScSLqtXuWQtlFS7kZ5vFNJp3Pb9N9Cg"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:Q9HD67`\nname: `Unconventional myosin-X`\nroot: `559cf60c0cccd0a9ee62e75eb38cd350689c937c2da556739e4e8704f3780ac9`\n\n## Facts\n- `uniprot:Q9HD67` is named `Unconventional myosin-X`\n- `uniprot:Q9HD67` has length `2058`\n- `uniprot:Q9HD67` binds [`uniprot:P50990`](/wiki/uniprot:P50990)\n- `uniprot:Q9HD67` cites [`pmid:42677351`](/wiki/pmid:42677351)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 559cf60c0cccd0a9ee62e75eb38cd350689c937c2da556739e4e8704f3780ac9\nlicence: MIT\n"
+}
