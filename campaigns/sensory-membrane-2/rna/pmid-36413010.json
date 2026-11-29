@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:36413010",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Molecular basis for the role of disulfide-linked αCTs in the activation of insulin-like growth factor 1 receptor and insulin receptor."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36413010%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:c49b012ba2a75a23431f855c95f0f162778b28c3f76006c51ca77bf9ea92d26d"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:36413010"
+      }
+    ],
+    "key": "d76db22e67b147168f29fd0b4ac2fd15",
+    "nonce": "e5e25d1207e252552f45ed6c7a206ff4df4e74c9e48dcbc0e52be82375643c02",
+    "expires": "2026-11-29T08:33:57.135Z"
+  },
+  "status": 200,
+  "root": "689e5890baf06336fce7a520a97a169d7587ea358e2029e929ec22e40eb3443b",
+  "receipt": {
+    "success": true,
+    "transaction": "689e5890baf06336fce7a520a97a169d7587ea358e2029e929ec22e40eb3443b",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8a89fd833f45a26ec9330b299793a029c6c04d2dda0412ba7a33955a7fcae00c",
+            "id": "pmid:36413010",
+            "root": "689e5890baf06336fce7a520a97a169d7587ea358e2029e929ec22e40eb3443b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T08:29:02.387Z"
+          },
+          "sig": "HbmObtasceUNmfhxlUiJ8q0z_azUFnrt2iwoYT06JtYq7sIMMFjLnU38o6nFfHvGhxA1jH9b6BOaVPW079izAg"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:36413010`\nname: `Molecular basis for the role of disulfide-linked αCTs in the activation of insulin-like growth factor 1 receptor and insulin receptor.`\nroot: `689e5890baf06336fce7a520a97a169d7587ea358e2029e929ec22e40eb3443b`\n\n## Facts\n- `pmid:36413010` is named `Molecular basis for the role of disulfide-linked αCTs in the activation of insulin-like growth factor 1 receptor and insulin receptor.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 689e5890baf06336fce7a520a97a169d7587ea358e2029e929ec22e40eb3443b\nlicence: MIT\n"
+}

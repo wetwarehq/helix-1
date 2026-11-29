@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36413010",
+  "root": "689e5890baf06336fce7a520a97a169d7587ea358e2029e929ec22e40eb3443b",
+  "receipt": {
+    "success": true,
+    "transaction": "689e5890baf06336fce7a520a97a169d7587ea358e2029e929ec22e40eb3443b",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8a89fd833f45a26ec9330b299793a029c6c04d2dda0412ba7a33955a7fcae00c",
+            "id": "pmid:36413010",
+            "root": "689e5890baf06336fce7a520a97a169d7587ea358e2029e929ec22e40eb3443b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T08:29:02.387Z"
+          },
+          "sig": "HbmObtasceUNmfhxlUiJ8q0z_azUFnrt2iwoYT06JtYq7sIMMFjLnU38o6nFfHvGhxA1jH9b6BOaVPW079izAg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Molecular basis for the role of disulfide-linked \u03b1CTs in the activation of insulin-like growth factor 1 receptor and insulin receptor."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36413010%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:c49b012ba2a75a23431f855c95f0f162778b28c3f76006c51ca77bf9ea92d26d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36413010"
+    }
+  ]
+}
