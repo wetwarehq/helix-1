@@ -1,0 +1,129 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "14-3-3 protein zeta/delta"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P63104.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:da9a537605e2169c72acf00117acc38f0cd0b9e4d2dbd99fbc0a1abcd46588e5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P63104"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "245"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P63104.json",
+        "field": "/sequence/length",
+        "digest": "sha256:011af72a910ac4acf367eef9e6b761e0980842c30d4e9809840f4141d5163ede"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P63104"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9Y4K3"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38908751%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:e6f5152485270d80eeb4f5b8233bd3db8e1fb357d1025902911c4e0e4f54962b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P63104",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "nosn5KvGtglqZr5Y1vl1sadWTiP0nfBU3GW2XBu9wQKNEDFZDlzKyQihkCOWgrWupJybX4_yW2BVIRqC19VBDA"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:34653"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38228169%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:1803fb34d6efc7eef41698d67b67ff6588c1c38927881e4c8e1a232fb4c6e152"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P63104",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "an0RPuxVG2cl0foiLepExWGI5Ozbcvt7Z77efBRzlqvrcQlbOHIalpAo1rIi23Pq3YkQEFb7gVW74ZyJOQs3CQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:38228169"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38228169%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:1803fb34d6efc7eef41698d67b67ff6588c1c38927881e4c8e1a232fb4c6e152"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P63104",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "qbVJvFDrasiqvu5idShf7fNdRxX9tve-X5fT4aRsCkmBjBABMK7h5w53cHSlFOp3KO1DLhjfGxwzDagryv3dDQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:38908751"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38908751%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:e6f5152485270d80eeb4f5b8233bd3db8e1fb357d1025902911c4e0e4f54962b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P63104",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "H1P0AKHRvcrAqA4TCtxs63ezZXLU7RTckiJh8NCtWzubXeavZ3rYX-IPQK8Uxbwgzg29FAxU8v6ZLRddbLMIBw"
+        }
+      ]
+    }
+  ],
+  "root": "9d093071bccd1be7c89af6d9595d09aab003d7445ed6a5494786d0668f499b96"
+}

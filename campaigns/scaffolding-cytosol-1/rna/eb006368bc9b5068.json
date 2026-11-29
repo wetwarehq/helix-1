@@ -1,0 +1,161 @@
+{
+  "rna": {
+    "id": "uniprot:P63104",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "14-3-3 protein zeta/delta"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P63104.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:da9a537605e2169c72acf00117acc38f0cd0b9e4d2dbd99fbc0a1abcd46588e5"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P63104"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "245"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P63104.json",
+          "field": "/sequence/length",
+          "digest": "sha256:011af72a910ac4acf367eef9e6b761e0980842c30d4e9809840f4141d5163ede"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P63104"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:Q9Y4K3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38908751%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:e6f5152485270d80eeb4f5b8233bd3db8e1fb357d1025902911c4e0e4f54962b"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P63104",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "nosn5KvGtglqZr5Y1vl1sadWTiP0nfBU3GW2XBu9wQKNEDFZDlzKyQihkCOWgrWupJybX4_yW2BVIRqC19VBDA"
+          }
+        ]
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "chebi:34653"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38228169%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:1803fb34d6efc7eef41698d67b67ff6588c1c38927881e4c8e1a232fb4c6e152"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P63104",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "an0RPuxVG2cl0foiLepExWGI5Ozbcvt7Z77efBRzlqvrcQlbOHIalpAo1rIi23Pq3YkQEFb7gVW74ZyJOQs3CQ"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:38228169"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38228169%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:1803fb34d6efc7eef41698d67b67ff6588c1c38927881e4c8e1a232fb4c6e152"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P63104",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "qbVJvFDrasiqvu5idShf7fNdRxX9tve-X5fT4aRsCkmBjBABMK7h5w53cHSlFOp3KO1DLhjfGxwzDagryv3dDQ"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:38908751"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38908751%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:e6f5152485270d80eeb4f5b8233bd3db8e1fb357d1025902911c4e0e4f54962b"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P63104",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "H1P0AKHRvcrAqA4TCtxs63ezZXLU7RTckiJh8NCtWzubXeavZ3rYX-IPQK8Uxbwgzg29FAxU8v6ZLRddbLMIBw"
+          }
+        ]
+      }
+    ],
+    "key": "b2f5622df4e948aea7b57080bed12885",
+    "nonce": "7d7c95c5eee40bd6a7a7df02f0ae0c66394a1a395e761f566a9a76c06a93201c",
+    "expires": "2026-11-29T05:04:22.757Z"
+  },
+  "status": 200,
+  "root": "9d093071bccd1be7c89af6d9595d09aab003d7445ed6a5494786d0668f499b96",
+  "receipt": {
+    "success": true,
+    "transaction": "9d093071bccd1be7c89af6d9595d09aab003d7445ed6a5494786d0668f499b96",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6757d70c178e349b81f80175a9b5867e19aece24f75748d031894d5d74237d19",
+            "id": "uniprot:P63104",
+            "root": "9d093071bccd1be7c89af6d9595d09aab003d7445ed6a5494786d0668f499b96",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T04:59:40.729Z"
+          },
+          "sig": "PgQElBIOJwVPEEjnJrYv0US9E-1thV0YXmYccCDo4hZUqCMlpY9Ft-nRCGWyktJa_oy6XxFo9i7TRUAMXUblDA"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:P63104`\nname: `14-3-3 protein zeta/delta`\nroot: `9d093071bccd1be7c89af6d9595d09aab003d7445ed6a5494786d0668f499b96`\n\n## Facts\n- `uniprot:P63104` is named `14-3-3 protein zeta/delta`\n- `uniprot:P63104` has length `245`\n- `uniprot:P63104` binds [`uniprot:Q9Y4K3`](/wiki/uniprot:Q9Y4K3)\n- `uniprot:P63104` binds [`chebi:34653`](/wiki/chebi:34653)\n- `uniprot:P63104` cites [`pmid:38228169`](/wiki/pmid:38228169)\n- `uniprot:P63104` cites [`pmid:38908751`](/wiki/pmid:38908751)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 9d093071bccd1be7c89af6d9595d09aab003d7445ed6a5494786d0668f499b96\nlicence: MIT\n"
+}
