@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Disrupting the interaction between AMBRA1 and DLC1 prevents apoptosis while enhancing autophagy and mitophagy."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39469809%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:8430b0c63e422a2f2b9b229d93d74b554020b5924a486693a544c9098a0d166a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39469809"
+    }
+  ],
+  "root": "161e927ea525d5b778cc37325e787e974a3082dd472ed3cafa97f8bf1530b63f"
+}
