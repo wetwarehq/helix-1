@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Substrate recognition diversity and transport dynamics of ABCC1."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41290683%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:4766716ffb42b3a470f0ef6339fc3d5d9da2a9f27f8715ca80a0085c229c22f6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41290683"
+    }
+  ],
+  "root": "48148651d61d343e771d7d6ac36775a4a7bfa1345f0e74023d53d395919b7a74"
+}

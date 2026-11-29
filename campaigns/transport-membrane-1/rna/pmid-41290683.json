@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:41290683",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Substrate recognition diversity and transport dynamics of ABCC1."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41290683%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:4766716ffb42b3a470f0ef6339fc3d5d9da2a9f27f8715ca80a0085c229c22f6"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:41290683"
+      }
+    ],
+    "key": "56f923c1ba464038b7bb21194eb1a874",
+    "nonce": "5167f386c1dd3351813b2952ab07c5be796acdbceb1bf5f9316935acbe9d0de8",
+    "expires": "2026-11-29T03:28:52.605Z"
+  },
+  "status": 200,
+  "root": "48148651d61d343e771d7d6ac36775a4a7bfa1345f0e74023d53d395919b7a74",
+  "receipt": {
+    "success": true,
+    "transaction": "48148651d61d343e771d7d6ac36775a4a7bfa1345f0e74023d53d395919b7a74",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "09deb930aba36de75fe19e5d984a328f5a8596ced910d0f15b832600f0df747d",
+            "id": "pmid:41290683",
+            "root": "48148651d61d343e771d7d6ac36775a4a7bfa1345f0e74023d53d395919b7a74",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:23:59.196Z"
+          },
+          "sig": "DAm5IofFB58dknn0hL9r5FgJ6hNeG0f83ctQQw1kpwRUZKU5yHIjzKmMEmA1SGGtrYC2zExViDmVvX5HQGwCDQ"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:41290683`\nname: `Substrate recognition diversity and transport dynamics of ABCC1.`\nroot: `48148651d61d343e771d7d6ac36775a4a7bfa1345f0e74023d53d395919b7a74`\n\n## Facts\n- `pmid:41290683` is named `Substrate recognition diversity and transport dynamics of ABCC1.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 48148651d61d343e771d7d6ac36775a4a7bfa1345f0e74023d53d395919b7a74\nlicence: MIT\n"
+}
