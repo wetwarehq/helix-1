@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Tubby-related protein 3"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O75386.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:b3a58ed425756201ecd99e6585aa74b5e3dd4f137cb1a07ed6d3360cbf12fc02"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O75386"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "442"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O75386.json",
+        "field": "/sequence/length",
+        "digest": "sha256:5627b4a8f9efbd8fbdadaf4177824186f8c734f320935c88e926bc027af6c50f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O75386"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9BYF1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41316318%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:cdfd4491a7eeef98172e4be4d4bcc540070642dbf229c43b8bf9bdcee7f493a3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O75386",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "-0ox7LMLSjonfvh3qmcTXspTWUvLsMKoEKaiRTjoKgekteKrSHf4ee-9o6U5U6-BJ9wVClBzuhSzs2e4WrtLDQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41316318"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41316318%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:cdfd4491a7eeef98172e4be4d4bcc540070642dbf229c43b8bf9bdcee7f493a3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O75386",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "_5PLYjFMuXzVjt8HDUYhgS6jdKk8OX3NnQNsUlWP8xmGrS5dVy4lKsHJUebx6lBbTWae2TAWlzMcJMvqvIDxBA"
+        }
+      ]
+    }
+  ],
+  "root": "d0e67740b1920cf993f1e826ed73e86284486dfed8b6506f869df352d3483ee7"
+}
