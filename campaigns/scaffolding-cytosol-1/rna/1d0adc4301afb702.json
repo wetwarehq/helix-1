@@ -1,0 +1,138 @@
+{
+  "rna": {
+    "id": "uniprot:Q504T8",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Midnolin"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q504T8.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:d421b384e771333b5e37022071ac5dfb06f18525c43d6e952caf41f9bf2748aa"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q504T8"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "468"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q504T8.json",
+          "field": "/sequence/length",
+          "digest": "sha256:1e5ee5e58c8f490ae68e7e91b1575ebefc2bf6c211f302a553ff0c4925e85321"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q504T8"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:Q13200"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41896529%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:e2efcc06fa9145eb4cc5762062f6a26fac27eddb4895aa5b36fe51630334cc2b"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q504T8",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "gPqRYsjtdaOjqXs8WExvQ7whwlY6xPZXdc6ELt-KQM3399A7vzPpB5JswFNZIICHdB0aaFjg2sb5_ZR4CPHIBg"
+          }
+        ]
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:O00487"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41896529%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:e2efcc06fa9145eb4cc5762062f6a26fac27eddb4895aa5b36fe51630334cc2b"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q504T8",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "Myvu3DiXyUg-XqOOr-3i0hu2SBimJqZO0uCOFAZh9s56J9FnLTXxfu-WiUQKsh0NIAXfa1pgvFJjcPC--OeHCw"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:41896529"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41896529%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:e2efcc06fa9145eb4cc5762062f6a26fac27eddb4895aa5b36fe51630334cc2b"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q504T8",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "GbQ3rw7won5-Yu1ODKnzTHbRQ65vlvMLTLtszok44RhWp3G0r00j00P3YF2PLyqrbvHMhrMUSaF-PpFzdsmLAw"
+          }
+        ]
+      }
+    ],
+    "key": "641e63cccfb74037b44a5f3250b52350",
+    "nonce": "5ff6c7f98fd3f4a2f426776b8778575530ae6858df3f169c89e6c4685dfab24e",
+    "expires": "2026-11-29T05:07:46.407Z"
+  },
+  "status": 200,
+  "root": "690cff816eb3269d2554d94806308c64aa1331d3dc5ce839e39d72de3fe6cc98",
+  "receipt": {
+    "success": true,
+    "transaction": "690cff816eb3269d2554d94806308c64aa1331d3dc5ce839e39d72de3fe6cc98",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "dd9e1fc7760e2bd4921b1dbaeb757a1b4d985a638c3ff1108abd24eab73c046c",
+            "id": "uniprot:Q504T8",
+            "root": "690cff816eb3269d2554d94806308c64aa1331d3dc5ce839e39d72de3fe6cc98",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:02:55.321Z"
+          },
+          "sig": "UjEAZn40JHU13Q21r0CnzdAleRsZnABjCwuQWnQW1hfDFGn2xtB6r7tvvm_u64vmzIWLzDrW_AKip44QqjWxDQ"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:Q504T8`\nname: `Midnolin`\nroot: `690cff816eb3269d2554d94806308c64aa1331d3dc5ce839e39d72de3fe6cc98`\n\n## Facts\n- `uniprot:Q504T8` is named `Midnolin`\n- `uniprot:Q504T8` has length `468`\n- `uniprot:Q504T8` binds [`uniprot:Q13200`](/wiki/uniprot:Q13200)\n- `uniprot:Q504T8` binds [`uniprot:O00487`](/wiki/uniprot:O00487)\n- `uniprot:Q504T8` cites [`pmid:41896529`](/wiki/pmid:41896529)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 690cff816eb3269d2554d94806308c64aa1331d3dc5ce839e39d72de3fe6cc98\nlicence: MIT\n"
+}
