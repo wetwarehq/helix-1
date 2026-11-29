@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "COOKIE-Pro: covalent inhibitor binding kinetics profiling on the proteome scale."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41027871%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:3d3b22adc5a2ee8968309de87331ad590f38e38eacabe9063a4a41700c8547f7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41027871"
+    }
+  ],
+  "root": "1f9f72c090ab20c19912273e6e83581313125c513f7e09595891d936444fc934"
+}

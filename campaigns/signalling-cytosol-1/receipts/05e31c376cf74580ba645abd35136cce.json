@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41027871",
+  "root": "1f9f72c090ab20c19912273e6e83581313125c513f7e09595891d936444fc934",
+  "receipt": {
+    "success": true,
+    "transaction": "1f9f72c090ab20c19912273e6e83581313125c513f7e09595891d936444fc934",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2ad6b92a80e8c186f46151ee7354fb2c3023d43a468ecdcf404a2c2531534f2d",
+            "id": "pmid:41027871",
+            "root": "1f9f72c090ab20c19912273e6e83581313125c513f7e09595891d936444fc934",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T04:31:01.501Z"
+          },
+          "sig": "q_vDFutWxofxilgBGPz4HCdohyAiOe4XDB1RNfHhxYS3WjwpC23xnF9nLhJWHbrNIFzynY1tHaTv73Ab8D9FBQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "COOKIE-Pro: covalent inhibitor binding kinetics profiling on the proteome scale."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41027871%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:3d3b22adc5a2ee8968309de87331ad590f38e38eacabe9063a4a41700c8547f7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41027871"
+    }
+  ]
+}

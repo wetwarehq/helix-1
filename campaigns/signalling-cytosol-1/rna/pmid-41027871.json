@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:41027871",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "COOKIE-Pro: covalent inhibitor binding kinetics profiling on the proteome scale."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41027871%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:3d3b22adc5a2ee8968309de87331ad590f38e38eacabe9063a4a41700c8547f7"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:41027871"
+      }
+    ],
+    "key": "05e31c376cf74580ba645abd35136cce",
+    "nonce": "30644e06228d5d9fe6433b70dea18818e471a888700ab748dd4a3ced70c36c02",
+    "expires": "2026-11-29T04:35:53.553Z"
+  },
+  "status": 200,
+  "root": "1f9f72c090ab20c19912273e6e83581313125c513f7e09595891d936444fc934",
+  "receipt": {
+    "success": true,
+    "transaction": "1f9f72c090ab20c19912273e6e83581313125c513f7e09595891d936444fc934",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2ad6b92a80e8c186f46151ee7354fb2c3023d43a468ecdcf404a2c2531534f2d",
+            "id": "pmid:41027871",
+            "root": "1f9f72c090ab20c19912273e6e83581313125c513f7e09595891d936444fc934",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T04:31:01.501Z"
+          },
+          "sig": "q_vDFutWxofxilgBGPz4HCdohyAiOe4XDB1RNfHhxYS3WjwpC23xnF9nLhJWHbrNIFzynY1tHaTv73Ab8D9FBQ"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:41027871`\nname: `COOKIE-Pro: covalent inhibitor binding kinetics profiling on the proteome scale.`\nroot: `1f9f72c090ab20c19912273e6e83581313125c513f7e09595891d936444fc934`\n\n## Facts\n- `pmid:41027871` is named `COOKIE-Pro: covalent inhibitor binding kinetics profiling on the proteome scale.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 1f9f72c090ab20c19912273e6e83581313125c513f7e09595891d936444fc934\nlicence: MIT\n"
+}
