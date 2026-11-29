@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Molecular consequences of SCA5 mutations in the spectrin-repeat domains of \u03b2-III-spectrin."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40484375%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:bfc2ee1da449fd3365814c8cc444fe928fbe225356a248b7d2f85f88bad3f533"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40484375"
+    }
+  ],
+  "root": "6350cdb88ad1b5a39e26fa3fd90f8eea13c7737f856bc1c4e6d72587e0e3f032"
+}

@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40484375",
+  "root": "6350cdb88ad1b5a39e26fa3fd90f8eea13c7737f856bc1c4e6d72587e0e3f032",
+  "receipt": {
+    "success": true,
+    "transaction": "6350cdb88ad1b5a39e26fa3fd90f8eea13c7737f856bc1c4e6d72587e0e3f032",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f22fcd118aa87d93ca1d21ba2119c1ba1d0a58c044e4bdf271c08858d1f5d424",
+            "id": "pmid:40484375",
+            "root": "6350cdb88ad1b5a39e26fa3fd90f8eea13c7737f856bc1c4e6d72587e0e3f032",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T06:27:20.797Z"
+          },
+          "sig": "m_86X3I8RAluBh76QgspdpWlf2y2Vv7b4897PqIMCxRfy6VzY1aSir-irTIjWFuLTnOpN_EBQmCBZHASR1LWBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Molecular consequences of SCA5 mutations in the spectrin-repeat domains of \u03b2-III-spectrin."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40484375%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:bfc2ee1da449fd3365814c8cc444fe928fbe225356a248b7d2f85f88bad3f533"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40484375"
+    }
+  ]
+}
