@@ -1,0 +1,161 @@
+{
+  "rna": {
+    "id": "uniprot:Q13635",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Protein patched homolog 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q13635.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:36679c38512076c47cb1a13dec10185eee7143233f8371cf1276644646422b47"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q13635"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "1447"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q13635.json",
+          "field": "/sequence/length",
+          "digest": "sha256:2ace3763af339e1b735f0b3cccd9c31a27473ae1a2d80a4e2a0b07ab220e73f9"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q13635"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "chebi:16113"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42804219%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:2ef1b2a21e58533ca4a9a712c283ae1974e315f99dd2814e671bde6550434cd1"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q13635",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "9tyD6bPV1bkXi6_AgHt3Wj6FV6tvyD-OQ1C4fgzqkbu4bHMD6CrlAuJxnfRpwYVa2x-vw64lIaDZGVXlMzR2BA"
+          }
+        ]
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:Q15465"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41490189%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:1ab7007bdf76e6c76053338ac01126b8ab1a0762b9b7a220b7a4df27622d7ff1"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q13635",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "3WFyHOjCG1YdL8Z3DuaePYB3UG4y0vpMHjbyIZAboEqU2P9PcgXsZF4maJK-FzqOPOwCMENSKpBsPdWXvUu1AA"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:41490189"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41490189%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:1ab7007bdf76e6c76053338ac01126b8ab1a0762b9b7a220b7a4df27622d7ff1"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q13635",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "3s0H3N3HzpkA3te7OrNvkurpnmSfAskAGQneJxiQ1cb9LiceRgdMIiNkZsjkd484nCx2HTDrPiYurIyKxCBzDg"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:42804219"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42804219%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:2ef1b2a21e58533ca4a9a712c283ae1974e315f99dd2814e671bde6550434cd1"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q13635",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "ht_xqEiA7qZLD22l4ocAIyp7A2R64jBfI2ErJC3BrA3zN6sxNgL4zzY_-etOQyAQ4u8hyH_UWYNcSjLEEi55BA"
+          }
+        ]
+      }
+    ],
+    "key": "dd36748e4a014d928f73a11489e9fe57",
+    "nonce": "c5b32ea6d0f920fafb3d7b18b0ba978516880492274018146f7c30ef04545563",
+    "expires": "2026-11-29T07:45:06.324Z"
+  },
+  "status": 200,
+  "root": "578a88c0f9832cb752325a3c578464dfd627cc0b1784969c8e90ab9814c81f37",
+  "receipt": {
+    "success": true,
+    "transaction": "578a88c0f9832cb752325a3c578464dfd627cc0b1784969c8e90ab9814c81f37",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7cdf6a28e22bc74a024ad66b3e97374cb2aa46057f304bfd9780a1032faaf3b1",
+            "id": "uniprot:Q13635",
+            "root": "578a88c0f9832cb752325a3c578464dfd627cc0b1784969c8e90ab9814c81f37",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T07:40:07.865Z"
+          },
+          "sig": "CDuEaNKckN6S_Y2Saw9V0hCvKG-MfadU7_7wYIYecMlLce1-YUXXRn6Wl6G_MsgeMPalXWCx6iQGlsPcXSMFBQ"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:Q13635`\nname: `Protein patched homolog 1`\nroot: `578a88c0f9832cb752325a3c578464dfd627cc0b1784969c8e90ab9814c81f37`\n\n## Facts\n- `uniprot:Q13635` is named `Protein patched homolog 1`\n- `uniprot:Q13635` has length `1447`\n- `uniprot:Q13635` binds [`chebi:16113`](/wiki/chebi:16113)\n- `uniprot:Q13635` binds [`uniprot:Q15465`](/wiki/uniprot:Q15465)\n- `uniprot:Q13635` cites [`pmid:41490189`](/wiki/pmid:41490189)\n- `uniprot:Q13635` cites [`pmid:42804219`](/wiki/pmid:42804219)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 578a88c0f9832cb752325a3c578464dfd627cc0b1784969c8e90ab9814c81f37\nlicence: MIT\n"
+}
