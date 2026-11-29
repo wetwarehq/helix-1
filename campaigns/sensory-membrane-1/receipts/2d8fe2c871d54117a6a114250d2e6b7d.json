@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:O95222",
+  "root": "619e94c845126861dfcc3166d0abe2ebf7c38ddc6d7dc3b25fed580b50f022a7",
+  "receipt": {
+    "success": true,
+    "transaction": "619e94c845126861dfcc3166d0abe2ebf7c38ddc6d7dc3b25fed580b50f022a7",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "148849715225628f30548c8cf770e0a9f90c4c6a4cc4886a3d8c834e55a207b6",
+            "id": "uniprot:O95222",
+            "root": "619e94c845126861dfcc3166d0abe2ebf7c38ddc6d7dc3b25fed580b50f022a7",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T02:58:03.677Z"
+          },
+          "sig": "ce2F6jcxnqlM_iiODr-Je5Ymi9Ams7UFrq7CwL9xAQtrGh9wn4X2XrqXKHHTdTUkcOAl4WK2gRKDrY8HEfZJCw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Olfactory receptor 6A2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O95222.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:a6233e3497aa35bc45af9d91e4174f1c64c7d61e17a2ffef4d4bf5107f0eea5b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O95222"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "327"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O95222.json",
+        "field": "/sequence/length",
+        "digest": "sha256:02cca3803b564ede11ccf9f303c9910b39c532061e7a8c3b773169bc3d3c140b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O95222"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:17935"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42807750%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:b044795b3ec65a0fc398ad2bb3f62ce3fbf29f5d53576f9cb740ff7a18c7d8ae"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O95222",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "8Au10vXHihCScJgDJXlbH5vfRh_0fQiEsdJIWjZ1vZNP-jl7uPj-0m2I-yuJELJpW6A996tUqxYD0J-R5NzcDw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:42807750"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42807750%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:b044795b3ec65a0fc398ad2bb3f62ce3fbf29f5d53576f9cb740ff7a18c7d8ae"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O95222",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "ZXvnzvMhHbYUhbO_-jk6IBnovGQiEQxHqSNDvI1dr_BSvjVEbLEiucElLYeq-1Sjd7nzmNNTZL4vNpiqF5SaCA"
+        }
+      ]
+    }
+  ]
+}
