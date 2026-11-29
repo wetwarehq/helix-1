@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Immunoinformatics design of an mRNA vaccine against classical swine fever virus using conserved E2 protein and NS3 T-lymphocyte epitopes."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40584901%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:6da7f1d4d6512f91196ff15431481a03197df4c72d14e573f0a19dda79b6f950"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40584901"
+    }
+  ],
+  "root": "dbd3cd579aea0d96816c6fca0065bf17320f6900a37a93e80ea3512fa79f893f"
+}
