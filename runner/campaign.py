@@ -177,7 +177,7 @@ class Run:
         f = self.m["frontier"]
         sys_ = self.DISTIL.format(n=n, function=f["function"], compartment=f["compartment"],
                                   subjectIs=f.get("subjectIs", "a cell-membrane receptor"))
-        out = self.think(DISTIL_MODEL, sys_, text[:120000], max_tokens=12000)
+        out = self.think(DISTIL_MODEL, sys_, text[:60000], max_tokens=12000)
         cache.parent.mkdir(parents=True, exist_ok=True)
         cache.write_text(json.dumps((out.get("pairs") or [])[:n], indent=2))
         pairs = out.get("pairs") or []
