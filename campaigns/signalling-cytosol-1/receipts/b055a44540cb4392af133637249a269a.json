@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P51813",
+  "root": "dca76f13c46c38ffa0d92e948d9d6482b6b3bba8f106b683b6c597e78d89c796",
+  "receipt": {
+    "success": true,
+    "transaction": "dca76f13c46c38ffa0d92e948d9d6482b6b3bba8f106b683b6c597e78d89c796",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "0860b602ecf16901452062b7556dd795ed68ab90212bf583fcd5224b090636f1",
+            "id": "uniprot:P51813",
+            "root": "dca76f13c46c38ffa0d92e948d9d6482b6b3bba8f106b683b6c597e78d89c796",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T04:23:27.832Z"
+          },
+          "sig": "IEzfgMYq1t2Cn0pbEuxi0mhHgAOefi6t0fQ9Zp5drkYlZsYclP4yDeUcs5iaZhHJREkH9ejx4NW57rcMb7wvDA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cytoplasmic tyrosine-protein kinase BMX"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P51813.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:4ac5531e37ad05b411f333dbb1cfde582e413c5791fdb54fc9b39067bdde584e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P51813"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "675"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P51813.json",
+        "field": "/sequence/length",
+        "digest": "sha256:a440868cf4311953cb45c7ded9360009e1bb77775b6395a3e13aa9ef831794b1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P51813"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:76612"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40242575%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:ea7f316bd3a26bfef9df09f77c97f03e1b9ba8f6b6332de523c4e9042522cd83"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P51813",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "e-8gofSC4ierFzOyxpYVKiA5o9z7tVUf7VfhZyujEFIfYK_L1puEMJd4rECKa-M4E1qo0W7IF-TJju683KJMCg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:40242575"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40242575%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:ea7f316bd3a26bfef9df09f77c97f03e1b9ba8f6b6332de523c4e9042522cd83"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P51813",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "4fEsGojZyFHWsCJW5CW6oLO9XfLq5tw-pQlbHfHRa6ddB9V6tO1G7qnrhDWil1ylWEVgnIbJ5-O-0NB-lOnABg"
+        }
+      ]
+    }
+  ]
+}
