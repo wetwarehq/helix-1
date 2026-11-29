@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:38637505",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Structural basis for antiepileptic drugs and botulinum neurotoxin recognition of SV2A."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38637505%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:d222c0ff7ddae9a49a500cd9282fa7d49c1c3ef92e6008473b7263711cbcd180"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:38637505"
+      }
+    ],
+    "key": "d90666312be4408a8febc6746a48fc2f",
+    "nonce": "e3b6576e2e0c1baace6e4216930dd64e0a736a472452c9c7637a9c0d9d1ba3da",
+    "expires": "2026-11-29T03:27:29.540Z"
+  },
+  "status": 200,
+  "root": "06e02e7a5cacf88a07c6ab7f8b7f129b2038cc79b05eee551cd3bb5c54da1be7",
+  "receipt": {
+    "success": true,
+    "transaction": "06e02e7a5cacf88a07c6ab7f8b7f129b2038cc79b05eee551cd3bb5c54da1be7",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "57c7a3e6c04a09d3373829ecd0defd70922c75073740998c08094c9fc9fcb7ac",
+            "id": "pmid:38637505",
+            "root": "06e02e7a5cacf88a07c6ab7f8b7f129b2038cc79b05eee551cd3bb5c54da1be7",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:22:30.271Z"
+          },
+          "sig": "GuwOQAQO56p9Cf9TycJ4pj1btzgRPNqPfkMp5FFNr8I-nDaRM38hrcsZtN13MUm3Ln9S4gc3XCWO0RU0_Fv0Bw"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:38637505`\nname: `Structural basis for antiepileptic drugs and botulinum neurotoxin recognition of SV2A.`\nroot: `06e02e7a5cacf88a07c6ab7f8b7f129b2038cc79b05eee551cd3bb5c54da1be7`\n\n## Facts\n- `pmid:38637505` is named `Structural basis for antiepileptic drugs and botulinum neurotoxin recognition of SV2A.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 06e02e7a5cacf88a07c6ab7f8b7f129b2038cc79b05eee551cd3bb5c54da1be7\nlicence: MIT\n"
+}

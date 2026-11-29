@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38637505",
+  "root": "06e02e7a5cacf88a07c6ab7f8b7f129b2038cc79b05eee551cd3bb5c54da1be7",
+  "receipt": {
+    "success": true,
+    "transaction": "06e02e7a5cacf88a07c6ab7f8b7f129b2038cc79b05eee551cd3bb5c54da1be7",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "57c7a3e6c04a09d3373829ecd0defd70922c75073740998c08094c9fc9fcb7ac",
+            "id": "pmid:38637505",
+            "root": "06e02e7a5cacf88a07c6ab7f8b7f129b2038cc79b05eee551cd3bb5c54da1be7",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:22:30.271Z"
+          },
+          "sig": "GuwOQAQO56p9Cf9TycJ4pj1btzgRPNqPfkMp5FFNr8I-nDaRM38hrcsZtN13MUm3Ln9S4gc3XCWO0RU0_Fv0Bw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural basis for antiepileptic drugs and botulinum neurotoxin recognition of SV2A."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38637505%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:d222c0ff7ddae9a49a500cd9282fa7d49c1c3ef92e6008473b7263711cbcd180"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38637505"
+    }
+  ]
+}
