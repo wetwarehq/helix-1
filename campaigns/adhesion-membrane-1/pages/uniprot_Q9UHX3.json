@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Adhesion G protein-coupled receptor E2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9UHX3.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:b1bc42993736bacf59f80339d1030f74f748a64ad970df0457b044fa5d4a90db"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UHX3"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "823"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9UHX3.json",
+        "field": "/sequence/length",
+        "digest": "sha256:7a84ae249fa744b8c1acb6c5247c2cf443e31870aa7217f4a9cd9b157dbd54ef"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UHX3"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q03591"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42030458%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:c150748d3c936dabf6a609dcfce8bd63064e826c738da98acd19148b096b7979"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UHX3",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "bZoU9DzGPNIFcDvCg75KsFt2dX-8USWne_DxQ2WFarU4RFfkdV6bpW9o3vP3UgPJ4ImzVO18xY1NOs_ofk1hCQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:42030458"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42030458%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:c150748d3c936dabf6a609dcfce8bd63064e826c738da98acd19148b096b7979"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UHX3",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "uV5sthOAz6f9FpYLMInpIz5OUFydxvKIKBQzhVuYZVXORczAnU4936wGad-JqzqfGC-fJPDuOM4lJZHVjpuqDQ"
+        }
+      ]
+    }
+  ],
+  "root": "0ceeb7febe4f2f6a06ef81e31c2661c999dcac92de3b3c33b744270dce207ac5"
+}

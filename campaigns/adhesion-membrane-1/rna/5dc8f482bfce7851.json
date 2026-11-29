@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:Q9UHX3",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Adhesion G protein-coupled receptor E2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9UHX3.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:b1bc42993736bacf59f80339d1030f74f748a64ad970df0457b044fa5d4a90db"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9UHX3"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "823"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9UHX3.json",
+          "field": "/sequence/length",
+          "digest": "sha256:7a84ae249fa744b8c1acb6c5247c2cf443e31870aa7217f4a9cd9b157dbd54ef"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9UHX3"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:Q03591"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42030458%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:c150748d3c936dabf6a609dcfce8bd63064e826c738da98acd19148b096b7979"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9UHX3",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "bZoU9DzGPNIFcDvCg75KsFt2dX-8USWne_DxQ2WFarU4RFfkdV6bpW9o3vP3UgPJ4ImzVO18xY1NOs_ofk1hCQ"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:42030458"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42030458%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:c150748d3c936dabf6a609dcfce8bd63064e826c738da98acd19148b096b7979"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9UHX3",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "uV5sthOAz6f9FpYLMInpIz5OUFydxvKIKBQzhVuYZVXORczAnU4936wGad-JqzqfGC-fJPDuOM4lJZHVjpuqDQ"
+          }
+        ]
+      }
+    ],
+    "key": "5a53dfecd83146d0b673d19dae2762ed",
+    "nonce": "f53d171d912eda9c0a53c820dd67474787fb8d08ae2aba09bb5e69b861028b34",
+    "expires": "2026-11-29T03:55:13.420Z"
+  },
+  "status": 200,
+  "root": "0ceeb7febe4f2f6a06ef81e31c2661c999dcac92de3b3c33b744270dce207ac5",
+  "receipt": {
+    "success": true,
+    "transaction": "0ceeb7febe4f2f6a06ef81e31c2661c999dcac92de3b3c33b744270dce207ac5",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b4a3cabb48be8667912bc988560088fd9fd53635f6b89db885a30bb282209aca",
+            "id": "uniprot:Q9UHX3",
+            "root": "0ceeb7febe4f2f6a06ef81e31c2661c999dcac92de3b3c33b744270dce207ac5",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:50:14.216Z"
+          },
+          "sig": "Rpu0O7Qc9g_EC7dFyWNkoMoe-lACqLzXJBMwEDqL66L5tLz4kmp6GNG2qguo3kZniHm88k9M9OOoDg6wxOl1Cw"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:Q9UHX3`\nname: `Adhesion G protein-coupled receptor E2`\nroot: `0ceeb7febe4f2f6a06ef81e31c2661c999dcac92de3b3c33b744270dce207ac5`\n\n## Facts\n- `uniprot:Q9UHX3` is named `Adhesion G protein-coupled receptor E2`\n- `uniprot:Q9UHX3` has length `823`\n- `uniprot:Q9UHX3` binds [`uniprot:Q03591`](/wiki/uniprot:Q03591)\n- `uniprot:Q9UHX3` cites [`pmid:42030458`](/wiki/pmid:42030458)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 0ceeb7febe4f2f6a06ef81e31c2661c999dcac92de3b3c33b744270dce207ac5\nlicence: MIT\n"
+}
