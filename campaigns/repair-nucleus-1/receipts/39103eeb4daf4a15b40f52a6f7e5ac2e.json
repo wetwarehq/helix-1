@@ -1,0 +1,44 @@
+{
+  "page": "pmid:42490432",
+  "root": "7a21e542fc9d90c1018975308b3fea09d58f108df911adb990ec53d0c2fae407",
+  "receipt": {
+    "success": true,
+    "transaction": "7a21e542fc9d90c1018975308b3fea09d58f108df911adb990ec53d0c2fae407",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7110704ee8a38251d183fb0acfa420666cbe3ea8a93f68eedfe95a079d5d320e",
+            "id": "pmid:42490432",
+            "root": "7a21e542fc9d90c1018975308b3fea09d58f108df911adb990ec53d0c2fae407",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:56:23.004Z"
+          },
+          "sig": "Qrmhyhs0l91YerHIKPUdy_aZ_Zv0DLFvVNi86m7AB65usc5XHph0rpYdTMb13uFlTSSs-wGtHKtsOeBCzPjxBg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Visualization of stepwise derepression of TFIIH in global genome nucleotide excision repair."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42490432%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:1273e0a3204cc053a664bf86d288f21d2efc7f0b452e1529747dc3d1e65a319d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42490432"
+    }
+  ]
+}
