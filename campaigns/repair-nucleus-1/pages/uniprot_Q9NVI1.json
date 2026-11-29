@@ -1,0 +1,106 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Fanconi anemia group I protein"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9NVI1.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:737e288c80c1a4681174e881a0dd16d689fbe114b06424cb73c754ce5bb516ee"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9NVI1"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1328"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9NVI1.json",
+        "field": "/sequence/length",
+        "digest": "sha256:040fe555cb4f5459547ee1da624040b002a012b23af44ff9005e59005b7e62ac"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9NVI1"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:9160"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41505257%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:85930805b5d3c79dde4489c3cb3bfe5d780cd6dc0685d356e808f8302a6fe699"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9NVI1",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "R4qXTTQAu0KSe7ZojGQ1r2wocHXZgoY4c11OLrxTUb-7kVYQkJuNp5b1OZ7Zu8T0dcVuXwjZ6s6P1ieIbYI8CA"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:4705"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41505257%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:85930805b5d3c79dde4489c3cb3bfe5d780cd6dc0685d356e808f8302a6fe699"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9NVI1",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "kBQiAh4HXPhuT_M0wb8-E3XJ-Bu2g9wQK6dD2oPXA1HS--JHNO7Y4OLBie_igLdHJrfkdbF6nnUJcDFaA6glCw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41505257"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41505257%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:85930805b5d3c79dde4489c3cb3bfe5d780cd6dc0685d356e808f8302a6fe699"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9NVI1",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "SYdZEDENFyfJSYkkce9EKrPKwEJOoTqYll0efENL9unETEPd-AKWSylvcnxpk7lkk19YvAUviccnQB-Bs3qODg"
+        }
+      ]
+    }
+  ],
+  "root": "9675a471018556bb065582828ee247d599fd15f62d761cef3fccc6810d7eba0f"
+}
