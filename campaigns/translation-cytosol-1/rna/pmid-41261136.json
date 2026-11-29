@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:41261136",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "ZAK activation at the collided ribosome."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41261136%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:2b550e951b3f43974b2f49288d7b3f2802a8908f21e985134fdecd902c44f6b2"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:41261136"
+      }
+    ],
+    "key": "465bacd160e6489083aae0ac3cffcf83",
+    "nonce": "a613733c6b54c6ee58d10417690c9072c73a65d7bda12bcbb73524426115d8b4",
+    "expires": "2026-11-29T06:12:14.198Z"
+  },
+  "status": 200,
+  "root": "8c709c5c5ce3d83207bc8533df8d2bde98351c383d9887d6b8f4ed781465469c",
+  "receipt": {
+    "success": true,
+    "transaction": "8c709c5c5ce3d83207bc8533df8d2bde98351c383d9887d6b8f4ed781465469c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c03cda252a8c527c519cc1629509431c1075bb085a7d14a5038ce5dbfd3a777c",
+            "id": "pmid:41261136",
+            "root": "8c709c5c5ce3d83207bc8533df8d2bde98351c383d9887d6b8f4ed781465469c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T06:07:14.884Z"
+          },
+          "sig": "Ueo1AADJm60A4A_wxgetWG_xyNfuQnTR--qXvuugmf4cdmNuxjD2Jj9Ud43jdGd80U2rt21gRE8ERq7rYVI_BA"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:41261136`\nname: `ZAK activation at the collided ribosome.`\nroot: `8c709c5c5ce3d83207bc8533df8d2bde98351c383d9887d6b8f4ed781465469c`\n\n## Facts\n- `pmid:41261136` is named `ZAK activation at the collided ribosome.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 8c709c5c5ce3d83207bc8533df8d2bde98351c383d9887d6b8f4ed781465469c\nlicence: MIT\n"
+}

@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "ZAK activation at the collided ribosome."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41261136%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:2b550e951b3f43974b2f49288d7b3f2802a8908f21e985134fdecd902c44f6b2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41261136"
+    }
+  ],
+  "root": "8c709c5c5ce3d83207bc8533df8d2bde98351c383d9887d6b8f4ed781465469c"
+}
