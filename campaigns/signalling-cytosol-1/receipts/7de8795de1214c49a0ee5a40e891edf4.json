@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P42681",
+  "root": "ac291eb599563fa8b1d40d316510db813aec1531c8acfdb8c7f6ed3013df534a",
+  "receipt": {
+    "success": true,
+    "transaction": "ac291eb599563fa8b1d40d316510db813aec1531c8acfdb8c7f6ed3013df534a",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "479280fa7d256d105f8aff3e80d27f3481f75d521179a204940e1c6e74e3656e",
+            "id": "uniprot:P42681",
+            "root": "ac291eb599563fa8b1d40d316510db813aec1531c8acfdb8c7f6ed3013df534a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T04:23:03.671Z"
+          },
+          "sig": "SOFonI_5XLipSykCmo4Yoabtlmv50Rlu8bQWfYwtQMALnQGXJgwpUblpS1PCTpOgWHv_NarULF7shbRVP4NiCA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Tyrosine-protein kinase TXK"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P42681.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:be79c69cf75efc4ee81ec52e2824e0bea588f404e6b2b3e7e55fc10ef19591e9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P42681"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "527"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P42681.json",
+        "field": "/sequence/length",
+        "digest": "sha256:e1bb74a7794720edf4935a8813538e8113491318168b1fa61a0ac3528e7b0440"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P42681"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:76612"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40242575%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:ea7f316bd3a26bfef9df09f77c97f03e1b9ba8f6b6332de523c4e9042522cd83"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P42681",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "FjeJbJZM_fSth7Lfu60HWR5SlAKI2Dh585gBCl41_4Za9U0g77M9P8uRCuxoTaRfKVH9HY2k76ZNU6TKCEwyAg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:40242575"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40242575%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:ea7f316bd3a26bfef9df09f77c97f03e1b9ba8f6b6332de523c4e9042522cd83"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P42681",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "MANtq0DVy6KElBfIi4OP5qT5pHywc0sOWYTfg9QwKe-RycV3lX6aw8f26Xz5f_kX7uFGB4D8fElkBmpaWztCDw"
+        }
+      ]
+    }
+  ]
+}
