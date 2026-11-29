@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:P12956",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "DNA repair protein Ku70"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P12956.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:0bff3891230674f2aad69877f15fb2135113a0142235afc3c08227dfb6120caf"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P12956"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "609"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P12956.json",
+          "field": "/sequence/length",
+          "digest": "sha256:1f594da9b409f7f4b9dc5015a81761b2fc2dd60eec773f74539bdfd30c552c89"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P12956"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:P61960"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42297806%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:3a3a0d74baca8603f2c8460693246a019ca5789914017ee32860b042ba8b953d"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P12956",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "ieWeNeKfbEi2YQ4pJNPNPT6GEd3iNu4219r_gRahHwcBhqOVXsq2zYimhxAb3AzN4rDfBQxR1G8WRRAzHlsTBA"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:42297806"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42297806%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:3a3a0d74baca8603f2c8460693246a019ca5789914017ee32860b042ba8b953d"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P12956",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "KU0C__so6uJpNMI61e2GlSPz43NVs0fYVK8WeLiwzHoePK90Ul6qDlP9yhT4Fffs0ykPVmOjq1PUjJRoctH_Dw"
+          }
+        ]
+      }
+    ],
+    "key": "053c704eff49482aa17f073c57cb1b09",
+    "nonce": "5284399c6b8826c850d8e0149551a4f0eb9155b031eb502b1274d4d3a4979354",
+    "expires": "2026-11-29T05:53:15.445Z"
+  },
+  "status": 200,
+  "root": "85fbd8cc18e6fc265332345adfb63efdc0d52557323ec4127200b7ab19ca1a74",
+  "receipt": {
+    "success": true,
+    "transaction": "85fbd8cc18e6fc265332345adfb63efdc0d52557323ec4127200b7ab19ca1a74",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "75d0538c04641f5290f1d31d6cb82f3648cff8f95cd4fc3df3ee351471da00da",
+            "id": "uniprot:P12956",
+            "root": "85fbd8cc18e6fc265332345adfb63efdc0d52557323ec4127200b7ab19ca1a74",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:48:16.453Z"
+          },
+          "sig": "SNDzzlEkGH1bgXlqNdAv37e5PawvUFfGeCXYGjmaSgWVIV09ncnOdfRXde2UezdnQ7jojmFNKKKNEGUOF1i_Cw"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:P12956`\nname: `DNA repair protein Ku70`\nroot: `85fbd8cc18e6fc265332345adfb63efdc0d52557323ec4127200b7ab19ca1a74`\n\n## Facts\n- `uniprot:P12956` is named `DNA repair protein Ku70`\n- `uniprot:P12956` has length `609`\n- `uniprot:P12956` binds [`uniprot:P61960`](/wiki/uniprot:P61960)\n- `uniprot:P12956` cites [`pmid:42297806`](/wiki/pmid:42297806)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 85fbd8cc18e6fc265332345adfb63efdc0d52557323ec4127200b7ab19ca1a74\nlicence: MIT\n"
+}
