@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:Q96CG3",
+  "root": "1993549dcf744dffdbe40aa251ef5a78a3fa83f1832a579f3d835e53285b9699",
+  "receipt": {
+    "success": true,
+    "transaction": "1993549dcf744dffdbe40aa251ef5a78a3fa83f1832a579f3d835e53285b9699",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "83111dc8c138febb5bd72b8936c14294c22ea83cdb8ba84c604b8a620c5d928f",
+            "id": "uniprot:Q96CG3",
+            "root": "1993549dcf744dffdbe40aa251ef5a78a3fa83f1832a579f3d835e53285b9699",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:03:54.624Z"
+          },
+          "sig": "ChNISocdDiddarv2KYsWW0k7pWPbMIDWxL_cm6jYGX0t1JQKINdIUbGOkOPWj28I9__qAmh0hUszoV7MzFJ-Cg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "TRAF-interacting protein with FHA domain-containing protein A"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q96CG3.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:035bc3d22c931adc7269ea225eda05fcb80130c02f6bef63bfbdbd90325a7ce2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96CG3"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "184"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q96CG3.json",
+        "field": "/sequence/length",
+        "digest": "sha256:52f11620e397f867b7d9f19e48caeb64658356a6b5d17138c00dd9feaf5d7ad6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96CG3"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q92844"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40696502%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:0ac74d2e5af1edfc2ee9d6cffc4b89e17ebcdcfda87ee9d486111785d65a147e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96CG3",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "bWxOpVQ_Zqlu0KxyXb83NurUaXbXXvUNaYDjzlVOI7EA9XxIy0S93dCnhYEJEjAvIraWvCp-gMviEt-oODquAw"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9Y4K3"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40696502%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:0ac74d2e5af1edfc2ee9d6cffc4b89e17ebcdcfda87ee9d486111785d65a147e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96CG3",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "xN63iJtOF3MiwLMmRXDIT0Ie2G5G2Gkk6AP0swnaQo2gsuLLefyLFHjNez5dr0izuG3ABw8IGNSboyeSDlPACw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:40696502"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40696502%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:0ac74d2e5af1edfc2ee9d6cffc4b89e17ebcdcfda87ee9d486111785d65a147e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96CG3",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "uZnG_TkjLR-L5CdS8Bpkfj1BM7HH2t4ZYp-RBknswHJY4BzkPJngG_D0FZqGGLGEyaYPFY-yQjKKKQgjlBYFDA"
+        }
+      ]
+    }
+  ]
+}
