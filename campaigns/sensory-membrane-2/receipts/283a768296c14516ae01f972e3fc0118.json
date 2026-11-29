@@ -1,0 +1,44 @@
+{
+  "page": "pmid:36699012",
+  "root": "553fbbeb5de5de8a31dac766abc12f090afd38a86558d014e6a402260cdd2672",
+  "receipt": {
+    "success": true,
+    "transaction": "553fbbeb5de5de8a31dac766abc12f090afd38a86558d014e6a402260cdd2672",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "3330e6ab23045ed7e00f413f44d0d656eb8b3d3e7b857f1910efc8a52cc4f552",
+            "id": "pmid:36699012",
+            "root": "553fbbeb5de5de8a31dac766abc12f090afd38a86558d014e6a402260cdd2672",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T08:29:50.490Z"
+          },
+          "sig": "_EQ_0XTVdwRBLhZPYsWSbIJDksKwCSyo1wGjZPEkhMiPIDSVj1ZpGoRpUhT3xnak25X8c2G9e5Uv8r2ysj0RCQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The \u03b22-adrenergic receptor in the apical membrane of intestinal enterocytes senses sugars to stimulate glucose uptake from the gut."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36699012%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:7b41b999ac121a48a850c54bf61768c2acc8239fcfe780790f468daaab98c90a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36699012"
+    }
+  ]
+}
