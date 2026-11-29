@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Talin-tensin3 interactions regulate fibrillar adhesion formation and tensin3 phase separation."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41269158%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:989046bd25ae42dbebddfa76f85a5af31626e1b10cfd3c75a122c0208513b65e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41269158"
+    }
+  ],
+  "root": "79e4bd595c58a0964c22098d5033314636c40c71fbcefa377fbf551557f139ea"
+}

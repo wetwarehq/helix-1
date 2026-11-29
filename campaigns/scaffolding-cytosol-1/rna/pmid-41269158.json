@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:41269158",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Talin-tensin3 interactions regulate fibrillar adhesion formation and tensin3 phase separation."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41269158%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:989046bd25ae42dbebddfa76f85a5af31626e1b10cfd3c75a122c0208513b65e"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:41269158"
+      }
+    ],
+    "key": "ed305b6d6e9c420295ecea5c3da46322",
+    "nonce": "73bae7212cfe81bab9d688d01d43dd05b970da37c9bcdee2dac6c951a5e91564",
+    "expires": "2026-11-29T05:18:44.602Z"
+  },
+  "status": 200,
+  "root": "79e4bd595c58a0964c22098d5033314636c40c71fbcefa377fbf551557f139ea",
+  "receipt": {
+    "success": true,
+    "transaction": "79e4bd595c58a0964c22098d5033314636c40c71fbcefa377fbf551557f139ea",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "df150f5c90e4912759836c36843010c410d6bbc9057ce6921b696a91a201ecad",
+            "id": "pmid:41269158",
+            "root": "79e4bd595c58a0964c22098d5033314636c40c71fbcefa377fbf551557f139ea",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:13:53.518Z"
+          },
+          "sig": "N8E0KXLr88qzKkPriwsu-X11b3c2KG6Im4DS618fhO5_o8XFsoswOvbGCERnso435f4-oZ94nDckauEIMzKSDQ"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:41269158`\nname: `Talin-tensin3 interactions regulate fibrillar adhesion formation and tensin3 phase separation.`\nroot: `79e4bd595c58a0964c22098d5033314636c40c71fbcefa377fbf551557f139ea`\n\n## Facts\n- `pmid:41269158` is named `Talin-tensin3 interactions regulate fibrillar adhesion formation and tensin3 phase separation.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 79e4bd595c58a0964c22098d5033314636c40c71fbcefa377fbf551557f139ea\nlicence: MIT\n"
+}
