@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Fos-related antigen 2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P15408.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:ea85b67c1dded5e55ad3006fcb8808262301bc35cd63a732c126061873d6a94a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P15408"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "326"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P15408.json",
+        "field": "/sequence/length",
+        "digest": "sha256:a4e987d17584557e2fbed011cddf66dc5185338bc3ef33d4226f86c32b7364dd"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P15408"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q7Z5L9"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42878073%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:4a11a00eaf897fa8edc4bd76033bb6ec40bf26d321aa24e061277c5e4ec3c22e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P15408",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "VshSsbcFme1WZrP4H1ubX_yHBAhdUTn6cya-9X-XwUMgMvX8nK8M_N7JPhqGW6sniYXMuPhcKVQn5HcsuUu0DQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:42878073"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42878073%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:4a11a00eaf897fa8edc4bd76033bb6ec40bf26d321aa24e061277c5e4ec3c22e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P15408",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "SnuHyyImYlsT3nE3IZCa2ldLTE9CdtV2MTSZiUkML-wz98B-WoAtUJClzQ82m7AMFJpqeCoxj_UrzMMj0we6AQ"
+        }
+      ]
+    }
+  ],
+  "root": "50915116bd826d4348ac0ea608b11ec784e7c780fff4e34379abc0274414a0f2"
+}
