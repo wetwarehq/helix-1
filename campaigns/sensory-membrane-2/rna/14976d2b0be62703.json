@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:Q9UBS5",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Gamma-aminobutyric acid type B receptor subunit 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9UBS5.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:ac79da74208b78bb06e4e3dbda6ee482d22423a018852157b1722e8de61b4872"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9UBS5"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "961"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9UBS5.json",
+          "field": "/sequence/length",
+          "digest": "sha256:eef79a6a04f78a54832c8891ed83f4863850ec0a7d9807e9b6ac208d23a1e59c"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9UBS5"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:O75899"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35127643%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:5392352c27114d7df088a4bdab7caee1f4c2ebc90feeea5338a7a4e7f68ac2f5"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9UBS5",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "AzyfeUmGbFwPB2Ne5SBb5jmjaN6_A0IEOY0qPiwCtqb1nHFTy8OekkPtQD0nDpxNBjhLLWhwZ8D5zG4-KEu8BQ"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:35127643"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35127643%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:5392352c27114d7df088a4bdab7caee1f4c2ebc90feeea5338a7a4e7f68ac2f5"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9UBS5",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "iBoF-1mrJVK-fTN46fVTGP3w1vjvXo-ROBobMjV2qdrrPDSIF5kgp1QAqm153O9xnJ2JTiCMfAD-YhguTtwCDw"
+          }
+        ]
+      }
+    ],
+    "key": "57921db162bc4e85946be56e1aa000b2",
+    "nonce": "03f2c9c739179d8481f13ae02250dab9756058ceabdb327e4089eec4330d2666",
+    "expires": "2026-11-29T08:29:56.493Z"
+  },
+  "status": 200,
+  "root": "ee1f4126fe5a4f64236fceba5adddef6c32a420de4c921cea04ed2f0c9614528",
+  "receipt": {
+    "success": true,
+    "transaction": "ee1f4126fe5a4f64236fceba5adddef6c32a420de4c921cea04ed2f0c9614528",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "cdcc46f31da8f9cd1ae99cfbd7720385401a0e2e3da315264f1afa6abc6b85ea",
+            "id": "uniprot:Q9UBS5",
+            "root": "ee1f4126fe5a4f64236fceba5adddef6c32a420de4c921cea04ed2f0c9614528",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T08:24:57.285Z"
+          },
+          "sig": "Kopc-oRPTCJWHembWDUZLcUnm55XJRhRW2-kC92bI27wqnSJyHoT5EXhtyEWHhAig8vfbTepmGRT8t117LwNDQ"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:Q9UBS5`\nname: `Gamma-aminobutyric acid type B receptor subunit 1`\nroot: `ee1f4126fe5a4f64236fceba5adddef6c32a420de4c921cea04ed2f0c9614528`\n\n## Facts\n- `uniprot:Q9UBS5` is named `Gamma-aminobutyric acid type B receptor subunit 1`\n- `uniprot:Q9UBS5` has length `961`\n- `uniprot:Q9UBS5` binds [`uniprot:O75899`](/wiki/uniprot:O75899)\n- `uniprot:Q9UBS5` cites [`pmid:35127643`](/wiki/pmid:35127643)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: ee1f4126fe5a4f64236fceba5adddef6c32a420de4c921cea04ed2f0c9614528\nlicence: MIT\n"
+}
