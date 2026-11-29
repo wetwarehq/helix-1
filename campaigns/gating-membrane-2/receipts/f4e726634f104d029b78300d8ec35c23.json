@@ -1,0 +1,44 @@
+{
+  "page": "pmid:34360783",
+  "root": "f3a633d9be6e4f02cbd672de9db258083b6dc5086c320ea08d7302429e9f415f",
+  "receipt": {
+    "success": true,
+    "transaction": "f3a633d9be6e4f02cbd672de9db258083b6dc5086c320ea08d7302429e9f415f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "cad4d134a301816d1c19ed07fdc229da5f1de69472aaabc344b88fa1d62a503e",
+            "id": "pmid:34360783",
+            "root": "f3a633d9be6e4f02cbd672de9db258083b6dc5086c320ea08d7302429e9f415f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T09:03:19.461Z"
+          },
+          "sig": "--legRik8En3bVNftWNFrrDBkpud0JLC-VKWWMCtpuJ0e2MarsJLzJ1adlV8qhoc2I6AJypq2z3kUq6oABuNBw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Isoform-Specific Properties of Orai Homologues in Activation, Downstream Signaling, Physiology and Pathophysiology."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34360783%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:085f10b87689d1db6692e9d92c8dd4d120993e75ee36e4be7dde97d8d312b714"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:34360783"
+    }
+  ]
+}
