@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Decoding Waldenstr\u00f6m Macroglobulinemia Through Genomics, Epigenomics and Cellular Interactions."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42352898%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:15534b338f1f81f47e8220f620d77136c5d9740a3b3844d4a0213a7f558b57f7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42352898"
+    }
+  ],
+  "root": "90cdf24ce8d92708dd239e324a04001ab652a4b0dbebd832a581b4a25aa81cdb"
+}
