@@ -5,6 +5,6 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 source "$HOME/.nvm/nvm.sh" >/dev/null 2>&1 || true
 if [ -n "${GITHUB_TOKEN:-}" ]; then
-  export HELIX_PUSH_URL="https://x-access-token:${GITHUB_TOKEN}@github.com/wetwareorg/helix-1.git"
+  export HELIX_PUSH_URL="https://x-access-token:${GITHUB_TOKEN}@github.com/wetwarehq/helix-1.git"
 fi
 exec python3 -u runner/fleet.py "$@"
