@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38540680",
+  "root": "834c77a43d04fea62d7a37e86ba689982207bf89f8004cfaa161a79bc6adec58",
+  "receipt": {
+    "success": true,
+    "transaction": "834c77a43d04fea62d7a37e86ba689982207bf89f8004cfaa161a79bc6adec58",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "60d8918b1487bce13bb23a080998132532ee46509c18b60023543d1150c31b91",
+            "id": "pmid:38540680",
+            "root": "834c77a43d04fea62d7a37e86ba689982207bf89f8004cfaa161a79bc6adec58",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:09:58.963Z"
+          },
+          "sig": "jG11seBaNWTIugaH-jP6VclxgX8a-KE4bQlke5D33SZw0bY_6CItH9pqIf5fKj2hllhrV7YWNfalmf7u0qyIDA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The Configuration of GRB2 in Protein Interaction and Signal Transduction."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38540680%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:d43d3d40b65162e7388591e805937e5c62948f46095949fa0d743ebe59fc1d94"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38540680"
+    }
+  ]
+}
