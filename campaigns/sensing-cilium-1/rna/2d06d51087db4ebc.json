@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:Q86YF9",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Cilium assembly protein DZIP1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q86YF9.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:db1714c97142ce7b5c7c87fd683ab4e657329424a09c489941e1e932324a0b31"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q86YF9"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "867"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q86YF9.json",
+          "field": "/sequence/length",
+          "digest": "sha256:7c4e3e519f7e8481ec5cdb09dd1e35a1a79860ea1d440673c9aecb9c9057148a"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q86YF9"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:Q5HYC2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42930912%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:a2a184f1730cf6fbd80ee385404a27bf672a0bfa0b6c13fd212e316f65bc5d7e"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q86YF9",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "PAxA0oLpcB3d0AX2aUD-B058-4ByDOIbhPSonjrgeNuCqoibTRg0TxUssFtZNDtvj7kVxCSTPqWieknehxNEAQ"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:42930912"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42930912%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:a2a184f1730cf6fbd80ee385404a27bf672a0bfa0b6c13fd212e316f65bc5d7e"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q86YF9",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "J-ysrlgybMwGLE5Erpl_Ev9q2bVcPzwkPHbHEa3eHwrGn0_MVeqnNznlZUqZl7uQbriKcjCfl8vl-EeukunNAw"
+          }
+        ]
+      }
+    ],
+    "key": "21d88930be734fc28301833e44339780",
+    "nonce": "3f0cdeb63399fe59d1309e2c30aa76206269b624e61aab00168e0a43122a09e3",
+    "expires": "2026-11-29T07:46:10.545Z"
+  },
+  "status": 200,
+  "root": "9a04f86ae350d1f0acab94a16ed9ff43e1c77765be667ea318f3bb56186c257c",
+  "receipt": {
+    "success": true,
+    "transaction": "9a04f86ae350d1f0acab94a16ed9ff43e1c77765be667ea318f3bb56186c257c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e5df7ac8a63160793254fb5d26703d36a9df865133ce7f697f20c26dfa95314f",
+            "id": "uniprot:Q86YF9",
+            "root": "9a04f86ae350d1f0acab94a16ed9ff43e1c77765be667ea318f3bb56186c257c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T07:41:11.360Z"
+          },
+          "sig": "Ej22q9v1AlNZx2-GveImojauhIExCgObE68vhXeWwAPHHe2awGmV-y3mWalSeE7-Eh1uUfAgIUsJEhYura3KBw"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:Q86YF9`\nname: `Cilium assembly protein DZIP1`\nroot: `9a04f86ae350d1f0acab94a16ed9ff43e1c77765be667ea318f3bb56186c257c`\n\n## Facts\n- `uniprot:Q86YF9` is named `Cilium assembly protein DZIP1`\n- `uniprot:Q86YF9` has length `867`\n- `uniprot:Q86YF9` binds [`uniprot:Q5HYC2`](/wiki/uniprot:Q5HYC2)\n- `uniprot:Q86YF9` cites [`pmid:42930912`](/wiki/pmid:42930912)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 9a04f86ae350d1f0acab94a16ed9ff43e1c77765be667ea318f3bb56186c257c\nlicence: MIT\n"
+}
