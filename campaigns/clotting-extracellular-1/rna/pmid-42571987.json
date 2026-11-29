@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:42571987",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Shear-Activated von Willebrand Factor Captures Extracellular Vesicles to Promote Platelet Activation and Metastasis."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42571987%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:879ce86fef085fd839b610ec7f56af1b2f2d5437b6ddf2d10155c6b3274ff75d"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:42571987"
+      }
+    ],
+    "key": "5a7899dbe6644665968ad57feda6e31f",
+    "nonce": "81dc575402969e93c465a2ba6985c2179ede71db0ac0c222ba39c07f83201d3a",
+    "expires": "2026-11-29T07:25:23.905Z"
+  },
+  "status": 200,
+  "root": "aea525d7dfc759cbbfc0910c36566949dbfefdecb2eeab893e01f153ef01cdcf",
+  "receipt": {
+    "success": true,
+    "transaction": "aea525d7dfc759cbbfc0910c36566949dbfefdecb2eeab893e01f153ef01cdcf",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "fad3fa17f811de4b0706a7de9284ec14b81af9d5ccd04db92fb6fc479ee44bac",
+            "id": "pmid:42571987",
+            "root": "aea525d7dfc759cbbfc0910c36566949dbfefdecb2eeab893e01f153ef01cdcf",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T07:20:27.304Z"
+          },
+          "sig": "JG6ZgMZF3eV6kGZe17Ib8hrnoKtTMRNM4SqRDPiUL8SgSOJj6jP2K-u4MvPrzyeX9IzLdnYN2Cr7foCT_K4bCw"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:42571987`\nname: `Shear-Activated von Willebrand Factor Captures Extracellular Vesicles to Promote Platelet Activation and Metastasis.`\nroot: `aea525d7dfc759cbbfc0910c36566949dbfefdecb2eeab893e01f153ef01cdcf`\n\n## Facts\n- `pmid:42571987` is named `Shear-Activated von Willebrand Factor Captures Extracellular Vesicles to Promote Platelet Activation and Metastasis.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: aea525d7dfc759cbbfc0910c36566949dbfefdecb2eeab893e01f153ef01cdcf\nlicence: MIT\n"
+}
