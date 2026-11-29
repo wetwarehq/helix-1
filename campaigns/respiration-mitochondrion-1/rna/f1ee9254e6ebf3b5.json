@@ -1,0 +1,138 @@
+{
+  "rna": {
+    "id": "uniprot:P21796",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Non-selective voltage-gated ion channel VDAC1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P21796.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:be16fa7b24868849864cad944d0054e468502cad126c3f46c03c631bab38a2b5"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P21796"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "283"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P21796.json",
+          "field": "/sequence/length",
+          "digest": "sha256:e0850a775c17a87060c0cf6efad1020e0cbef5a44ba942bef6add5776598de53"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P21796"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:Q16799"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41366202%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:c7889ae9b747ff4e01fefee473a64725d442def874761d74989175964132a0b0"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P21796",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "W5fiX8c4tioxEiPnr4O5x0uNNdo_JB4oP6C1cgiAqMelkHTw5ubjfzaIGbO1_mFaRC--dh2ww6DXcoaR-qk8CA"
+          }
+        ]
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "chebi:6801"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41366202%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:c7889ae9b747ff4e01fefee473a64725d442def874761d74989175964132a0b0"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P21796",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "PXZmR7gMNzNsr5fmFTe-4-oHKVAxKkf3d1m4eKJLC1KKabgqWhXVz2cKqeIAZ9mzrUj6KBRnaJrN4HUJg3FADw"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:41366202"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41366202%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:c7889ae9b747ff4e01fefee473a64725d442def874761d74989175964132a0b0"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P21796",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "5uaPf-1XVMIn-1a00pqckn03iAvzXwG4DmCiJgMWdjxXpM5PsgPUtKXf9i3rHkHDhWVdZWRuTEzu1e-cxlCHBg"
+          }
+        ]
+      }
+    ],
+    "key": "50facb97471f4c7791076c1de8b18d5a",
+    "nonce": "c3af30ecb1031c8857ca6a6f8a6d410e612c86dd21d9cd5c98b730d626a303a4",
+    "expires": "2026-11-29T06:37:31.813Z"
+  },
+  "status": 200,
+  "root": "fbcffce1310762f41ce49d472c65c476c36054e6cc214f1e8c4de6b69f528889",
+  "receipt": {
+    "success": true,
+    "transaction": "fbcffce1310762f41ce49d472c65c476c36054e6cc214f1e8c4de6b69f528889",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a63267b279e919a5ff165f9099538c9928d5ed18a79e72ec68a442646cf5dd09",
+            "id": "uniprot:P21796",
+            "root": "fbcffce1310762f41ce49d472c65c476c36054e6cc214f1e8c4de6b69f528889",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T06:32:38.656Z"
+          },
+          "sig": "ii2065notqo9Z_zWkX90V7H-A1Jwfe1XtZn5xrS5tp_H4Brr1xzgM5ev-E67WlbB9HtEDi_TexJrQOIXQxUWCQ"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:P21796`\nname: `Non-selective voltage-gated ion channel VDAC1`\nroot: `fbcffce1310762f41ce49d472c65c476c36054e6cc214f1e8c4de6b69f528889`\n\n## Facts\n- `uniprot:P21796` is named `Non-selective voltage-gated ion channel VDAC1`\n- `uniprot:P21796` has length `283`\n- `uniprot:P21796` binds [`uniprot:Q16799`](/wiki/uniprot:Q16799)\n- `uniprot:P21796` binds [`chebi:6801`](/wiki/chebi:6801)\n- `uniprot:P21796` cites [`pmid:41366202`](/wiki/pmid:41366202)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: fbcffce1310762f41ce49d472c65c476c36054e6cc214f1e8c4de6b69f528889\nlicence: MIT\n"
+}
