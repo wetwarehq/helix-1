@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Deficiency of LIMA1 accelerates bladder cancer progression by disrupting PINK1/Parkin-mediated mitophagy."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42303603%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:beda2aef83ab4e0dd847bed4a2e9303c5345b4695ba1e13cfb4afb1cccebc0bc"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42303603"
+    }
+  ],
+  "root": "dece79508bdd30e6181068cdb6041ada0b4408bfc690b318d4609541ae6baeed"
+}

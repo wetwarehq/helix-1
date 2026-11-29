@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:42303603",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Deficiency of LIMA1 accelerates bladder cancer progression by disrupting PINK1/Parkin-mediated mitophagy."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42303603%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:beda2aef83ab4e0dd847bed4a2e9303c5345b4695ba1e13cfb4afb1cccebc0bc"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:42303603"
+      }
+    ],
+    "key": "f6f1ec3277524860b954da6ced5d8c17",
+    "nonce": "c7dfe41300528bb6f612aebdb0b528ce6f1bcca75ec35e9b2ce8a63d2017ea69",
+    "expires": "2026-11-29T06:33:25.927Z"
+  },
+  "status": 200,
+  "root": "dece79508bdd30e6181068cdb6041ada0b4408bfc690b318d4609541ae6baeed",
+  "receipt": {
+    "success": true,
+    "transaction": "dece79508bdd30e6181068cdb6041ada0b4408bfc690b318d4609541ae6baeed",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2206d80800e42173bfc29c2f9f54274c720d16cb588e477f6d682bf5aaacdcbf",
+            "id": "pmid:42303603",
+            "root": "dece79508bdd30e6181068cdb6041ada0b4408bfc690b318d4609541ae6baeed",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T06:28:26.769Z"
+          },
+          "sig": "o7Vb72FAGge38_190LyGr1djA8Ypley2xbj5kz5UsJY8aBl5lEJU3ct1J8HULw7sI5zmsVffKQBlfqBwSyOJDA"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:42303603`\nname: `Deficiency of LIMA1 accelerates bladder cancer progression by disrupting PINK1/Parkin-mediated mitophagy.`\nroot: `dece79508bdd30e6181068cdb6041ada0b4408bfc690b318d4609541ae6baeed`\n\n## Facts\n- `pmid:42303603` is named `Deficiency of LIMA1 accelerates bladder cancer progression by disrupting PINK1/Parkin-mediated mitophagy.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: dece79508bdd30e6181068cdb6041ada0b4408bfc690b318d4609541ae6baeed\nlicence: MIT\n"
+}
