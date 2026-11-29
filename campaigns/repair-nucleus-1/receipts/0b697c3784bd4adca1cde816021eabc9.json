@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41533567",
+  "root": "023bd6a3730bf07dbd3cf3769643a6200052310fa11e2500f8a6e5b2d52bbd63",
+  "receipt": {
+    "success": true,
+    "transaction": "023bd6a3730bf07dbd3cf3769643a6200052310fa11e2500f8a6e5b2d52bbd63",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b974a74fa32df036f341c6468d2e93b9b442dd3811a5a6298ec277eac4fadb4a",
+            "id": "pmid:41533567",
+            "root": "023bd6a3730bf07dbd3cf3769643a6200052310fa11e2500f8a6e5b2d52bbd63",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:55:44.761Z"
+          },
+          "sig": "fTta7wjYX4gJYiUWEh8CbF4YovlVm3tQQv4ZiVkGrN3vZ0Rq1GnC3Fh0c75TbPytZeOptEAorleBgZbhZtcPBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural insights into the Bre1-Lge1 and RNF20/RNF40-WAC interactions critical for H2B ubiquitination."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41533567%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:bb6a28d09b9ca50709e009eab8bcd5657a6372379c6bad96bd285f0ef31eeb09"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41533567"
+    }
+  ]
+}
