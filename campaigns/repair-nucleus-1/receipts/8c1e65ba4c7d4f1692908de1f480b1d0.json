@@ -1,0 +1,44 @@
+{
+  "page": "pmid:42199960",
+  "root": "5bf4321ff2475e24c68237af12af4b68c7e41ceaf471bbf70fe04c20f9980ea9",
+  "receipt": {
+    "success": true,
+    "transaction": "5bf4321ff2475e24c68237af12af4b68c7e41ceaf471bbf70fe04c20f9980ea9",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "120a010e0865a3970ad4c4715ccde81c74408d90d4c3c5ae76df89b4e78453d2",
+            "id": "pmid:42199960",
+            "root": "5bf4321ff2475e24c68237af12af4b68c7e41ceaf471bbf70fe04c20f9980ea9",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:56:05.310Z"
+          },
+          "sig": "mV_osU0Hc_wjn7gAQoUVhrYM1_QnENc7Y_ck-iqz7FDBUj7lk_dnvYhJBVdPuXdbkXnYgrpXf1301zFlNY9IBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "New insights into Rett syndrome pathogenesis: defining the role of MEPC2 in DNA damage."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42199960%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:342e51062ada03d64b3a931c33bcf724d97149101e07f15dd7ffc24b9fdb4bf1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42199960"
+    }
+  ]
+}

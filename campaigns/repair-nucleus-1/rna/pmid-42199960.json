@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:42199960",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "New insights into Rett syndrome pathogenesis: defining the role of MEPC2 in DNA damage."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42199960%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:342e51062ada03d64b3a931c33bcf724d97149101e07f15dd7ffc24b9fdb4bf1"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:42199960"
+      }
+    ],
+    "key": "8c1e65ba4c7d4f1692908de1f480b1d0",
+    "nonce": "f0ab928534c16303a5764dd095d27d273a15b0fc2adb1d7c08e54b84210aeec7",
+    "expires": "2026-11-29T06:01:04.401Z"
+  },
+  "status": 200,
+  "root": "5bf4321ff2475e24c68237af12af4b68c7e41ceaf471bbf70fe04c20f9980ea9",
+  "receipt": {
+    "success": true,
+    "transaction": "5bf4321ff2475e24c68237af12af4b68c7e41ceaf471bbf70fe04c20f9980ea9",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "120a010e0865a3970ad4c4715ccde81c74408d90d4c3c5ae76df89b4e78453d2",
+            "id": "pmid:42199960",
+            "root": "5bf4321ff2475e24c68237af12af4b68c7e41ceaf471bbf70fe04c20f9980ea9",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:56:05.310Z"
+          },
+          "sig": "mV_osU0Hc_wjn7gAQoUVhrYM1_QnENc7Y_ck-iqz7FDBUj7lk_dnvYhJBVdPuXdbkXnYgrpXf1301zFlNY9IBA"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:42199960`\nname: `New insights into Rett syndrome pathogenesis: defining the role of MEPC2 in DNA damage.`\nroot: `5bf4321ff2475e24c68237af12af4b68c7e41ceaf471bbf70fe04c20f9980ea9`\n\n## Facts\n- `pmid:42199960` is named `New insights into Rett syndrome pathogenesis: defining the role of MEPC2 in DNA damage.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 5bf4321ff2475e24c68237af12af4b68c7e41ceaf471bbf70fe04c20f9980ea9\nlicence: MIT\n"
+}
