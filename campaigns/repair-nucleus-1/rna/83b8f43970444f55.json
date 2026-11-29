@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:Q7Z3B4",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Nucleoporin p54"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q7Z3B4.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:96a6cbbe161830cf5333843985af4e8660d26655301dc76e750ae33840c4f714"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q7Z3B4"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "507"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q7Z3B4.json",
+          "field": "/sequence/length",
+          "digest": "sha256:a435270b90e9b7091c77f478df0b8f78dddd32079b75698b8de902061f74efaf"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q7Z3B4"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "chebi:63115"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42958413%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:32187463fa8de68eb40ef9b48dcadc97e177956b7088741d353aa6d6e5f69a71"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q7Z3B4",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "6bSjA8mdIQ0YRNvmNqyUee21c6kaOhIdpQ4zHKwIoXvrma4R5l5I1tnnlPuCLx3Yjq0b46Sg0oobk5fUFX-VBg"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:42958413"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42958413%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:32187463fa8de68eb40ef9b48dcadc97e177956b7088741d353aa6d6e5f69a71"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q7Z3B4",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "BkphYUXxa9rWADgq6TRmsfNdVuTqYsACWLr906wPNV8hf3qd7OiL1hetHyeFhoMBQ3F_D-PJz4AlAvQuqJ-QBg"
+          }
+        ]
+      }
+    ],
+    "key": "f191771cc576423ebfbaddf5fa03491f",
+    "nonce": "7b6a465667c77f2b8d30061c67709de81582578a0d99a83bfc2c97a0d7a330d4",
+    "expires": "2026-11-29T05:56:53.278Z"
+  },
+  "status": 200,
+  "root": "d68c23700610efbf32553f7f01768157f6576c4131264b7d1d552b1e1a7e19cb",
+  "receipt": {
+    "success": true,
+    "transaction": "d68c23700610efbf32553f7f01768157f6576c4131264b7d1d552b1e1a7e19cb",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "234ff06aa6f214b3ed6dd8de0eae98c0459bddc12a35678142dc8a2ad89ab52c",
+            "id": "uniprot:Q7Z3B4",
+            "root": "d68c23700610efbf32553f7f01768157f6576c4131264b7d1d552b1e1a7e19cb",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:51:57.854Z"
+          },
+          "sig": "_yAg6JWrV_T1RN4VkDVhwr_8io6Hcw8wruwvFBfrbQk3qC5EjjVVF_RQ8ZC9u017GnsUerq4K2ltxdm5S_FBCg"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:Q7Z3B4`\nname: `Nucleoporin p54`\nroot: `d68c23700610efbf32553f7f01768157f6576c4131264b7d1d552b1e1a7e19cb`\n\n## Facts\n- `uniprot:Q7Z3B4` is named `Nucleoporin p54`\n- `uniprot:Q7Z3B4` has length `507`\n- `uniprot:Q7Z3B4` binds [`chebi:63115`](/wiki/chebi:63115)\n- `uniprot:Q7Z3B4` cites [`pmid:42958413`](/wiki/pmid:42958413)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: d68c23700610efbf32553f7f01768157f6576c4131264b7d1d552b1e1a7e19cb\nlicence: MIT\n"
+}
