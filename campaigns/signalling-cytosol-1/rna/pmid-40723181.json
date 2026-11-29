@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:40723181",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Chronic Lymphocytic Leukemia: Novel Therapeutic Targets Under Investigation."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40723181%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:e5f8d22a1eec6e5778bffe5dae3eb0d0902108d9ecfb11aeea92ce56b14a6db6"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:40723181"
+      }
+    ],
+    "key": "444fbc97491b45b4a530e4eb91c09d79",
+    "nonce": "0e611b4aeac526f92b9bc83326e325baa8da78863b6e3c7f9831fc04a6c9fe80",
+    "expires": "2026-11-29T04:35:29.609Z"
+  },
+  "status": 200,
+  "root": "d25656700af98ce69bf5bf8e8c3647d4b98ba605356c5308d51a84d87412eefa",
+  "receipt": {
+    "success": true,
+    "transaction": "d25656700af98ce69bf5bf8e8c3647d4b98ba605356c5308d51a84d87412eefa",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "fe64fb0f9da930c0b44bfd8831c944e9c3a6ee6ae521762a3de48eb0d89a3088",
+            "id": "pmid:40723181",
+            "root": "d25656700af98ce69bf5bf8e8c3647d4b98ba605356c5308d51a84d87412eefa",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T04:30:37.080Z"
+          },
+          "sig": "91s4eKZN5_O87Tw5C81aF3KAqC1VhNOzeElrVVY09gMRTpUgpUNRmpIq__xiY-JysJvVKB-nAyC9xVWzsm43BA"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:40723181`\nname: `Chronic Lymphocytic Leukemia: Novel Therapeutic Targets Under Investigation.`\nroot: `d25656700af98ce69bf5bf8e8c3647d4b98ba605356c5308d51a84d87412eefa`\n\n## Facts\n- `pmid:40723181` is named `Chronic Lymphocytic Leukemia: Novel Therapeutic Targets Under Investigation.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: d25656700af98ce69bf5bf8e8c3647d4b98ba605356c5308d51a84d87412eefa\nlicence: MIT\n"
+}

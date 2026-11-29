@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Chronic Lymphocytic Leukemia: Novel Therapeutic Targets Under Investigation."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40723181%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:e5f8d22a1eec6e5778bffe5dae3eb0d0902108d9ecfb11aeea92ce56b14a6db6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40723181"
+    }
+  ],
+  "root": "d25656700af98ce69bf5bf8e8c3647d4b98ba605356c5308d51a84d87412eefa"
+}
