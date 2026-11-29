@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P62829",
+  "root": "23aa517537d84e8f2a7fa7e43adfae15e2022955084b51130f0edc6fe783f2c0",
+  "receipt": {
+    "success": true,
+    "transaction": "23aa517537d84e8f2a7fa7e43adfae15e2022955084b51130f0edc6fe783f2c0",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c9907678da0e38b71f1c5d134d1704967bfa29a75c2ed533cf8c7015bde40a33",
+            "id": "uniprot:P62829",
+            "root": "23aa517537d84e8f2a7fa7e43adfae15e2022955084b51130f0edc6fe783f2c0",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T06:06:45.714Z"
+          },
+          "sig": "hQBVm0a6J4SWw8hhp6KHMPdBUlBRSkYmPvM27i3Nqh9WuUbu0pyyhT6Ksez84Hk1Vb2OifOiCGMjkt4E6C1cDw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Large ribosomal subunit protein uL14"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P62829.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:dae43fe6be9c11b68afdbe8bf9ac9c5d8ffc69553d44d12a36953fa4bff4f3d4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P62829"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "140"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P62829.json",
+        "field": "/sequence/length",
+        "digest": "sha256:dbae772db29058a88f9bd830e957c695347c41b6162a7eb9a9ea13def34be56b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P62829"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P30419"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41577716%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:733cc1b47ed243ac38e1c3726a8259750f4e5a14ea9e4d366daf94c52c4f6e79"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P62829",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "jZ5JkG2_FOghxGaN7wrh0Wqo1IWsnbFixch2-qDU_IANH20GDgG8kTcYMCY0xZ9IUBWuauHxDjZf3yJkDzWzAQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41577716"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41577716%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:733cc1b47ed243ac38e1c3726a8259750f4e5a14ea9e4d366daf94c52c4f6e79"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P62829",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "-mWiTjpqOn_zPdTqHCZN-lHiYSkjD8nj6cBfvrm3i3VQZs7CA6A52ZmL623IeUuPyzKp2IZlvqgrViFXpIz4Cg"
+        }
+      ]
+    }
+  ]
+}
