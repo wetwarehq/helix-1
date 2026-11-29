@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:41410190",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Exosomal miR-3126-5p derived from cancer-associated fibroblasts facilitates glycolysis to accelerate NSCLC progression by targeting KLF13 to activate the SH2B1/IRS1 axis."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41410190%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:db535010e32b0198e5266c1aa269e87f0cf8525864f50ef19cb1b5cd77584798"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:41410190"
+      }
+    ],
+    "key": "621efd8ad4bd40ec9beedecf5b2a819c",
+    "nonce": "cf340374de2271641cec5e79e91a18cf98fd460cb634edae6990735e5f81400c",
+    "expires": "2026-11-29T05:18:56.064Z"
+  },
+  "status": 200,
+  "root": "5ee637e3ec914744597eab3a9417759795b2775e343c0206ae67a5899c330ec1",
+  "receipt": {
+    "success": true,
+    "transaction": "5ee637e3ec914744597eab3a9417759795b2775e343c0206ae67a5899c330ec1",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f72ec802e4743654b5c0e5725e7c725886acd7238aae4eed10b3d171c9b57141",
+            "id": "pmid:41410190",
+            "root": "5ee637e3ec914744597eab3a9417759795b2775e343c0206ae67a5899c330ec1",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:13:56.904Z"
+          },
+          "sig": "mc_OtgSjjddtYbBFU47D4l27eZoXYLxZQ9sE-EYuwT8QD5-vX2T4F9AuUZu4HfCY8WU-MrSIgU7rDSWlFv2FCw"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:41410190`\nname: `Exosomal miR-3126-5p derived from cancer-associated fibroblasts facilitates glycolysis to accelerate NSCLC progression by targeting KLF13 to activate the SH2B1/IRS1 axis.`\nroot: `5ee637e3ec914744597eab3a9417759795b2775e343c0206ae67a5899c330ec1`\n\n## Facts\n- `pmid:41410190` is named `Exosomal miR-3126-5p derived from cancer-associated fibroblasts facilitates glycolysis to accelerate NSCLC progression by targeting KLF13 to activate the SH2B1/IRS1 axis.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 5ee637e3ec914744597eab3a9417759795b2775e343c0206ae67a5899c330ec1\nlicence: MIT\n"
+}
