@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:41196948",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Cryo-electron microscopic visualization of RAD51 filament assembly and end-capping by XRCC3-RAD51C-RAD51D-XRCC2."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41196948%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:95d471baa223381a10d0c986690102e381a858e7c338d75a0c55a30926b67f41"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:41196948"
+      }
+    ],
+    "key": "e401d81f698e40ee901d0630d715bced",
+    "nonce": "d40dc6703058ecf8b7c4a166c4f5bcccb3e60ae886bdcf00a71a775c654e0f82",
+    "expires": "2026-11-29T05:59:56.141Z"
+  },
+  "status": 200,
+  "root": "132042db41f9703b36eb10304aca8b88cb41f14efa4c8c2abc87e6972e3de456",
+  "receipt": {
+    "success": true,
+    "transaction": "132042db41f9703b36eb10304aca8b88cb41f14efa4c8c2abc87e6972e3de456",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "3f1b477c5daafc5d8348995df4f54d918cac0c1e5854403daef5be831ff69ca7",
+            "id": "pmid:41196948",
+            "root": "132042db41f9703b36eb10304aca8b88cb41f14efa4c8c2abc87e6972e3de456",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:55:04.235Z"
+          },
+          "sig": "OR-yJRUZ6s6g29mTbHsq38wjIYpd_dbELmpfAHtt1DuVcJdioj8Knx-j6zfxbi0mapKydXDUcZE1Lrp9BznjCw"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:41196948`\nname: `Cryo-electron microscopic visualization of RAD51 filament assembly and end-capping by XRCC3-RAD51C-RAD51D-XRCC2.`\nroot: `132042db41f9703b36eb10304aca8b88cb41f14efa4c8c2abc87e6972e3de456`\n\n## Facts\n- `pmid:41196948` is named `Cryo-electron microscopic visualization of RAD51 filament assembly and end-capping by XRCC3-RAD51C-RAD51D-XRCC2.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 132042db41f9703b36eb10304aca8b88cb41f14efa4c8c2abc87e6972e3de456\nlicence: MIT\n"
+}

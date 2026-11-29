@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cryo-electron microscopic visualization of RAD51 filament assembly and end-capping by XRCC3-RAD51C-RAD51D-XRCC2."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41196948%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:95d471baa223381a10d0c986690102e381a858e7c338d75a0c55a30926b67f41"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41196948"
+    }
+  ],
+  "root": "132042db41f9703b36eb10304aca8b88cb41f14efa4c8c2abc87e6972e3de456"
+}
