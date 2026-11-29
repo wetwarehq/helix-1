@@ -1,0 +1,83 @@
+{
+  "rna": {
+    "id": "uniprot:P07550",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "703af5c819f80ac1075106369ad7d95fee362e46fa7053a4690e8f140b117aa2",
+    "append": [
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "chebi:17234"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36699012%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:29f4be3595fa74669764626a0ee8db114e8b804176cb1c63897104a297770a96"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P07550",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "eKXQYU2FhKcA7uRcws9H2vFaHW-tn4_UUy1orlGy-4E3oHZd3k7YY5r_inH5911gzjyTXB7yLEm32Vc1-BZXCw"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:36699012"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36699012%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:29f4be3595fa74669764626a0ee8db114e8b804176cb1c63897104a297770a96"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P07550",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "besfvMPpP8ETZScYwC7Gf5r3Tf0drBqUdFpSa46gI0ucScoeZ0-U_9QNyljlWZS38zJnRC-3KTjhyZFLhXruAA"
+          }
+        ]
+      }
+    ],
+    "key": "98a6266cec8a4e059f4c194de25bdb87",
+    "nonce": "2f41e274e824e1f6d37d2df8e83b84b455abf5201c9b1a201c613d1f0d67a903",
+    "expires": "2026-11-29T08:24:52.032Z"
+  },
+  "status": 200,
+  "root": "6f2048b637aeb7c81b30871c92d7005b45a164d92c76ea642c40870bba33035c",
+  "receipt": {
+    "success": true,
+    "transaction": "6f2048b637aeb7c81b30871c92d7005b45a164d92c76ea642c40870bba33035c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ee01721a89538decb44a21564f387d52bebcaaa352bc4bebe72becd8ab856855",
+            "id": "uniprot:P07550",
+            "root": "6f2048b637aeb7c81b30871c92d7005b45a164d92c76ea642c40870bba33035c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T08:19:59.802Z"
+          },
+          "sig": "N1ZqWUKZ5uGqaMCl5hfBn-aMX5MbwyBDhAbJ8j-qpD4buF53CTAWCHqVjAjt5VyfQ3nX1BlxTVcVKvTnrYL0Bg"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:P07550`\nname: `Beta-2 adrenergic receptor`\nroot: `6f2048b637aeb7c81b30871c92d7005b45a164d92c76ea642c40870bba33035c`\n\n## Facts\n- `uniprot:P07550` is named `Beta-2 adrenergic receptor`\n- `uniprot:P07550` has length `413`\n- `uniprot:P07550` binds [`uniprot:P32121`](/wiki/uniprot:P32121)\n- `uniprot:P07550` binds [`uniprot:P84996`](/wiki/uniprot:P84996)\n- `uniprot:P07550` binds [`uniprot:P41595`](/wiki/uniprot:P41595)\n- `uniprot:P07550` cites [`pmid:42286502`](/wiki/pmid:42286502)\n- `uniprot:P07550` cites [`pmid:42538433`](/wiki/pmid:42538433)\n- `uniprot:P07550` binds [`chebi:17234`](/wiki/chebi:17234)\n- `uniprot:P07550` cites [`pmid:36699012`](/wiki/pmid:36699012)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 6f2048b637aeb7c81b30871c92d7005b45a164d92c76ea642c40870bba33035c\nlicence: MIT\n"
+}
