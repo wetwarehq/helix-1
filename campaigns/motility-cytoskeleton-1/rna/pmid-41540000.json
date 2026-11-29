@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:41540000",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Bisphosphate nucleotidase 1 promotes progression and docetaxel resistance in triple-negative breast cancer via STUB1-mediated destabilization of LIMA1."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41540000%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:caed911c994a3760ad1f45d59ab8f3b8320e3325330b3cf83c2db76046f51a72"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:41540000"
+      }
+    ],
+    "key": "8d0ee4b8eeff452ca2e4ed16be1aa2bc",
+    "nonce": "d3464266d4063c0927106bf9f9e08fa0967c6f2933197ccf82db65aee39cbcb1",
+    "expires": "2026-11-29T06:32:45.194Z"
+  },
+  "status": 200,
+  "root": "54bcbac4646c9f2dfecd53974048bb5c433bef2f6569583d366e8a902f5be772",
+  "receipt": {
+    "success": true,
+    "transaction": "54bcbac4646c9f2dfecd53974048bb5c433bef2f6569583d366e8a902f5be772",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "03f6d93d908438663c4d90619f6d0a770716e5239355efd748111eaaf1913f1d",
+            "id": "pmid:41540000",
+            "root": "54bcbac4646c9f2dfecd53974048bb5c433bef2f6569583d366e8a902f5be772",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T06:27:46.026Z"
+          },
+          "sig": "EVNsZrt2ASJWcf2f59u0HR3lvNm9KxPexyrG_udC81yezUOHfqisG9jrlHl_aTxBvvgN8HULIWsPQdD_wpRTBg"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:41540000`\nname: `Bisphosphate nucleotidase 1 promotes progression and docetaxel resistance in triple-negative breast cancer via STUB1-mediated destabilization of LIMA1.`\nroot: `54bcbac4646c9f2dfecd53974048bb5c433bef2f6569583d366e8a902f5be772`\n\n## Facts\n- `pmid:41540000` is named `Bisphosphate nucleotidase 1 promotes progression and docetaxel resistance in triple-negative breast cancer via STUB1-mediated destabilization of LIMA1.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 54bcbac4646c9f2dfecd53974048bb5c433bef2f6569583d366e8a902f5be772\nlicence: MIT\n"
+}
