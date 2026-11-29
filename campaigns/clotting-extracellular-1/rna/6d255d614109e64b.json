@@ -1,0 +1,161 @@
+{
+  "rna": {
+    "id": "uniprot:P12259",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Coagulation factor V"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P12259.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:82cdcf69c26c524df1877aba3377f5ba39b48219b155fddf1617a8c4861780cc"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P12259"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "2224"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P12259.json",
+          "field": "/sequence/length",
+          "digest": "sha256:9d9f3c4ea93d3640e675b5d3cda8ecefbb40a78cb3bcddaac98392823eb7f465"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P12259"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:P10646"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:43028177%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:34cd34ab3d8a85a758e9eeda63218648b536bff14e52971630474e2fedef4705"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P12259",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "zQYrjMBZgejR-uZAsTzaKItkReXP_VNelr46lRzkdw1C8D1L4b6QRmwqMQNxkYTyrAF9E3uj_z_7ZerLJK6hAQ"
+          }
+        ]
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:P04070"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40324068%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:dc7c5f4342a62e5923cc8b9b1413546a9200db4f788caa022a2f4b31edfb5018"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P12259",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "_-jjv9aCq5lNjRLRt419qVpaXSkCEnKytT-SupT6J2L4KzFOjcdAuxOg1i9dhcVTTUxDp-poaOJaFPNivL7vAQ"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:40324068"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40324068%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:dc7c5f4342a62e5923cc8b9b1413546a9200db4f788caa022a2f4b31edfb5018"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P12259",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "jOymMVb_-n5zgprKCnLa3fxP6ZoWvNnNlnE-v9XyPjbkTZKSRl7rl-15ogb1XQ0oA2etZLk4iQvpUawU4lqCAQ"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:43028177"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:43028177%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:34cd34ab3d8a85a758e9eeda63218648b536bff14e52971630474e2fedef4705"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P12259",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "KezLNuqI-c5s1QccFgWUz5rGQpjaGPlEmyBjY4mqxdBL0U1jWta62bT6bnVG6JvgOTIINYBxUi7h9Yqb63ClBw"
+          }
+        ]
+      }
+    ],
+    "key": "b5ef2dac938d4acf8ecdf74736eb9f5d",
+    "nonce": "8ea46d75c957b41bf53a6990ecf0fb884754b28f7d94b88b6b276219f3731512",
+    "expires": "2026-11-29T07:24:28.960Z"
+  },
+  "status": 200,
+  "root": "1bd20c128fbaa2749dce5d77533a91b36aabd59bb39d5d9863cc4dd0fc7b9f1b",
+  "receipt": {
+    "success": true,
+    "transaction": "1bd20c128fbaa2749dce5d77533a91b36aabd59bb39d5d9863cc4dd0fc7b9f1b",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2776514609bcb63bfaf9cc3f3827e5b913a5f707a77acc5e629c3e3640ca4df8",
+            "id": "uniprot:P12259",
+            "root": "1bd20c128fbaa2749dce5d77533a91b36aabd59bb39d5d9863cc4dd0fc7b9f1b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T07:19:39.142Z"
+          },
+          "sig": "1upxulEj1hCvKxp18rdSCKLt0Q-ej7PGddzssYHteSd9Gcq0DEZDCFHXOfk3lT-hIkm4KdLnAZDiJTfjaoG_Bg"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:P12259`\nname: `Coagulation factor V`\nroot: `1bd20c128fbaa2749dce5d77533a91b36aabd59bb39d5d9863cc4dd0fc7b9f1b`\n\n## Facts\n- `uniprot:P12259` is named `Coagulation factor V`\n- `uniprot:P12259` has length `2224`\n- `uniprot:P12259` binds [`uniprot:P10646`](/wiki/uniprot:P10646)\n- `uniprot:P12259` binds [`uniprot:P04070`](/wiki/uniprot:P04070)\n- `uniprot:P12259` cites [`pmid:40324068`](/wiki/pmid:40324068)\n- `uniprot:P12259` cites [`pmid:43028177`](/wiki/pmid:43028177)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 1bd20c128fbaa2749dce5d77533a91b36aabd59bb39d5d9863cc4dd0fc7b9f1b\nlicence: MIT\n"
+}
