@@ -1,0 +1,32 @@
+[
+  {
+    "receptor_gene": "VWF",
+    "partner_kind": "protein",
+    "partner": "F8",
+    "sentence": "The binding site for FVIII lies in the VWF D\u2032D3 region."
+  },
+  {
+    "receptor_gene": "VWF",
+    "partner_kind": "protein",
+    "partner": "ANGPT2",
+    "sentence": "VWF appears to modulate angiogenesis via binding to angiopoietin 2 as well as direct interactions with \u03b1v\u03b23."
+  },
+  {
+    "receptor_gene": "CLEC4M",
+    "partner_kind": "protein",
+    "partner": "VWF",
+    "sentence": "CLEC4M is a primarily liver-based membrane protein that can bind and clear both FVIII and VWF."
+  },
+  {
+    "receptor_gene": "SCARA5",
+    "partner_kind": "protein",
+    "partner": "VWF",
+    "sentence": "SCARA5 is a splenic membrane protein and scavenger receptor that, similar to stabilin-2, binds and clears VWF and FVIII via primary binding to VWF."
+  },
+  {
+    "receptor_gene": "VWF",
+    "partner_kind": "protein",
+    "partner": "GP1BA",
+    "sentence": "Binding of the VWF A1 domain to platelet GPIb\u03b1 can also induce VWF cleavage, both under physiologic conditions and in type 2B VWF variants."
+  }
+]

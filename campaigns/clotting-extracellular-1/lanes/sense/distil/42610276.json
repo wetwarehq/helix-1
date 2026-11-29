@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "CD36",
+    "partner_kind": "protein",
+    "partner": "METRNL",
+    "sentence": "To identify the direct binding of Metrnl to CD36, we transfected human embryonic kidney (HEK) 293T cells with Metrnl-Flag and CD36-HA expression plasmids, and the mutual immunoprecipitation confirmed the physical interaction between these 2 proteins (Figure 4 B)."
+  }
+]

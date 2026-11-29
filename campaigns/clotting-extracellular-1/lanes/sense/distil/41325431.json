@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "FGA",
+    "partner_kind": "protein",
+    "partner": "FnBPA",
+    "sentence": "As shown in Fig 2C , the Q103A substitution does not affect the binding of the N1N2N3 region to Fbg."
+  },
+  {
+    "receptor_gene": "FGA",
+    "partner_kind": "protein",
+    "partner": "FnBPA",
+    "sentence": "The results show that the binding level of N1N2N3 WT to fibrin(ogen) in the presence of calcium was significantly higher (**P < 0.01), approximately 4-fold, compared to the binding observed in the presence of EDTA ( Fig 3C )."
+  },
+  {
+    "receptor_gene": "FGA",
+    "partner_kind": "protein",
+    "partner": "FnBPA",
+    "sentence": "The findings revealed that N1N2N3 WT exhibited significantly higher binding to Fbg in the presence of calcium (approximately five times greater, **P < 0.01) compared to binding observed in the presence of EDTA ( Fig 4C )."
+  }
+]

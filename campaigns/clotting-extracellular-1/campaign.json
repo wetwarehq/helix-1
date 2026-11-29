@@ -1,0 +1,52 @@
+{
+  "campaign": 1,
+  "id": "clotting-extracellular-1",
+  "steward": "mc",
+  "frontier": {
+    "function": "clotting",
+    "compartment": "extracellular",
+    "exemplar": "pmid:37291385",
+    "locationTerm": "secreted",
+    "subjectIs": "a plasma protein"
+  },
+  "scribe": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+  "endpoint": "https://getwetware.xyz",
+  "maxChars": 400,
+  "gate": {
+    "deltaMin": 0.5,
+    "replicates": 3,
+    "read": "fulltext-claim-checked",
+    "refutations": "counted"
+  },
+  "pins": {
+    "wetwareorg/bell": "2543b9dee1e387f459cae849307fc4aae910a38a",
+    "wetwareorg/popper": "32c0a9ff49b71031a9dd1a991e349d18b5689b1c",
+    "wetwareorg/agora": "f3c87977b5065fe1c7b909ee0537e10b655dd7cc",
+    "wetwareorg/web": "7bcd62b1b9463907693645a4e76e80219453bac4",
+    "wetwareorg/tesseract": "94616c82cdc5889429f16ffa3677dd6a02e65b04",
+    "wetwareorg/bases": "045cd28e123c825f57d0c0e3cc639b9de59a9603",
+    "wetwareorg/helix": "4cb170a992fb680fb97aae90e0a6fa9890d15134"
+  },
+  "lanes": [
+    {
+      "name": "sense",
+      "case": "case-clotting-extracellular-1-1",
+      "disciplines": [
+        "molecular-biology",
+        "statistics"
+      ],
+      "turns": 40,
+      "sandboxSeconds": 600
+    },
+    {
+      "name": "refute",
+      "case": "case-clotting-extracellular-1-2",
+      "disciplines": [
+        "molecular-biology",
+        "statistics"
+      ],
+      "turns": 40,
+      "sandboxSeconds": 600
+    }
+  ]
+}

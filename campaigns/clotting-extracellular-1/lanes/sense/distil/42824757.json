@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "F9",
+    "partner_kind": "protein",
+    "partner": "COL4A1",
+    "sentence": "They reported a high and similar degree of collagen IV binding among all FIX preparations, as expected."
+  },
+  {
+    "receptor_gene": "F9",
+    "partner_kind": "protein",
+    "partner": "COL1A1",
+    "sentence": "However, only plasma-derived FIX bound with great avidity to collagen I; the remaining preparations bound less predictably."
+  }
+]

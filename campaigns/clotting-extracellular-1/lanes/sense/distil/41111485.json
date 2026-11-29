@@ -1,0 +1,32 @@
+[
+  {
+    "receptor_gene": "F10",
+    "partner_kind": "chemical",
+    "partner": "GNPs",
+    "sentence": "Specifically, GNPs with a diameter of 2\u20133 nm showed stronger binding to FX than coagulation factor IX (FIX) or protein C (PC)."
+  },
+  {
+    "receptor_gene": "F9",
+    "partner_kind": "chemical",
+    "partner": "GNPs",
+    "sentence": "Specifically, GNPs with a diameter of 2\u20133 nm showed stronger binding to FX than coagulation factor IX (FIX) or protein C (PC)."
+  },
+  {
+    "receptor_gene": "PROC",
+    "partner_kind": "chemical",
+    "partner": "GNPs",
+    "sentence": "Specifically, GNPs with a diameter of 2\u20133 nm showed stronger binding to FX than coagulation factor IX (FIX) or protein C (PC)."
+  },
+  {
+    "receptor_gene": "ALB",
+    "partner_kind": "chemical",
+    "partner": "GNPs",
+    "sentence": "Similar complexes were also detected by probing for HSA ( Fig. S11A\u2013B ), indicating that upon entering plasma, GNPs can bind FX as well as other abundant proteins to form large assemblies."
+  },
+  {
+    "receptor_gene": "F10",
+    "partner_kind": "chemical",
+    "partner": "liposomes",
+    "sentence": "As shown in Fig. 5 B, FX binds to liposomes in the absence of GNPs, but fails to bind when GNPs are present."
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "FGG",
+    "partner_kind": "protein",
+    "partner": "ITGAX",
+    "sentence": "We next evaluated the ability of THN313 and THN391 to compete and block the binding of CD11c to plates coated with fibrin \u03b3377\u2013395 peptide."
+  },
+  {
+    "receptor_gene": "FGG",
+    "partner_kind": "protein",
+    "partner": "ITGAX",
+    "sentence": "Both THN313 and THN391 blocked the binding of the CD11c \u03b1I-domain in a dose-dependent manner (Fig. 1 D)."
+  },
+  {
+    "receptor_gene": "FGG",
+    "partner_kind": "protein",
+    "partner": "ITGAM",
+    "sentence": "In accordance, THN313 blocked the binding of the CD11b \u03b1I-domain in a dose-dependent manner (Fig. S4)"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "PROS1",
+    "partner_kind": "protein",
+    "partner": "TFPI",
+    "sentence": "ProS binds the third Kunitz domain of TFPI\u03b1 [ 62 , 63 ], and therefore does not interact with TFPI\u03b2 [ 64 ]."
+  },
+  {
+    "receptor_gene": "PROS1",
+    "partner_kind": "protein",
+    "partner": "F9",
+    "sentence": "ProS binds the heparin-binding site of FIXa [ 80 ] with a Kd of approximately 40nM [ 79 ], and this binding is mediated by the ProS LamG1 and LamG2 domains [ 81 ]."
+  },
+  {
+    "receptor_gene": "PROS1",
+    "partner_kind": "protein",
+    "partner": "PROC",
+    "sentence": "The ProS EGF1 and EGF2 domains interact with APC [ 12 , 36 , 37 , 38 , 39 , 40 ]."
+  },
+  {
+    "receptor_gene": "F5",
+    "partner_kind": "protein",
+    "partner": "TFPI",
+    "sentence": "The FV-short B-domain contains a high-affinity binding site for TFPI\u03b1."
+  }
+]

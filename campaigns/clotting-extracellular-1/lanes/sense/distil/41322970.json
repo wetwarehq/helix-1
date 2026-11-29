@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "F9",
+    "partner_kind": "protein",
+    "partner": "emicizumab",
+    "sentence": "Emicizumab is a humanized IgG 4 bispecific antibody (BsAb) with a common light chain that recognizes the first epidermal growth factor (EGF)-like domain (EGF1 domain) of activated FIX (FIXa) and EGF2 domain of FX."
+  },
+  {
+    "receptor_gene": "F10",
+    "partner_kind": "protein",
+    "partner": "emicizumab",
+    "sentence": "Emicizumab is a humanized IgG 4 bispecific antibody (BsAb) with a common light chain that recognizes the first epidermal growth factor (EGF)-like domain (EGF1 domain) of activated FIX (FIXa) and EGF2 domain of FX."
+  },
+  {
+    "receptor_gene": "F9",
+    "partner_kind": "protein",
+    "partner": "NXT007 anti-FIX(a) monospecific one-armed antibody",
+    "sentence": "We prepared the NXT007 anti-FIX(a) monospecific one-armed antibody and anti-FX monospecific one-armed antibody and confirmed their specific binding to rFIX/pdFIXa and pdFX/pdFXa, respectively ( Figure 4 A)."
+  },
+  {
+    "receptor_gene": "F10",
+    "partner_kind": "protein",
+    "partner": "NXT007 anti-FX monospecific one-armed antibody",
+    "sentence": "We prepared the NXT007 anti-FIX(a) monospecific one-armed antibody and anti-FX monospecific one-armed antibody and confirmed their specific binding to rFIX/pdFIXa and pdFX/pdFXa, respectively ( Figure 4 A)."
+  }
+]

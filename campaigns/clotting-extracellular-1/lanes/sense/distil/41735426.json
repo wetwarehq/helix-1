@@ -1,0 +1,38 @@
+[
+  {
+    "receptor_gene": "F2",
+    "partner_kind": "chemical",
+    "partner": "heparin",
+    "sentence": "The sensorgrams for IIa and AT demonstrated successful binding to the heparin sensor, with an increasing response unit (RU) correlating with higher protein concentrations (Fig. 2 A and B)."
+  },
+  {
+    "receptor_gene": "SERPINC1",
+    "partner_kind": "chemical",
+    "partner": "heparin",
+    "sentence": "The sensorgrams for IIa and AT demonstrated successful binding to the heparin sensor, with an increasing response unit (RU) correlating with higher protein concentrations (Fig. 2 A and B)."
+  },
+  {
+    "receptor_gene": "F10",
+    "partner_kind": "chemical",
+    "partner": "heparin",
+    "sentence": "The response unit for Xa binding to heparin increased approximately 180-fold in HBS-ZP compared to HBS-EP (Fig. 2 C and D), and for HCII, the increase was approximately 34-fold (Fig. 2 E and F)."
+  },
+  {
+    "receptor_gene": "SERPIND1",
+    "partner_kind": "chemical",
+    "partner": "heparin",
+    "sentence": "The response unit for Xa binding to heparin increased approximately 180-fold in HBS-ZP compared to HBS-EP (Fig. 2 C and D), and for HCII, the increase was approximately 34-fold (Fig. 2 E and F)."
+  },
+  {
+    "receptor_gene": "SERPINC1",
+    "partner_kind": "chemical",
+    "partner": "UFH",
+    "sentence": "As expected, UFH exhibited strong binding to AT (IC 50 = 150 nM), whereas LMWH showed weaker affinity (IC 50 = 1010 nM), reflecting their known reliance on the specific AT-binding pentasaccharide sequence."
+  },
+  {
+    "receptor_gene": "SERPINC1",
+    "partner_kind": "chemical",
+    "partner": "LMWH",
+    "sentence": "As expected, UFH exhibited strong binding to AT (IC 50 = 150 nM), whereas LMWH showed weaker affinity (IC 50 = 1010 nM), reflecting their known reliance on the specific AT-binding pentasaccharide sequence."
+  }
+]

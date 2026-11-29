@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "ITGA2B",
+    "partner_kind": "protein",
+    "partner": "FGA",
+    "sentence": "WIB-801CE significantly inhibited U46619-induced fibrinogen binding to integrin \u03b1IIb\u03b2 3 and platelet aggregation, without inducing cytotoxicity or impairing hemostatic function."
+  },
+  {
+    "receptor_gene": "ITGB3",
+    "partner_kind": "protein",
+    "partner": "FGA",
+    "sentence": "WIB-801CE significantly inhibited U46619-induced fibrinogen binding to integrin \u03b1IIb\u03b2 3 and platelet aggregation, without inducing cytotoxicity or impairing hemostatic function."
+  }
+]

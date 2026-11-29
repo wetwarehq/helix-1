@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "F8",
+    "partner_kind": "chemical",
+    "partner": "1,2-dioleoyl-sn-glycero-3-phosphocholine",
+    "sentence": "This study reports residue-specific FVIII C domain interactions with 1,2-dioleoyl- sn -glycero-3-phosphocholine (DOPC) and 1,2-dioleoyl- sn -glycero-3-phospho- l -serine (DOPS) in atomistic detail."
+  },
+  {
+    "receptor_gene": "F8",
+    "partner_kind": "chemical",
+    "partner": "1,2-dioleoyl-sn-glycero-3-phospho-l-serine",
+    "sentence": "This study reports residue-specific FVIII C domain interactions with 1,2-dioleoyl- sn -glycero-3-phosphocholine (DOPC) and 1,2-dioleoyl- sn -glycero-3-phospho- l -serine (DOPS) in atomistic detail."
+  }
+]

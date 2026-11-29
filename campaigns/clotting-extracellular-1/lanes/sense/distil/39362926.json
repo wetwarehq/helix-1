@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "VWF",
+    "partner_kind": "protein",
+    "partner": "protocetin",
+    "sentence": "Protocetin activates glycoprotein Ib (GPIb) by binding to von Willebrand factor (vWF), inducing platelet aggregation."
+  },
+  {
+    "receptor_gene": "F9",
+    "partner_kind": "protein",
+    "partner": "protocetin",
+    "sentence": "Further surface plasmon resonance (SPR) analysis confirmed that protocetin and factor IX can bind at 1:1 ratio in the presence of calcium ions."
+  },
+  {
+    "receptor_gene": "VWF",
+    "partner_kind": "chemical",
+    "partner": "ristocetin",
+    "sentence": "In the competition experiments of in which ristocetin and protocetin bound to vWF, the A1 group did not significantly differ from the control group ( P > 0.05)."
+  }
+]

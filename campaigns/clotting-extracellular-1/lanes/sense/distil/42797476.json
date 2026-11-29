@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "F2",
+    "partner_kind": "chemical",
+    "partner": "AYA1809002",
+    "sentence": "Representative sensorgrams demonstrated concentration-dependent binding of AYA1809002 to human \u03b1 -thrombin, with rapid association followed by slow dissociation ( Figure 1 )."
+  },
+  {
+    "receptor_gene": "F2",
+    "partner_kind": "chemical",
+    "partner": "Biotinylated AYA1809002",
+    "sentence": "Biotinylated AYA1809002 bound strongly to immobilized human thrombin and was almost completely displaced by excess unlabeled aptamer, confirming binding specificity."
+  },
+  {
+    "receptor_gene": "F2",
+    "partner_kind": "chemical",
+    "partner": "Palmitic-AYA1809002",
+    "sentence": "Binding affinity was evaluated using a competitive enzyme-linked binding assay, which demonstrated that Palmitic-AYA1809002 retained high-affinity thrombin recognition with an estimated K D of approximately 11.5 nM ( Figure 10 B)."
+  }
+]

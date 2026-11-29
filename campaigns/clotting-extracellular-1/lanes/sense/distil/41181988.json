@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "SERPINC1",
+    "partner_kind": "protein",
+    "partner": "F12",
+    "sentence": "Factor XII (FXII) and Factor XI (FXI) were measured, Antithrombin (AT) was the most important inhibitors that form complexes with FXII and FXI."
+  },
+  {
+    "receptor_gene": "SERPINC1",
+    "partner_kind": "protein",
+    "partner": "F11",
+    "sentence": "Factor XII (FXII) and Factor XI (FXI) were measured, Antithrombin (AT) was the most important inhibitors that form complexes with FXII and FXI."
+  }
+]

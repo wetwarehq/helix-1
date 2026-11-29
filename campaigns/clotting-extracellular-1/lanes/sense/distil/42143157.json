@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "C1S",
+    "partner_kind": "protein",
+    "partner": "gigastasin",
+    "sentence": "Recombinant gigastasin bound with high affinity to C1s (apparent K D = 118.5 nM), whereas no binding to the pro-C1s zymogen was observed (Fig. 4 a&b)."
+  },
+  {
+    "receptor_gene": "F11",
+    "partner_kind": "protein",
+    "partner": "gigastasin",
+    "sentence": "Conversely, and in agreement with the substrate cleavage assays, a strong interaction was observed in the case of FXIa and FXIIa (Table 2 and Fig. 5 ); the slower dissociation rate of FXIa when compared to FXIIa may explain the potency difference observed for inhibitory activity."
+  },
+  {
+    "receptor_gene": "F12",
+    "partner_kind": "protein",
+    "partner": "gigastasin",
+    "sentence": "Conversely, and in agreement with the substrate cleavage assays, a strong interaction was observed in the case of FXIa and FXIIa (Table 2 and Fig. 5 ); the slower dissociation rate of FXIa when compared to FXIIa may explain the potency difference observed for inhibitory activity."
+  },
+  {
+    "receptor_gene": "C1R",
+    "partner_kind": "protein",
+    "partner": "gigastasin",
+    "sentence": "Within the complement protease panel, binding signals were also observed for C1r, albeit at much lower intensity and with faster dissociation rate than for C1s, FXIa, or FXIIa (Fig. 5 )."
+  }
+]

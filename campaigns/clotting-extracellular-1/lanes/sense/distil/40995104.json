@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "F12",
+    "partner_kind": "chemical",
+    "partner": "LPS",
+    "sentence": "In vitro, we demonstrated that the physicochemical properties LPS dictate the kinetics of FXII binding and activation."
+  },
+  {
+    "receptor_gene": "F11",
+    "partner_kind": "chemical",
+    "partner": "LPS",
+    "sentence": "Consistent with a role for heterogeneity within bacterial strains dictating their thrombogenicity, we found that the ability of LPS to bind FXI and PK and modulate FXIa and PKa activity was chemotype dependent."
+  },
+  {
+    "receptor_gene": "KLKB1",
+    "partner_kind": "chemical",
+    "partner": "LPS",
+    "sentence": "Consistent with a role for heterogeneity within bacterial strains dictating their thrombogenicity, we found that the ability of LPS to bind FXI and PK and modulate FXIa and PKa activity was chemotype dependent."
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "VWF",
+    "partner_kind": "chemical",
+    "partner": "heparan sulfate",
+    "sentence": "Surface acoustic wave (SAW) biosensor experiments confirmed binding of HS to WT vWF, whereas binding to \u0394A1 vWF was markedly reduced (Figure S2A )."
+  },
+  {
+    "receptor_gene": "VWF",
+    "partner_kind": "chemical",
+    "partner": "heparin",
+    "sentence": "In addition, force\u2010ramp experiments directly demonstrated the significantly increased binding of heparin\u2010coated PE particles to WT vWF (Figure S2F,G )."
+  }
+]

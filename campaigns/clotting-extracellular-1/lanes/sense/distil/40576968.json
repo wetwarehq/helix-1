@@ -1,0 +1,32 @@
+[
+  {
+    "receptor_gene": "F12",
+    "partner_kind": "chemical",
+    "partner": "Zn 2+",
+    "sentence": "A separate crystal structure of the isolated FXII FnII domain at 1.2 \u00c5 resolution revealed two bound Zn 2+ ions."
+  },
+  {
+    "receptor_gene": "F12",
+    "partner_kind": "chemical",
+    "partner": "Hep20",
+    "sentence": "A mixture of FXII in the presence of increasing molar ratios of Hep20 resulted in the appearance of second peak at a V e of 1.94 ml which became a single peak at a 1:10 ratio excess of Hep20."
+  },
+  {
+    "receptor_gene": "F12",
+    "partner_kind": "chemical",
+    "partner": "polyP55",
+    "sentence": "In contrast, polyP55 and polyP69 resulted in the appearance of a second peak with a V e of 1.92 ml similar to the gel-filtration standard ferritin (1.92 ml) with a molecular weight of 440 kDa."
+  },
+  {
+    "receptor_gene": "F12",
+    "partner_kind": "chemical",
+    "partner": "polyP69",
+    "sentence": "In contrast, polyP55 and polyP69 resulted in the appearance of a second peak with a V e of 1.92 ml similar to the gel-filtration standard ferritin (1.92 ml) with a molecular weight of 440 kDa."
+  },
+  {
+    "receptor_gene": "F12",
+    "partner_kind": "protein",
+    "partner": "F12",
+    "sentence": "Two FXII HC5 monomers interlock, burying a large surface area of 2067 \u00c5 2 , such that two kringle domains point outwards separated by a distance of 20 \u00c5."
+  }
+]

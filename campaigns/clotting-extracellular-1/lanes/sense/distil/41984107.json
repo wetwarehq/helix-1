@@ -1,0 +1,38 @@
+[
+  {
+    "receptor_gene": "F11",
+    "partner_kind": "protein",
+    "partner": "IL1B",
+    "sentence": "Pull-down experiments further demonstrated that IL-1\u03b2 directly bound to kallikrein, FXa, FXIa, and thrombin (Fig. 2 e)."
+  },
+  {
+    "receptor_gene": "KLKB1",
+    "partner_kind": "protein",
+    "partner": "IL1B",
+    "sentence": "Pull-down experiments further demonstrated that IL-1\u03b2 directly bound to kallikrein, FXa, FXIa, and thrombin (Fig. 2 e)."
+  },
+  {
+    "receptor_gene": "F10",
+    "partner_kind": "protein",
+    "partner": "IL1B",
+    "sentence": "Pull-down experiments further demonstrated that IL-1\u03b2 directly bound to kallikrein, FXa, FXIa, and thrombin (Fig. 2 e)."
+  },
+  {
+    "receptor_gene": "F2",
+    "partner_kind": "protein",
+    "partner": "IL1B",
+    "sentence": "Pull-down experiments further demonstrated that IL-1\u03b2 directly bound to kallikrein, FXa, FXIa, and thrombin (Fig. 2 e)."
+  },
+  {
+    "receptor_gene": "F11",
+    "partner_kind": "protein",
+    "partner": "IL1B",
+    "sentence": "Mechanistically, IL-1\u03b2 enhances FXIa enzymatic activity through specific binding to its exosite domain."
+  },
+  {
+    "receptor_gene": "F11",
+    "partner_kind": "protein",
+    "partner": "IL1B",
+    "sentence": "As shown in Fig. 3 h, IL-1\u03b2 can directly bind to FXIa, and QK10 can attenuate the interaction between them in a concentration-dependent manner."
+  }
+]

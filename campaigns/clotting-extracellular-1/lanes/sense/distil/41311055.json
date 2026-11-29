@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "PROZ",
+    "partner_kind": "chemical",
+    "partner": "heme",
+    "sentence": "SPR analysis revealed a high heme\u2010binding affinity for PZ ( K D1 of 123 nM) ( Figure 1 A )."
+  },
+  {
+    "receptor_gene": "F2",
+    "partner_kind": "chemical",
+    "partner": "heme",
+    "sentence": "Though the effect occurs only at the highest concentrations and seems thus relatively unspectacular and negligible in comparison to the effect of heme on other coagulation proteins, SPR analysis revealed for the first time direct heme binding to thrombin."
+  }
+]

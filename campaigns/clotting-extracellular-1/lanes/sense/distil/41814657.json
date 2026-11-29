@@ -1,0 +1,38 @@
+[
+  {
+    "receptor_gene": "F7",
+    "partner_kind": "chemical",
+    "partner": "phosphatidylserine",
+    "sentence": "PS exposure is a key event in rendering the platelet surface procoagulant, as it provides binding sites for coagulation factors such as VII, IX, X, and prothrombin ( 22 )."
+  },
+  {
+    "receptor_gene": "F9",
+    "partner_kind": "chemical",
+    "partner": "phosphatidylserine",
+    "sentence": "PS exposure is a key event in rendering the platelet surface procoagulant, as it provides binding sites for coagulation factors such as VII, IX, X, and prothrombin ( 22 )."
+  },
+  {
+    "receptor_gene": "F10",
+    "partner_kind": "chemical",
+    "partner": "phosphatidylserine",
+    "sentence": "PS exposure is a key event in rendering the platelet surface procoagulant, as it provides binding sites for coagulation factors such as VII, IX, X, and prothrombin ( 22 )."
+  },
+  {
+    "receptor_gene": "F2",
+    "partner_kind": "chemical",
+    "partner": "phosphatidylserine",
+    "sentence": "PS exposure is a key event in rendering the platelet surface procoagulant, as it provides binding sites for coagulation factors such as VII, IX, X, and prothrombin ( 22 )."
+  },
+  {
+    "receptor_gene": "F10",
+    "partner_kind": "chemical",
+    "partner": "phosphatidylserine",
+    "sentence": "For instance, a cluster of six to eight PS molecules has been shown to serve as a functional binding site for factor X ( 23 )."
+  },
+  {
+    "receptor_gene": "F7",
+    "partner_kind": "protein",
+    "partner": "F3",
+    "sentence": "During blood clotting, for example, activated platelet membranes expose phosphatidylserine-rich surfaces that support the assembly of coagulation enzyme-cofactor complexes ( 1 , 2 ), whereas subendothelial cells expose tissue factor that forms a catalytic complex with factor VIIa to initiate coagulation ( 3 )."
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "F13A1",
+    "partner_kind": "protein",
+    "partner": "F13B",
+    "sentence": "These structures reveal a compact FXIIIA2 dimer surrounded by an FXIIIB2 dimer organized around the catalytic core."
+  },
+  {
+    "receptor_gene": "F13A1",
+    "partner_kind": "protein",
+    "partner": "F13A1",
+    "sentence": "Indeed, inspection of the X-ray structure of FXIIIA2 (PDB ID: 1F13) reveals that the AP lies on the catalytic core domain of the opposite subunit, establishing specific interdomain hydrogen-bond interactions, thereby preventing access to the catalytic site."
+  },
+  {
+    "receptor_gene": "F13A1",
+    "partner_kind": "chemical",
+    "partner": "Ca2+",
+    "sentence": "This process facilitates Ca2+ binding, which in turn causes large conformational changes in FXIIIA subunit structure and also results in the dissociation of B subunits."
+  }
+]

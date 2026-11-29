@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "TFPI2",
+    "partner_kind": "protein",
+    "partner": "HPSE",
+    "sentence": "In the absence of added HS, TF/heparanase, TFPI/heparanase, and TFPI-2/heparanase complexes were detected."
+  },
+  {
+    "receptor_gene": "TFPI",
+    "partner_kind": "protein",
+    "partner": "HPSE",
+    "sentence": "In the absence of added HS, TF/heparanase, TFPI/heparanase, and TFPI-2/heparanase complexes were detected."
+  },
+  {
+    "receptor_gene": "F3",
+    "partner_kind": "protein",
+    "partner": "HPSE",
+    "sentence": "In the absence of added HS, TF/heparanase, TFPI/heparanase, and TFPI-2/heparanase complexes were detected."
+  }
+]

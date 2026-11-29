@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "F2",
+    "partner_kind": "protein",
+    "partner": "FGA",
+    "sentence": "Our study reveals the key importance of N-terminal regions in the fibrin A\u03b1- and B\u03b2-chains regarding binding and retaining proteolytically active thrombin to allow lateral extension of fibrin fibers."
+  },
+  {
+    "receptor_gene": "F2",
+    "partner_kind": "protein",
+    "partner": "FGB",
+    "sentence": "Our study reveals the key importance of N-terminal regions in the fibrin A\u03b1- and B\u03b2-chains regarding binding and retaining proteolytically active thrombin to allow lateral extension of fibrin fibers."
+  },
+  {
+    "receptor_gene": "F2",
+    "partner_kind": "protein",
+    "partner": "SERPINC1",
+    "sentence": "These results jointly indicate that interference in the binding of thrombin to antithrombin-III enhances its cleavage capacity."
+  }
+]
