@@ -1,0 +1,44 @@
+{
+  "page": "pmid:37402746",
+  "root": "752ea4cb2d4402c1e21e1994852e0038f929074f27d5948a482ea9c1c0202dca",
+  "receipt": {
+    "success": true,
+    "transaction": "752ea4cb2d4402c1e21e1994852e0038f929074f27d5948a482ea9c1c0202dca",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7e34137443f98ca78617a27c59cf81105359989ec5191af4595e754bd5e35657",
+            "id": "pmid:37402746",
+            "root": "752ea4cb2d4402c1e21e1994852e0038f929074f27d5948a482ea9c1c0202dca",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:39:47.997Z"
+          },
+          "sig": "VV8zdfamgAaBC700lW3AcHISV-iKTqtgX6s2xyWEuSe5M7dmQYCbGQiDlfX9y0lR0Uyenf_6-j6lHf3WU3bhBw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "TRP (transient receptor potential) ion channel family: structures, biological functions and therapeutic interventions for diseases."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37402746%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:c885032838ec14575b08e21ec02df4c308144dcf8791aa31bfd35124cafd55c2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37402746"
+    }
+  ]
+}
