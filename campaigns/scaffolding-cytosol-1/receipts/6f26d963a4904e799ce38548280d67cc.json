@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38432639",
+  "root": "e63b87d4bd1537f70c9c97932546cc13469765c9bdb5cb978141d73a71f8956b",
+  "receipt": {
+    "success": true,
+    "transaction": "e63b87d4bd1537f70c9c97932546cc13469765c9bdb5cb978141d73a71f8956b",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "3c054f4c60017af56990ba4cf4b889b9701a4fa389bb0159b1d9bc935a725ba1",
+            "id": "pmid:38432639",
+            "root": "e63b87d4bd1537f70c9c97932546cc13469765c9bdb5cb978141d73a71f8956b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:09:52.033Z"
+          },
+          "sig": "QEF1vDtZWllHlQ7QwfOZeVv-mZush70DN59NLfbKMpXCVZDThe5t2fdXlqxv4SGrluv1dlr2bQ6gVseNQSCjDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The binding selectivity of the C-terminal SH3 domain of Grb2, but not its folding pathway, is dictated by its contiguous SH2 domain."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38432639%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:dcfda088ce3f09c0c10152cf3f03d86efc18bc4f549a92b4f6ac362b28179ed6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38432639"
+    }
+  ]
+}

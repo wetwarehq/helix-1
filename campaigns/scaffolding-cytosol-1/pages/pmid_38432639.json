@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The binding selectivity of the C-terminal SH3 domain of Grb2, but not its folding pathway, is dictated by its contiguous SH2 domain."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38432639%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:dcfda088ce3f09c0c10152cf3f03d86efc18bc4f549a92b4f6ac362b28179ed6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38432639"
+    }
+  ],
+  "root": "e63b87d4bd1537f70c9c97932546cc13469765c9bdb5cb978141d73a71f8956b"
+}
