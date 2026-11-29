@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:P03952",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Plasma kallikrein"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P03952.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:685b03f74acc1e1567be7ebe9189801b9dbe48da0957ce7b2070050911d26aac"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P03952"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "638"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P03952.json",
+          "field": "/sequence/length",
+          "digest": "sha256:f4dd301311d96b70a2ee62a6bccfe21bb0d94a89ca2805333cf352c1a2381c13"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P03952"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:P01584"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41984107%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:dfff6ecd2aa24f2cb3bd6142f51f6112c2ce0395ee3c418eddc713c7f0b84be9"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P03952",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "kpaghFMhFiOsXhK5xbuPoV60B12iHoLMW_fkNjNf00e3r69t6SSckDL8FssvaH3zXotvUbJ-WYqamLOLF6JCDg"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:41984107"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41984107%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:dfff6ecd2aa24f2cb3bd6142f51f6112c2ce0395ee3c418eddc713c7f0b84be9"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P03952",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "aq7kEr-2TeDTSgrlKJRPjd9lrJDPxdmbj99gxHW3Nkx1YvYCRnglkBiONnCSNAYISAU7icBubFRtwXidF0o1CQ"
+          }
+        ]
+      }
+    ],
+    "key": "951bbc06634e41e18b722f6798ea463f",
+    "nonce": "c80d63ce20ec945de45a8556d2c6ce2b24dc15810425bf247110f701e6eab907",
+    "expires": "2026-11-29T07:23:50.379Z"
+  },
+  "status": 200,
+  "root": "64cb5efb7b3b8c5892691616664495f98472b9832a5974c2ac7b68b365433e6b",
+  "receipt": {
+    "success": true,
+    "transaction": "64cb5efb7b3b8c5892691616664495f98472b9832a5974c2ac7b68b365433e6b",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "fa41336a99b594a4201a5319976c3bb6d7710bd92cc3fcf2343302375962d05f",
+            "id": "uniprot:P03952",
+            "root": "64cb5efb7b3b8c5892691616664495f98472b9832a5974c2ac7b68b365433e6b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T07:18:51.662Z"
+          },
+          "sig": "lTk6n-6XSC66_7jUJlHvmTFmCX2dTUTjwHVQKBSVyhdFBLxB_C1GIqaeu4gxgiDit7XdvAKgYqrz4N8qFOiZBg"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:P03952`\nname: `Plasma kallikrein`\nroot: `64cb5efb7b3b8c5892691616664495f98472b9832a5974c2ac7b68b365433e6b`\n\n## Facts\n- `uniprot:P03952` is named `Plasma kallikrein`\n- `uniprot:P03952` has length `638`\n- `uniprot:P03952` binds [`uniprot:P01584`](/wiki/uniprot:P01584)\n- `uniprot:P03952` cites [`pmid:41984107`](/wiki/pmid:41984107)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 64cb5efb7b3b8c5892691616664495f98472b9832a5974c2ac7b68b365433e6b\nlicence: MIT\n"
+}
