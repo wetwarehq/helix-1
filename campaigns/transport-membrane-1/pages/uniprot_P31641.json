@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Sodium- and chloride-dependent taurine transporter"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P31641.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:b01f391a1296bc4befa0b13091aa20dfca15c025ead2098e26983fee8789ee0e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P31641"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "620"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P31641.json",
+        "field": "/sequence/length",
+        "digest": "sha256:524148f24802f8c68974c2e1ecc8b8f47d0d60b7a0d1948951c050a25b5a8e59"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P31641"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:15891"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41857056%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:9589a0d9e71e650a71d1f155679f97aa59964f6e10347d752cc533b05555a61b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P31641",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "pBi3NL4c1FCQxPtaBQq6rs4TZ8yQhGMpatlNK9JKdUFXlNBOhLILogIhpg15qt7kXncATy_9ViDeyo1FOxcTDg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41857056"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41857056%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:9589a0d9e71e650a71d1f155679f97aa59964f6e10347d752cc533b05555a61b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P31641",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "DaPlx_KXrnQbrD-nM414sSo8Now5-PsTTA1trDVolpIJ_2ssjtrRnOc4gsA38v2FMKHcVOGBDP63nK0OaAP7CA"
+        }
+      ]
+    }
+  ],
+  "root": "30161960172ce383221613c5753a9bae63e544f930b5210aa3756db76fa0e6d1"
+}
