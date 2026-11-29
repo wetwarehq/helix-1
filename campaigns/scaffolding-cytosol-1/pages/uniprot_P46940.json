@@ -1,0 +1,129 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Ras GTPase-activating-like protein IQGAP1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P46940.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:503c1e04c675277f547146a30850e58db744edd9b5f7c904ff1bf17da0fd02e4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P46940"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1657"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P46940.json",
+        "field": "/sequence/length",
+        "digest": "sha256:14c54242e8185b507bc9ae74bc044aac05caaa101c0693c13a2310ebb591c582"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P46940"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q13009"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39377417%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:1759018e0a6f4dc2e91a9d8686b7ac1788b86d2239e984d5f0aa8cd862e0f573"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P46940",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "YpUWICuFCKq5XnJJVXQXviRAvGqjQ7DrxBNQ43iDg6eLTPeL6iJPZ7ppME-IOi1VBlM7llGDS8v0z5ZW-u1KBw"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P63000"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39377417%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:1759018e0a6f4dc2e91a9d8686b7ac1788b86d2239e984d5f0aa8cd862e0f573"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P46940",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "9DWrdFXCWIk8FK9JBKDW2U50PJtAum2h9s3Ov6e0Yii6NvdrYbqDiFKpg7gL5Rkf4Ag3IkUxJN726J05euVNDA"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:O95782"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39377417%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:1759018e0a6f4dc2e91a9d8686b7ac1788b86d2239e984d5f0aa8cd862e0f573"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P46940",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "WfgzmgC_70NG7xvHa7suigDT3bKApFpWnFcRe5Hy9ObeTE7tPIu0JyB8ZbhpJDCGS56Obsy9RbiEUktAY0aICg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:39377417"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39377417%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:1759018e0a6f4dc2e91a9d8686b7ac1788b86d2239e984d5f0aa8cd862e0f573"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P46940",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "sEyUOJVNVMbUCqfc7wR76wqXzkXIz7jy8x-UQ1qx0P0JuLY5SSH20QTKQV6cVQ4x2PVZrNvzGnOA2TSntdI6BQ"
+        }
+      ]
+    }
+  ],
+  "root": "084c8239281d2d0edbd5cf26c946f5ccbbd78ea398941772bc9992d412637dcd"
+}
