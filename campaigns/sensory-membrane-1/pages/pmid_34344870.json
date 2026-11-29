@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Pattern recognition receptors in health and diseases."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34344870%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:4f9bb96678cc7cd9b6a33c5f0304f3fc84bcf10b293395c272101ff12a414e54"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:34344870"
+    }
+  ],
+  "root": "914c495506a6a8507e16ceef749e8785e832f5c67f5df608f6390feb5518be25"
+}

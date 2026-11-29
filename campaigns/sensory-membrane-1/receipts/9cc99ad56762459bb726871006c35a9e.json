@@ -1,0 +1,44 @@
+{
+  "page": "pmid:34344870",
+  "root": "914c495506a6a8507e16ceef749e8785e832f5c67f5df608f6390feb5518be25",
+  "receipt": {
+    "success": true,
+    "transaction": "914c495506a6a8507e16ceef749e8785e832f5c67f5df608f6390feb5518be25",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d48d7f4def2334e9a475b739e50c9171455bed5bee3f0f7dd69b39ea256e5d8d",
+            "id": "pmid:34344870",
+            "root": "914c495506a6a8507e16ceef749e8785e832f5c67f5df608f6390feb5518be25",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T02:34:02.116Z"
+          },
+          "sig": "EjknBPNW-HovtuH-Wyr8DvR2QGvI1gP5FLoSlJhWtYxzdfPZf7u9aXMEFara1kX9sD0hUbuHWm4SdtqiD-XcAQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Pattern recognition receptors in health and diseases."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34344870%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:4f9bb96678cc7cd9b6a33c5f0304f3fc84bcf10b293395c272101ff12a414e54"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:34344870"
+    }
+  ]
+}
