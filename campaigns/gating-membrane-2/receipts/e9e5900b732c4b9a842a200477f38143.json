@@ -1,0 +1,44 @@
+{
+  "page": "pmid:33346788",
+  "root": "101844244cd5a365a0efc60edf95da22850e98f0c31f1badeed72b7a4f8b204f",
+  "receipt": {
+    "success": true,
+    "transaction": "101844244cd5a365a0efc60edf95da22850e98f0c31f1badeed72b7a4f8b204f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "4d6aee6d6e9719d626922ef73f8b65e2e6dbc579a5af2ce81559987c96f1cdd9",
+            "id": "pmid:33346788",
+            "root": "101844244cd5a365a0efc60edf95da22850e98f0c31f1badeed72b7a4f8b204f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T09:03:09.035Z"
+          },
+          "sig": "jpt1oD_DTHoKrPDcvRJxmHHQjZjL17xlIWw3WSgK8TQIYgyGZhhdKbdN20Je1z-cpgW9VyqxTuF937JNaDiFAQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Molecular underpinning of intracellular pH regulation on TMEM16F."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33346788%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:55249a1d8d448c96d9840bf69fff3f40a0e2975094adc6db43f3b07de37b5785"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:33346788"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Molecular underpinning of intracellular pH regulation on TMEM16F."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33346788%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:55249a1d8d448c96d9840bf69fff3f40a0e2975094adc6db43f3b07de37b5785"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:33346788"
+    }
+  ],
+  "root": "101844244cd5a365a0efc60edf95da22850e98f0c31f1badeed72b7a4f8b204f"
+}
