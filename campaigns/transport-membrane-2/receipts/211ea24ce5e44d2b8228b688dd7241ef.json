@@ -1,0 +1,44 @@
+{
+  "page": "pmid:35950458",
+  "root": "6d2d8797bf011609e967f022c3b77e32928e72bf863e6358e008455b7a521d52",
+  "receipt": {
+    "success": true,
+    "transaction": "6d2d8797bf011609e967f022c3b77e32928e72bf863e6358e008455b7a521d52",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "aaf1e29d384b6b5c84f39c836d2cf54fa0236c891ff9e288dc83a2e61a3cfedd",
+            "id": "pmid:35950458",
+            "root": "6d2d8797bf011609e967f022c3b77e32928e72bf863e6358e008455b7a521d52",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T08:46:04.660Z"
+          },
+          "sig": "NLuHeO1XdEQxyxtqN7dS7oyWcRXYwuJELOhDZvh7ZDTaAVSPJOudkK6o2mM1VJRXFaRHoT6S223EIbykZ7RfAg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural Insights into Porphyrin Recognition by the Human ATP-Binding Cassette Transporter ABCB6."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35950458%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:d332a3838dcd5e3537c3adf76de5178de94903129f4fb03e05543b22d8c23f83"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35950458"
+    }
+  ]
+}

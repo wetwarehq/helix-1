@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural Insights into Porphyrin Recognition by the Human ATP-Binding Cassette Transporter ABCB6."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35950458%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:d332a3838dcd5e3537c3adf76de5178de94903129f4fb03e05543b22d8c23f83"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35950458"
+    }
+  ],
+  "root": "6d2d8797bf011609e967f022c3b77e32928e72bf863e6358e008455b7a521d52"
+}
