@@ -24,7 +24,13 @@ ROOT = HERE.parent
 EPMC = "https://www.ebi.ac.uk/europepmc/webservices/rest"
 H = {"Accept": "application/json", "User-Agent": "helix-0-fleet/1"}
 PUSH = os.environ.get("HELIX_PUSH_URL", "origin")
-RECENT = 'OPEN_ACCESS:Y AND PUB_YEAR:[2023 TO 2026] AND SRC:MED AND HAS_FT:Y'
+WINDOWS = [(2023, 2026), (2019, 2022), (2015, 2018), (2010, 2014), (2004, 2009)]
+
+
+def recent(round_):
+    """Each round over the frontiers reads an older window, so the papers are new."""
+    a, b = WINDOWS[(round_ - 1) % len(WINDOWS)]
+    return f"OPEN_ACCESS:Y AND PUB_YEAR:[{a} TO {b}] AND SRC:MED AND HAS_FT:Y"
 
 # frontier: function, compartment, the UniProt subcellular-location term a subject must
 # carry, an optional UniProt keyword, how the distil prompt names the subject, and the
@@ -99,9 +105,9 @@ def spent(key):
     return None
 
 
-def exemplar(query):
+def exemplar(query, round_=1):
     """The most cited open paper the query returns, as the frontier's anchor."""
-    q = urllib.parse.quote(f"({query}) AND {RECENT}")
+    q = urllib.parse.quote(f"({query}) AND {recent(round_)}")
     d = get(f"{EPMC}/search?query={q}&format=json&pageSize=100&resultType=core&sort=CITED%20desc")
     for r in (d or {}).get("resultList", {}).get("result", []):
         types = (r.get("pubTypeList") or {}).get("pubType") or []
@@ -163,6 +169,7 @@ def main():
     ap.add_argument("--hours", type=float, default=10.0)
     ap.add_argument("--papers", type=int, default=70)
     ap.add_argument("--cycles", type=int, default=200)
+    ap.add_argument("--start", type=int, default=0, help="first cycle index, to resume a run")
     a = ap.parse_args()
 
     key = os.environ["OPENROUTER_API_KEY"]
@@ -171,7 +178,7 @@ def main():
     commits = 0
     log = ROOT.parent / "fleet.log"
 
-    for cycle in range(a.cycles):
+    for cycle in range(a.start, a.start + a.cycles):
         if commits >= a.commits or time.time() > deadline:
             break
         used = spent(key)
@@ -179,10 +186,11 @@ def main():
             print(f"stop: spent ${used:.2f}", flush=True)
             break
         topic = TOPICS[cycle % len(TOPICS)]
-        slug = f"{topic[0]}-{topic[1]}-{cycle // len(TOPICS) + 1}"
+        round_ = cycle // len(TOPICS) + 1
+        slug = f"{topic[0]}-{topic[1]}-{round_}"
         d = ROOT / "campaigns" / slug
         if not (d / "campaign.json").exists():
-            pmid = exemplar(topic[5])
+            pmid = exemplar(topic[5], round_)
             if not pmid:
                 print(f"skip {slug}: no exemplar", flush=True)
                 continue
@@ -196,7 +204,7 @@ def main():
             f.flush()
             subprocess.run(
                 ["python3", str(HERE / "campaign.py"), str(d / "campaign.json"),
-                 "--papers", str(a.papers), "--budget", str(min(left, 12.0)), "--post", "--query", f"({topic[5]}) AND {RECENT}"],
+                 "--papers", str(a.papers), "--budget", str(min(left, 12.0)), "--post", "--query", f"({topic[5]}) AND {recent(round_)}"],
                 stdout=f, stderr=subprocess.STDOUT, timeout=4 * 3600, check=False,
             )
         made = commit_turn(slug, before, a.commits - commits)
