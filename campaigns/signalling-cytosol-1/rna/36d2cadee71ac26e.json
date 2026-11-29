@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:Q96RR4",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Calcium/calmodulin-dependent protein kinase kinase 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q96RR4.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:c947307bb9b1f58b40e50d90f9398a4065f2f25ec3c837321f42ad98c39ef6db"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q96RR4"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "588"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q96RR4.json",
+          "field": "/sequence/length",
+          "digest": "sha256:a917ca757ac59f9d568616140c2f72362fc2722ab277e7b5019008f280f17beb"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q96RR4"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:Q13131"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42393339%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:c6e02bb72379688af8b0db2887af9def410f5943ccdd0585cec673c1f486ae71"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q96RR4",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "pJ5WuvY2j1pzFm2uwe5lHlHRnbpmaBsdMQWBIlNhW7Csd5bWUxgq9iwPfLLdg0Lp5X8GPT36krv6FQgLKvNoDg"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:42393339"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42393339%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:c6e02bb72379688af8b0db2887af9def410f5943ccdd0585cec673c1f486ae71"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q96RR4",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "nH302dcy1E5wtbP1gS4GBkz6kcDs3EoORsuQiBGOVp1kYbWuTFDmkxFvZWR3bGK8kTBZ9UznNn_xHjlhKjj8Bw"
+          }
+        ]
+      }
+    ],
+    "key": "7109741c3864404ca7d46957bb9e6b17",
+    "nonce": "25ca544d6dda64e1efaaaebd92332e919baacc411a8d6641cfaf710a75c4bc61",
+    "expires": "2026-11-29T04:33:01.924Z"
+  },
+  "status": 200,
+  "root": "8e6571fad89cfc38c8c1a49c4451244e33ae87a930e5e3687871d0130f480417",
+  "receipt": {
+    "success": true,
+    "transaction": "8e6571fad89cfc38c8c1a49c4451244e33ae87a930e5e3687871d0130f480417",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ec8c0840a4055406f31b31bb91950171db1d9c4c95f48cd806d2f0fe8078cd98",
+            "id": "uniprot:Q96RR4",
+            "root": "8e6571fad89cfc38c8c1a49c4451244e33ae87a930e5e3687871d0130f480417",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T04:28:02.916Z"
+          },
+          "sig": "U6fS5bah7qUb3v7VKo9W59SZ-8Wa-mpwWWw8k3ne_0p47Tz1Pqz7jiePk5--ZcV6gDNicKPpCX0CcPejOrPXBA"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:Q96RR4`\nname: `Calcium/calmodulin-dependent protein kinase kinase 2`\nroot: `8e6571fad89cfc38c8c1a49c4451244e33ae87a930e5e3687871d0130f480417`\n\n## Facts\n- `uniprot:Q96RR4` is named `Calcium/calmodulin-dependent protein kinase kinase 2`\n- `uniprot:Q96RR4` has length `588`\n- `uniprot:Q96RR4` binds [`uniprot:Q13131`](/wiki/uniprot:Q13131)\n- `uniprot:Q96RR4` cites [`pmid:42393339`](/wiki/pmid:42393339)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 8e6571fad89cfc38c8c1a49c4451244e33ae87a930e5e3687871d0130f480417\nlicence: MIT\n"
+}

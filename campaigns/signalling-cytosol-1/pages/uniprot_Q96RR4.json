@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Calcium/calmodulin-dependent protein kinase kinase 2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q96RR4.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:c947307bb9b1f58b40e50d90f9398a4065f2f25ec3c837321f42ad98c39ef6db"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96RR4"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "588"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q96RR4.json",
+        "field": "/sequence/length",
+        "digest": "sha256:a917ca757ac59f9d568616140c2f72362fc2722ab277e7b5019008f280f17beb"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96RR4"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q13131"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42393339%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:c6e02bb72379688af8b0db2887af9def410f5943ccdd0585cec673c1f486ae71"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96RR4",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "pJ5WuvY2j1pzFm2uwe5lHlHRnbpmaBsdMQWBIlNhW7Csd5bWUxgq9iwPfLLdg0Lp5X8GPT36krv6FQgLKvNoDg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:42393339"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42393339%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:c6e02bb72379688af8b0db2887af9def410f5943ccdd0585cec673c1f486ae71"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q96RR4",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "nH302dcy1E5wtbP1gS4GBkz6kcDs3EoORsuQiBGOVp1kYbWuTFDmkxFvZWR3bGK8kTBZ9UznNn_xHjlhKjj8Bw"
+        }
+      ]
+    }
+  ],
+  "root": "8e6571fad89cfc38c8c1a49c4451244e33ae87a930e5e3687871d0130f480417"
+}
