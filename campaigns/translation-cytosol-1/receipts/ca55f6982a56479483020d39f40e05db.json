@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41820326",
+  "root": "63fb233e4b250838a8a0bcc53ef2dc2605cf8175d382ff68c284d2fe81967c98",
+  "receipt": {
+    "success": true,
+    "transaction": "63fb233e4b250838a8a0bcc53ef2dc2605cf8175d382ff68c284d2fe81967c98",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5850bfad93288b1adeead6cef551105e518b9f388f9ce270277a06ae1fd67a50",
+            "id": "pmid:41820326",
+            "root": "63fb233e4b250838a8a0bcc53ef2dc2605cf8175d382ff68c284d2fe81967c98",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T06:07:19.938Z"
+          },
+          "sig": "enSU1v8-FLNbNwvdT2NzyNOO8xcIH6ZXASIewkstGxPiLhCvcLZmvVybkFGLqxDPbx0yHsixs5avjCJ-ZTu5DQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "NAA40 and NAC cooperate in co-translational histone acetylation in humans."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41820326%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:f70f282cfd8b99baff39eb7168e7e3ac82bd3b606762d68f167a7c38fbd7500a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41820326"
+    }
+  ]
+}
