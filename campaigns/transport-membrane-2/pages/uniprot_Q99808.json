@@ -1,0 +1,106 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Equilibrative nucleoside transporter 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q99808.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:a47b0eeaab8d484866d39fa1e73bf654f62f6ff34fd5a334c03e3f49b2b77ad9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99808"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "456"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q99808.json",
+        "field": "/sequence/length",
+        "digest": "sha256:b3a8e0e1f9ab1bfe3a36f231f676f78bb30a519d2b21e6c530c0eee8ebb4a5d0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99808"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:92842"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35677775%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:db7f763cc547d1121bd9d4b6d49f27f0895375ed2eddc3a02955e72c8d7f3bc9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99808",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "3eV40hp7ATnYQXlFfJMEtUemchc_eIdl8o3O_si29r82PWLhTgsSDZSgduZY6CEyoOuDmP48qMiuZWbDK4EmAg"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:16335"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35677775%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:db7f763cc547d1121bd9d4b6d49f27f0895375ed2eddc3a02955e72c8d7f3bc9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99808",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "-oavCLExnNkTKsc19lKskKEw82eJfmvd8oMGWhIaKiFKgbs2CqGB6kumcgiEY_dvel99bwJ4286xsM0-paIaCg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:35677775"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35677775%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:db7f763cc547d1121bd9d4b6d49f27f0895375ed2eddc3a02955e72c8d7f3bc9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q99808",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "4qn0bmJxDdXkmG8YvIEpsaEeq-LlGxdpit_2Nq0ib5pc7qkfC4ymWaiUJ4tCDx3Pd3JiP9GSSMZZ3rcKjFqaCw"
+        }
+      ]
+    }
+  ],
+  "root": "7f71593db05ba9570607713c966f6b2c2674f81936dcdf73604301784be5896e"
+}
