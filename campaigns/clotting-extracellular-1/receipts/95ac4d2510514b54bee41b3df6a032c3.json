@@ -1,0 +1,44 @@
+{
+  "page": "pmid:42794639",
+  "root": "3d1464b709fc36a20afcc7fcf8c8dbb78093a061fc17b73dfb3b4ec1568f62ef",
+  "receipt": {
+    "success": true,
+    "transaction": "3d1464b709fc36a20afcc7fcf8c8dbb78093a061fc17b73dfb3b4ec1568f62ef",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "659193249d8f76fc9f20e5ee32c9b983fafcef2bd378fa6e03d41d0ac02737de",
+            "id": "pmid:42794639",
+            "root": "3d1464b709fc36a20afcc7fcf8c8dbb78093a061fc17b73dfb3b4ec1568f62ef",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T07:20:33.215Z"
+          },
+          "sig": "XUfZ1ZHaeaJu3F8JN-LE_ouv0Odf78-uI7htuTrgkn94KODrkMU-4ALDh2eFwjadJZIP7XbcbYkN7H7ndCf5Dw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Dysregulation of the Heparanase/TFPI-2/Heparan Sulfate Axis in Recurrent Pregnancy Loss."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42794639%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:c07e2f6eaaa0244bc3d8f1098d6bbf00984f413014e7d4bf1bc9f178d417a2de"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42794639"
+    }
+  ]
+}
