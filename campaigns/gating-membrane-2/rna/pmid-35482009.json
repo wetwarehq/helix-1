@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:35482009",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Biological noise is a key determinant of the reproducibility and adaptability of cardiac pacemaking and EC coupling."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35482009%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:55bb81c8e4b399a8e6661e91a09d08e7f8c2e0d7849ca3d5a38a3da00da9e935"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:35482009"
+      }
+    ],
+    "key": "a6100c1039e84f679d513c592d34bb2c",
+    "nonce": "150873a168a62a434b0b2ff4b498ee70741ea437315a82d71fa081eabf93b9c1",
+    "expires": "2026-11-29T09:08:23.064Z"
+  },
+  "status": 200,
+  "root": "0216e2ac4753a4c6fa9db7c77c92d8ebc1333fec6095efad660ebb9547e549d4",
+  "receipt": {
+    "success": true,
+    "transaction": "0216e2ac4753a4c6fa9db7c77c92d8ebc1333fec6095efad660ebb9547e549d4",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a7f343b9828bbe17a2b3c298e317f2457475f34d6f87649d3602eb965d820749",
+            "id": "pmid:35482009",
+            "root": "0216e2ac4753a4c6fa9db7c77c92d8ebc1333fec6095efad660ebb9547e549d4",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T09:03:30.140Z"
+          },
+          "sig": "noEwTDxbS_mN5f7_F5jL0EGomkmJobBEn9X-KZxqY9tjkSG0_rPX6CrQd5I5tgVOK8Mpt4zF_fSRYRFwmTjPDw"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:35482009`\nname: `Biological noise is a key determinant of the reproducibility and adaptability of cardiac pacemaking and EC coupling.`\nroot: `0216e2ac4753a4c6fa9db7c77c92d8ebc1333fec6095efad660ebb9547e549d4`\n\n## Facts\n- `pmid:35482009` is named `Biological noise is a key determinant of the reproducibility and adaptability of cardiac pacemaking and EC coupling.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 0216e2ac4753a4c6fa9db7c77c92d8ebc1333fec6095efad660ebb9547e549d4\nlicence: MIT\n"
+}

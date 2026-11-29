@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Biological noise is a key determinant of the reproducibility and adaptability of cardiac pacemaking and EC coupling."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35482009%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:55bb81c8e4b399a8e6661e91a09d08e7f8c2e0d7849ca3d5a38a3da00da9e935"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35482009"
+    }
+  ],
+  "root": "0216e2ac4753a4c6fa9db7c77c92d8ebc1333fec6095efad660ebb9547e549d4"
+}
