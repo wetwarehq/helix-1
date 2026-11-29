@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Addressing the Binding Mechanism of the Meprin and TRAF-C Homology Domain of the Speckle-Type POZ Protein Using Protein Engineering."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38139193%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:bbcdab1811c19f1d90929afca553b888c608930772ee1a5f4b865e34b096b75f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38139193"
+    }
+  ],
+  "root": "af95a81423c8c262b3d4df1755a96b6845c07686735b9a28c1d6544aef09fff5"
+}
