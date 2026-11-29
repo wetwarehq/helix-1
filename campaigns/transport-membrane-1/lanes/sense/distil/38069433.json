@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "SLC6A4",
+    "partner_kind": "chemical",
+    "partner": "fluoxetine",
+    "sentence": "As shown in Figure 6 A, all tested antidepressants effectively inhibited APP + transport by hSERT with K i values of 0.24 \u00b1 0.05 \u03bcM for fluoxetine, 0.13 \u00b1 0.02 \u03bcM for paroxetine, 0.26 \u00b1 0.05 \u03bcM for citalopram, and 0.15 \u00b1 0.05 \u03bcM for imipramine, respectively ( Figure 6 A, insert), although their inhibition potencies were much smaller than those in the inhibition of 5-HT transport."
+  },
+  {
+    "receptor_gene": "SLC6A4",
+    "partner_kind": "chemical",
+    "partner": "paroxetine",
+    "sentence": "As shown in Figure 6 A, all tested antidepressants effectively inhibited APP + transport by hSERT with K i values of 0.24 \u00b1 0.05 \u03bcM for fluoxetine, 0.13 \u00b1 0.02 \u03bcM for paroxetine, 0.26 \u00b1 0.05 \u03bcM for citalopram, and 0.15 \u00b1 0.05 \u03bcM for imipramine, respectively ( Figure 6 A, insert), although their inhibition potencies were much smaller than those in the inhibition of 5-HT transport."
+  },
+  {
+    "receptor_gene": "SLC6A4",
+    "partner_kind": "chemical",
+    "partner": "citalopram",
+    "sentence": "As shown in Figure 6 A, all tested antidepressants effectively inhibited APP + transport by hSERT with K i values of 0.24 \u00b1 0.05 \u03bcM for fluoxetine, 0.13 \u00b1 0.02 \u03bcM for paroxetine, 0.26 \u00b1 0.05 \u03bcM for citalopram, and 0.15 \u00b1 0.05 \u03bcM for imipramine, respectively ( Figure 6 A, insert), although their inhibition potencies were much smaller than those in the inhibition of 5-HT transport."
+  },
+  {
+    "receptor_gene": "SLC6A4",
+    "partner_kind": "chemical",
+    "partner": "imipramine",
+    "sentence": "As shown in Figure 6 A, all tested antidepressants effectively inhibited APP + transport by hSERT with K i values of 0.24 \u00b1 0.05 \u03bcM for fluoxetine, 0.13 \u00b1 0.02 \u03bcM for paroxetine, 0.26 \u00b1 0.05 \u03bcM for citalopram, and 0.15 \u00b1 0.05 \u03bcM for imipramine, respectively ( Figure 6 A, insert), although their inhibition potencies were much smaller than those in the inhibition of 5-HT transport."
+  }
+]

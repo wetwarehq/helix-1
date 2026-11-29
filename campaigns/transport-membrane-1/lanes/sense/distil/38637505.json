@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "SV2A",
+    "partner_kind": "chemical",
+    "partner": "levetiracetam",
+    "sentence": "To elucidate the antiepileptic mechanism of the racetam-based AEDs, such as LEV and BRV, and to provide clues to the molecular mechanism of SV2, we determined the cryo-electron microscopy (cryo-EM) structures of human SV2A in complex with LEV (SV2A\u2013LEV), that in complex with BoNT/A2 H C (SV2A\u2013H C A2), that in complex with both LEV and BoNT/A2 H C (SV2A\u2013H C A2\u2013LEV), and that in complex with both BRV and BoNT/A2 H C (SV2A\u2013H C A2\u2013BRV)."
+  },
+  {
+    "receptor_gene": "SV2A",
+    "partner_kind": "chemical",
+    "partner": "brivaracetam",
+    "sentence": "To elucidate the antiepileptic mechanism of the racetam-based AEDs, such as LEV and BRV, and to provide clues to the molecular mechanism of SV2, we determined the cryo-electron microscopy (cryo-EM) structures of human SV2A in complex with LEV (SV2A\u2013LEV), that in complex with BoNT/A2 H C (SV2A\u2013H C A2), that in complex with both LEV and BoNT/A2 H C (SV2A\u2013H C A2\u2013LEV), and that in complex with both BRV and BoNT/A2 H C (SV2A\u2013H C A2\u2013BRV)."
+  }
+]

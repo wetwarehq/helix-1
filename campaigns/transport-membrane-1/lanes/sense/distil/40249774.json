@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "SLC1A1",
+    "partner_kind": "chemical",
+    "partner": "L-cysteine",
+    "sentence": "We found that L-cysteine binds to EAAT3 in thiolate form, and EAAT3 recognizes different substrates by fine-tuning local conformations of the coordinating residues."
+  },
+  {
+    "receptor_gene": "SLC1A1",
+    "partner_kind": "chemical",
+    "partner": "L-glutamate",
+    "sentence": "The superposition of hEAAT3-X substrate-binding pockets shows that L-Glu, L-Cys, and L-Asp bind to EAAT3 in similar poses with their amino groups pointing toward HP2 and interacting with D444."
+  },
+  {
+    "receptor_gene": "SLC1A1",
+    "partner_kind": "chemical",
+    "partner": "L-aspartate",
+    "sentence": "The superposition of hEAAT3-X substrate-binding pockets shows that L-Glu, L-Cys, and L-Asp bind to EAAT3 in similar poses with their amino groups pointing toward HP2 and interacting with D444."
+  }
+]

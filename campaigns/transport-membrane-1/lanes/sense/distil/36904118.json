@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "ABCB1",
+    "partner_kind": "chemical",
+    "partner": "sucralose",
+    "sentence": "Our study confirmed Sucr as a substrate through functional assays and in silico docking experiments and emphasizes that Sucr enters the transmembrane channel of PGP and binds within efflux-stimulating substrate pockets."
+  },
+  {
+    "receptor_gene": "ABCB1",
+    "partner_kind": "chemical",
+    "partner": "acesulfame potassium",
+    "sentence": "The binding of Sucr and AceK into PGP suggests that they might compete with PGP substrates and act as inhibitors at low picomolar concentrations."
+  }
+]

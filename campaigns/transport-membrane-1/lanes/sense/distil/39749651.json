@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "SLC6A19",
+    "partner_kind": "chemical",
+    "partner": "POPC",
+    "sentence": "Residues exhibiting longest interaction with POPC was estimated to be Pro41 (TM1), Ser190 (loop connecting TM3 and TM4), Arg214 (TM5), Arg240 (loop connecting TM5 and TM6), Ser413 (TM8), Pro414 (TM8), Cys463 (TM9), and Val582 (TM12) (Figure 5E)."
+  },
+  {
+    "receptor_gene": "SLC6A19",
+    "partner_kind": "chemical",
+    "partner": "POPE",
+    "sentence": "Above residues show longer interaction and highest lipid occupancy with POPE, while Thr218, Ile492, Ser594, Thr596, Ile83, Leu199, Tyr600, Gly591, Trp195, Cys203, Met210, Val592, Leu595, Val587, and Val554 displayed consistent interaction with cholesterol."
+  },
+  {
+    "receptor_gene": "SLC6A19",
+    "partner_kind": "chemical",
+    "partner": "cholesterol",
+    "sentence": "Above residues show longer interaction and highest lipid occupancy with POPE, while Thr218, Ile492, Ser594, Thr596, Ile83, Leu199, Tyr600, Gly591, Trp195, Cys203, Met210, Val592, Leu595, Val587, and Val554 displayed consistent interaction with cholesterol."
+  }
+]

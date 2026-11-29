@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "ATP13A2",
+    "partner_kind": "chemical",
+    "partner": "spermine",
+    "sentence": "Moreover, using an in vitro microscale thermophoresis assay, we found that SPM, as a tetravalent cation, clearly has a higher binding affinity for ATP13A2 over either the trivalent spermidine (SPD) or the divalent putrescine (PUT) (Fig. 2d and Supplementary Fig. 1d)."
+  },
+  {
+    "receptor_gene": "ATP13A2",
+    "partner_kind": "chemical",
+    "partner": "spermidine",
+    "sentence": "Moreover, using an in vitro microscale thermophoresis assay, we found that SPM, as a tetravalent cation, clearly has a higher binding affinity for ATP13A2 over either the trivalent spermidine (SPD) or the divalent putrescine (PUT) (Fig. 2d and Supplementary Fig. 1d)."
+  },
+  {
+    "receptor_gene": "ATP13A2",
+    "partner_kind": "chemical",
+    "partner": "putrescine",
+    "sentence": "Moreover, using an in vitro microscale thermophoresis assay, we found [that] SPM, as a tetravalent cation, clearly has a higher binding affinity for ATP13A2 over either the trivalent spermidine (SPD) or the divalent putrescine (PUT) (Fig. 2d and Supplementary Fig. 1d)."
+  }
+]

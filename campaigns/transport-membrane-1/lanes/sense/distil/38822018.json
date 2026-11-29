@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "ABCB6",
+    "partner_kind": "chemical",
+    "partner": "cadmium Cd(II) ion",
+    "sentence": "Here, we present cryo-electron microscopy structures of human ABCB6 bound to a cadmium Cd(II) ion in the presence of antioxidant thiol peptides glutathione (GSH) and phytochelatin 2 (PC2) at resolutions of 3.2 and 3.1 \u00c5, respectively."
+  },
+  {
+    "receptor_gene": "ABCB6",
+    "partner_kind": "chemical",
+    "partner": "Cd(II)",
+    "sentence": "Binding of Cd(II) to hABCB6 core in the presence of GSH was confirmed through microscale thermophoresis experiments 45."
+  }
+]

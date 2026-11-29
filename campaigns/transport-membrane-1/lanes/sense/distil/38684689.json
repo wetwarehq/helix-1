@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "SLC26A2",
+    "partner_kind": "protein",
+    "partner": "SLC26A2",
+    "sentence": "Like its homologs 17 \u2013 24 , SLC26A2 forms a domain-swapped homodimer (Fig. 1a )."
+  },
+  {
+    "receptor_gene": "SLC26A2",
+    "partner_kind": "chemical",
+    "partner": "chloride",
+    "sentence": "In this work, using cryo-electron microscopy (cryo-EM) single particle reconstruction, we determine three high-resolution structures of human SLC26A2 in complex with various substrates (Cl \u2212 , C 2 O 4 2\u2212 , SO 4 2\u2212 ) at 3 ~ 3.6 \u00c5 resolution."
+  },
+  {
+    "receptor_gene": "SLC26A2",
+    "partner_kind": "chemical",
+    "partner": "oxalate",
+    "sentence": "In this work, using cryo-electron microscopy (cryo-EM) single particle reconstruction, we determine three high-resolution structures of human SLC26A2 in complex with various substrates (Cl \u2212 , C 2 O 4 2\u2212 , SO 4 2\u2212 ) at 3 ~ 3.6 \u00c5 resolution."
+  },
+  {
+    "receptor_gene": "SLC26A2",
+    "partner_kind": "chemical",
+    "partner": "sulfate",
+    "sentence": "In this work, using cryo-electron microscopy (cryo-EM) single particle reconstruction, we determine three high-resolution structures of human SLC26A2 in complex with various substrates (Cl \u2212 , C 2 O 4 2\u2212 , SO 4 2\u2212 ) at 3 ~ 3.6 \u00c5 resolution."
+  }
+]

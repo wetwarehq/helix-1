@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "SLC6A8",
+    "partner_kind": "chemical",
+    "partner": "creatine",
+    "sentence": "Creatine binds between TM1 and TM6 unwound region and is oriented parallel to the membrane, preventing access to either the extracellular or intracellular sides ( Figs. 1 A and 2 H )."
+  },
+  {
+    "receptor_gene": "SLC6A8",
+    "partner_kind": "chemical",
+    "partner": "RGX202",
+    "sentence": "SPR assays revealed that RGX202 binds hCRT with an affinity of 3.39 \u03bcM, comparable to that of creatine ( Fig. 4 C )."
+  }
+]

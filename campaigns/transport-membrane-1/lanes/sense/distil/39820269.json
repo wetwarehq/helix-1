@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "SPNS2",
+    "partner_kind": "chemical",
+    "partner": "FTY720-P",
+    "sentence": "The solubilized SPNS2 was thermostabilized by FTY720-P in a dose-dependent manner up to 2 \u00b0C (Fig. 1a , Supplementary Fig. 1d )."
+  },
+  {
+    "receptor_gene": "SPNS2",
+    "partner_kind": "chemical",
+    "partner": "n-dodecyl-\u03b2-D-maltopyranoside",
+    "sentence": "Inspecting this inward-facing DDM-bound (C i -DDM) structure of SPNS2, we noticed the n-dodecyl-\u03b2-D-maltopyranoside primarily contacts the C-domain, with its acyl tail partially inserted into a pocket between TM7, TM8, and TM10 (Fig. 2b, c )."
+  },
+  {
+    "receptor_gene": "SPNS2",
+    "partner_kind": "chemical",
+    "partner": "n-dodecyl-\u03b2-D-maltopyranoside",
+    "sentence": "Finally, the resolvable glucose moiety of the detergent makes a hydrogen bond with the conserved Trp440 of TM10 (Fig. 2c )."
+  }
+]

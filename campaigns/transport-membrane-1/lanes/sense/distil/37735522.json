@@ -1,0 +1,32 @@
+[
+  {
+    "receptor_gene": "ABCB6",
+    "partner_kind": "chemical",
+    "partner": "coproporphyrin III",
+    "sentence": "Specifically, ABCB6 binds to metal-free CPIII, but it binds to a metal-centered hemin in conjunction with two molecules of glutathione (GSH; \u03b3-glu-cys-gly)."
+  },
+  {
+    "receptor_gene": "ABCB6",
+    "partner_kind": "chemical",
+    "partner": "hemin",
+    "sentence": "Specifically, ABCB6 binds to metal-free CPIII, but it binds to a metal-centered hemin in conjunction with two molecules of glutathione (GSH; \u03b3-glu-cys-gly)."
+  },
+  {
+    "receptor_gene": "ABCB6",
+    "partner_kind": "chemical",
+    "partner": "glutathione",
+    "sentence": "Specifically, ABCB6 binds to metal-free CPIII, but it binds to a metal-centered hemin in conjunction with two molecules of glutathione (GSH; \u03b3-glu-cys-gly)."
+  },
+  {
+    "receptor_gene": "ABCB6",
+    "partner_kind": "chemical",
+    "partner": "POPE",
+    "sentence": "Our analysis revealed that POPE interacts with highly conserved residues across species (Fig. 5d)."
+  },
+  {
+    "receptor_gene": "ABCB6",
+    "partner_kind": "chemical",
+    "partner": "phospholipid",
+    "sentence": "However, in the nanodisc system, we observed a direct interaction between the transporter and a phospholipid molecule that compensates for the absence of the W546 residue, thereby facilitating the normal conformational transition of the transporter toward the occluded state following ATP hydrolysis."
+  }
+]

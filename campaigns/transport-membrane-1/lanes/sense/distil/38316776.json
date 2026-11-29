@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "ABCC2",
+    "partner_kind": "chemical",
+    "partner": "bilirubin ditaurate",
+    "sentence": "The two taurine moieties of BDT are stabilized by positively charged residues, namely Asn1204, Arg1205, Arg1257 from TMD2 and Lys329 from TMD1, respectively (Fig. 3c)."
+  },
+  {
+    "receptor_gene": "ABCC2",
+    "partner_kind": "chemical",
+    "partner": "ADP",
+    "sentence": "In the structure, two strong and well-defined densities were observed, which correspond to one ADP molecule at the consensus active site Glu1462, and one ATP-Mg2+ molecule at the degenerated active site Asp786, respectively (Fig. 4a and Supplementary Fig. 8d, e)."
+  },
+  {
+    "receptor_gene": "ABCC2",
+    "partner_kind": "chemical",
+    "partner": "ATP",
+    "sentence": "In the structure, two strong and well-defined densities were observed, which correspond to one ADP molecule at the consensus active site Glu1462, and one ATP-Mg2+ molecule at the degenerated active site Asp786, respectively (Fig. 4a and Supplementary Fig. 8d, e)."
+  }
+]
