@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:P04201",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Proto-oncogene Mas"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P04201.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:a95521cac886bdf466dfaf3dc992e06db229717e4ced347a14547a10cb6823f3"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P04201"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "325"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P04201.json",
+          "field": "/sequence/length",
+          "digest": "sha256:9e11c362bc3d3572970b973d5cd86c073da358b6f9bceaa3be65d1a6487f8819"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P04201"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:O15130"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41912627%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:8178a9774962d975a8617f6c07934dc553ee3d8781ed4b8d3b3230e32ef61b47"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P04201",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "doYYXHmwHNLcX777Fkc9KiWXkesD7-pCCia4H5gtPecgqxS90HEYp3WIRh6ky13mky-6ffLr2hwb1Hm1Eyl0Dw"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:41912627"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41912627%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:8178a9774962d975a8617f6c07934dc553ee3d8781ed4b8d3b3230e32ef61b47"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P04201",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "69iXXkUGJL0ic2aJ6g03juSZtppqBboRzYZqQgSzkywZGPFuXe8whJIhZYjYn4BXflz3KrGrFGAv6BSVCG1mDQ"
+          }
+        ]
+      }
+    ],
+    "key": "12c91cafd3024460ae738b60675d7650",
+    "nonce": "41dbb01ef6b1de17815943273932737df83ef0102d9e9e7afbabd720625d0e7f",
+    "expires": "2026-11-29T03:03:39.030Z"
+  },
+  "status": 200,
+  "root": "aaccab2caf14c657484348bf60afc16b0d0e1361d87f2ff1253771564ef2ee7c",
+  "receipt": {
+    "success": true,
+    "transaction": "aaccab2caf14c657484348bf60afc16b0d0e1361d87f2ff1253771564ef2ee7c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "03b89bbdfc523b94bb99279e9777980d8791d7c8c1114109f16f5ddedeb0b864",
+            "id": "uniprot:P04201",
+            "root": "aaccab2caf14c657484348bf60afc16b0d0e1361d87f2ff1253771564ef2ee7c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T02:58:40.628Z"
+          },
+          "sig": "0axy8xxNEta5s1avqTvY6y8U9XUV05EKYScWeFDpaC_zT6A6KEOQ6fRhPkWkXLAIIX872g1evetnLf20a3CgAw"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:P04201`\nname: `Proto-oncogene Mas`\nroot: `aaccab2caf14c657484348bf60afc16b0d0e1361d87f2ff1253771564ef2ee7c`\n\n## Facts\n- `uniprot:P04201` is named `Proto-oncogene Mas`\n- `uniprot:P04201` has length `325`\n- `uniprot:P04201` binds [`uniprot:O15130`](/wiki/uniprot:O15130)\n- `uniprot:P04201` cites [`pmid:41912627`](/wiki/pmid:41912627)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: aaccab2caf14c657484348bf60afc16b0d0e1361d87f2ff1253771564ef2ee7c\nlicence: MIT\n"
+}
