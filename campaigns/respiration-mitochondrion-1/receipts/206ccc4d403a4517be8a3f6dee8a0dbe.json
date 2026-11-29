@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41039497",
+  "root": "0c953e739e88441d955e5405caddb4498ba54998926eda1ad2d9121c5d3bc857",
+  "receipt": {
+    "success": true,
+    "transaction": "0c953e739e88441d955e5405caddb4498ba54998926eda1ad2d9121c5d3bc857",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "4d75302882be9726ad941ea5b4d531505f4682ef8a3945bf5f849f8f8dc5ef40",
+            "id": "pmid:41039497",
+            "root": "0c953e739e88441d955e5405caddb4498ba54998926eda1ad2d9121c5d3bc857",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T06:32:45.082Z"
+          },
+          "sig": "FfHebsKu3enJTNwjGynQYSTAho6xYzastiMTZGjltI67ems1XiYIMxC3MWTowzK8iqmO_K9T0LXpBY_jKwWMAw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The molecular mechanisms of mitochondrial dynamics and mitophagy and their complex association with cancer drug resistance."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41039497%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:f2b4194b4ca3a5dcb3feed8f0f095db2255404c296d685131c20a05d075bd988"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41039497"
+    }
+  ]
+}

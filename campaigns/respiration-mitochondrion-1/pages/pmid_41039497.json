@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The molecular mechanisms of mitochondrial dynamics and mitophagy and their complex association with cancer drug resistance."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41039497%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:f2b4194b4ca3a5dcb3feed8f0f095db2255404c296d685131c20a05d075bd988"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41039497"
+    }
+  ],
+  "root": "0c953e739e88441d955e5405caddb4498ba54998926eda1ad2d9121c5d3bc857"
+}

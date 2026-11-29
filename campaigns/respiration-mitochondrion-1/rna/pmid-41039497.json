@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:41039497",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "The molecular mechanisms of mitochondrial dynamics and mitophagy and their complex association with cancer drug resistance."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41039497%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:f2b4194b4ca3a5dcb3feed8f0f095db2255404c296d685131c20a05d075bd988"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:41039497"
+      }
+    ],
+    "key": "206ccc4d403a4517be8a3f6dee8a0dbe",
+    "nonce": "ead8ae81c6540a16f55b874d2a4f3abccce55690a4cf558683f06f23b7856dac",
+    "expires": "2026-11-29T06:37:39.533Z"
+  },
+  "status": 200,
+  "root": "0c953e739e88441d955e5405caddb4498ba54998926eda1ad2d9121c5d3bc857",
+  "receipt": {
+    "success": true,
+    "transaction": "0c953e739e88441d955e5405caddb4498ba54998926eda1ad2d9121c5d3bc857",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "4d75302882be9726ad941ea5b4d531505f4682ef8a3945bf5f849f8f8dc5ef40",
+            "id": "pmid:41039497",
+            "root": "0c953e739e88441d955e5405caddb4498ba54998926eda1ad2d9121c5d3bc857",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T06:32:45.082Z"
+          },
+          "sig": "FfHebsKu3enJTNwjGynQYSTAho6xYzastiMTZGjltI67ems1XiYIMxC3MWTowzK8iqmO_K9T0LXpBY_jKwWMAw"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:41039497`\nname: `The molecular mechanisms of mitochondrial dynamics and mitophagy and their complex association with cancer drug resistance.`\nroot: `0c953e739e88441d955e5405caddb4498ba54998926eda1ad2d9121c5d3bc857`\n\n## Facts\n- `pmid:41039497` is named `The molecular mechanisms of mitochondrial dynamics and mitophagy and their complex association with cancer drug resistance.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 0c953e739e88441d955e5405caddb4498ba54998926eda1ad2d9121c5d3bc857\nlicence: MIT\n"
+}
