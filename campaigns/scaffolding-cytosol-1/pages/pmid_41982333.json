@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Numb-Associated Kinases-Mediated AP2M1 Activation Facilitates Porcine Reproductive and Respiratory Syndrome Virus Entry."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41982333%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:96a1949ba4eb93e44066cf822440fd573eedd2c263af04e5a857262245f48155"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41982333"
+    }
+  ],
+  "root": "a7b93d86f6a42db85cd520ee43b3052c02b4b5eeb6b267789d1eb789db79c42e"
+}
