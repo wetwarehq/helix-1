@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "14-3-3 protein sigma"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P31947.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:27147f5a709514e5598d11bad41ff690892fd01b7747150bd5488b998ec7a510"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P31947"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "248"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P31947.json",
+        "field": "/sequence/length",
+        "digest": "sha256:766cb53c753baedac5dc782593e04694b3bae3aed057ac2ff98cc1aef6413137"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P31947"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P31749"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39027058%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:21edebc4268bcf31b96f16be7282d80f7a961dc4c0cab1273a4d22e2fe443a2e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P31947",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "erhT_QQAaOvu7m3_STdk4MUJsLK7pl_BnUcja4YRShuT0--Q_LyXxeakcrSzP4Yu2Gcy_-OPzo1ucNHdw6YTBg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:39027058"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39027058%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:21edebc4268bcf31b96f16be7282d80f7a961dc4c0cab1273a4d22e2fe443a2e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P31947",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "mLC85jW0XSlAgxB-d-6gB38znAiGncXYV-qDpOZV9WtwlhPzsSI4Gs_x31xRr1tzhFcfAXoWlzwV2-qie8l_Bg"
+        }
+      ]
+    }
+  ],
+  "root": "7223fa753b914ed9e05bdc2dea3b1f3f7d32fadaa35ccba74778d17dd7150b78"
+}
