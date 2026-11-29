@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structures of the neutral amino acid transporter LAT4 provide insights into antitumor effects of its inhibitor tubeimoside-1."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42082777%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:99bdfc70b97106a80b0c93f31b107ea0c05f3da84aa408d966e6cb94305ab2df"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42082777"
+    }
+  ],
+  "root": "93a145a1213f073be57eeea5bf1b051042d62eb820421f72c79090e00d7e1b5b"
+}

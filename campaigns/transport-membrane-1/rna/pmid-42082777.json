@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:42082777",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Structures of the neutral amino acid transporter LAT4 provide insights into antitumor effects of its inhibitor tubeimoside-1."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42082777%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:99bdfc70b97106a80b0c93f31b107ea0c05f3da84aa408d966e6cb94305ab2df"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:42082777"
+      }
+    ],
+    "key": "578a68b8921945fcbd5fac637f338d8e",
+    "nonce": "3fbf783ab9f502d63ae4de59d03b172f2864005e610241b99cfed2f38e72a936",
+    "expires": "2026-11-29T03:29:27.283Z"
+  },
+  "status": 200,
+  "root": "93a145a1213f073be57eeea5bf1b051042d62eb820421f72c79090e00d7e1b5b",
+  "receipt": {
+    "success": true,
+    "transaction": "93a145a1213f073be57eeea5bf1b051042d62eb820421f72c79090e00d7e1b5b",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8b3eeb7878a88a69fc948356e16de7e4f2ba558e2c68c54b16f8d1105e3c3ac0",
+            "id": "pmid:42082777",
+            "root": "93a145a1213f073be57eeea5bf1b051042d62eb820421f72c79090e00d7e1b5b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:24:33.313Z"
+          },
+          "sig": "3hPYbMRR2FsPWC-buIPyb7yKj32qrmviqnVoqTnq54Q2SHFYP_ukYrD40XCX3s5yfqprmgehX0cLZ3TXieA6Aw"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:42082777`\nname: `Structures of the neutral amino acid transporter LAT4 provide insights into antitumor effects of its inhibitor tubeimoside-1.`\nroot: `93a145a1213f073be57eeea5bf1b051042d62eb820421f72c79090e00d7e1b5b`\n\n## Facts\n- `pmid:42082777` is named `Structures of the neutral amino acid transporter LAT4 provide insights into antitumor effects of its inhibitor tubeimoside-1.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 93a145a1213f073be57eeea5bf1b051042d62eb820421f72c79090e00d7e1b5b\nlicence: MIT\n"
+}
