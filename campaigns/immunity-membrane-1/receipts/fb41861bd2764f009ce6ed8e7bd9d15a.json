@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38141764",
+  "root": "25a2e148e3f7bfb2d6fbc343308b26bda534dcd6c581cf8b2e20acff8fb7be48",
+  "receipt": {
+    "success": true,
+    "transaction": "25a2e148e3f7bfb2d6fbc343308b26bda534dcd6c581cf8b2e20acff8fb7be48",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "67224ca093c426c17a5638538e5382c67c929f9eee8f74791a2b25ffbca5612f",
+            "id": "pmid:38141764",
+            "root": "25a2e148e3f7bfb2d6fbc343308b26bda534dcd6c581cf8b2e20acff8fb7be48",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T04:06:29.709Z"
+          },
+          "sig": "-ok2FMZkh0KlBKm59psO558aFYSygBONCMl1gsXur3hFlpuGQD7GkYjnCIsixwFz6evEJVfH2aK8fwf48FsqDA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The glycoimmune checkpoint receptor Siglec-7 interacts with T-cell ligands and regulates T-cell activation."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38141764%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:f6149db7c10e6506908afec807a1f29b0e162f78d5665ddc9869be408010c6f5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38141764"
+    }
+  ]
+}
