@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:41698918",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Clustering and a conformational switch drive activation of the mammalian receptor tyrosine kinase ROS1."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41698918%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:ae22d1fbcea56bd1b382b43bcbdebcf58e7d314464464bb71ff305ebd2696ac8"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:41698918"
+      }
+    ],
+    "key": "67730357369c4047b60337753dc33603",
+    "nonce": "3e9a28a7ca4336094405bde4a75f7a9571a00cab99cec6e3586bad871ce40d42",
+    "expires": "2026-11-29T03:07:25.440Z"
+  },
+  "status": 200,
+  "root": "1760baf185560572ae200a74e3d05255771fbcd2ef0e8c6da3c552a581074693",
+  "receipt": {
+    "success": true,
+    "transaction": "1760baf185560572ae200a74e3d05255771fbcd2ef0e8c6da3c552a581074693",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "79858d49a4afa2bd24af985a11ac92777d6c346f8347d47fefc5f516b6acd695",
+            "id": "pmid:41698918",
+            "root": "1760baf185560572ae200a74e3d05255771fbcd2ef0e8c6da3c552a581074693",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:02:26.277Z"
+          },
+          "sig": "9w9cKT7Abp2QimqLV0VOkMpHQx3W4_vV5pS3YmFQAGKgHG9du1jx7KYAMIisXGCI6YkiiBdgm7CwFitN0sIPAg"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:41698918`\nname: `Clustering and a conformational switch drive activation of the mammalian receptor tyrosine kinase ROS1.`\nroot: `1760baf185560572ae200a74e3d05255771fbcd2ef0e8c6da3c552a581074693`\n\n## Facts\n- `pmid:41698918` is named `Clustering and a conformational switch drive activation of the mammalian receptor tyrosine kinase ROS1.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 1760baf185560572ae200a74e3d05255771fbcd2ef0e8c6da3c552a581074693\nlicence: MIT\n"
+}
