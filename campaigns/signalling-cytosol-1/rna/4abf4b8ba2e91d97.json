@@ -1,0 +1,161 @@
+{
+  "rna": {
+    "id": "uniprot:Q08881",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Tyrosine-protein kinase ITK/TSK"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q08881.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:85eec5c35fc622baf49e95b47b1f89107bdaf8b72ba50b82d55279fa49bf0235"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q08881"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "620"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q08881.json",
+          "field": "/sequence/length",
+          "digest": "sha256:524148f24802f8c68974c2e1ecc8b8f47d0d60b7a0d1948951c050a25b5a8e59"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q08881"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "chebi:76612"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40877482%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:d7b09873396aa9468e407b8898c3d9045aef5d3a5f339f8d8f7f707001ba7e6b"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q08881",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "qUsWyAHA9aPVmGFX4f9OolItBCeM4KhUGAoHDJJJYiiE4B8kO6LYNz0CfWqkptfLVPdH4tPjavsng4RTSNJcCg"
+          }
+        ]
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "chebi:76612"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40242575%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:ea7f316bd3a26bfef9df09f77c97f03e1b9ba8f6b6332de523c4e9042522cd83"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q08881",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "wI5vzm9Rv4c-cMVD9xrPsupJyUvB99bb9T-OKvJ0yK1wQPkB2OxBHafywxSIZnFstsUgrwdAdUKwr2RR0Iy4Bg"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:40242575"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40242575%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:ea7f316bd3a26bfef9df09f77c97f03e1b9ba8f6b6332de523c4e9042522cd83"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q08881",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "xEwE0RgBC9JrJHZY-CQzkPiUQzQT1xXLnYY5qMENjYaNRIL_HVcKQGe8ve_zkQlwUqmcMfrxTZV-SlbsGFzhBw"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:40877482"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40877482%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:d7b09873396aa9468e407b8898c3d9045aef5d3a5f339f8d8f7f707001ba7e6b"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q08881",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "XSeGAM-JTR8JuhGuYyWSukrj5rSaSM3Ah6KnAMyPf6c10bZfcO4FiLI0gSlZtc4du1oALGdaJS0kZ90pHV44Aw"
+          }
+        ]
+      }
+    ],
+    "key": "ea1079f8ca644625bfeee183f489fbdc",
+    "nonce": "a9ffe72327b0577f2b64da92735d4ac4795a717e61ae4dc10e850b5fd37a8cb8",
+    "expires": "2026-11-29T04:32:18.391Z"
+  },
+  "status": 200,
+  "root": "cdf7d3f4517f04e528c7efcdd03b24ac5fd4fe415d99e4672e498bbbc2cecb1c",
+  "receipt": {
+    "success": true,
+    "transaction": "cdf7d3f4517f04e528c7efcdd03b24ac5fd4fe415d99e4672e498bbbc2cecb1c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9f8704e47656fb1869acf657bfe90a92495fb6b947e9a2ab102617055e75ba14",
+            "id": "uniprot:Q08881",
+            "root": "cdf7d3f4517f04e528c7efcdd03b24ac5fd4fe415d99e4672e498bbbc2cecb1c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T04:27:25.994Z"
+          },
+          "sig": "gJBAp1XcZU7vHyV-ch3WrR0Ko6KN9iCdWe3tuh7un7WnQr9A1r8fwdPSTzIXfWg4P0iXD2ugr_MAU6gD0QqoDQ"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:Q08881`\nname: `Tyrosine-protein kinase ITK/TSK`\nroot: `cdf7d3f4517f04e528c7efcdd03b24ac5fd4fe415d99e4672e498bbbc2cecb1c`\n\n## Facts\n- `uniprot:Q08881` is named `Tyrosine-protein kinase ITK/TSK`\n- `uniprot:Q08881` has length `620`\n- `uniprot:Q08881` binds [`chebi:76612`](/wiki/chebi:76612)\n- `uniprot:Q08881` binds [`chebi:76612`](/wiki/chebi:76612)\n- `uniprot:Q08881` cites [`pmid:40242575`](/wiki/pmid:40242575)\n- `uniprot:Q08881` cites [`pmid:40877482`](/wiki/pmid:40877482)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: cdf7d3f4517f04e528c7efcdd03b24ac5fd4fe415d99e4672e498bbbc2cecb1c\nlicence: MIT\n"
+}
