@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:43006238",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Transcription factor 3 cooperates with CXXC finger protein 1 to regulate histone H3K4 trimethylation and developmental competence in mouse oocytes."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:43006238%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:fe6d9d623005ce0e4fd2435dfe1f7f103b159c0b18859b0c841d1574479fd782"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:43006238"
+      }
+    ],
+    "key": "7b801219a6114a42884a6592d4e3477e",
+    "nonce": "d860e2440108c143eba04918eee4c6becaabf85b3ab4ffa8a86c8d9fcf49f291",
+    "expires": "2026-11-29T05:34:34.353Z"
+  },
+  "status": 200,
+  "root": "7399f8585426c05ed54fc7990c1023c8eb43f43dd0c1667a061d8d581404045b",
+  "receipt": {
+    "success": true,
+    "transaction": "7399f8585426c05ed54fc7990c1023c8eb43f43dd0c1667a061d8d581404045b",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5fc2794de1f33a8a2944c8cd989bc082154a8d3b179826359b5fee357aa16513",
+            "id": "pmid:43006238",
+            "root": "7399f8585426c05ed54fc7990c1023c8eb43f43dd0c1667a061d8d581404045b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:29:37.188Z"
+          },
+          "sig": "c3ty9f5MbFrScDTok8R180V7WLIppi2jIrf2_k48OQb2kr8pfz0M9K8B0oJVwyz0HLhjZCUungVY4LiKU9khBw"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:43006238`\nname: `Transcription factor 3 cooperates with CXXC finger protein 1 to regulate histone H3K4 trimethylation and developmental competence in mouse oocytes.`\nroot: `7399f8585426c05ed54fc7990c1023c8eb43f43dd0c1667a061d8d581404045b`\n\n## Facts\n- `pmid:43006238` is named `Transcription factor 3 cooperates with CXXC finger protein 1 to regulate histone H3K4 trimethylation and developmental competence in mouse oocytes.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 7399f8585426c05ed54fc7990c1023c8eb43f43dd0c1667a061d8d581404045b\nlicence: MIT\n"
+}
