@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:36178206",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "The Chemerin Receptor CMKLR1 Requires Full-Length Chemerin for High Affinity in Contrast to GPR1 as Demonstrated by a New Nanoluciferase-Based Binding Assay."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36178206%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:d413778458f7eccbcdb4248ae018d2885e77d6cb76db6f648b7186af4d172bd5"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:36178206"
+      }
+    ],
+    "key": "6d7545f5117542b7b985d122b996a7cd",
+    "nonce": "34215aecbdaa7ffb9ee65fca404f9960f20c8015aca68a1a545545c258128f18",
+    "expires": "2026-11-29T08:32:26.182Z"
+  },
+  "status": 200,
+  "root": "80ebde5022167860a605b5a6be096d610c3a0c5c4a69aa4adb38fe0176985d68",
+  "receipt": {
+    "success": true,
+    "transaction": "80ebde5022167860a605b5a6be096d610c3a0c5c4a69aa4adb38fe0176985d68",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "eee06c792fc62b9e37c545a9d6af51d024ff685126d3239df690742935158c35",
+            "id": "pmid:36178206",
+            "root": "80ebde5022167860a605b5a6be096d610c3a0c5c4a69aa4adb38fe0176985d68",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T08:27:35.983Z"
+          },
+          "sig": "NdIRj8TXrh6tj8ns6M9oPAy6fekl5vdXKtHdSZJM2uoqkmzAfout847c9A7zzjBc98b2zTxIf7OthEsG4H3dAA"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:36178206`\nname: `The Chemerin Receptor CMKLR1 Requires Full-Length Chemerin for High Affinity in Contrast to GPR1 as Demonstrated by a New Nanoluciferase-Based Binding Assay.`\nroot: `80ebde5022167860a605b5a6be096d610c3a0c5c4a69aa4adb38fe0176985d68`\n\n## Facts\n- `pmid:36178206` is named `The Chemerin Receptor CMKLR1 Requires Full-Length Chemerin for High Affinity in Contrast to GPR1 as Demonstrated by a New Nanoluciferase-Based Binding Assay.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 80ebde5022167860a605b5a6be096d610c3a0c5c4a69aa4adb38fe0176985d68\nlicence: MIT\n"
+}

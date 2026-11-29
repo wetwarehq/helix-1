@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The Chemerin Receptor CMKLR1 Requires Full-Length Chemerin for High Affinity in Contrast to GPR1 as Demonstrated by a New Nanoluciferase-Based Binding Assay."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36178206%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:d413778458f7eccbcdb4248ae018d2885e77d6cb76db6f648b7186af4d172bd5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36178206"
+    }
+  ],
+  "root": "80ebde5022167860a605b5a6be096d610c3a0c5c4a69aa4adb38fe0176985d68"
+}
