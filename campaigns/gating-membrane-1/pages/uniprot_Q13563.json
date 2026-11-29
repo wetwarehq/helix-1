@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Polycystin-2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q13563.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:98c9ff9b20e13c41406f8d0e63adfdef514621c3cbf54b725be6f415584f52c8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q13563"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "968"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q13563.json",
+        "field": "/sequence/length",
+        "digest": "sha256:d6420a4ee44bc345c7bf3a2efbab98e08a4727016df8e8d6bb8375d0a23a8c72"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q13563"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P98161"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37402746%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:7442260b2e61089588cddd8aea536b703f170c827d351d120edfe3a4b7479abe"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q13563",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "BLUEJqpjUklMhrBJegK_jtmOdxuEoyJJjgqbubeMHo12RFlyfrkIGgYsb74M2Ylevd1rByOeB4A_IOqmE95aCA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:37402746"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37402746%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:7442260b2e61089588cddd8aea536b703f170c827d351d120edfe3a4b7479abe"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q13563",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "ftF-z1dxpktJ545oaA1AsTaAWLPwSWQnUoT6I82CSTs7N6TzzVFeKtZnLZ54pmykdpiSwMrNCP2wmWMHLjKhDA"
+        }
+      ]
+    }
+  ],
+  "root": "59e71b863a3cdf5628d2338f3365a57f1bcd23b9e903344798f3c3ae9bd7909d"
+}

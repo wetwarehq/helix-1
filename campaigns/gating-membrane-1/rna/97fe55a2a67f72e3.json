@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:Q13563",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Polycystin-2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q13563.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:98c9ff9b20e13c41406f8d0e63adfdef514621c3cbf54b725be6f415584f52c8"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q13563"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "968"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q13563.json",
+          "field": "/sequence/length",
+          "digest": "sha256:d6420a4ee44bc345c7bf3a2efbab98e08a4727016df8e8d6bb8375d0a23a8c72"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q13563"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:P98161"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37402746%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:7442260b2e61089588cddd8aea536b703f170c827d351d120edfe3a4b7479abe"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q13563",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "BLUEJqpjUklMhrBJegK_jtmOdxuEoyJJjgqbubeMHo12RFlyfrkIGgYsb74M2Ylevd1rByOeB4A_IOqmE95aCA"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:37402746"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37402746%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:7442260b2e61089588cddd8aea536b703f170c827d351d120edfe3a4b7479abe"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q13563",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "ftF-z1dxpktJ545oaA1AsTaAWLPwSWQnUoT6I82CSTs7N6TzzVFeKtZnLZ54pmykdpiSwMrNCP2wmWMHLjKhDA"
+          }
+        ]
+      }
+    ],
+    "key": "c1cc495283664d89a1a3ec447546dbf4",
+    "nonce": "43a80f8892203fd41e86c20539bb20bc4f7f9efb6b32a9157b3500f03393498d",
+    "expires": "2026-11-29T03:42:20.755Z"
+  },
+  "status": 200,
+  "root": "59e71b863a3cdf5628d2338f3365a57f1bcd23b9e903344798f3c3ae9bd7909d",
+  "receipt": {
+    "success": true,
+    "transaction": "59e71b863a3cdf5628d2338f3365a57f1bcd23b9e903344798f3c3ae9bd7909d",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "67cf310897ec667fe2a9c6e5fca58b28b326dfedfb532067a5920031d60c7168",
+            "id": "uniprot:Q13563",
+            "root": "59e71b863a3cdf5628d2338f3365a57f1bcd23b9e903344798f3c3ae9bd7909d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:37:31.536Z"
+          },
+          "sig": "Niq5EwDZ473hyAtRh6_xRAt7zLkRDcDdrfz65ddNI_SLJmd6mD6_-Ub6XyrzTet-U5-3PVj1veQbvryuB7fjBA"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:Q13563`\nname: `Polycystin-2`\nroot: `59e71b863a3cdf5628d2338f3365a57f1bcd23b9e903344798f3c3ae9bd7909d`\n\n## Facts\n- `uniprot:Q13563` is named `Polycystin-2`\n- `uniprot:Q13563` has length `968`\n- `uniprot:Q13563` binds [`uniprot:P98161`](/wiki/uniprot:P98161)\n- `uniprot:Q13563` cites [`pmid:37402746`](/wiki/pmid:37402746)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 59e71b863a3cdf5628d2338f3365a57f1bcd23b9e903344798f3c3ae9bd7909d\nlicence: MIT\n"
+}
