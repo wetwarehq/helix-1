@@ -1,0 +1,138 @@
+{
+  "rna": {
+    "id": "uniprot:Q9Y2M5",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Kelch-like protein 20"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9Y2M5.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:aca96374861aca64045e9061c536446e2ba70ba96bd94747f259886ae1609a1d"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9Y2M5"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "609"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9Y2M5.json",
+          "field": "/sequence/length",
+          "digest": "sha256:1f594da9b409f7f4b9dc5015a81761b2fc2dd60eec773f74539bdfd30c552c89"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9Y2M5"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:C9JLR9"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41762441%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:df9fa983f1ac7bfd0fd7d3e765ec1a3111163301f6794b5088f07ebf0bd4d866"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9Y2M5",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "7nVp1pwitVkl9G9neDqPoV1T5RZOVmGub8JONW_td7tmFNRumhN4UivBVkVYqX19Ea7_glsi81MOpkcy33pwAQ"
+          }
+        ]
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:P53355"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41762441%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:df9fa983f1ac7bfd0fd7d3e765ec1a3111163301f6794b5088f07ebf0bd4d866"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9Y2M5",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "mLaXiiGCGC5oPat3CYw2-Vb0_wusSAFSgxX_9_4H1IZY_oyussEtet87MKic8mPCadOYXlYPtSrlqqH-0HBtDQ"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:41762441"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41762441%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:df9fa983f1ac7bfd0fd7d3e765ec1a3111163301f6794b5088f07ebf0bd4d866"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9Y2M5",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "5F6HqvqzM61jepPA1B9aHv9xbRvlKPfDnxHk5_fqv7r-eUnFCdRapm8z2L-KMg1Z3iEMZjhiYxo9bV6MKnxmAg"
+          }
+        ]
+      }
+    ],
+    "key": "ecd960551f63478a89649dfe2b429ae6",
+    "nonce": "294c3346c3125038bc17927bc73cc44422ec424afe0cd833f77cb55a7d8448b9",
+    "expires": "2026-11-29T05:13:17.972Z"
+  },
+  "status": 200,
+  "root": "95b2d212cd1bd092dcabcbe450d1f15acad78249f85c831b433445a83e21e815",
+  "receipt": {
+    "success": true,
+    "transaction": "95b2d212cd1bd092dcabcbe450d1f15acad78249f85c831b433445a83e21e815",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "30b340191c45b3f6c4eab882d7ea293517ac3ada01ac4a328ed786ee65bab282",
+            "id": "uniprot:Q9Y2M5",
+            "root": "95b2d212cd1bd092dcabcbe450d1f15acad78249f85c831b433445a83e21e815",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:08:22.762Z"
+          },
+          "sig": "453odgSoJy5GDTDHLR6ZV9xrkL1vq6xN7b_HON3tVaW9IVMQjPqjMiPL9094yB-8XCPMGsQIBagf_BcVTgTeBg"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:Q9Y2M5`\nname: `Kelch-like protein 20`\nroot: `95b2d212cd1bd092dcabcbe450d1f15acad78249f85c831b433445a83e21e815`\n\n## Facts\n- `uniprot:Q9Y2M5` is named `Kelch-like protein 20`\n- `uniprot:Q9Y2M5` has length `609`\n- `uniprot:Q9Y2M5` binds [`uniprot:C9JLR9`](/wiki/uniprot:C9JLR9)\n- `uniprot:Q9Y2M5` binds [`uniprot:P53355`](/wiki/uniprot:P53355)\n- `uniprot:Q9Y2M5` cites [`pmid:41762441`](/wiki/pmid:41762441)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 95b2d212cd1bd092dcabcbe450d1f15acad78249f85c831b433445a83e21e815\nlicence: MIT\n"
+}
