@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:42227063",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Baicalein Sensitizes Radioresistant BT549 and MCF7-R Breast Cancer Cells by Modulating Rac1 Signaling."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42227063%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:7387401558589e9ce22ee8430fcb80bf84511a08348ef765b65751b0c8b13632"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:42227063"
+      }
+    ],
+    "key": "f6976053b561414093dd9fd4436e53b8",
+    "nonce": "29cd3dffde513514ab7dffb55c5ec2675b95706bfa5dbcd719531d1d4af1676c",
+    "expires": "2026-11-29T06:01:06.170Z"
+  },
+  "status": 200,
+  "root": "dc6a42438081b15520b9e944e358c858667a72df7a3fca01fdc9c0854db1688b",
+  "receipt": {
+    "success": true,
+    "transaction": "dc6a42438081b15520b9e944e358c858667a72df7a3fca01fdc9c0854db1688b",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "27135c39b8d681f63823e0c989fecb6f32b4b515c37a1a62dcf0857fd884c044",
+            "id": "pmid:42227063",
+            "root": "dc6a42438081b15520b9e944e358c858667a72df7a3fca01fdc9c0854db1688b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:56:06.830Z"
+          },
+          "sig": "OVpbeg_xWiEu3gfKGXDr3UeK06oFPBT1BoKAPuBVVdXn_6d4Gm0F8UeWAy4nMQVEAObiQgkgI_FkYVOdj45cAA"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:42227063`\nname: `Baicalein Sensitizes Radioresistant BT549 and MCF7-R Breast Cancer Cells by Modulating Rac1 Signaling.`\nroot: `dc6a42438081b15520b9e944e358c858667a72df7a3fca01fdc9c0854db1688b`\n\n## Facts\n- `pmid:42227063` is named `Baicalein Sensitizes Radioresistant BT549 and MCF7-R Breast Cancer Cells by Modulating Rac1 Signaling.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: dc6a42438081b15520b9e944e358c858667a72df7a3fca01fdc9c0854db1688b\nlicence: MIT\n"
+}

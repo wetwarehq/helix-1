@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Baicalein Sensitizes Radioresistant BT549 and MCF7-R Breast Cancer Cells by Modulating Rac1 Signaling."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42227063%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:7387401558589e9ce22ee8430fcb80bf84511a08348ef765b65751b0c8b13632"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42227063"
+    }
+  ],
+  "root": "dc6a42438081b15520b9e944e358c858667a72df7a3fca01fdc9c0854db1688b"
+}
