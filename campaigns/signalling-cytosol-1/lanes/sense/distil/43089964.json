@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "MARK4",
+    "partner_kind": "chemical",
+    "partner": "ibuprofen",
+    "sentence": "This study demonstrates that ibuprofen binds to MARK4 and inhibits its ATPase activity."
+  }
+]

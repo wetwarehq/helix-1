@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "CDK2",
+    "partner_kind": "chemical",
+    "partner": "roniciclib",
+    "sentence": "Crystallographic structures of human CDK2 bound to roniciclib (PDB ID 5IEV ), D5 (PDB ID 5IEX ), and D6 (PDB ID 5IEY ) were used as the initial systems."
+  },
+  {
+    "receptor_gene": "CDK2",
+    "partner_kind": "chemical",
+    "partner": "D5",
+    "sentence": "Crystallographic structures of human CDK2 bound to roniciclib (PDB ID 5IEV ), D5 (PDB ID 5IEX ), and D6 (PDB ID 5IEY ) were used as the initial systems."
+  },
+  {
+    "receptor_gene": "CDK2",
+    "partner_kind": "chemical",
+    "partner": "D6",
+    "sentence": "Crystallographic structures of human CDK2 bound to roniciclib (PDB ID 5IEV ), D5 (PDB ID 5IEX ), and D6 (PDB ID 5IEY ) were used as the initial systems."
+  }
+]

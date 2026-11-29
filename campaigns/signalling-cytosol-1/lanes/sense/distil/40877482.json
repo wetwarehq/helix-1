@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "ITK",
+    "partner_kind": "chemical",
+    "partner": "ibrutinib",
+    "sentence": "Ibrutinib is an irreversible BTKI; however, because of its non-selectiveness for BTK, it can bind to other kinases (such as epidermal growth factor receptor [EGFR], interleukin-2-inducible T-cell kinase [ITK], and TEC family kinases) [ 20 , 21 ], leading to adverse, off-target effects."
+  },
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "chemical",
+    "partner": "nemtabrutinib",
+    "sentence": "Another non-covalent BTKI under investigation is nemtabrutinib (formerly MK-1026 and ARQ-531), which maintains B-cell receptor pathway inhibition in both wild-type and C481-mutated BTK by forming hydrogen bonds with E475 and Y476 residues [ 66 ]."
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "MAPK14",
+    "partner_kind": "chemical",
+    "partner": "pexmetinib",
+    "sentence": "In our pexmetinib-bound structure of p38\u03b1-2p, the activation loop is flipped approximately 180\u00ba relative to the canonical active conformation observed in our unliganded structure both from the N-terminal side rotating around D168 of DFG and from the C-terminal side at T185 ( Fig. 2 A and B )."
+  },
+  {
+    "receptor_gene": "MAPK14",
+    "partner_kind": "chemical",
+    "partner": "BIRB796",
+    "sentence": "Supporting the conclusion that activation loop flipping influences dephosphorylation, a similar flip occurs in our structure of p38\u03b1-2p bound to the second dual-action inhibitor BIRB796, which promoted WIP1 dephosphorylation to a lesser extent ( Figs. 1 B \u2013 D and 3 A and B and SI Appendix, Figs. S1 A and S5B and Table S1 ; PDB: 9CJ4)."
+  },
+  {
+    "receptor_gene": "MAPK14",
+    "partner_kind": "chemical",
+    "partner": "nilotinib",
+    "sentence": "Thus, we conclude that nilotinib is a third dual-action inhibitor of p38\u03b1 and that the resulting activation loop flipped conformation favors dephosphorylation by WIP1."
+  }
+]

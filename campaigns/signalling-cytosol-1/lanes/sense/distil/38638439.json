@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "chemical",
+    "partner": "acalabrutinib",
+    "sentence": "Acalabrutinib, which is a first-in-class drug, irreversibly binds to cysteine 481 (Cys481) at the Btk-ATP-binding site, preventing the autophosphorylation of tyrosine 223 (Y223) and blocking downstream BCR signaling."
+  }
+]

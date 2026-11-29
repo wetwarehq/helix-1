@@ -1,0 +1,38 @@
+[
+  {
+    "receptor_gene": "MET",
+    "partner_kind": "chemical",
+    "partner": "MK-2461",
+    "sentence": "MK-2461 and MK-8033 bind to WT MET relatively weakly compared to the type I and II inhibitors, with K D values of 117 and 34 nM, respectively ( Figure S14 )."
+  },
+  {
+    "receptor_gene": "MET",
+    "partner_kind": "chemical",
+    "partner": "MK-8033",
+    "sentence": "MK-2461 and MK-8033 bind to WT MET relatively weakly compared to the type I and II inhibitors, with K D values of 117 and 34 nM, respectively ( Figure S14 )."
+  },
+  {
+    "receptor_gene": "MET",
+    "partner_kind": "chemical",
+    "partner": "ATP",
+    "sentence": "Conveniently, the MET sensor detects ATP binding and revealed that it binds with slightly higher affinity to the mutants, with K D values of 156 \u00b1 6 \u03bcM for WT MET and 74 \u00b1 6 and 61 \u00b1 2 \u03bcM for F1200I and L1195V, respectively ( Figure c)."
+  },
+  {
+    "receptor_gene": "MET",
+    "partner_kind": "chemical",
+    "partner": "savolitinib",
+    "sentence": "In the case of savolitinib, capmatinib, and elzovantinib, for which steady-state fluorescence data confirmed binding to Y1230S and D1228V in the absence of a lifetime signal, the abolishment of the pi-stacking is associated with a severe penalty of up to 4 kcal/mol."
+  },
+  {
+    "receptor_gene": "MET",
+    "partner_kind": "chemical",
+    "partner": "capmatinib",
+    "sentence": "In the case of savolitinib, capmatinib, and elzovantinib, for which steady-state fluorescence data confirmed binding to Y1230S and D1228V in the absence of a lifetime signal, the abolishment of the pi-stacking is associated with a severe penalty of up to 4 kcal/mol."
+  },
+  {
+    "receptor_gene": "MET",
+    "partner_kind": "chemical",
+    "partner": "elzovantinib",
+    "sentence": "In the case of savolitinib, capmatinib, and elzovantinib, for which steady-state fluorescence data confirmed binding to Y1230S and D1228V in the absence of a lifetime signal, the abolishment of the pi-stacking is associated with a severe penalty of up to 4 kcal/mol."
+  }
+]

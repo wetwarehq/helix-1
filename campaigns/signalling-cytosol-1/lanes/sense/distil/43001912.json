@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "ABL1",
+    "partner_kind": "chemical",
+    "partner": "imatinib",
+    "sentence": "The clearest case is imatinib bound to ABL."
+  },
+  {
+    "receptor_gene": "ABL1",
+    "partner_kind": "chemical",
+    "partner": "bosutinib",
+    "sentence": "ABL is bound to bosutinib, imatinib and nilotinib."
+  },
+  {
+    "receptor_gene": "ABL1",
+    "partner_kind": "chemical",
+    "partner": "nilotinib",
+    "sentence": "ABL is bound to bosutinib, imatinib and nilotinib."
+  }
+]

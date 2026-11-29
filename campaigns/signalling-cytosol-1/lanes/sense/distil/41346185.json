@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "ERN1",
+    "partner_kind": "chemical",
+    "partner": "GSK2850163",
+    "sentence": "The GSK ligand forms a stabilizing hydrogen bond with the protonated Lys599 (state B), which lowers the free energy of the charged Lys599\u2010Asp711 pair relative to the neutral pair."
+  },
+  {
+    "receptor_gene": "ERN1",
+    "partner_kind": "chemical",
+    "partner": "sulfonamide inhibitor",
+    "sentence": "Our QM/MM WT\u2010MetaD simulations reveal that HZ3 of Lys599 forms a persistent hydrogen bond with the deprotonated sulfonamide nitrogen throughout nearly the entire simulation trajectory."
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "chemical",
+    "partner": "ibrutinib",
+    "sentence": "These variants were subsequently combined with replacement of the cysteine 481 residue to which irreversible inhibitors, such as ibrutinib, acalabrutinib and zanubrutinib, bind."
+  },
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "chemical",
+    "partner": "acalabrutinib",
+    "sentence": "Acalabrutinib is a second-generation BTK inhibitor, which covalently binds to C481."
+  },
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "chemical",
+    "partner": "zanubrutinib",
+    "sentence": "These variants were subsequently combined with replacement of the cysteine 481 residue to which irreversible inhibitors, such as ibrutinib, acalabrutinib and zanubrutinib, bind."
+  }
+]

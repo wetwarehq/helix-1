@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "ITK",
+    "partner_kind": "chemical",
+    "partner": "ibrutinib",
+    "sentence": "For example, ibrutinib bound to the four other TEC family kinases, interleukin-2-inducible T cell kinase (ITK/TSK), TEC, bone marrow-expressed kinase (BMX/ETK), and T cell-expressed kinase (TXK/RLK) ( Table S1 )."
+  },
+  {
+    "receptor_gene": "TEC",
+    "partner_kind": "chemical",
+    "partner": "ibrutinib",
+    "sentence": "For example, ibrutinib bound to the four other TEC family kinases, interleukin-2-inducible T cell kinase (ITK/TSK), TEC, bone marrow-expressed kinase (BMX/ETK), and T cell-expressed kinase (TXK/RLK) ( Table S1 )."
+  },
+  {
+    "receptor_gene": "BMX",
+    "partner_kind": "chemical",
+    "partner": "ibrutinib",
+    "sentence": "For example, ibrutinib bound to the four other TEC family kinases, interleukin-2-inducible T cell kinase (ITK/TSK), TEC, bone marrow-expressed kinase (BMX/ETK), and T cell-expressed kinase (TXK/RLK) ( Table S1 )."
+  },
+  {
+    "receptor_gene": "TXK",
+    "partner_kind": "chemical",
+    "partner": "ibrutinib",
+    "sentence": "For example, ibrutinib bound to the four other TEC family kinases, interleukin-2-inducible T cell kinase (ITK/TSK), TEC, bone marrow-expressed kinase (BMX/ETK), and T cell-expressed kinase (TXK/RLK) ( Table S1 )."
+  }
+]

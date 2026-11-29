@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "chemical",
+    "partner": "ibrutinib",
+    "sentence": "Covalent BTK inhibitors, including ibrutinib, acalabrutinib, and zanubrutinib, bind irreversibly to the C481 residue in the BTK active site."
+  },
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "chemical",
+    "partner": "acalabrutinib",
+    "sentence": "Covalent BTK inhibitors, including ibrutinib, acalabrutinib, and zanubrutinib, bind irreversibly to the C481 residue in the BTK active site."
+  },
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "chemical",
+    "partner": "zanubrutinib",
+    "sentence": "Covalent BTK inhibitors, including ibrutinib, acalabrutinib, and zanubrutinib, bind irreversibly to the C481 residue in the BTK active site."
+  },
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "chemical",
+    "partner": "pirtobrutinib",
+    "sentence": "In contrast, non-covalent BTK inhibitors, such as pirtobrutinib, bind reversibly to BTK at alternative sites and retain efficacy even in the presence of C481S mutations."
+  }
+]

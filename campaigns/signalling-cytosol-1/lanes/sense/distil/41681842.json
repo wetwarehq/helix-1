@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "chemical",
+    "partner": "ibrutinib",
+    "sentence": "These next-generation BTK inhibitors present more selective binding to BTK than ibrutinib and hence possess a better safety profile [6]."
+  }
+]

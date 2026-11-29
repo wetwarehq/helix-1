@@ -1,0 +1,38 @@
+[
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "chemical",
+    "partner": "ibrutinib",
+    "sentence": "Ibrutinib binds irreversibly to the cysteine 481 (C481) residue in the BTK kinase domain, thereby inhibiting its enzymatic activity."
+  },
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "chemical",
+    "partner": "pirtobrutinib",
+    "sentence": "Pirtobrutinib interacts with BTK through reversible hydrogen bonding and hydrophobic interactions within the kinase domain, enabling the inhibition of both wild-type BTK and mutant forms, such as C481S."
+  },
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "chemical",
+    "partner": "nemtabrutinib",
+    "sentence": "Nemtabrutinib binds BTK through hydrogen bonds with E475 and Y476, and preclinical and clinical studies have confirmed its activity in R/R B cell malignancies."
+  },
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "chemical",
+    "partner": "phosphatidylinositol 3,4,5-trisphosphate",
+    "sentence": "BTK is recruited to the membrane through its pleckstrin homology (PH) domain, which binds to phosphatidylinositol 3,4,5-trisphosphate (PIP3), thereby localizing it near the BLNK complex."
+  },
+  {
+    "receptor_gene": "PRKCB",
+    "partner_kind": "chemical",
+    "partner": "DAG",
+    "sentence": "DAG binds to the C1 domain of PKC\u03b2, anchoring PKC\u03b2 to the membrane, while calcium binds the C2 domain, stabilizing this interaction."
+  },
+  {
+    "receptor_gene": "PRKCB",
+    "partner_kind": "chemical",
+    "partner": "calcium",
+    "sentence": "DAG binds to the C1 domain of PKC\u03b2, anchoring PKC\u03b2 to the membrane, while calcium binds the C2 domain, stabilizing this interaction."
+  }
+]

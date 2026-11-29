@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "chemical",
+    "partner": "ibrutinib",
+    "sentence": "Ibrutinib covalently binds to the cysteine 481 (C481) residue of the BTK active site, irreversibly restraining the BCR signaling pathway, which contributes to reduced activation, migration, proliferation, and survival of CLL cells."
+  },
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "chemical",
+    "partner": "acalabrutinib",
+    "sentence": "Similarly to ibrutinib, acalabrutinib binds covalently and irreversibly to C481 within the ATP-binding site of BTK."
+  },
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "chemical",
+    "partner": "pirtobrutinib",
+    "sentence": "Due to its unique structure, pirtobrutinib reversibly links to the ATP binding site of BTK without the involvement of C481."
+  }
+]

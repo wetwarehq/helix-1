@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "chemical",
+    "partner": "spebrutinib",
+    "sentence": "Notably, TEC kinase demonstrated stronger binding to spebrutinib than BTK, with even the lowest concentration and shortest incubation time achieving ~80% occupancy (Fig. 3D)."
+  },
+  {
+    "receptor_gene": "TEC",
+    "partner_kind": "chemical",
+    "partner": "spebrutinib",
+    "sentence": "Notably, TEC kinase demonstrated stronger binding to spebrutinib than BTK, with even the lowest concentration and shortest incubation time achieving ~80% occupancy (Fig. 3D)."
+  },
+  {
+    "receptor_gene": "BLK",
+    "partner_kind": "chemical",
+    "partner": "ibrutinib",
+    "sentence": "Our analysis revealed that despite similar k inact values among the three kinases, BLK demonstrates higher susceptibility to ibrutinib ( k inact / K I = 7.87 \u00d710 5 M \u22121 s \u22121 ) due to its stronger non-covalent affinity ( K I = 28 nM)."
+  },
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "chemical",
+    "partner": "ibrutinib",
+    "sentence": "The derived parameters for BTK ( k inact = 0.04 s \u22121 , K I = 108 nM, k inact / K I = 3.65 \u00d7 10 5 M \u22121 s \u22121 ) align closely with previously reported values ( k inact = 0.027 s \u22121 , K I = 54.2 nM, k inact / K I = 4.77 \u00d7 10 5 M \u22121 s \u22121 ), validating the accuracy of our method."
+  }
+]

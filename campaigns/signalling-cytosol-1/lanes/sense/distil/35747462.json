@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "chemical",
+    "partner": "pirtobrutinib",
+    "sentence": "Pirtobrutinib is a novel, highly selective, and non-covalent BTK inhibitor that binds independently of C481, and in a recent, first-in-human phase 1/2 clinical trial was shown to be extremely well tolerated and lead to remissions in relapsed/refractory patients with multiple B-cell malignancies."
+  },
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "chemical",
+    "partner": "ibrutinib",
+    "sentence": "While ibrutinib binds readily to BTK, it also has off-target effects on at least 19 other kinases including BLK, BMX, ITK, TEC, EGFR, ERBB2, and JAK3."
+  }
+]

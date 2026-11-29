@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "JAK2",
+    "partner_kind": "chemical",
+    "partner": "ruxolitinib",
+    "sentence": "The crystal analysis of the JAK2 kinase domain grown with ruxolitinib showed a similar binding mode to that described for JAK1, the main interactions being the hydrogen bonds with Glu930 and Leu932 of the hinge region [116]."
+  },
+  {
+    "receptor_gene": "JAK2",
+    "partner_kind": "chemical",
+    "partner": "ilginatinib",
+    "sentence": "The analysis of the X-ray co-crystal structure of ilginatinib bound to JAK2 revealed that it established hydrogen bonds with the backbone amino and carbonyl groups of Leu932, which are located in the hinge region, and interacted with the carbonyl group of Gly993 through two distinct hydrogen-bonding interactions."
+  },
+  {
+    "receptor_gene": "MAPK1",
+    "partner_kind": "chemical",
+    "partner": "2-aminopyrimidine",
+    "sentence": "The X-ray crystallography data indicated that 2-aminopyrimidine binds to ERK2 by hydrogen bonds with Met108 and Leu107 in the hinge region, while the pyrazole ring bonds to Lys114."
+  }
+]

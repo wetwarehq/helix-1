@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "protein",
+    "partner": "MYD88",
+    "sentence": "The mutant MYD88 protein can also associate with BTK, a key mediator of BCR signaling, thereby amplifying pathways involved in immune response, cell proliferation, and survival."
+  }
+]

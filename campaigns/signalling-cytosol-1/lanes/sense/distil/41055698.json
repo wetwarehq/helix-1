@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "chemical",
+    "partner": "pirtobrutinib",
+    "sentence": "Consistent with a role in promoting resistance, pirtobrutinib binding affinity was reduced (wild-type BTK dissociation constant = 0.4 nM; variants range dissociation constant = 2.1-36.4 nM), residence time decreased (wild-type BTK t 1/2 = 5.6 hours; variants range t 1/2 = 0.9 seconds to 0.5 hour), and variants with kinase activity were less sensitive to pirtobrutinib inhibition in cellular BTK phosphorylation assays ( supplemental Tables 7 and 8 ; supplemental Figure 5 )."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "receptor_gene": "BRAF",
+    "partner_kind": "chemical",
+    "partner": "PHI1",
+    "sentence": "The interaction fingerprints showed that while most monomer-selective inhibitors make a hydrophobic contact with Leu505 next to the conserved RKTR motif at the end of the \u03b1C helix, only the dimer-compatible inhibitors interact with \u03b1C-Glu501 by donating a h-bond (e.g. from an amide group in PHI1 and LY) to the carboxylate sidechain of Glu501 ( Figure 2b )."
+  },
+  {
+    "receptor_gene": "BRAF",
+    "partner_kind": "chemical",
+    "partner": "LY3009120",
+    "sentence": "The interaction fingerprints showed that while most monomer-selective inhibitors make a hydrophobic contact with Leu505 next to the conserved RKTR motif at the end of the \u03b1C helix, only the dimer-compatible inhibitors interact with \u03b1C-Glu501 by donating a h-bond (e.g. from an amide group in PHI1 and LY) to the carboxylate sidechain of Glu501 ( Figure 2b )."
+  },
+  {
+    "receptor_gene": "BRAF",
+    "partner_kind": "chemical",
+    "partner": "PHI1",
+    "sentence": "One unique property of PHI1 is the ability to donate a h-bond to the backbone carbonyl of HRD-His574 through an amino nitrogen next to the morpholine headgroup."
+  },
+  {
+    "receptor_gene": "BRAF",
+    "partner_kind": "chemical",
+    "partner": "PHI1",
+    "sentence": "In the PHI1-bound dimer simulations, the PHI1\u2013Glu501 h-bond is stable with only occasional breakages, as seen from the density maximum centered at the N4\u2013Glu501 distance of 2.9 \u00c5 and \u03b1C position \u223c18 \u00c5 ( Figure 3g , Figure 3\u2014figure supplement 3 )."
+  },
+  {
+    "receptor_gene": "BRAF",
+    "partner_kind": "chemical",
+    "partner": "LY3009120",
+    "sentence": "In the LY-bound dimer simulations, however, the LY\u2013Glu501 h-bond is weaker and less stable than the counterpart of the PHI1-bound dimer, as seen from the local density maximum centered at \u223c3.4 and the global maximum near \u223c4.5 \u00c5 ( Figure 3g and h , Figure 3\u2014figure supplement 3 )."
+  }
+]

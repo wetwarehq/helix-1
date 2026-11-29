@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "BRAF",
+    "partner_kind": "chemical",
+    "partner": "vemurafenib",
+    "sentence": "For example, vemurafenib binds the active conformation of BRAFV600E at the ATP-binding site, whereas trametinib targets bind an allosteric pocket in in MEK1/2 specific to the inactive state."
+  },
+  {
+    "receptor_gene": "MAP2K1",
+    "partner_kind": "chemical",
+    "partner": "trametinib",
+    "sentence": "For example, vemurafenib binds the active conformation of BRAFV600E at the ATP-binding site, whereas trametinib targets bind an allosteric pocket in in MEK1/2 specific to the inactive state."
+  },
+  {
+    "receptor_gene": "MAP2K2",
+    "partner_kind": "chemical",
+    "partner": "trametinib",
+    "sentence": "For example, vemurafenib binds the active conformation of BRAFV600E at the ATP-binding site, whereas trametinib targets bind an allosteric pocket in in MEK1/2 specific to the inactive state."
+  },
+  {
+    "receptor_gene": "MAP2K1",
+    "partner_kind": "chemical",
+    "partner": "cobimetinib",
+    "sentence": "Although both inhibitors bind near Cys 207 in MEK1, cobimetinib uniquely engages a region proximal to Lys 97 and exhibits a stronger preference for the active conformation of MEK1 ( Figure S10A )."
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "CAMKK2",
+    "partner_kind": "protein",
+    "partner": "PRKAA1",
+    "sentence": "Since PRKAA1 is bound by CAMKK2 in response to SGC-CAMKK2-1, this site would become inaccessible to other upstream kinases."
+  },
+  {
+    "receptor_gene": "CHEK1",
+    "partner_kind": "protein",
+    "partner": "CLPB",
+    "sentence": "We showed that the interaction between CHEK1 and CLPB does not depend on the catalytic activity of CHEK1."
+  },
+  {
+    "receptor_gene": "CHEK1",
+    "partner_kind": "chemical",
+    "partner": "rabusertib",
+    "sentence": "AP-LiP-MS revealed significant structural alterations in the KD and the AID of CHEK1 upon binding of the inhibitor rabusertib."
+  },
+  {
+    "receptor_gene": "PRKCA",
+    "partner_kind": "chemical",
+    "partner": "G\u00f6 6983",
+    "sentence": "We therefore excluded the possibility that G\u00f6 6983 alters the biochemical context of PRKCA via changes in Ca 2+ concentration and proposed a model where G\u00f6 6983 binding to PRKCA directly affects the affinity of the kinase for membranes or membrane proteins."
+  }
+]

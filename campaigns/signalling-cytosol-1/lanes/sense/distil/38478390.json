@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "chemical",
+    "partner": "pirtobrutinib",
+    "sentence": "Pirtobrutinib complexes to wild-type and C481S-mutated BTK with equipotent binding affinity and kinase inhibition, and as such, it was predicted to be active in patients carrying the resistant C481S mutation. 48"
+  },
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "protein",
+    "partner": "HCK",
+    "sentence": "The reason for the emergence of variant BTK mutations with later generation drugs is not known, but in vitro modeling showed that ibrutinib had broad activity against BTK variant mutants, either directly or via off-target inhibition of HCK, which complexes with BTK kinase-dead mutants and restores the signaling capacity of the otherwise apparently inactive mutant. 53"
+  },
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "chemical",
+    "partner": "LP-168",
+    "sentence": "An intriguing new molecule, with early results presented at ASH, is LP-168, which binds wild-type BTK covalently and binds noncovalently in the setting of C481S mutation. 56"
+  },
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "chemical",
+    "partner": "ibrutinib",
+    "sentence": "Ibrutinib and all second-generation BTKis have relatively short half-lives and achieve continuous BTK inhibition by irreversible (covalent) binding to BTK at the cysteine 481 (C481) residue. 42"
+  }
+]

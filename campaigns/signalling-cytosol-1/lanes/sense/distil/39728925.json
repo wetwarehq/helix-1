@@ -1,0 +1,38 @@
+[
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "chemical",
+    "partner": "Acalabrutinib",
+    "sentence": "Binding of Acalabrutinib, Zanubrutinib, and Tirabrutinib to BTK causes increased deuterium incorporation in peptides derived from the SH3 domain suggesting that the autoinhibited conformation of full-length BTK is destabilized ( Figures 4b, c , 5b\u2013d )."
+  },
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "chemical",
+    "partner": "Zanubrutinib",
+    "sentence": "Binding of Acalabrutinib, Zanubrutinib, and Tirabrutinib to BTK causes increased deuterium incorporation in peptides derived from the SH3 domain suggesting that the autoinhibited conformation of full-length BTK is destabilized ( Figures 4b, c , 5b\u2013d )."
+  },
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "chemical",
+    "partner": "Tirabrutinib",
+    "sentence": "Binding of Acalabrutinib, Zanubrutinib, and Tirabrutinib to BTK causes increased deuterium incorporation in peptides derived from the SH3 domain suggesting that the autoinhibited conformation of full-length BTK is destabilized ( Figures 4b, c , 5b\u2013d )."
+  },
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "chemical",
+    "partner": "Pirtobrutinib",
+    "sentence": "In stark contrast, Pirtobrutinib binding to BTK shows decreased deuterium incorporation in peptides derived from the SH3 and SH2 domains, suggesting that Pirtobrutinib stabilizes the compact, autoinhibited conformation of full-length BTK ( Figures 4b, c , 5e )."
+  },
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "chemical",
+    "partner": "Ibrutinib",
+    "sentence": "The BTK T474I mutation significantly reduces binding to Zanubrutinib, Tirabrutinib and Pirtobrutinib, retains binding to Ibrutinib and Fenebrutinib, and may have an adverse effect on Acalabrutinib binding."
+  },
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "chemical",
+    "partner": "Fenebrutinib",
+    "sentence": "The BTK T474I mutation significantly reduces binding to Zanubrutinib, Tirabrutinib and Pirtobrutinib, retains binding to Ibrutinib and Fenebrutinib, and may have an adverse effect on Acalabrutinib binding."
+  }
+]

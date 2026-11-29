@@ -1,0 +1,32 @@
+[
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "chemical",
+    "partner": "Ibrutinib",
+    "sentence": "Ibrutinib binding to full-length BTK shifts the conformational equilibrium to the \u03b1C-out conformation as observed for Ibrutinib-bound LKD ( Figure 2d , iv )."
+  },
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "chemical",
+    "partner": "GDC-0853",
+    "sentence": "We compared the tryptophan indole region of the 1 H- 15 N TROSY HSQC spectra of apo BTK LKD to BTK LKD bound to the five different active site inhibitors ( Figure 4a ) and find that binding of GDC-0853 and CGI1746 shifts the conformational equilibrium to the inactive (\u03b1C-out) conformation in a manner similar to Ibrutinib ( Figure 4a )."
+  },
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "chemical",
+    "partner": "CGI1746",
+    "sentence": "We compared the tryptophan indole region of the 1 H- 15 N TROSY HSQC spectra of apo BTK LKD to BTK LKD bound to the five different active site inhibitors ( Figure 4a ) and find that binding of GDC-0853 and CGI1746 shifts the conformational equilibrium to the inactive (\u03b1C-out) conformation in a manner similar to Ibrutinib ( Figure 4a )."
+  },
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "chemical",
+    "partner": "CC-292",
+    "sentence": "Chemical shift perturbations evident elsewhere in the spectrum confirm binding of CC-292 to BTK LKD ( Figure 4a )."
+  },
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "chemical",
+    "partner": "Dasatinib",
+    "sentence": "Dasatinib binding to full-length BTK leads to extensive line-broadening throughout the spectrum."
+  }
+]

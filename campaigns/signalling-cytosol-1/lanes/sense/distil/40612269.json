@@ -1,0 +1,38 @@
+[
+  {
+    "receptor_gene": "JAK2",
+    "partner_kind": "chemical",
+    "partner": "momelotinib",
+    "sentence": "The crystal structure of JAK2 in complex with momelotinib (PDB: 8BXH) and momelotinib docked to the JAK3 ATP-binding site show that the pyrimidine ring and the 2-amino NH each form a hydrogen bond with the hinge region each."
+  },
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "chemical",
+    "partner": "zanubrutinib",
+    "sentence": "Zanubrutinib is an irreversible Bruton's tyrosine kinase (BTK) inhibitor."
+  },
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "chemical",
+    "partner": "pirtobrutinib",
+    "sentence": "Pirtobrutinib was developed as a reversible BTK inhibitor."
+  },
+  {
+    "receptor_gene": "AKT1",
+    "partner_kind": "chemical",
+    "partner": "capivasertib",
+    "sentence": "Capivasertib is a protein kinase B (PKB or Akt) inhibitor."
+  },
+  {
+    "receptor_gene": "JAK1",
+    "partner_kind": "chemical",
+    "partner": "momelotinib",
+    "sentence": "Momelotinib is Janus kinase (JAK1, JAK2 and JAK3) inhibitor."
+  },
+  {
+    "receptor_gene": "JAK3",
+    "partner_kind": "chemical",
+    "partner": "momelotinib",
+    "sentence": "Momelotinib is Janus kinase (JAK1, JAK2 and JAK3) inhibitor."
+  }
+]

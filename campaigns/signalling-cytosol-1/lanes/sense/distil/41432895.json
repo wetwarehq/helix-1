@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "chemical",
+    "partner": "Imatinib",
+    "sentence": "Imatinib and other BTK covalent inhibitors interact with the cysteine 481 (Cys 481) amino acid in the active area of BTK; however, mutations in Cys 481 do not impact PIR 's inhibitory effect."
+  }
+]

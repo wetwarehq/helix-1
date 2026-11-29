@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "ARAF",
+    "partner_kind": "chemical",
+    "partner": "TWG-07-148",
+    "sentence": "TWG-07-148 binds irreversibly to Cys 514 on ARAF and more potently inhibits ARAF-MEK signaling as compared with trametinib and other existing MEK inhibitors."
+  },
+  {
+    "receptor_gene": "ARAF",
+    "partner_kind": "protein",
+    "partner": "MAP2K1",
+    "sentence": "The resulting structure revealed a twofold symmetric, heterotetrameric arrangement consisting of a back-to-back dimer of the ARAF kinase domain with MEK1 bound to each ARAF kinase ( Fig. 5, A and B )."
+  },
+  {
+    "receptor_gene": "ARAF",
+    "partner_kind": "chemical",
+    "partner": "GDC-0879",
+    "sentence": "GDC-0879 binds in the ARAF ATP site in a manner analogous to that previously observed in BRAF ( 55 )."
+  }
+]

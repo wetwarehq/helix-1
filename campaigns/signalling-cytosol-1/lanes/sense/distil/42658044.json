@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "CDK2",
+    "partner_kind": "protein",
+    "partner": "SPDYA",
+    "sentence": "We found that SPY1 binds to unphosphorylated CDK2 with similarly high affinity as CyclinA and potently activates the kinase."
+  },
+  {
+    "receptor_gene": "CDK2",
+    "partner_kind": "protein",
+    "partner": "SPDYA",
+    "sentence": "These data confirm that SPY1 binds tightly to CDK2, that its binding is not substantially affected by phosphorylation on T160, and that in both cases it triggers a conformational shift that is similar in magnitude to that triggered by CyclinA binding to phosphorylated CDK2, consistent with full induction of the active A-loop out state."
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "LRRK2",
+    "partner_kind": "chemical",
+    "partner": "MLi-2",
+    "sentence": "MLi-2 bound as expected in the adenosine 5\u2032-triphosphate (ATP)\u2013binding pocket of LRRK2\u2019s kinase, with its indazole group making hydrogen bonds with the backbones of E1948 and A1950 in the kinase hinge region, as recently proposed based on molecular dynamics simulations ( 17 )."
+  },
+  {
+    "receptor_gene": "LRRK2",
+    "partner_kind": "chemical",
+    "partner": "GZD-824",
+    "sentence": "The binding of GZD-824 to the ATP-binding pocket was shifted away from the hinge region relative to MLi-2; its pyrazolopyridine group partially overlapped with the location of the pyrimidine and indazole groups of MLi-2, with the rest of the molecule extending toward and past the \u03b1C helix."
+  }
+]

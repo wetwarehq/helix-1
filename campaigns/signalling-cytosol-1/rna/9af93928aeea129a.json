@@ -1,0 +1,94 @@
+{
+  "rna": {
+    "id": "uniprot:O14757",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Serine/threonine-protein kinase Chk1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/O14757.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:b1a879f846cd705f82829fd96c2859647b1a32ba81f5816feab42ac389f48800"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:O14757"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "476"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/O14757.json",
+          "field": "/sequence/length",
+          "digest": "sha256:e73cb135243c08ab2c2adc333b150b9237093315f6b38e3361f07caf2bfb4d6b"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:O14757"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:Q9H078"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42393339%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:c6e02bb72379688af8b0db2887af9def410f5943ccdd0585cec673c1f486ae71"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:O14757",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "F6EO7kUwPKlDyw7moqWRYdKoT3MIWol01dTOz7cGWOD3g_8F0A5qpYEAOao1yrSan7Mye1rFg0dCJRDqOoVMCQ"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:42393339"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42393339%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:c6e02bb72379688af8b0db2887af9def410f5943ccdd0585cec673c1f486ae71"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:O14757",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "rahi9FHc9cJ_7lXABhA8i9pJ1B9F1KBnoABeFHyuLeA3dklJEb8JYsSsGl4-LACNabsZE05RanhuJsYhzJ9PBQ"
+          }
+        ]
+      }
+    ],
+    "key": "0b62fd16d75441a29369056669fc1f77",
+    "nonce": "4de078cef91a13e20ab3ec0c9096d6137c374c765922192196cfb6f6b6df1681",
+    "expires": "2026-11-29T04:26:42.891Z"
+  },
+  "status": 503,
+  "root": null,
+  "receipt": null,
+  "body": "{\"code\":\"unavailable\",\"id\":\"uniprot:O14757\"}"
+}

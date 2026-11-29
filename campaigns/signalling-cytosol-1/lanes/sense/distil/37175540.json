@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "MAPK14",
+    "partner_kind": "chemical",
+    "partner": "VPC00628",
+    "sentence": "X-ray crystallography studies (PDB code: 5LAR) indicated that VPC00628 interacts with the ATP binding site of p38aMAPK, inducing a strong distortion of the P-loop."
+  },
+  {
+    "receptor_gene": "MAPK14",
+    "partner_kind": "chemical",
+    "partner": "SR-318",
+    "sentence": "The crystal structure of the SR-318/p38MPAK complex (PDB code: 6SFO; Figure 8 ) provided the structural basis for the excellent potency and selectivity for p38a/b (IC 50 a = 5 nM and IC 50 b = 32 nM) of the identified derivative."
+  },
+  {
+    "receptor_gene": "MAPKAPK2",
+    "partner_kind": "chemical",
+    "partner": "9",
+    "sentence": "X-ray crystallography studies of the MK2/ 9 complex evidenced an unusual binding conformation with the indole ring inserted in a new ligand-induced hydrophobic pocket behind the MK2-hinge region."
+  }
+]

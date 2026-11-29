@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "chemical",
+    "partner": "pirtobrutinib",
+    "sentence": "Pirtobrutinib binds BTK through an allosteric blocking mechanism involving hydrogen bonding and pi-stacking interactions near the active site without forming a covalent bond to Cys481, thus retaining activity against most BTKi-resistant BTK variants [94]."
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "EGFR",
+    "partner_kind": "chemical",
+    "partner": "erlotinib",
+    "sentence": "The first reported crystal structure of the EGFR kinase domain in complex with erlotinib (Protein Data Bank [PDB] ID: 1M17) revealed a reversible Adenosine triphosphate (ATP)-competitive mode of inhibition and established a structural template for subsequent inhibitor development.[ 4 ]"
+  },
+  {
+    "receptor_gene": "EGFR",
+    "partner_kind": "chemical",
+    "partner": "EAI045",
+    "sentence": "Structural analyses reveal that EAI045 binds to a cryptic allosteric pocket adjacent to the ATP-binding cleft, which becomes accessible only when the kinase adopts an inactive conformation."
+  },
+  {
+    "receptor_gene": "EGFR",
+    "partner_kind": "protein",
+    "partner": "EGF",
+    "sentence": "Subdomains I and III are leucine-rich and form the principal binding interface for EGF and other cognate ligands."
+  },
+  {
+    "receptor_gene": "EGFR",
+    "partner_kind": "chemical",
+    "partner": "osimertinib",
+    "sentence": "Agents such as osimertinib selectively target T790M-positive EGFR by forming a covalent bond with Cys797, thereby overcoming ATP-affinity-driven resistance while sparing wild-type EGFR."
+  }
+]

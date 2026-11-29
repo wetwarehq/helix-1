@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "chemical",
+    "partner": "NX-2127",
+    "sentence": "Furthermore, NX-2127 was able to bind to all mutant forms of BTK examined, including those with resistance mutations to non-covalent BTK inhibitors."
+  },
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "chemical",
+    "partner": "Ibrutinib",
+    "sentence": "Ibrutinib selectively binds to C481 in the catalytic domain of BTK, thereby inhibiting Y223 autophosphorylation, which suppresses BCR signaling and ultimately leads to death of malignant B cells [ 29 ]."
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "protein",
+    "partner": "MYD88",
+    "sentence": "Notably, the MYD88 L256P mutation can directly bind BTK to activate the NF-\u03ba B pathway, and the binding of MYD88 to BTK causes BTK inhibitors to exert their antitumor effects ( Figure 2 )."
+  },
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "chemical",
+    "partner": "Pirtobrutinib",
+    "sentence": "Pirtobrutinib functions by binding to BTK via an extensive network of interactions with water molecules in the ATP binding region, rather than directly interacting with the C481 site, demonstrating potential to overcome resistance to covalent BTK inhibitors ( 58 , 59 )."
+  }
+]

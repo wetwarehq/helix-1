@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "chemical",
+    "partner": "zanubrutinib",
+    "sentence": "During early clinical development, it was noted that zanubrutinib when used as a monotherapy at a dose of either 160 mg twice a day or a single dose of 320 mg had complete and sustained BTK occupancy (level of drug binding to BTK) in samples of peripheral blood mononuclear cells, and the median BTK occupancy in lymph nodes was 100% with twice-daily doses and 94% with the once-daily dose."
+  }
+]

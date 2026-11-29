@@ -1,0 +1,32 @@
+{
+  "rna": {
+    "id": "pmid:42393339",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Paradoxical non-catalytic kinase functions are driven by inhibitor-induced displacement of autoinhibitory domains."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42393339%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:fef08c7fc7fbf6a61601424b36a2e0c688f0340f060879a691fc911c3916022a"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:42393339"
+      }
+    ],
+    "key": "2c86cac7275f4ae4a21df1c521d86e8a",
+    "nonce": "d17fe2122ecc1273fd20069cfde18300141698e01cf8806b9669102ef5638493",
+    "expires": "2026-11-29T04:36:42.844Z"
+  },
+  "status": 503,
+  "root": null,
+  "receipt": null,
+  "body": "{\"code\":\"unavailable\",\"id\":\"pmid:42393339\"}"
+}

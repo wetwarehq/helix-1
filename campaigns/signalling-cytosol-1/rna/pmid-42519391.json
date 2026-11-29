@@ -1,0 +1,32 @@
+{
+  "rna": {
+    "id": "pmid:42519391",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Mechanisms of resistance to BTK inhibitors in B cell malignancies and emerging targeted strategies."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42519391%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:99afdb0bb866a0517de31091267a28bf8f4774a2ee1c7c06b07f433879b52535"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:42519391"
+      }
+    ],
+    "key": "33d42656a13740cd9f13a1c3221b456b",
+    "nonce": "4b4b2b36d8a8d0a42d08dbb9c6a879588dfa84dbdd9d43f0897ff37a4eb7c5ab",
+    "expires": "2026-11-29T04:36:54.705Z"
+  },
+  "status": 503,
+  "root": null,
+  "receipt": null,
+  "body": "{\"code\":\"unavailable\",\"id\":\"pmid:42519391\"}"
+}

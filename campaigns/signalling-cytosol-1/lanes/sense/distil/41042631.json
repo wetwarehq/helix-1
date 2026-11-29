@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "chemical",
+    "partner": "ibrutinib",
+    "sentence": "Unlike currently approved covalent BTKi (cBTKi) such as ibrutinib, acalabrutinib, and zanubrutinib that irreversibly bind to the cysteine 481 (C481) residue of BTK, pirtobrutinib\u2019s non-covalent binding enables it to maintain efficacy even in the presence of cysteine 481 serine (C481S) mutations which are the most common form of acquired resistance."
+  },
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "chemical",
+    "partner": "acalabrutinib",
+    "sentence": "Unlike currently approved covalent BTKi (cBTKi) such as ibrutinib, acalabrutinib, and zanubrutinib that irreversibly bind to the cysteine 481 (C481) residue of BTK, pirtobrutinib\u2019s non-covalent binding enables it to maintain efficacy even in the presence of cysteine 481 serine (C481S) mutations which are the most common form of acquired resistance."
+  },
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "chemical",
+    "partner": "zanubrutinib",
+    "sentence": "Unlike currently approved covalent BTKi (cBTKi) such as ibrutinib, acalabrutinib, and zanubrutinib that irreversibly bind to the cysteine 481 (C481) residue of BTK, pirtobrutinib\u2019s non-covalent binding enables it to maintain efficacy even in the presence of cysteine 481 serine (C481S) mutations which are the most common form of acquired resistance."
+  },
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "chemical",
+    "partner": "pirtobrutinib",
+    "sentence": "Furthermore, pirtobrutinib binds BTK in the inactive form and inhibits phosphorylation at tyrosine 551 (Y551), which may inhibit kinase-independent scaffolding interactions."
+  }
+]

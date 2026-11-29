@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "chemical",
+    "partner": "pirtobrutinib",
+    "sentence": "Pirtobrutinib is a noncovalent BTKi that binds to both wild-type (WT) and C481S-mutated BTK and has shown efficacy in BTK-WT and -mutated CLL patient groups."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "chemical",
+    "partner": "Acalabrutinib",
+    "sentence": "Acalabrutinib (BTK IC 50 = 5.1 nM) binds in a similar manner to ibrutinib but extends further into the back pocket, forming additional interactions with residues T474, E475, M477, S538, and D539."
+  },
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "chemical",
+    "partner": "Pirtobrutinib",
+    "sentence": "Pirtobrutinib (BTK IC 50 = 3.2 nM, Figure 3 D) binds the hinge region through hydrogen bonds with E475, T474 and M477 and extends into the back pocket toward the \u03b1C-helix."
+  },
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "chemical",
+    "partner": "NX-2127",
+    "sentence": "NX-2127 utilizes a BTK-binding warhead that engages the hinge region and induces BTK degradation, thereby eliminating both the kinase-dependent and scaffold-mediated signaling functions."
+  },
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "chemical",
+    "partner": "GDC-0834",
+    "sentence": "GDC-0834 (BTK IC 50 = 6 nM) forms three hydrogen bonds with M477 in the hinge region through its pyrazinone group."
+  },
+  {
+    "receptor_gene": "BTK",
+    "partner_kind": "chemical",
+    "partner": "BMS-935177",
+    "sentence": "BMS-935177 (BTK IC 50 = 3 nM) forms two hydrogen bonds with M477: one through the carbonyl group of BMS-935177 and a second through the NH of the carbazole."
+  }
+]

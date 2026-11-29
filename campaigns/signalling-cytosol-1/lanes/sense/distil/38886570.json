@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "ABL1",
+    "partner_kind": "chemical",
+    "partner": "asciminib",
+    "sentence": "A 2.2\u00c5 resolution co-crystal structure of asciminib bound to the Abl kinase domain (Fig. 3C , PDB ID 5mo4 [ 41 ], contributed to PDB by structural biologists at the Genome Institute Novartis in 2016) revealed the MOA of the drug in 3 D Inset at the atomic level."
+  },
+  {
+    "receptor_gene": "ABL1",
+    "partner_kind": "chemical",
+    "partner": "imatinib",
+    "sentence": "The same academic group determined the co-crystal structure of imatinib itself (Gleevec, an ATP-competitive inhibitor, Fig. 3A left) bound to Abl (PDB ID 1iep [ 70 ], Fig. 3B ) shortly before Novartis obtained accelerated approval of the drug by US FDA."
+  }
+]
