@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Gut epithelial barriers as regulators of metabolite-driven immune responses."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:43011332%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:d40b9670c4e57bd4c4ec3633cb10562a73aea31fc6dc94e040d3d5320e150337"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:43011332"
+    }
+  ],
+  "root": "29b563d93b6e1ff61d4bf46c20edbb46083b47f2fc252c7bb87db57c1bcb3f35"
+}
