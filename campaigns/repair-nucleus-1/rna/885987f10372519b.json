@@ -1,0 +1,161 @@
+{
+  "rna": {
+    "id": "uniprot:Q15431",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Synaptonemal complex protein 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q15431.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:6bfc78b12e2f5c58e1d7e3395ef1c7b873fc57d9c08b67468721c3bced72a3e4"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q15431"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "976"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q15431.json",
+          "field": "/sequence/length",
+          "digest": "sha256:3cb65cad26f0a517866e06dcba59afa4a5eadf832404e0e17c707b928825c144"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q15431"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:Q8N907"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42418586%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:02b905cadcbf670befdbeb495d91fdd2270674cdbb9cfef7a533aa58b9b2f104"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q15431",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "CoR9aBveE5iqzHvWkKT697jn-S9JHWq8Ccuy6vsb6srQ0NPlRWsUirr6qkFnO2g6MYQ4FURgimRregANM6ubDA"
+          }
+        ]
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:Q02086"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42418586%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:02b905cadcbf670befdbeb495d91fdd2270674cdbb9cfef7a533aa58b9b2f104"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q15431",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "hsrkWDdVJaxhvI_2TZroTAxcE_YUPS7bcZiifQ8qsyGN4a8vAWFRYh6ab2nhTxr_royF956-4hndvAB7Ov5iAQ"
+          }
+        ]
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:Q6BEB4"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42418586%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:02b905cadcbf670befdbeb495d91fdd2270674cdbb9cfef7a533aa58b9b2f104"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q15431",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "8izWV9gIquuymZDnB_nfmNN4Y_9B5Porg-hhP0y3X2huPuPYPNJxKF0WJvn49kig8dRqqTZrUXIPRbI_NxKABA"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:42418586"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42418586%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:02b905cadcbf670befdbeb495d91fdd2270674cdbb9cfef7a533aa58b9b2f104"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q15431",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "Gb52NLgSE4TQay_56_ae7OZopUxIVYEUzIFpyhygJoiTN8t4xMDWqfamnj2VMpnN3XkDrmDmbwujqVdbanx9CQ"
+          }
+        ]
+      }
+    ],
+    "key": "4d02651a0abf43609c715ec094a42344",
+    "nonce": "1850ea0703aad31dd8c89509556a3e79688e8de8e31845b34fedd8fc70287be7",
+    "expires": "2026-11-29T05:56:25.307Z"
+  },
+  "status": 200,
+  "root": "7aab5fc2d03c63ac427b576c2d690d88806b0916bac66f69729325d98209f86c",
+  "receipt": {
+    "success": true,
+    "transaction": "7aab5fc2d03c63ac427b576c2d690d88806b0916bac66f69729325d98209f86c",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "730bce53f5724045f9116f31845b901ce19d3e7bce37f29f4f3cd0e34064de37",
+            "id": "uniprot:Q15431",
+            "root": "7aab5fc2d03c63ac427b576c2d690d88806b0916bac66f69729325d98209f86c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:51:26.399Z"
+          },
+          "sig": "bS7ej9P6UVeG87siwVX2ZURobzcGUJzrqtcsymztdRnamJzJl7Uisvhm24RlDKdVctoYwI1pGuys5t5xRxiTCQ"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:Q15431`\nname: `Synaptonemal complex protein 1`\nroot: `7aab5fc2d03c63ac427b576c2d690d88806b0916bac66f69729325d98209f86c`\n\n## Facts\n- `uniprot:Q15431` is named `Synaptonemal complex protein 1`\n- `uniprot:Q15431` has length `976`\n- `uniprot:Q15431` binds [`uniprot:Q8N907`](/wiki/uniprot:Q8N907)\n- `uniprot:Q15431` binds [`uniprot:Q02086`](/wiki/uniprot:Q02086)\n- `uniprot:Q15431` binds [`uniprot:Q6BEB4`](/wiki/uniprot:Q6BEB4)\n- `uniprot:Q15431` cites [`pmid:42418586`](/wiki/pmid:42418586)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 7aab5fc2d03c63ac427b576c2d690d88806b0916bac66f69729325d98209f86c\nlicence: MIT\n"
+}
