@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:40635095",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "NSC-derived extracellular vesicles-mediates neuronal plasticity enhancement in vascular dementia via transferring miR-210."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40635095%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:a3dc5ce537ffae4202a3412effd993a54c67834d9c0ed43d4f6d1c8483ca0aa6"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:40635095"
+      }
+    ],
+    "key": "1ea28a1800f64a5c834769d374122f6d",
+    "nonce": "55661f06bbf891f2257021f4462cf2b29c6a27a281e5f702a209def6bac17101",
+    "expires": "2026-11-29T05:17:51.285Z"
+  },
+  "status": 200,
+  "root": "4f12452941f2e56aa21614f079082a8a63e19d97b3bd7894b51071ab07957399",
+  "receipt": {
+    "success": true,
+    "transaction": "4f12452941f2e56aa21614f079082a8a63e19d97b3bd7894b51071ab07957399",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "46f93bc74ca4942238eee830082347a85bd391573e4de2dc857d076f4b1f9497",
+            "id": "pmid:40635095",
+            "root": "4f12452941f2e56aa21614f079082a8a63e19d97b3bd7894b51071ab07957399",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:12:52.465Z"
+          },
+          "sig": "neb541r_SG-rLpGX1G6Y0DaTRICTNXw4AjJqYzlnSciYooJR-7krvoGm6AMkX1MB3NL2dcI8PV5akdp52VzYCw"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:40635095`\nname: `NSC-derived extracellular vesicles-mediates neuronal plasticity enhancement in vascular dementia via transferring miR-210.`\nroot: `4f12452941f2e56aa21614f079082a8a63e19d97b3bd7894b51071ab07957399`\n\n## Facts\n- `pmid:40635095` is named `NSC-derived extracellular vesicles-mediates neuronal plasticity enhancement in vascular dementia via transferring miR-210.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 4f12452941f2e56aa21614f079082a8a63e19d97b3bd7894b51071ab07957399\nlicence: MIT\n"
+}

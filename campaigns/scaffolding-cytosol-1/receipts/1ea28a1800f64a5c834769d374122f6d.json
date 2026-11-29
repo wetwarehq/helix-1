@@ -1,0 +1,44 @@
+{
+  "page": "pmid:40635095",
+  "root": "4f12452941f2e56aa21614f079082a8a63e19d97b3bd7894b51071ab07957399",
+  "receipt": {
+    "success": true,
+    "transaction": "4f12452941f2e56aa21614f079082a8a63e19d97b3bd7894b51071ab07957399",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "46f93bc74ca4942238eee830082347a85bd391573e4de2dc857d076f4b1f9497",
+            "id": "pmid:40635095",
+            "root": "4f12452941f2e56aa21614f079082a8a63e19d97b3bd7894b51071ab07957399",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:12:52.465Z"
+          },
+          "sig": "neb541r_SG-rLpGX1G6Y0DaTRICTNXw4AjJqYzlnSciYooJR-7krvoGm6AMkX1MB3NL2dcI8PV5akdp52VzYCw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "NSC-derived extracellular vesicles-mediates neuronal plasticity enhancement in vascular dementia via transferring miR-210."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40635095%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:a3dc5ce537ffae4202a3412effd993a54c67834d9c0ed43d4f6d1c8483ca0aa6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40635095"
+    }
+  ]
+}
