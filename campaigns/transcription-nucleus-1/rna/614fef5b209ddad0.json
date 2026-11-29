@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:O14503",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Class E basic helix-loop-helix protein 40"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/O14503.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:7b7f6e2c135b7e5542d405f50b9dfe9bbe5720ff8e42ed575a3e9de097d048c2"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:O14503"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "412"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/O14503.json",
+          "field": "/sequence/length",
+          "digest": "sha256:fabf5b7fedb3e62a81c9298b19706249ee128011bf9d94867681020c16f8b741"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:O14503"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:P19793"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42626966%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:95af9b9b487736520267a1ae7175af9b4001c7a1d74c97fd6e18a2daa32ab367"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:O14503",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "waGOkE8ABhmALNbQfa4IM5lH3_C46UTIYvpVFXoOOQfOvAsNCNXRnhIvBDvpANOiUJfP1P9zMdg3CHuurecSBA"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:42626966"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42626966%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:95af9b9b487736520267a1ae7175af9b4001c7a1d74c97fd6e18a2daa32ab367"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:O14503",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "rQIV6kdUxA4_sSbDb0PfHBbfUO-lJJEZJoUeKhv_AJbfaZCGIXhgmCjrpNFb5_RxitWOl4lG2CBpH2fYNtLyCg"
+          }
+        ]
+      }
+    ],
+    "key": "13f03d030e5741019be211f1319068f8",
+    "nonce": "19816c4d7e3b20f425c42be6730ca3c6dce0795f33e8b41682893326b940ef91",
+    "expires": "2026-11-29T05:31:55.004Z"
+  },
+  "status": 200,
+  "root": "670df1957b5d4e8e5e0216604c707d90950a8dbdde93c6484a5020bbbc8cd1b5",
+  "receipt": {
+    "success": true,
+    "transaction": "670df1957b5d4e8e5e0216604c707d90950a8dbdde93c6484a5020bbbc8cd1b5",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ccec3eac3d9a7542ab04105adfe96047cc00313f6895d50ce360513c13fabd38",
+            "id": "uniprot:O14503",
+            "root": "670df1957b5d4e8e5e0216604c707d90950a8dbdde93c6484a5020bbbc8cd1b5",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:26:57.155Z"
+          },
+          "sig": "wjv2aqgviuOIWwjYV26J7LzUrykk_9KABJSk2e0u5tZ_2hGZPJDhjoey8_VGJaHHwCPylEiJ6WbxauVyz8IHDg"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:O14503`\nname: `Class E basic helix-loop-helix protein 40`\nroot: `670df1957b5d4e8e5e0216604c707d90950a8dbdde93c6484a5020bbbc8cd1b5`\n\n## Facts\n- `uniprot:O14503` is named `Class E basic helix-loop-helix protein 40`\n- `uniprot:O14503` has length `412`\n- `uniprot:O14503` binds [`uniprot:P19793`](/wiki/uniprot:P19793)\n- `uniprot:O14503` cites [`pmid:42626966`](/wiki/pmid:42626966)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 670df1957b5d4e8e5e0216604c707d90950a8dbdde93c6484a5020bbbc8cd1b5\nlicence: MIT\n"
+}

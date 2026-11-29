@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Class E basic helix-loop-helix protein 40"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O14503.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:7b7f6e2c135b7e5542d405f50b9dfe9bbe5720ff8e42ed575a3e9de097d048c2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O14503"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "412"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/O14503.json",
+        "field": "/sequence/length",
+        "digest": "sha256:fabf5b7fedb3e62a81c9298b19706249ee128011bf9d94867681020c16f8b741"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O14503"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P19793"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42626966%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:95af9b9b487736520267a1ae7175af9b4001c7a1d74c97fd6e18a2daa32ab367"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O14503",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "waGOkE8ABhmALNbQfa4IM5lH3_C46UTIYvpVFXoOOQfOvAsNCNXRnhIvBDvpANOiUJfP1P9zMdg3CHuurecSBA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:42626966"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42626966%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:95af9b9b487736520267a1ae7175af9b4001c7a1d74c97fd6e18a2daa32ab367"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:O14503",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "rQIV6kdUxA4_sSbDb0PfHBbfUO-lJJEZJoUeKhv_AJbfaZCGIXhgmCjrpNFb5_RxitWOl4lG2CBpH2fYNtLyCg"
+        }
+      ]
+    }
+  ],
+  "root": "670df1957b5d4e8e5e0216604c707d90950a8dbdde93c6484a5020bbbc8cd1b5"
+}
