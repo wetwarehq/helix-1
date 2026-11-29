@@ -1,0 +1,44 @@
+{
+  "page": "pmid:22262843",
+  "root": "cf941fb38e54613d67a9d36d2de32e202ba6a92a8fde78bfd2b2ef49ad6ecf39",
+  "receipt": {
+    "success": true,
+    "transaction": "cf941fb38e54613d67a9d36d2de32e202ba6a92a8fde78bfd2b2ef49ad6ecf39",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "df8bcffa9642796646813b9a5104bb8a9b5128c99ce493d354e995b30796b749",
+            "id": "pmid:22262843",
+            "root": "cf941fb38e54613d67a9d36d2de32e202ba6a92a8fde78bfd2b2ef49ad6ecf39",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:50:36.467Z"
+          },
+          "sig": "sjSIw31-okyZlmfWCE53_kY35EPvrzmMh_HyzE7G-o3oovYCZL4otCNDsy9EHyFHM9zOu_M1IjEirP7GqI0ICw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "High affinity neurexin binding to cell adhesion G-protein-coupled receptor CIRL1/latrophilin-1 produces an intercellular adhesion complex."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:22262843%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:c6bdc0b7c781cf469797559d75ac119450a34f1ea8947d12916030333f761f23"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:22262843"
+    }
+  ]
+}
