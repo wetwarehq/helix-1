@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "TRIM21 promotes type I interferon by inhibiting the autophagic degradation of STING via p62/SQSTM1 ubiquitination in systemic lupus erythematosus."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40165656%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:c4a6dfb1a317ff64bbfa1cbc1d96eaf4668ff897d90819009f2638c95622a30a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40165656"
+    }
+  ],
+  "root": "4386b2f9bbb8d9a669170d1bbd1f4541a4b8808c6982167ae86b9412828051f4"
+}
