@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Diverse Roles of Cohesin in Chromosome Dynamics and Stem Cells."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42645331%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:49593be770cc4540022556372a94b27a6c53e85a128715abc164c1742ca9b126"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42645331"
+    }
+  ],
+  "root": "ad5affbf9a982eaef8994c837e35425036fdc5f8e4b03da1033c6d0b0ba0516b"
+}

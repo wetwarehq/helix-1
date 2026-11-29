@@ -1,0 +1,44 @@
+{
+  "page": "pmid:42645331",
+  "root": "ad5affbf9a982eaef8994c837e35425036fdc5f8e4b03da1033c6d0b0ba0516b",
+  "receipt": {
+    "success": true,
+    "transaction": "ad5affbf9a982eaef8994c837e35425036fdc5f8e4b03da1033c6d0b0ba0516b",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7b1e953b35357368381609035d738c0ee8d60e37eaab185cf96a8fd3a1745fa9",
+            "id": "pmid:42645331",
+            "root": "ad5affbf9a982eaef8994c837e35425036fdc5f8e4b03da1033c6d0b0ba0516b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:56:38.909Z"
+          },
+          "sig": "Z9oefLsX6yzQBgzKR0w-XroRhV_1800XrldpwNxrOJtGepefiQXYcwAJHV0Qp7HZ80CeQhWZicq17pEEO8P4AA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Diverse Roles of Cohesin in Chromosome Dynamics and Stem Cells."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42645331%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:49593be770cc4540022556372a94b27a6c53e85a128715abc164c1742ca9b126"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42645331"
+    }
+  ]
+}
