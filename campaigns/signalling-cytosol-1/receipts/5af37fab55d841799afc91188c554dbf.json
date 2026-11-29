@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38039358",
+  "root": "8e9eac49b818bba0a3a7efaf9e95ef705ff8ab6bccd859723bd39a433d4729f4",
+  "receipt": {
+    "success": true,
+    "transaction": "8e9eac49b818bba0a3a7efaf9e95ef705ff8ab6bccd859723bd39a433d4729f4",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "0bc0ebce4362ab42ba36c7e794e2ff379322ce822dd1c200dfd317b55ccf19b8",
+            "id": "pmid:38039358",
+            "root": "8e9eac49b818bba0a3a7efaf9e95ef705ff8ab6bccd859723bd39a433d4729f4",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T04:28:36.974Z"
+          },
+          "sig": "LhBei9TbQShD4kf32MZD5w0JGGLhap41GUFel3GKjntUbpeBxdQHS2H5vBO2tc4zICiMMhhrLGHqYQwmvSM0BA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Inhibition of Parkinson's disease-related LRRK2 by type I and type II kinase inhibitors: Activity and structures."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38039358%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:c16c0ea6a035c7e230434d02f88e27216aa56fd9ac880f7f7a1df053ec1434e8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38039358"
+    }
+  ]
+}
