@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:P13866",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Sodium/glucose cotransporter 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P13866.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:11c69ba930b5b87732988e10df2eaf67be48e6328009401413bffbec5b088e80"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P13866"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "664"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P13866.json",
+          "field": "/sequence/length",
+          "digest": "sha256:09eac95eb995b821f45353054da3c7eec5f5171fb061de72f1890679956b12a8"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P13866"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:Q13113"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36307403%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:999c9d4d4b0a474f0a9cdfcee66f5e8b93331bb7ddf7537c15c2072ea659dec3"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P13866",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "Pz9ATxrvu5UGwTB-gniVtzLsHkuGcWi0pGRvMfgAAPnYQmjUPPzxZePRyojoBKAypr3XouP0cWpw0QrRsNfcDw"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:36307403"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36307403%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:999c9d4d4b0a474f0a9cdfcee66f5e8b93331bb7ddf7537c15c2072ea659dec3"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P13866",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "yBlDgyydV34880ZQ408Z9hlQaaPtP4C9otg-Z3uoxc_ZKHozippxLT7SGvS9b2ZidQpdUv-PlcDQ9sFGYFe5BA"
+          }
+        ]
+      }
+    ],
+    "key": "475160b1c059463ea4a4008b654306a2",
+    "nonce": "2cd7ba37275b3f82b8391e9c6b9ef685a8686fd771d35f0a95ed4506ee61bcc2",
+    "expires": "2026-11-29T08:47:07.179Z"
+  },
+  "status": 200,
+  "root": "51bb9eca7c6b725d87e95c909dafb3440cb31cb726fa28d97ff2af80789dbc3f",
+  "receipt": {
+    "success": true,
+    "transaction": "51bb9eca7c6b725d87e95c909dafb3440cb31cb726fa28d97ff2af80789dbc3f",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "837ce05dbfcb244bb2925b458d8b69d48c48eeed9319aa890d90fa2915f1a2fc",
+            "id": "uniprot:P13866",
+            "root": "51bb9eca7c6b725d87e95c909dafb3440cb31cb726fa28d97ff2af80789dbc3f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T08:42:16.736Z"
+          },
+          "sig": "JWUzHKODYlHU35b_6qQTiqJx5n2spRrId1d2IHjx8QvVQC8x3_C_6X9RLGqkmQYJ3GKQfpkPGmRWQbJnN18xBA"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:P13866`\nname: `Sodium/glucose cotransporter 1`\nroot: `51bb9eca7c6b725d87e95c909dafb3440cb31cb726fa28d97ff2af80789dbc3f`\n\n## Facts\n- `uniprot:P13866` is named `Sodium/glucose cotransporter 1`\n- `uniprot:P13866` has length `664`\n- `uniprot:P13866` binds [`uniprot:Q13113`](/wiki/uniprot:Q13113)\n- `uniprot:P13866` cites [`pmid:36307403`](/wiki/pmid:36307403)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 51bb9eca7c6b725d87e95c909dafb3440cb31cb726fa28d97ff2af80789dbc3f\nlicence: MIT\n"
+}
