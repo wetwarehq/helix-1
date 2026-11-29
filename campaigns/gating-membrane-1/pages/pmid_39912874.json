@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Electrosome assembly: Structural insights from high voltage-activated calcium channel (CaV)-chaperone interactions."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39912874%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:80cdf2a4075a4d7e978e1f94430d93f1de22aef25647e68130ebaa5ed92f6cde"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39912874"
+    }
+  ],
+  "root": "31e5b21c403e007bf35bd2bc27bb4e1449deb338da828e890c5d440c663b44e6"
+}
