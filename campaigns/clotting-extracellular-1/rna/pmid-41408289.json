@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:41408289",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Development of a humanized anti-fibrin monoclonal antibody for the treatment of neuroinflammatory and retinal diseases."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41408289%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:4f8ff66cc5d71a69a698324725b4b20053640b4fd1889365066cbe2e17d95fbf"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:41408289"
+      }
+    ],
+    "key": "5e12ca0beaa2402292598a9b889fc3a0",
+    "nonce": "c78fb1eac529bd2876205725f0d3ec84366175eb35c4bbf34c770ea098f07d2f",
+    "expires": "2026-11-29T07:25:09.153Z"
+  },
+  "status": 200,
+  "root": "3396af2639504bd850b627e0ca4d5e7bbc486d40309827c8b3b9363ceeccb5b8",
+  "receipt": {
+    "success": true,
+    "transaction": "3396af2639504bd850b627e0ca4d5e7bbc486d40309827c8b3b9363ceeccb5b8",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "aa79fa80569ecf9cbc78832676c9a32e6297377c9887f623099a1a2cc2935386",
+            "id": "pmid:41408289",
+            "root": "3396af2639504bd850b627e0ca4d5e7bbc486d40309827c8b3b9363ceeccb5b8",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T07:20:09.848Z"
+          },
+          "sig": "TiM30xVMTx9wHwUXhvEcHGCc7JKoExw7U0GQoIlQ_NdBM4-dhQSAvHQUKRr9AIecB-E1C-Oq5ETnLulxVeMCAw"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:41408289`\nname: `Development of a humanized anti-fibrin monoclonal antibody for the treatment of neuroinflammatory and retinal diseases.`\nroot: `3396af2639504bd850b627e0ca4d5e7bbc486d40309827c8b3b9363ceeccb5b8`\n\n## Facts\n- `pmid:41408289` is named `Development of a humanized anti-fibrin monoclonal antibody for the treatment of neuroinflammatory and retinal diseases.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 3396af2639504bd850b627e0ca4d5e7bbc486d40309827c8b3b9363ceeccb5b8\nlicence: MIT\n"
+}

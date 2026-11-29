@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Development of a humanized anti-fibrin monoclonal antibody for the treatment of neuroinflammatory and retinal diseases."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41408289%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:4f8ff66cc5d71a69a698324725b4b20053640b4fd1889365066cbe2e17d95fbf"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41408289"
+    }
+  ],
+  "root": "3396af2639504bd850b627e0ca4d5e7bbc486d40309827c8b3b9363ceeccb5b8"
+}
