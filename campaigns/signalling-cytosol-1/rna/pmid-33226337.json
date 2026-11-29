@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:33226337",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Differential impact of BTK active site inhibitors on the conformational state of full-length BTK."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33226337%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:0f87c02145aaa0cdfcb342464913165d14e7a57a6f91104ee806ee8990c0b213"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:33226337"
+      }
+    ],
+    "key": "b6bcb9b4642c4ce9a496815f3e1f64c8",
+    "nonce": "9549f6bd851d1114261fc001a6d72cce764bef204c5ed00e9bae49cb6d0bb12c",
+    "expires": "2026-11-29T04:33:03.771Z"
+  },
+  "status": 200,
+  "root": "c1effc718415f4c4263e4175005f3b52a4bd021a0295a0daa960b4b5b3a91fc8",
+  "receipt": {
+    "success": true,
+    "transaction": "c1effc718415f4c4263e4175005f3b52a4bd021a0295a0daa960b4b5b3a91fc8",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "4306c38d22af1b66c684ae165a820f20aca4d4bb1980d8dacaec1ee38ea34d9d",
+            "id": "pmid:33226337",
+            "root": "c1effc718415f4c4263e4175005f3b52a4bd021a0295a0daa960b4b5b3a91fc8",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T04:28:12.265Z"
+          },
+          "sig": "nmusO1NNzxuXN84EgKiexLLWIrCZtzTrLhjwhsSWniuMQwAsOvWJltSwTKP9dTU4IR1CtlIkbjhczsLYEYUOBA"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:33226337`\nname: `Differential impact of BTK active site inhibitors on the conformational state of full-length BTK.`\nroot: `c1effc718415f4c4263e4175005f3b52a4bd021a0295a0daa960b4b5b3a91fc8`\n\n## Facts\n- `pmid:33226337` is named `Differential impact of BTK active site inhibitors on the conformational state of full-length BTK.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: c1effc718415f4c4263e4175005f3b52a4bd021a0295a0daa960b4b5b3a91fc8\nlicence: MIT\n"
+}

@@ -1,0 +1,44 @@
+{
+  "page": "pmid:33226337",
+  "root": "c1effc718415f4c4263e4175005f3b52a4bd021a0295a0daa960b4b5b3a91fc8",
+  "receipt": {
+    "success": true,
+    "transaction": "c1effc718415f4c4263e4175005f3b52a4bd021a0295a0daa960b4b5b3a91fc8",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "4306c38d22af1b66c684ae165a820f20aca4d4bb1980d8dacaec1ee38ea34d9d",
+            "id": "pmid:33226337",
+            "root": "c1effc718415f4c4263e4175005f3b52a4bd021a0295a0daa960b4b5b3a91fc8",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T04:28:12.265Z"
+          },
+          "sig": "nmusO1NNzxuXN84EgKiexLLWIrCZtzTrLhjwhsSWniuMQwAsOvWJltSwTKP9dTU4IR1CtlIkbjhczsLYEYUOBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Differential impact of BTK active site inhibitors on the conformational state of full-length BTK."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33226337%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:0f87c02145aaa0cdfcb342464913165d14e7a57a6f91104ee806ee8990c0b213"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:33226337"
+    }
+  ]
+}
