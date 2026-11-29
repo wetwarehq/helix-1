@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Histone H2AX"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P16104.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:7b8ef17c821d0e7d60ecc89b06bb617fd0bed2d124ef5abef37084b8811dfec9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P16104"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "143"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P16104.json",
+        "field": "/sequence/length",
+        "digest": "sha256:d6f0c71ef0c88e45e4b3a2118fcb83b0def392d759c901e9d755d0e879028727"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P16104"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P62993"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42905107%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:0dd24548fec227002124691908d120ffc6b78ea9d4c9e5ef6ac2b87bf2ef0d7f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P16104",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Cm1I80tFd3vKzwNB9VHk__Elr8ZhtEz24wzrDCTUZiU6zppV5jiZJZhcrspmLmXrqw9u7MOFNcENFz5AgQFuCg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:42905107"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42905107%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:0dd24548fec227002124691908d120ffc6b78ea9d4c9e5ef6ac2b87bf2ef0d7f"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P16104",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "-G1crb3ml11RXhGwFFSaVZVwLE6RbZ1OQMIgZVAbbE4XxiVTo1i-OyFVhyuMUM4ppqefaQqvQkLei2_P8dYMCw"
+        }
+      ]
+    }
+  ],
+  "root": "c38471ecb1695488eae2900cec26df45779b2f93175b44c4bc401d0172ec2131"
+}
