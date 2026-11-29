@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41467838",
+  "root": "bd03aaedc324b1fa10e3e7cfb1ecb7764bff1b9838b2fcda07fe6534f248fe98",
+  "receipt": {
+    "success": true,
+    "transaction": "bd03aaedc324b1fa10e3e7cfb1ecb7764bff1b9838b2fcda07fe6534f248fe98",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "0048f586706a39f75814b91fecaa168fe938e7271a549a29a508a81f6a5477fb",
+            "id": "pmid:41467838",
+            "root": "bd03aaedc324b1fa10e3e7cfb1ecb7764bff1b9838b2fcda07fe6534f248fe98",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:13:58.382Z"
+          },
+          "sig": "HbZCkY0MJ_hJJ9DyOtlvgiYAAfHa5WHG-NCAQ6wq58vUrOlaYjT-0SGiusSGsh6bHAlMrIiz1Wz6QJ-n2Z8wCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "ALDH1L1 suppresses the replication of porcine epidemic diarrhea virus by degrading viral nucleocapsid and envelope proteins."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41467838%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:2e076e7b26649f986805c83b68cc451a30ff5c1b57bdfa935ea4f45df1c2c540"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41467838"
+    }
+  ]
+}

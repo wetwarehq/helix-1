@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:41467838",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "ALDH1L1 suppresses the replication of porcine epidemic diarrhea virus by degrading viral nucleocapsid and envelope proteins."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41467838%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:2e076e7b26649f986805c83b68cc451a30ff5c1b57bdfa935ea4f45df1c2c540"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:41467838"
+      }
+    ],
+    "key": "8fdfc2c997584102ad61e84fea70ce49",
+    "nonce": "53ab2cca5243d0f037108d9cb4efa7379a25f1d399f3f1a444687e4c1e215b94",
+    "expires": "2026-11-29T05:18:57.763Z"
+  },
+  "status": 200,
+  "root": "bd03aaedc324b1fa10e3e7cfb1ecb7764bff1b9838b2fcda07fe6534f248fe98",
+  "receipt": {
+    "success": true,
+    "transaction": "bd03aaedc324b1fa10e3e7cfb1ecb7764bff1b9838b2fcda07fe6534f248fe98",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "0048f586706a39f75814b91fecaa168fe938e7271a549a29a508a81f6a5477fb",
+            "id": "pmid:41467838",
+            "root": "bd03aaedc324b1fa10e3e7cfb1ecb7764bff1b9838b2fcda07fe6534f248fe98",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:13:58.382Z"
+          },
+          "sig": "HbZCkY0MJ_hJJ9DyOtlvgiYAAfHa5WHG-NCAQ6wq58vUrOlaYjT-0SGiusSGsh6bHAlMrIiz1Wz6QJ-n2Z8wCg"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:41467838`\nname: `ALDH1L1 suppresses the replication of porcine epidemic diarrhea virus by degrading viral nucleocapsid and envelope proteins.`\nroot: `bd03aaedc324b1fa10e3e7cfb1ecb7764bff1b9838b2fcda07fe6534f248fe98`\n\n## Facts\n- `pmid:41467838` is named `ALDH1L1 suppresses the replication of porcine epidemic diarrhea virus by degrading viral nucleocapsid and envelope proteins.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: bd03aaedc324b1fa10e3e7cfb1ecb7764bff1b9838b2fcda07fe6534f248fe98\nlicence: MIT\n"
+}
