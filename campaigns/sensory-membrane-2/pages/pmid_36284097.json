@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Binary-FRET reveals transient excited-state structure associated with activity-dependent CaMKII - NR2B binding and adaptation."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36284097%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:0ccecbbd91546fa153e96774686216df97f62b8bdf0bb725a2d51662736d536b"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:36284097"
+    }
+  ],
+  "root": "1eb9226a7cae086225b4dabe65ccd3d55c8ad0b96bf1a85d47fb319deae0687a"
+}
