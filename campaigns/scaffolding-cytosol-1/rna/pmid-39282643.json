@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:39282643",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Different molecular recognition by three domains of the full-length GRB2 to SOS1 proline-rich motifs and EGFR phosphorylated sites."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39282643%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:6c67114c13d2547645a2ff2d3a8262745ac8d94f683f284459366697fed7d340"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:39282643"
+      }
+    ],
+    "key": "52c1241d48894bc48e647054522d630a",
+    "nonce": "84f0743e7eacc3ea69b5b6fad07ac4e0fc8d0a50b7ef0b2670aeb8788c86e899",
+    "expires": "2026-11-29T05:16:33.620Z"
+  },
+  "status": 200,
+  "root": "caed30951b1b73b79993a31310e0b94bdf5f99c19b7d356c9ebff34efea72f62",
+  "receipt": {
+    "success": true,
+    "transaction": "caed30951b1b73b79993a31310e0b94bdf5f99c19b7d356c9ebff34efea72f62",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "73e0d42e47e03a42a1308f4df1c44f51663064bf3e0127053c8e25e01eea1d8a",
+            "id": "pmid:39282643",
+            "root": "caed30951b1b73b79993a31310e0b94bdf5f99c19b7d356c9ebff34efea72f62",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:11:34.366Z"
+          },
+          "sig": "JhLkWl97KFq2wm2baQGj7R5zU6LV21AHPVZ28gusql-GkjlbW-LHtRMVyhfRiAOFsoo6Jozc4-GOSCbaMkPZBw"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:39282643`\nname: `Different molecular recognition by three domains of the full-length GRB2 to SOS1 proline-rich motifs and EGFR phosphorylated sites.`\nroot: `caed30951b1b73b79993a31310e0b94bdf5f99c19b7d356c9ebff34efea72f62`\n\n## Facts\n- `pmid:39282643` is named `Different molecular recognition by three domains of the full-length GRB2 to SOS1 proline-rich motifs and EGFR phosphorylated sites.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: caed30951b1b73b79993a31310e0b94bdf5f99c19b7d356c9ebff34efea72f62\nlicence: MIT\n"
+}

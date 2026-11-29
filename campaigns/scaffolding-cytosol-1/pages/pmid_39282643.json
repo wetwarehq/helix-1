@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Different molecular recognition by three domains of the full-length GRB2 to SOS1 proline-rich motifs and EGFR phosphorylated sites."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39282643%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:6c67114c13d2547645a2ff2d3a8262745ac8d94f683f284459366697fed7d340"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39282643"
+    }
+  ],
+  "root": "caed30951b1b73b79993a31310e0b94bdf5f99c19b7d356c9ebff34efea72f62"
+}
