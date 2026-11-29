@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:P35080",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Profilin-2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P35080.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:0094888670e961980da03cccf2a4b0faba675f46d585018f40549fcb3b9052de"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P35080"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "140"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P35080.json",
+          "field": "/sequence/length",
+          "digest": "sha256:dbae772db29058a88f9bd830e957c695347c41b6162a7eb9a9ea13def34be56b"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P35080"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:P14618"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42271387%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:a496bfd927e2cd3ddaa6b75859aecf0be141959f198e6156fbabf221bb0f0130"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P35080",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "eGtKCZsiOOVEBNfmDeHTfWb9ZhpXUHtEpMlRFMkHcg9KHatKMzZV_YCNf3U6qC1VNrurcNUucIggTETmbx_1Bg"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:42271387"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42271387%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:a496bfd927e2cd3ddaa6b75859aecf0be141959f198e6156fbabf221bb0f0130"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P35080",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "iO0YpXuqP34IWQletzC4yHmcLWuorPmmCRCRIAKZWopctiZBSWFivqoP6yuZQsNPVHUFnMpbxhAkCDeHHlYpCQ"
+          }
+        ]
+      }
+    ],
+    "key": "db37f717f8be4194a3a2025a699ee8c0",
+    "nonce": "ee2e4d3d7279c84659d0f47a2969d17e06755be4032eeeebed7f75d7e14dd801",
+    "expires": "2026-11-29T06:29:30.282Z"
+  },
+  "status": 200,
+  "root": "298214c2a9bde45487aa5369296ed0bc8af005f79b88f73a35c5ec95dd163d4d",
+  "receipt": {
+    "success": true,
+    "transaction": "298214c2a9bde45487aa5369296ed0bc8af005f79b88f73a35c5ec95dd163d4d",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1dd55e01828ddc26a5a2fc4d8c78827cf910b6ed17bd121ffb26aaf10a13a838",
+            "id": "uniprot:P35080",
+            "root": "298214c2a9bde45487aa5369296ed0bc8af005f79b88f73a35c5ec95dd163d4d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T06:24:31.468Z"
+          },
+          "sig": "1X1QxkNTnAFWCO-hLJjVPB60AJG6VC5fH88iYKvA-1s3FacdW-WCYgjfFBHYilLDnbe5bgKGMEPrgdt7lxceBQ"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:P35080`\nname: `Profilin-2`\nroot: `298214c2a9bde45487aa5369296ed0bc8af005f79b88f73a35c5ec95dd163d4d`\n\n## Facts\n- `uniprot:P35080` is named `Profilin-2`\n- `uniprot:P35080` has length `140`\n- `uniprot:P35080` binds [`uniprot:P14618`](/wiki/uniprot:P14618)\n- `uniprot:P35080` cites [`pmid:42271387`](/wiki/pmid:42271387)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 298214c2a9bde45487aa5369296ed0bc8af005f79b88f73a35c5ec95dd163d4d\nlicence: MIT\n"
+}
