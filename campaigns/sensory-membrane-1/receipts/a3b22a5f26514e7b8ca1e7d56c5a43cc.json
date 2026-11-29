@@ -1,0 +1,44 @@
+{
+  "page": "pmid:42286502",
+  "root": "47a99840adc26ec5e7d7b2e6d58b1127195f6617a26d82eda9c5e05c02662bda",
+  "receipt": {
+    "success": true,
+    "transaction": "47a99840adc26ec5e7d7b2e6d58b1127195f6617a26d82eda9c5e05c02662bda",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "24a15502333d5d15fa29dded2332e48ea0276ba49be0cc7dc802ecda056fd65e",
+            "id": "pmid:42286502",
+            "root": "47a99840adc26ec5e7d7b2e6d58b1127195f6617a26d82eda9c5e05c02662bda",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:03:52.755Z"
+          },
+          "sig": "Okjn47Q_IjV8ru7DBtsUV_mDvUUn3fts7-ISR2gpHOx4isf6Azd7KBH_StuB2FNJgngmIy2lvHzrBTZ1x8hHCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Biased signaling of \u03b22-adrenergic receptor in physiological and pathological states."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42286502%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:b98cffc81fc2bdcc2b66d25e2b7f63b47efce3b21927215c9122526a803e3b95"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42286502"
+    }
+  ]
+}
