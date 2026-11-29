@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Identification of ZFTA as a Novel KLHL20 Substrate and Mechanistic Insights Into Fuzzy Binding of Disordered Peptides via Biosensor Analysis and Computational Modelling."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41762441%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:2fb6259227f69c22091d6fcce5bdf40b685bb86d4b45f72fba8589a6da9cbfbc"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41762441"
+    }
+  ],
+  "root": "f75b9f8df119fc37a0787fba90c6588fd82583a511727f537f9fe44c000af7b9"
+}
