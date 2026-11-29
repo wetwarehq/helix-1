@@ -1,0 +1,44 @@
+{
+  "page": "pmid:39322741",
+  "root": "2b9223d60085a0c7d30f4e8114535b8db172f5ffd1ac047d0b22e9b29389d125",
+  "receipt": {
+    "success": true,
+    "transaction": "2b9223d60085a0c7d30f4e8114535b8db172f5ffd1ac047d0b22e9b29389d125",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "813acafec829a2c216a541157ba4c235c255118c7a74280bb150604d66e0c200",
+            "id": "pmid:39322741",
+            "root": "2b9223d60085a0c7d30f4e8114535b8db172f5ffd1ac047d0b22e9b29389d125",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:11:47.324Z"
+          },
+          "sig": "cITZjeestzlBha2kbyNaJ3uVmetO_cMK9imtt5iihoRcEwecobuuWEmU-WpYeiz-NxGAkrdSlC8u9Jf0NtomDA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Two distinct regulatory pathways govern Cct2-Atg8 binding in the process of solid aggrephagy."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39322741%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:733b2703f3f2a11d0a91f6793e6ab96ba989e69f324c66d9c702e8cf11b995f5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39322741"
+    }
+  ]
+}
