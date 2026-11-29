@@ -1,0 +1,161 @@
+{
+  "rna": {
+    "id": "uniprot:P48029",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Sodium- and chloride-dependent creatine transporter 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P48029.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:bade7ba1387fdc43eceb143c1a764e14c0e946b9ac1018127019c93c6dc53c3e"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P48029"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "635"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P48029.json",
+          "field": "/sequence/length",
+          "digest": "sha256:2618182c3894875e16eeafa6c24e1fe926150ebc6403980c2cb1bbff192d296d"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P48029"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "chebi:16919"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40892912%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:df9a5b2e87b934dd0e858e8b6825bfed86bbdc7d0fd95f866abd1e598940f478"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P48029",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "xTHrSU7RPmSa12gVVXL4Gej4zfMgiqo_lx5-l6xtyBZGNlax4WobVMDyAvWwRzaxpv8PFe4bTAHhxIjfF9qsBw"
+          }
+        ]
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "chebi:16919"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38032325%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:eaa0544233dd87a145e611bdf7fc71ae0420f682e7b2579d20856d67ce13fc76"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P48029",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "6r-Voio3HhKFZSUjpBO-qttcTKRGPpGFXL7qXKi2dyBKs-tVP2Zur53K7bCDfeFv8BuL8mTwhDniy-gBg5maBQ"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:38032325"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38032325%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:eaa0544233dd87a145e611bdf7fc71ae0420f682e7b2579d20856d67ce13fc76"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P48029",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "Mv1FNvPnj0xIm5zECI8xPkFyuHnqFZafiaINQY_pNQ0A-Yovpr7L6_fAcF3nMhDoYaRNnBlR5xehXTyXDf88Ag"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:40892912"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40892912%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:df9a5b2e87b934dd0e858e8b6825bfed86bbdc7d0fd95f866abd1e598940f478"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P48029",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "1TRCbXra0ERIyr4YfmiIkqnwuNUaeYB6Wm7n9EwlZFgbM4lYjO54MM_9VVyl6vvCLlTUaBM-grDpjEVEffaxCQ"
+          }
+        ]
+      }
+    ],
+    "key": "6ffd7072fa4c4abbb0dfacbab2c56de3",
+    "nonce": "e62675ab49fecb12228b603234e73093fa55a236e6d8da34d8d88e8fa466bfee",
+    "expires": "2026-11-29T03:24:16.496Z"
+  },
+  "status": 200,
+  "root": "60be2a974335384dafef2d9ffde293b21604bb442aa7d16ee220dca7aabff5fd",
+  "receipt": {
+    "success": true,
+    "transaction": "60be2a974335384dafef2d9ffde293b21604bb442aa7d16ee220dca7aabff5fd",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c986288449562c2120259795d4609f87741433dfd5e89daa2897d6c4f576f68c",
+            "id": "uniprot:P48029",
+            "root": "60be2a974335384dafef2d9ffde293b21604bb442aa7d16ee220dca7aabff5fd",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:19:23.828Z"
+          },
+          "sig": "5QEc2ClHAdShW8lmQrykxmTaocIzrSS_LcMkPYW5XQVel17QcrOz-xxVjmbGMx_B5Tg3xR0P38cgc102QWiHAw"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:P48029`\nname: `Sodium- and chloride-dependent creatine transporter 1`\nroot: `60be2a974335384dafef2d9ffde293b21604bb442aa7d16ee220dca7aabff5fd`\n\n## Facts\n- `uniprot:P48029` is named `Sodium- and chloride-dependent creatine transporter 1`\n- `uniprot:P48029` has length `635`\n- `uniprot:P48029` binds [`chebi:16919`](/wiki/chebi:16919)\n- `uniprot:P48029` binds [`chebi:16919`](/wiki/chebi:16919)\n- `uniprot:P48029` cites [`pmid:38032325`](/wiki/pmid:38032325)\n- `uniprot:P48029` cites [`pmid:40892912`](/wiki/pmid:40892912)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 60be2a974335384dafef2d9ffde293b21604bb442aa7d16ee220dca7aabff5fd\nlicence: MIT\n"
+}
