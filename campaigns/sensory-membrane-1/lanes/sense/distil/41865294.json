@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "CD28",
+    "partner_kind": "protein",
+    "partner": "CD80",
+    "sentence": "A key family of such ligands is exemplified by CD80 and CD86, which bind to both the costimulatory receptor CD28 and the coinhibitory receptor CTLA-4 on T cells."
+  },
+  {
+    "receptor_gene": "CD28",
+    "partner_kind": "protein",
+    "partner": "CD86",
+    "sentence": "A key family of such ligands is exemplified by CD80 and CD86, which bind to both the costimulatory receptor CD28 and the coinhibitory receptor CTLA-4 on T cells."
+  },
+  {
+    "receptor_gene": "CTLA4",
+    "partner_kind": "protein",
+    "partner": "CD80",
+    "sentence": "A key family of such ligands is exemplified by CD80 and CD86, which bind to both the costimulatory receptor CD28 and the coinhibitory receptor CTLA-4 on T cells."
+  },
+  {
+    "receptor_gene": "CTLA4",
+    "partner_kind": "protein",
+    "partner": "CD86",
+    "sentence": "A key family of such ligands is exemplified by CD80 and CD86, which bind to both the costimulatory receptor CD28 and the coinhibitory receptor CTLA-4 on T cells."
+  }
+]

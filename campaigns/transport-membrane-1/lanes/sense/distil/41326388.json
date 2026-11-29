@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "SLCO2A1",
+    "partner_kind": "chemical",
+    "partner": "prostaglandin E 2",
+    "sentence": "Trp565 on TM11 directly interacts with the PGE 2 in both configurations described above."
+  },
+  {
+    "receptor_gene": "SLCO2A1",
+    "partner_kind": "protein",
+    "partner": "SLCO2A1",
+    "sentence": "The PGT dd dimerization, primarily mediated by hydrophobic interactions, occurs at a total buried surface area of 2250 \u00c5 2 mainly at the membrane-facing sides of TM8 and TM10 (Fig. 5b , c )."
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "SLC6A4",
+    "partner_kind": "chemical",
+    "partner": "Na +",
+    "sentence": "Specifically, Na + binding stabilized an outward-open conformation of SERT ( Figure 3 D), which led to the exposure of Cys107 to aqueous MTSET and, subsequently, a faster MTSET inhibition of 5-HT uptake ( Figure 3 A) and a higher rate constant for the reactivity with MTSET than those for the control (NMDGCl, N-methyl-D-glucamine chloride) ( Figure 3 E)."
+  },
+  {
+    "receptor_gene": "SLC6A4",
+    "partner_kind": "chemical",
+    "partner": "K +",
+    "sentence": "In agreement with the cryo-EM structures that revealed SERT in an inward-open conformation in the presence of KCl [ 43 ], our cytoplasmic accessibility measurements indicated K + binding stabilized an intermediate conformational state of SERT, in which the cytoplasmic pathway partially opens to the cytoplasm with the 281\u2013284 region retained in an \u03b1-helical pattern, similar to that in the fully inward-open state induced by 5-HT transport ( Figure 4 B)."
+  },
+  {
+    "receptor_gene": "SLC6A4",
+    "partner_kind": "chemical",
+    "partner": "ASP +",
+    "sentence": "From the MTSEA concentration-dependent inhibition of ligand (ASP + ) binding ( Figures S1 and S2 ), we calculated the rate constants of the reactivities of these cysteine mutants with MTSEA, which were used to assess their accessibility under various ion or substrate binding events ( Figure 4 B)."
+  }
+]

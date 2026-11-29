@@ -1,0 +1,32 @@
+{
+  "rna": {
+    "id": "pmid:42128630",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "A potential mechanism for tetraspanin CD82-mediated regulation of EGFR."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42128630%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:c8cdda75d629cbfe2b98e6295d0d7567c0edc0b6805914016b6ed2f85b5626bd"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:42128630"
+      }
+    ],
+    "key": "e737cac4afae41a1bce4954c6c13d2b3",
+    "nonce": "a448622188b4ee00b5dbfb0f633713c229a1468e4656574e910880a3d8631fcb",
+    "expires": "2026-11-29T03:08:21.875Z"
+  },
+  "status": 503,
+  "root": null,
+  "receipt": null,
+  "body": "{\"code\":\"unavailable\",\"id\":\"pmid:42128630\"}"
+}

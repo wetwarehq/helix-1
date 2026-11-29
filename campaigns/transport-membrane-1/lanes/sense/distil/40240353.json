@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "ABCB1",
+    "partner_kind": "chemical",
+    "partner": "vinblastine",
+    "sentence": "A strong vinblastine density was observed in the central cavity of Pgp in both IF states (Fig. 2a, b and Supplementary Fig. 11a, b ), exhibiting comparable size and shape (Supplementary Figs. 3d and 4d )."
+  },
+  {
+    "receptor_gene": "ABCB1",
+    "partner_kind": "chemical",
+    "partner": "verapamil",
+    "sentence": "A clear non-proteinaceous density inside the TMDs of Pgp in both IF states matches the shape and size of one verapamil molecule (Fig. 4a, b )."
+  }
+]

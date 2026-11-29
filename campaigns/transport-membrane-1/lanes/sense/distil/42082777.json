@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "SLC43A2",
+    "partner_kind": "chemical",
+    "partner": "phenylalanine",
+    "sentence": "The phenylalanine-bound structure of LAT4 enables the characterization of the substrate binding pocket."
+  },
+  {
+    "receptor_gene": "SLC43A2",
+    "partner_kind": "chemical",
+    "partner": "digitonin",
+    "sentence": "Structural analysis of digitonin binding to the central cavity of LAT4 enabled identification of tubeimoside-1 (TBM-1) as a potent inhibitor of LAT4-mediated methionine uptake."
+  }
+]

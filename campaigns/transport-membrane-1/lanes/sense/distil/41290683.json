@@ -1,0 +1,38 @@
+[
+  {
+    "receptor_gene": "ABCC1",
+    "partner_kind": "chemical",
+    "partner": "GSH",
+    "sentence": "In all three structures, GSH binds to the hydrophilic and positively charged region (the GSH-binding pocket), while vincristine, E 1 SO 4 , and verapamil predominantly interact with the largely hydrophobic region (the plastic pocket) of the cavity (Fig. 2a\u2013c )."
+  },
+  {
+    "receptor_gene": "ABCC1",
+    "partner_kind": "chemical",
+    "partner": "vincristine",
+    "sentence": "Vincristine is positioned in the hydrophobic region, where it forms contacts with several key residues from both TM bundles (Fig. 2a , d )."
+  },
+  {
+    "receptor_gene": "ABCC1",
+    "partner_kind": "chemical",
+    "partner": "E 1 SO 4",
+    "sentence": "The flat, polycyclic steroid nucleus of E 1 SO 4 engages in stacking and hydrophobic interactions with residues W553/V554/I598/M601/W1245/M1092 and the cysteinyl moiety of GSH (Fig. 2e , Supplementary Fig. 7c )."
+  },
+  {
+    "receptor_gene": "ABCC1",
+    "partner_kind": "chemical",
+    "partner": "verapamil",
+    "sentence": "Verapamil adopts a twisted U-shaped conformation and is fully embedded in the hydrophobic pocket formed by both TM bundles (Fig. 2c, f )."
+  },
+  {
+    "receptor_gene": "ABCC1",
+    "partner_kind": "chemical",
+    "partner": "LTC 4",
+    "sentence": "In both the LTC 4 -bound and GSSG-bound structures, the GSH portions of LTC 4 and GSSG (the first GSH moiety) interact with a positively charged GSH-binding pocket, as observed for bimolecular GSH-substrate pairs (Fig. 3a\u2013d , Supplementary Fig. 7h )."
+  },
+  {
+    "receptor_gene": "ABCC1",
+    "partner_kind": "chemical",
+    "partner": "2'3'-CDA S",
+    "sentence": "In both structures, 2'3'-CDA S interacts similarly with residues primarily from TM bundle 2, as well as with F594 from TM bundle 1 (Fig. 4b , Supplementary Fig. 8b )."
+  }
+]

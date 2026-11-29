@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "TBXA2R",
+    "partner_kind": "chemical",
+    "partner": "genistein",
+    "sentence": "We identified key amino acids in human TP receptor including F12, R13, E94, and H96 that form hydrogen bonds or \u03c0-cation interactions with genistein and tectorigenin but that are not directly involved in TxA 2 binding."
+  },
+  {
+    "receptor_gene": "TBXA2R",
+    "partner_kind": "chemical",
+    "partner": "tectorigenin",
+    "sentence": "We identified key amino acids in human TP receptor including F12, R13, E94, and H96 that form hydrogen bonds or \u03c0-cation interactions with genistein and tectorigenin but that are not directly involved in TxA 2 binding."
+  },
+  {
+    "receptor_gene": "TBXA2R",
+    "partner_kind": "chemical",
+    "partner": "thromboxane A2",
+    "sentence": "In agreement with a previous study, our structural analysis showed that both TxA 2 ( Figure 1 A,C) and SQ29.548 ( Figure 1 D-E) bind well-defined ECL and TM7 binding pockets."
+  },
+  {
+    "receptor_gene": "TBXA2R",
+    "partner_kind": "chemical",
+    "partner": "SQ29.548",
+    "sentence": "In agreement with a previous study, our structural analysis showed that both TxA 2 ( Figure 1 A,C) and SQ29.548 ( Figure 1 D-E) bind well-defined ECL and TM7 binding pockets."
+  }
+]

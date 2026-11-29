@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "EGFR",
+    "partner_kind": "protein",
+    "partner": "GRB2",
+    "sentence": "Grb2 binds to the phosphorylated tyrosine residues of EGFR TAIL and subsequently recruits SOS PR and SOS FL."
+  }
+]

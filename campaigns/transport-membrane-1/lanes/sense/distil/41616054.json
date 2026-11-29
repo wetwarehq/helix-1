@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "SLC37A4",
+    "partner_kind": "chemical",
+    "partner": "glucose-6-phosphate",
+    "sentence": "To investigate the molecular mechanism by which G6PT1 recognizes and transports G6P, we determined the complex structure of G6PT1 bound to G6P (G6PT1 G6P ) at a 3.3-\u00c5 resolution ( Fig. 2B )."
+  },
+  {
+    "receptor_gene": "SLC37A4",
+    "partner_kind": "chemical",
+    "partner": "chlorogenic acid",
+    "sentence": "To elucidate the binding and inhibitory mechanisms of CGA, we determined the cryo-EM structure of G6PT1 bound with CGA at a resolution of 2.8 \u00c5 and named it G6PT1 CGA ."
+  },
+  {
+    "receptor_gene": "SLC37A4",
+    "partner_kind": "chemical",
+    "partner": "phosphate",
+    "sentence": "Among them, H366 TM11 and Y60 TM2 form a salt bridge and hydrogen bond with phosphate to stabilize it ( Fig. 3D )."
+  }
+]

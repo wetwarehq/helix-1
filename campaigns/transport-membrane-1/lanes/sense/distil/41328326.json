@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "ABCB1",
+    "partner_kind": "chemical",
+    "partner": "KSQ\u20104279",
+    "sentence": "As shown in Figure 6C , the incubation of KSQ\u20104279 significantly enhanced the thermal stability of ABCB1, ABCG2, and ABCC1 proteins, proving the binding of KSQ\u20104279 with these three ABC transporters."
+  },
+  {
+    "receptor_gene": "ABCG2",
+    "partner_kind": "chemical",
+    "partner": "KSQ\u20104279",
+    "sentence": "As shown in Figure 6C , the incubation of KSQ\u20104279 significantly enhanced the thermal stability of ABCB1, ABCG2, and ABCC1 proteins, proving the binding of KSQ\u20104279 with these three ABC transporters."
+  },
+  {
+    "receptor_gene": "ABCC1",
+    "partner_kind": "chemical",
+    "partner": "KSQ\u20104279",
+    "sentence": "As shown in Figure 6C , the incubation of KSQ\u20104279 significantly enhanced the thermal stability of ABCB1, ABCG2, and ABCC1 proteins, proving the binding of KSQ\u20104279 with these three ABC transporters."
+  }
+]

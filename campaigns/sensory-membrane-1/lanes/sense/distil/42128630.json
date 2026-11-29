@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "EGFR",
+    "partner_kind": "protein",
+    "partner": "CD82",
+    "sentence": "Our data show that CD82 binds monomeric EGFR and dissociates from EGFR dimers."
+  },
+  {
+    "receptor_gene": "EGFR",
+    "partner_kind": "protein",
+    "partner": "EGF",
+    "sentence": "Our MST measurements of EGF binding to EGFR, using the same His 6 - and eGFP-tagged EGF, in the presence of CD82, EGFR(I-TM)-CD82, resulted in 360 nM (68% confidence interval 248\u2013524 nM) ( Fig 5B ), which is not significantly different from the affinity measured in the absence of CD82."
+  }
+]

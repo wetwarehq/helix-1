@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "NPFFR1",
+    "partner_kind": "protein",
+    "partner": "NPFF",
+    "sentence": "Our data confirm the different involvement and orientation of the peptide N-termini in NPFF and NPVF when bound to the NPFFR1, as suggested in the recently published cryo-EM structures. 22,23"
+  },
+  {
+    "receptor_gene": "NPFFR1",
+    "partner_kind": "protein",
+    "partner": "NPVF",
+    "sentence": "Our data confirm the different involvement and orientation of the peptide N-termini in NPFF and NPVF when bound to the NPFFR1, as suggested in the recently published cryo-EM structures. 22,23"
+  },
+  {
+    "receptor_gene": "NPFFR1",
+    "partner_kind": "chemical",
+    "partner": "hederagenin",
+    "sentence": "Validation with the NPFFR1 antagonist hederagenin confirmed the suitability of the assay for screening and characterizing novel ligands and verified the orthosteric binding mode of hederagenin at the NPFFR1."
+  }
+]

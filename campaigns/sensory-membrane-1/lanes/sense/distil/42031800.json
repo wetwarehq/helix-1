@@ -1,0 +1,32 @@
+[
+  {
+    "receptor_gene": "GRIK2",
+    "partner_kind": "protein",
+    "partner": "GRIK5",
+    "sentence": "As previously, we identified GluK2 versus GluK5 subunits based on distinct glycosylation sites, revealing a 2:2 stoichiometry with GluK5 subunits in A and C positions, and a domain-swapped architecture with different subunit pairing in the ATD (A/B and C/D heterodimers) and LBD (A/D and B/C heterodimers) layers (Fig. 1C)."
+  },
+  {
+    "receptor_gene": "GRIK2",
+    "partner_kind": "chemical",
+    "partner": "glutamate",
+    "sentence": "Kainate receptors (KARs) are critical mediators and modulators of synaptic transmission which undergo rapid activation and desensitization upon binding of the neurotransmitter glutamate."
+  },
+  {
+    "receptor_gene": "GRIK5",
+    "partner_kind": "chemical",
+    "partner": "glutamate",
+    "sentence": "Kainate receptors (KARs) are critical mediators and modulators of synaptic transmission which undergo rapid activation and desensitization upon binding of the neurotransmitter glutamate."
+  },
+  {
+    "receptor_gene": "GRIK2",
+    "partner_kind": "chemical",
+    "partner": "kynurenic acid",
+    "sentence": "In addition, samples were pre-incubated with the GluK2-specific antagonist kynurenic acid to avoid binding of any ambient glutamate from purification."
+  },
+  {
+    "receptor_gene": "GRIK2",
+    "partner_kind": "chemical",
+    "partner": "AMPA",
+    "sentence": "Indeed, AMPA-induced GluK2/GluK5 desensitization was suppressed in the presence of the GluK2-specific antagonist kynurenic acid (Figs. 7C; S10K-N), indicating that AMPA also acts through the GluK2 subunits in GluK2/GluK5 heteromers and revealing homo-tetramer versus hetero-tetramer context-dependent changes in GluK2 pharmacology."
+  }
+]

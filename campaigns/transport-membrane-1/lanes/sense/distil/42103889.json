@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "ABCB7",
+    "partner_kind": "chemical",
+    "partner": "cobalt protoporphyrin IX",
+    "sentence": "ABCB7 also provides direct contacts with the substrate \u2013 the conserved F426 aromatic pair form hydrophobic and van der Waals interactions with the bound CoPP (Fig. 3a)."
+  },
+  {
+    "receptor_gene": "ABCB7",
+    "partner_kind": "chemical",
+    "partner": "hemin",
+    "sentence": "Together, these data support a conserved binding mode for hemin and CoPP in ABCB7."
+  },
+  {
+    "receptor_gene": "ABCB7",
+    "partner_kind": "chemical",
+    "partner": "ATP",
+    "sentence": "This arrangement allows us to see the side-chain interactions that define ATP binding and hydrolysis mediated by the signature motif, Walker A and B elements, and the Q-loop."
+  }
+]

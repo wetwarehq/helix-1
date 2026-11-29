@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "CNR1",
+    "partner_kind": "chemical",
+    "partner": "anandamide",
+    "sentence": "To test these hypotheses, we conducted unbiased extensive MD simulations of anandamide binding to CB 1 and CB 2 ."
+  },
+  {
+    "receptor_gene": "CNR2",
+    "partner_kind": "chemical",
+    "partner": "anandamide",
+    "sentence": "To test these hypotheses, we conducted unbiased extensive MD simulations of anandamide binding to CB 1 and CB 2 ."
+  }
+]

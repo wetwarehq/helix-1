@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "SLC6A11",
+    "partner_kind": "chemical",
+    "partner": "SR-THAP",
+    "sentence": "The high-quality of the cryo-EM density for SR-THAP allowed us to unambiguously model the inhibitor sandwiched in between TMs 1, 2, 3, 6, 7, and 8 (Fig. 3a)."
+  },
+  {
+    "receptor_gene": "SLC6A11",
+    "partner_kind": "chemical",
+    "partner": "GABA",
+    "sentence": "GABA is bound in the central cavity of hGAT3, formed by residues from TMs 1, 3, 6, and 8, midway through the membrane bilayer."
+  }
+]

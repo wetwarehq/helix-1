@@ -1,0 +1,38 @@
+[
+  {
+    "receptor_gene": "TRPM3",
+    "partner_kind": "chemical",
+    "partner": "isosakuranetin",
+    "sentence": "In this work, we present cryo-EM structures of TRPM3 in the apo-state, and in complex with the antagonists isosakuranetin, ononetin, and primidone, as well as with the agonist CIM0216."
+  },
+  {
+    "receptor_gene": "TRPM3",
+    "partner_kind": "chemical",
+    "partner": "ononetin",
+    "sentence": "In this work, we present cryo-EM structures of TRPM3 in the apo-state, and in complex with the antagonists isosakuranetin, ononetin, and primidone, as well as with the agonist CIM0216."
+  },
+  {
+    "receptor_gene": "TRPM3",
+    "partner_kind": "chemical",
+    "partner": "primidone",
+    "sentence": "In this work, we present cryo-EM structures of TRPM3 in the apo-state, and in complex with the antagonists isosakuranetin, ononetin, and primidone, as well as with the agonist CIM0216."
+  },
+  {
+    "receptor_gene": "TRPM3",
+    "partner_kind": "chemical",
+    "partner": "CIM0216",
+    "sentence": "In this work, we present cryo-EM structures of TRPM3 in the apo-state, and in complex with the antagonists isosakuranetin, ononetin, and primidone, as well as with the agonist CIM0216."
+  },
+  {
+    "receptor_gene": "TRPM3",
+    "partner_kind": "chemical",
+    "partner": "(R)-isosakuranetin",
+    "sentence": "We show stereoselectivity of TRPM3 for the (R)-enantiomer of the flavonoid antagonist isosakuranetin and the (R)-enantiomer of the synthetic agonist CIM0216."
+  },
+  {
+    "receptor_gene": "TRPM3",
+    "partner_kind": "chemical",
+    "partner": "(R)-CIM0216",
+    "sentence": "We show stereoselectivity of TRPM3 for the (R)-enantiomer of the flavonoid antagonist isosakuranetin and the (R)-enantiomer of the synthetic agonist CIM0216."
+  }
+]

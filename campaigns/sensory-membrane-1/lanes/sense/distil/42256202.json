@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "PDCD1",
+    "partner_kind": "protein",
+    "partner": "CD274",
+    "sentence": "Intriguingly, the affinity constant of the PD-1 mutant 108 for PD-L1 is significantly higher than that of the wild-type PD-1 molecule, increasing from an initial 8.9 \u03bcM to an impressive 0.86 nM."
+  }
+]

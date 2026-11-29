@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "SLC7A5",
+    "partner_kind": "chemical",
+    "partner": "L-tyrosine",
+    "sentence": "All four substrates bind to the conserved substrate-binding pocket of LAT1, located beneath the gating residue Phe252 ( Fig. 1 B )."
+  },
+  {
+    "receptor_gene": "SLC7A5",
+    "partner_kind": "chemical",
+    "partner": "L-tryptophan",
+    "sentence": "All four substrates bind to the conserved substrate-binding pocket of LAT1, located beneath the gating residue Phe252 ( Fig. 1 B )."
+  },
+  {
+    "receptor_gene": "SLC7A5",
+    "partner_kind": "chemical",
+    "partner": "L-leucine",
+    "sentence": "All four substrates bind to the conserved substrate-binding pocket of LAT1, located beneath the gating residue Phe252 ( Fig. 1 B )."
+  },
+  {
+    "receptor_gene": "SLC7A5",
+    "partner_kind": "chemical",
+    "partner": "3,4-dihydroxyphenylalanine",
+    "sentence": "All four substrates bind to the conserved substrate-binding pocket of LAT1, located beneath the gating residue Phe252 ( Fig. 1 B )."
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "SLC4A10",
+    "partner_kind": "chemical",
+    "partner": "Cmpd38J",
+    "sentence": "We next determined a cryoEM structure of NBCn2 bound to Cmpd38J, to validate our docking studies and obtain insights into how this compound series binds and inhibits the transporter (Fig. 5 and Supplementary Figs. 9 , 10 )."
+  },
+  {
+    "receptor_gene": "SLC4A10",
+    "partner_kind": "chemical",
+    "partner": "Na+",
+    "sentence": "One of the Na + ions (hereafter named Na + (1)) is coordinated by the sidechains of D831 TM8 and T835 TM8 at the N-terminal end of TM8, and the backbone carbonyl groups of D831 TM8 and A876 near the beta strand extending from the N-terminal end of TM10 (Fig. 1C )."
+  },
+  {
+    "receptor_gene": "SLC4A10",
+    "partner_kind": "chemical",
+    "partner": "CO32-",
+    "sentence": "There, it forms only one notable direct interaction with NBCn2, specifically with the backbone nitrogen of T878 TM10 at the N-terminal end of TM10, and interacts with a second Na + ion termed Na + (2), which coordinates CO 3 2- from the opposite side as Na + (1)."
+  }
+]

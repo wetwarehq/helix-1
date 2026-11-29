@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "CSF1R",
+    "partner_kind": "protein",
+    "partner": "CSF1",
+    "sentence": "CSF-1 and IL-34 are ligands of CSF-1R."
+  },
+  {
+    "receptor_gene": "CSF1R",
+    "partner_kind": "protein",
+    "partner": "IL34",
+    "sentence": "CSF-1 and IL-34 are ligands of CSF-1R."
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "LRP2",
+    "partner_kind": "protein",
+    "partner": "LRPAP1",
+    "sentence": "RAP and Lrp2 interact with a low nM affinity at neutral pH, yet RAP was not biotinylated."
+  },
+  {
+    "receptor_gene": "LRP2",
+    "partner_kind": "protein",
+    "partner": "SLC9A3R1",
+    "sentence": "Slc9a3r1 (also called Nherf1, NHERF family PDZ scaffold protein 1) directly interacts with Lrp2 in vivo."
+  },
+  {
+    "receptor_gene": "LRP2",
+    "partner_kind": "protein",
+    "partner": "DAB2",
+    "sentence": "In a yeast two-hybrid screen, Dab2, disabled protein 2, was found to interact with the C-terminal \u03a8XNPXY (\u03a8 is any hydrophobic amino acid) of Lrp2 through its phosphotyrosine interaction domain."
+  }
+]

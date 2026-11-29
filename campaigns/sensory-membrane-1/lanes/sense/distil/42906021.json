@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "EPHA1",
+    "partner_kind": "protein",
+    "partner": "EPHA1",
+    "sentence": "Both receptors formed stable TM dimers, though EphA1 favored a symmetric AXXXGXXXG-centered interface, whereas EphA2 favored an alternate leucine zipper interface."
+  },
+  {
+    "receptor_gene": "EPHA2",
+    "partner_kind": "protein",
+    "partner": "EPHA2",
+    "sentence": "Both receptors formed stable TM dimers, though EphA1 favored a symmetric AXXXGXXXG-centered interface, whereas EphA2 favored an alternate leucine zipper interface."
+  },
+  {
+    "receptor_gene": "EPHA2",
+    "partner_kind": "chemical",
+    "partner": "PIP2",
+    "sentence": "In the CG simulations, basic residues in the JM region remained membrane-bound, and the EphA2 FN domain displayed sustained PIP2 interactions, consistent with previous observations."
+  },
+  {
+    "receptor_gene": "EPHA1",
+    "partner_kind": "chemical",
+    "partner": "PIP2",
+    "sentence": "Notably, EphA1 exhibits substantially higher FN1-PIP2 interaction frequency compared with EphA2 ( Figure S9A,B ), reflecting its broader membrane-apposed FN-domain surface."
+  }
+]

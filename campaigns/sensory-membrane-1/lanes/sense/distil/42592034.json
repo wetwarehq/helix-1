@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "MC4R",
+    "partner_kind": "chemical",
+    "partner": "setmelanotide",
+    "sentence": "The most notable difference lies in the binding pose of the first residue, R 3 (superscript indicates the peptide position number based on \u03b1 -MSH) of setmelanotide, which forms a strong hydrogen bond with N108 ECL1 in the setmelanotide\u2013MC4R\u2013G q structure, whereas in the setmelanotide\u2013MC4R\u2013G s complex it instead engages D122 3.25 ( Fig. 4 B)."
+  },
+  {
+    "receptor_gene": "MC4R",
+    "partner_kind": "protein",
+    "partner": "GNAQ",
+    "sentence": "Instead, H222 5.68 in the G \u03b1 q -bound MC4R undergoes a 2.5 \u00c5 displacement relative to its position in the G \u03b1 s -bound receptor (quantified by the shift in the N atom of its imidazolyl moiety), thereby enabling the formation of a new hydrogen bond with Q352 G \u03b1 5 of G \u03b1 q ( Fig. 4 D)."
+  },
+  {
+    "receptor_gene": "MC4R",
+    "partner_kind": "protein",
+    "partner": "GNAS",
+    "sentence": "Furthermore, to compensate for the reduced interaction between G \u03b1 5 and the \u03b2 6 sheet in G \u03b1 q , D348 G \u03b1 5 in G \u03b1 q engages Y327 G \u03b1 of the \u03b2 6 sheet, whereas the corresponding residue D367 G \u03b1 5 in G \u03b1 s instead forms a hydrogen bond with R225 5.71 on TM5 of MC4R ( Fig. 4 D)."
+  }
+]

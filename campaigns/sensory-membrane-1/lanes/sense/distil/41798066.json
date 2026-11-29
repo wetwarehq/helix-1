@@ -1,0 +1,38 @@
+[
+  {
+    "receptor_gene": "GNRHR",
+    "partner_kind": "chemical",
+    "partner": "sCy 5 -D-Lys 6 -GnRH",
+    "sentence": "The NanoBRET-based saturation binding assay between sCy 5 -D-Lys 6 -GnRH and N-secNluc-hGnRHR yielded KD value of 7.8 \u00b1 8.2 nM (Fig. 6A)."
+  },
+  {
+    "receptor_gene": "GNRHR",
+    "partner_kind": "chemical",
+    "partner": "Elagolix",
+    "sentence": "Similarly, the non-peptide antagonists, Elagolix, IN3, and Compound 43 also showed markedly higher binding affinities to hGnRHR than GnRH I, with KI values of 0.28 \u00b1 0.12 nM, 0.77 \u00b1 0.18 nM, and 1.27 \u00b1 0.45 nM, respectively (Fig. 9A)."
+  },
+  {
+    "receptor_gene": "GNRHR",
+    "partner_kind": "chemical",
+    "partner": "IN3",
+    "sentence": "Similarly, the non-peptide antagonists, Elagolix, IN3, and Compound 43 also showed markedly higher binding affinities to hGnRHR than GnRH I, with KI values of 0.28 \u00b1 0.12 nM, 0.77 \u00b1 0.18 nM, and 1.27 \u00b1 0.45 nM, respectively (Fig. 9A)."
+  },
+  {
+    "receptor_gene": "GNRHR",
+    "partner_kind": "chemical",
+    "partner": "Compound 43",
+    "sentence": "Similarly, the non-peptide antagonists, Elagolix, IN3, and Compound 43 also showed markedly higher binding affinities to hGnRHR than GnRH I, with KI values of 0.28 \u00b1 0.12 nM, 0.77 \u00b1 0.18 nM, and 1.27 \u00b1 0.45 nM, respectively (Fig. 9A)."
+  },
+  {
+    "receptor_gene": "GNRHR",
+    "partner_kind": "chemical",
+    "partner": "Cetrorelix",
+    "sentence": "All three tested GnRH peptide antagonists, Cetrorelix, Ant135-18 and Ant135-25 demonstrated 2 to 7-fold higher receptor binding affinities than GnRH I, with KI values of 0.29 \u00b1 0.09 nM, 0.56 \u00b1 0.22 nM and 0.98 \u00b1 0.38 nM, respectively (Fig. 9A)."
+  },
+  {
+    "receptor_gene": "GNRHR",
+    "partner_kind": "chemical",
+    "partner": "BODIPY630/650-D-Lys 6 -GnRH",
+    "sentence": "NanoBRET-based saturation binding assays using N-secNluc-hGnRHR-K191\u0394 yielded a binding curve for BODIPY630/650-D-Lys 6 -GnRH with a KD value of 1.5 \u00b1 0.66 nM, but it gave a very high NSB and thereby a lower signal-to-noise ratio (Fig. 10A)."
+  }
+]

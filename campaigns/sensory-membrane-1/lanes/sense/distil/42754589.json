@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "HTR2A",
+    "partner_kind": "chemical",
+    "partner": "IHCH-2330",
+    "sentence": "Cryo-EM structures of 5-HT 2A R and 5-HT 2B R bound to IHCH-2330, a selective 5-HT 2A R agonist and 5-HT 2B R antagonist, confirm the design principle."
+  },
+  {
+    "receptor_gene": "HTR2B",
+    "partner_kind": "chemical",
+    "partner": "IHCH-2330",
+    "sentence": "Cryo-EM structures of 5-HT 2A R and 5-HT 2B R bound to IHCH-2330, a selective 5-HT 2A R agonist and 5-HT 2B R antagonist, confirm the design principle."
+  },
+  {
+    "receptor_gene": "HTR2A",
+    "partner_kind": "chemical",
+    "partner": "psilocin",
+    "sentence": "To probe psilocin\u2019s pose without lipid interference, we resolved the cryo-EM structure of a psilocin-bound 5-HT 2A R/miniG q/\u03b21/\u03b32 complex at 3.20 \u00c5 resolution."
+  }
+]

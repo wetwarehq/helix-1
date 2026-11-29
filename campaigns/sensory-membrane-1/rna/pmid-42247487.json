@@ -1,0 +1,32 @@
+{
+  "rna": {
+    "id": "pmid:42247487",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "The ligand preference of LRP1 is regulated by O-glycans."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42247487%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:1414e1e1ad821918f360944b840c40826c68c6fb0c7f4b0ebc04622b8bdbf8e5"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:42247487"
+      }
+    ],
+    "key": "23817394bd6847d4b6de0fdde3290475",
+    "nonce": "217c2c0142a540d7ab68db14a0811dd63b214a92f4db3650d380355d626979f5",
+    "expires": "2026-11-29T03:08:34.415Z"
+  },
+  "status": 503,
+  "root": null,
+  "receipt": null,
+  "body": "{\"code\":\"unavailable\",\"id\":\"pmid:42247487\"}"
+}

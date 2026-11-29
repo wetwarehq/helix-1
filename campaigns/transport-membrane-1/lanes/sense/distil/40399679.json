@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "SLC35B1",
+    "partner_kind": "chemical",
+    "partner": "ADP",
+    "sentence": "We have further determined seven cryogenic electron microscopy structures of human SLC35B1 in complex with an Fv fragment and either bound to an ATP analogue or ADP in all major conformations of the transport cycle."
+  },
+  {
+    "receptor_gene": "SLC35B1",
+    "partner_kind": "chemical",
+    "partner": "adenylyl imidodiphosphate",
+    "sentence": "Matching the positively charged surface of the cytoplasmic-facing cavity, the negatively charged \u03b1- and \u03b2-phosphates in AMP\u2013PNP were found to be coordinated by R276 and K277 in TM9 and by K120 in TM4b (Fig. 3a,b )."
+  },
+  {
+    "receptor_gene": "SLC35B1",
+    "partner_kind": "chemical",
+    "partner": "ATP",
+    "sentence": "Consistent with the thermal shift analysis, the addition of ATP and ADP resulted in strong STD NMR signals, whereas the addition of UDP-galactose and AMP resulted in only weak signals (Fig. 1c and Extended Data Fig. 1d )."
+  },
+  {
+    "receptor_gene": "SLC35B1",
+    "partner_kind": "chemical",
+    "partner": "ADP",
+    "sentence": "Strong map density showed that ADP was also bound to the same location as AMP\u2013PNP (Fig. 3c , Extended Data Fig. 6e and Supplementary Video 1 )."
+  }
+]

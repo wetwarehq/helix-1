@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "ADRB2",
+    "partner_kind": "protein",
+    "partner": "ARRB1",
+    "sentence": "In addition to interacting with various G proteins, the \u03b22AR can also specifically bind to \u03b2-arrestin."
+  },
+  {
+    "receptor_gene": "ADRB2",
+    "partner_kind": "protein",
+    "partner": "GNAS",
+    "sentence": "The signaling pathway mediated by the binding of \u03b22AR to G\u03b1s protein is its most classical mode of signal transmission."
+  },
+  {
+    "receptor_gene": "ADRB2",
+    "partner_kind": "protein",
+    "partner": "APP",
+    "sentence": "However, amyloid-\u03b2 protein (A\u03b2) can bind to \u03b22AR and induce its endocytosis and degradation."
+  },
+  {
+    "receptor_gene": "ADRB2",
+    "partner_kind": "protein",
+    "partner": "HTR2B",
+    "sentence": "Song et al. elucidated that the heterodimerization of \u03b22AR with serotonin receptor 2B (5-HT2BR) can amplify the G\u03b1i\u2013Akt signaling cascade, thereby exerting antiapoptotic and cardioprotective properties [ 67 ]."
+  }
+]

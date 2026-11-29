@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "FFAR1",
+    "partner_kind": "chemical",
+    "partner": "docosahexanoic Acid",
+    "sentence": "The latter include docosahexanoic Acid (DHA), lysophosphatidyl choline (LPC), and cysteinyl leukotriene E4 (LTE 4) bound to FFA1R, GPR4, and GPR99, respectively."
+  },
+  {
+    "receptor_gene": "GPR4",
+    "partner_kind": "chemical",
+    "partner": "lysophosphatidyl choline",
+    "sentence": "The latter include docosahexanoic Acid (DHA), lysophosphatidyl choline (LPC), and cysteinyl leukotriene E4 (LTE 4) bound to FFA1R, GPR4, and GPR99, respectively."
+  },
+  {
+    "receptor_gene": "OXGR1",
+    "partner_kind": "chemical",
+    "partner": "cysteinyl leukotriene E4",
+    "sentence": "The latter include docosahexanoic Acid (DHA), lysophosphatidyl choline (LPC), and cysteinyl leukotriene E4 (LTE 4) bound to FFA1R, GPR4, and GPR99, respectively."
+  }
+]

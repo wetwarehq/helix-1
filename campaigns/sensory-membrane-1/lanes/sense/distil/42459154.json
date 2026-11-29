@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "AXL",
+    "partner_kind": "protein",
+    "partner": "GAS6",
+    "sentence": "Human Gas6 bound to Axl-coated wells was detected using HRP-conjugated anti-His antibody (Bio-Rad, cat. no. MCA1396P)."
+  },
+  {
+    "receptor_gene": "TYRO3",
+    "partner_kind": "protein",
+    "partner": "GAS6",
+    "sentence": "Gas6 bound to Tyro3-coated wells was detected using HRP-conjugated anti-mouse IgG antibody (Abcam, cat. no. ab97040)."
+  }
+]

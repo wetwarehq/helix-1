@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "GRIA2",
+    "partner_kind": "chemical",
+    "partner": "IDRA-21",
+    "sentence": "Crystallographic evidence includes IDRA-21 itself bound at the GluA2 ligand-binding-domain dimer interface."
+  },
+  {
+    "receptor_gene": "GRIA2",
+    "partner_kind": "chemical",
+    "partner": "IDRA-21",
+    "sentence": "In an ITC displacement experiment using the engineered GluA2 ligand-binding-domain dimer L483Y-N754S, the reported Kd was 0.46 mM for IDRA-21 and 5.6 \u03bcM for BPAM-97 [15]."
+  },
+  {
+    "receptor_gene": "GRIA2",
+    "partner_kind": "chemical",
+    "partner": "BPAM-97",
+    "sentence": "In an ITC displacement experiment using the engineered GluA2 ligand-binding-domain dimer L483Y-N754S, the reported Kd was 0.46 mM for IDRA-21 and 5.6 \u03bcM for BPAM-97 [15]."
+  }
+]

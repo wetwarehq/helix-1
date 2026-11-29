@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "SLC5A6",
+    "partner_kind": "chemical",
+    "partner": "biotin",
+    "sentence": "Biotin is bound within the central cavity of SMVT (Fig. 1d , e)."
+  },
+  {
+    "receptor_gene": "SLC5A6",
+    "partner_kind": "chemical",
+    "partner": "D-pantothenic acid",
+    "sentence": "Using the SMVT EM /NbALFA strategy, we determined cryo-EM structures of SMVT in complex with D-PA or oxidized \u03b1-LA at resolutions of 3.7 \u00c5 and 4.1 \u00c5, respectively (Supplementary Figs. 6 , 7 and Supplementary Table 1 )."
+  },
+  {
+    "receptor_gene": "SLC5A6",
+    "partner_kind": "chemical",
+    "partner": "oxidized \u03b1-lipoic acid",
+    "sentence": "Using the SMVT EM /NbALFA strategy, we determined cryo-EM structures of SMVT in complex with D-PA or oxidized \u03b1-LA at resolutions of 3.7 \u00c5 and 4.1 \u00c5, respectively (Supplementary Figs. 6 , 7 and Supplementary Table 1 )."
+  }
+]

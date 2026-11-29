@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "ANTXR2",
+    "partner_kind": "protein",
+    "partner": "LYPLA2",
+    "sentence": "We observed robust co-immunoprecipitation between L45P CMG2 and APT2 (Extended Fig. 3g)."
+  },
+  {
+    "receptor_gene": "ANTXR2",
+    "partner_kind": "protein",
+    "partner": "ARF6",
+    "sentence": "Silencing Arf6 led to decreased CMG2 surface levels (Fig. 4f), and the interaction between CMG2 and Arf6 was significantly reduced when Cys479 was mutated, or ZDHHC3 was depleted (Fig. 4g,h)."
+  },
+  {
+    "receptor_gene": "ANTXR2",
+    "partner_kind": "protein",
+    "partner": "LYPLA2",
+    "sentence": "We extended this analysis to three additional HFS-associated mutations that cause ER retention of CMG2 (G105D, I189T, and L349R), all of which also interacted with APT2 (Extended Fig. 3g)."
+  }
+]

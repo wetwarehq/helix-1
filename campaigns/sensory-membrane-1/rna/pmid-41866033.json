@@ -1,0 +1,32 @@
+{
+  "rna": {
+    "id": "pmid:41866033",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Activation dynamics of a water-soluble human mu-opioid receptor."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41866033%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:e2197bdc08c4bf9d7fb42bb14b2cc20fb865d1bab01c6411e5d561d5e5836544"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:41866033"
+      }
+    ],
+    "key": "36e2fca0c2764793a882e9d811260e00",
+    "nonce": "d061f282499435d0eb7281c68f4372f4d56dfbaaae8885dc30b82bbbecc51f9e",
+    "expires": "2026-11-29T03:07:52.818Z"
+  },
+  "status": 503,
+  "root": null,
+  "receipt": null,
+  "body": "{\"code\":\"unavailable\",\"id\":\"pmid:41866033\"}"
+}

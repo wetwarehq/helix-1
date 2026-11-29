@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "SLC6A6",
+    "partner_kind": "chemical",
+    "partner": "taurine",
+    "sentence": "These structures reveal that taurine binds at the central substrate-binding site of hTauT."
+  },
+  {
+    "receptor_gene": "SLC6A6",
+    "partner_kind": "chemical",
+    "partner": "\u03b2-alanine",
+    "sentence": "The interactions of \u03b2-alanine with hTauT are almost the same as those of taurine with hTauT; only the hydrogen bond network of the carboxy group of \u03b2-alanine with hTauT is less than that of taurine with hTauT, which has three oxygen atoms from the sulfonic group (Fig. 3e)."
+  },
+  {
+    "receptor_gene": "SLC6A6",
+    "partner_kind": "chemical",
+    "partner": "piperidine-4-sulfonate",
+    "sentence": "Our structural data demonstrate that P4S can bind to both the inward-occluded and inward-open conformations of hTauT, analogous to how noradrenaline binds to multiple conformations of hNET 33."
+  }
+]

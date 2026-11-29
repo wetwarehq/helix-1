@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "SLC15A1",
+    "partner_kind": "chemical",
+    "partner": "Ala-Phe dipeptide",
+    "sentence": "The peptide transporter 1 (PepT1) structure from Homo sapiens in the outward facing occluded conformation bound to an Ala-Phe dipeptide was obtained from the Protein Data Bank (PDB ID:7PMW), solved by cryo-EM at a 4.10 \u00c5 resolution, while PepT1 structure from Chionodraco hamatus (PepT1-CH) was obtained from the AlphaFold Protein Structure Database (ID: Q804I3 ), average pLLDT of 85.31."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "receptor_gene": "ABCB1",
+    "partner_kind": "chemical",
+    "partner": "ATP",
+    "sentence": "Both nucleotides formed stable interaction with Walker A residues K433/K1076 and T435/T1078 in all OF states."
+  },
+  {
+    "receptor_gene": "ABCB1",
+    "partner_kind": "chemical",
+    "partner": "ADP",
+    "sentence": "Both nucleotides formed stable interaction with Walker A residues K433/K1076 and T435/T1078 in all OF states."
+  },
+  {
+    "receptor_gene": "ABCB1",
+    "partner_kind": "chemical",
+    "partner": "ATP",
+    "sentence": "In contrast, \u03b3-phosphate of ATP formed additional polar contacts with S429/S1072 (Walker A), which was absent in ADP-bound OF states."
+  },
+  {
+    "receptor_gene": "ABCB1",
+    "partner_kind": "chemical",
+    "partner": "ADP",
+    "sentence": "This ATP-specific interaction was replaced in ADP bound NBS with a stable interaction between \u03b2-phosphate of the nucleotide and G430/G1073 backbone."
+  },
+  {
+    "receptor_gene": "ABCB1",
+    "partner_kind": "chemical",
+    "partner": "ATP",
+    "sentence": "NBS2 nucleotide specificity was further evident in OF-open conformers, where the ribose hydroxyl of ATP formed a hydrogen bond with Q535; the apparent loss of this contact with ADP is likely due to nucleotide reorientation due to missing \u03b3-phosphate mediated contacts."
+  }
+]

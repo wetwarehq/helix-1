@@ -1,0 +1,32 @@
+[
+  {
+    "receptor_gene": "SLC1A1",
+    "partner_kind": "chemical",
+    "partner": "compound 3e",
+    "sentence": "We report a cryogenic electron microscopy (cryo-EM) structure of human SLC1A1 bound to compound 3e ."
+  },
+  {
+    "receptor_gene": "SLC1A1",
+    "partner_kind": "chemical",
+    "partner": "3e",
+    "sentence": "3e forms two hydrogen bonds with SLC1A1: one between the core N1 and the hydroxyl group of T402; and another\u2014mediated by a well-resolved structural water\u2014between the aniline NH and the hydroxyl of T102 (Figs. 2 F and 3A )."
+  },
+  {
+    "receptor_gene": "SLC1A1",
+    "partner_kind": "chemical",
+    "partner": "Na +",
+    "sentence": "TM3 harbors the conserved T101 and T102 residues, which, together with N366 and D368 in TM7, coordinate bound Na + in the Na3 site (Fig. 2E )."
+  },
+  {
+    "receptor_gene": "SLC1A1",
+    "partner_kind": "chemical",
+    "partner": "compound 3e",
+    "sentence": "Here we determined a cryo-EM structure of human SLC1A1 bound to compound 3e, a recently described SLC1A1-selective bicyclic imidazo[1,2 \u03b1]pyridine-3-amine (BIA) inhibitor with an unclear mechanism of action."
+  },
+  {
+    "receptor_gene": "SLC1A1",
+    "partner_kind": "chemical",
+    "partner": "3e",
+    "sentence": "To confirm the direct binding of 3e to SLC1A1, we performed thermal shift binding assays using detergent-solubilized SLC1A1g."
+  }
+]

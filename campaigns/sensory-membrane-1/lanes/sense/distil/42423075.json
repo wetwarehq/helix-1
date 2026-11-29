@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "EGFR",
+    "partner_kind": "protein",
+    "partner": "EGF",
+    "sentence": "In this study, we utilized two label-free, immobilization-based biosensing approaches using biolayer interferometry (BLI) and surface plasmon resonance (SPR) to examine the different effects of reversible interactions between high-affinity growth factors (GFs), such as EGF, TGF-\u03b1, and HB-EGF, and several soluble EGFR ECD isoforms ( Figure ; Supporting Information Tables S1\u2013S6 and Figures S1\u2013S3 )."
+  },
+  {
+    "receptor_gene": "EGFR",
+    "partner_kind": "protein",
+    "partner": "TGFA",
+    "sentence": "In this study, we utilized two label-free, immobilization-based biosensing approaches using biolayer interferometry (BLI) and surface plasmon resonance (SPR) to examine the different effects of reversible interactions between high-affinity growth factors (GFs), such as EGF, TGF-\u03b1, and HB-EGF, and several soluble EGFR ECD isoforms ( Figure ; Supporting Information Tables S1\u2013S6 and Figures S1\u2013S3 )."
+  },
+  {
+    "receptor_gene": "EGFR",
+    "partner_kind": "protein",
+    "partner": "HBEGF",
+    "sentence": "In this study, we utilized two label-free, immobilization-based biosensing approaches using biolayer interferometry (BLI) and surface plasmon resonance (SPR) to examine the different effects of reversible interactions between high-affinity growth factors (GFs), such as EGF, TGF-\u03b1, and HB-EGF, and several soluble EGFR ECD isoforms ( Figure ; Supporting Information Tables S1\u2013S6 and Figures S1\u2013S3 )."
+  }
+]

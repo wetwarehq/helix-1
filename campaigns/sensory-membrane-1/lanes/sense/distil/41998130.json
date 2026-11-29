@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "LRP2",
+    "partner_kind": "protein",
+    "partner": "LRPAP1",
+    "sentence": "By using Strep-tag on LRP2 as a bait we carried out a pull-down assay in the presence of LRPAP1 and observed a stable interaction between the two proteins, suggesting that the purified ECD of LRP2 preserves its LRPAP1-binding functionality (Fig. 1e )."
+  },
+  {
+    "receptor_gene": "LRP2",
+    "partner_kind": "protein",
+    "partner": "TG",
+    "sentence": "To corroborate this hypothesis, we performed a competitive LRPAP1 pull-down experiment with LRP2 bound to one of its known ligands in the thyroid, thyroglobulin, (TG) 13 , 53 \u2013 56 (Fig. 3h-i )."
+  }
+]

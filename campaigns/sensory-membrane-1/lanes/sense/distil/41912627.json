@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "MAS1",
+    "partner_kind": "protein",
+    "partner": "NPFF",
+    "sentence": "The cryo-EM structure of the Mas1 receptor in complex with neuropeptide FF (NPFF) at 2.54 \u00c5 resolution reveals a detailed molecular framework for ligand recognition within a hydrophobic orthosteric pocket formed by transmembrane helices TM1\u2013TM3, TM4\u2013TM7, and extracellular loop 2 (ECL2) (Fig. 3A )."
+  },
+  {
+    "receptor_gene": "MAS1",
+    "partner_kind": "chemical",
+    "partner": "AR234958",
+    "sentence": "AR234958 engages the Mas1 orthosteric pocket through a network of hydrophobic and aromatic contacts spanning TM2, TM6, TM7 and ECL1 (Fig. 4B\u2013D )."
+  }
+]

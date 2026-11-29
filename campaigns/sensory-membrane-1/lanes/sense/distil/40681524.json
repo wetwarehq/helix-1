@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "CD163",
+    "partner_kind": "protein",
+    "partner": "HP",
+    "sentence": "CD163 A interacts with the Hb \u03b1-subunit through SRCR3 and SRCR4, and with Hp through SRCR2."
+  },
+  {
+    "receptor_gene": "CD163",
+    "partner_kind": "protein",
+    "partner": "HBA1",
+    "sentence": "CD163 A interacts with the Hb \u03b1-subunit through SRCR3 and SRCR4, and with Hp through SRCR2."
+  },
+  {
+    "receptor_gene": "CD163",
+    "partner_kind": "protein",
+    "partner": "HBB",
+    "sentence": "CD163 B recognises the \u03b2-subunit of Hb through SRCR3 and SRCR4, and CD163 C binds to the \u03b1-subunit of Hb through SRCR3 and SRCR4 and to Hp through SRCR3."
+  },
+  {
+    "receptor_gene": "CD163",
+    "partner_kind": "protein",
+    "partner": "HP",
+    "sentence": "CD163 B recognises the \u03b2-subunit of Hb through SRCR3 and SRCR4, and CD163 C binds to the \u03b1-subunit of Hb through SRCR3 and SRCR4 and to Hp through SRCR3."
+  }
+]

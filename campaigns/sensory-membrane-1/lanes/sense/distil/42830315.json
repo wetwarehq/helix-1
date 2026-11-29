@@ -1,0 +1,26 @@
+[
+  {
+    "receptor_gene": "GRIA2",
+    "partner_kind": "chemical",
+    "partner": "(R,R)\u22122b",
+    "sentence": "We find that one molecule of PAM (R,R)\u22122b binds per LBD dimer interface, with Glu molecules bound within all four LBD clamshells (Fig. 1c\u2013f )."
+  },
+  {
+    "receptor_gene": "GRIA2",
+    "partner_kind": "chemical",
+    "partner": "glutamate",
+    "sentence": "We find that one molecule of PAM (R,R)\u22122b binds per LBD dimer interface, with Glu molecules bound within all four LBD clamshells (Fig. 1c\u2013f )."
+  },
+  {
+    "receptor_gene": "GRIA2",
+    "partner_kind": "protein",
+    "partner": "GSG1L",
+    "sentence": "Two GSG1L subunits bind per GluA2 tetramer at the B\u2032 and D\u2032 positions, consistent with the previously solved structures of GluA2-GSG1L in the resting and desensitized states 15 , 24 ."
+  },
+  {
+    "receptor_gene": "GRIA2",
+    "partner_kind": "protein",
+    "partner": "CACNG5",
+    "sentence": "The receptor-facing helices TM3 and TM4 of \u03b35 make extensive contacts with M1 of subunits A/C and M4 of the neighboring GluA2 subunits B/D."
+  }
+]

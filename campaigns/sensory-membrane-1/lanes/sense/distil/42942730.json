@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "CCKBR",
+    "partner_kind": "protein",
+    "partner": "GAST",
+    "sentence": "CCKBR is a Class A rhodopsin-like GPCR characterized by a conserved seven-transmembrane architecture that enables high-affinity recognition of gastrin and cholecystokinin-derived peptides [7]."
+  },
+  {
+    "receptor_gene": "CCKBR",
+    "partner_kind": "protein",
+    "partner": "CCK",
+    "sentence": "CCKBR is a Class A rhodopsin-like GPCR characterized by a conserved seven-transmembrane architecture that enables high-affinity recognition of gastrin and cholecystokinin-derived peptides [7]."
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "OR14I1",
+    "partner_kind": "protein",
+    "partner": "HCMV pentameric glycoprotein complex",
+    "sentence": "Genome-wide CRISPR/Cas9 screens have revealed that the multipass membrane architecture of OR14I1 directly binds the highly neutralizing HCMV pentameric glycoprotein complex ( E et al., 2019 )."
+  },
+  {
+    "receptor_gene": "OR6A2",
+    "partner_kind": "chemical",
+    "partner": "octanal",
+    "sentence": "In vascular biology, OR6A2 expressed in macrophages binds octanal, a product of lipid peroxidation, and activates NLRP3 inflammasome\u2013dependent IL-1\u03b2 production, mechanistically linking oxidized lipid sensing to atherosclerosis progression ( Shi et al., 2024 )."
+  },
+  {
+    "receptor_gene": "OR51E2",
+    "partner_kind": "chemical",
+    "partner": "propionate",
+    "sentence": "This pocket plasticity is beautifully illuminated by the four currently resolved OR\u2013ligand complexes: OR51E2 bound to propionate (PDB: 8F76), OR52cs bound to octanoic acid (PDB: 8HTI), OR6cs bound to \u03b1-hexylcinnamaldehyde (PDB: 9LDW), and OR5V1/Olfr110 bound to the oxylipin metabolite PL45 (PDB: 9LKB)."
+  }
+]

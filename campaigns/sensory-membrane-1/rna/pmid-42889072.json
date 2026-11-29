@@ -1,0 +1,32 @@
+{
+  "rna": {
+    "id": "pmid:42889072",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Identification of a novel, expressed, alternatively spliced FCER1G protein that inhibits receptor function."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42889072%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:912be050bc2e728c91adfa462b726d45f9d4895c9a45cf2e9d1fc2b48d95da7c"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:42889072"
+      }
+    ],
+    "key": "d2b3440462304c60974500c6e1d68972",
+    "nonce": "4eb6f489caf71b27a526d85a568489cf2f61deec75081941cddaf6ee6c3ba42a",
+    "expires": "2026-11-29T03:09:56.757Z"
+  },
+  "status": 503,
+  "root": null,
+  "receipt": null,
+  "body": "{\"code\":\"unavailable\",\"id\":\"pmid:42889072\"}"
+}

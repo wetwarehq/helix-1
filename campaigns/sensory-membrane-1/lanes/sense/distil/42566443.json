@@ -1,0 +1,8 @@
+[
+  {
+    "receptor_gene": "EGFR",
+    "partner_kind": "protein",
+    "partner": "Cetuximab",
+    "sentence": "Cetuximab, a high-affinity, clinically available anti-human EGFR antibody, retains affinity for hEGFRt."
+  }
+]

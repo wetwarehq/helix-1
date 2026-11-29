@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "OPRM1",
+    "partner_kind": "chemical",
+    "partner": "[D-Ala 2 , N -MePhe 4 , Gly-ol]-enkephalin (DAMGO)",
+    "sentence": "The addition of saturating concentrations of the synthetic high-efficacy agonist [D-Ala 2 , N -MePhe 4 , Gly-ol]-enkephalin (DAMGO) shifted the thermal spectrum by \u223c5 \u00b0C, increasing the melting temperature to \u223c59.7 \u00b0C, indicating ligand binding."
+  },
+  {
+    "receptor_gene": "OPRM1",
+    "partner_kind": "chemical",
+    "partner": "BMS-986122",
+    "sentence": "Similarly, saturating concentrations of the positive allosteric modulator (PAM) BMS-986122 caused a right shift to \u223c59.5 \u00b0C ( Fig. 2 E )."
+  },
+  {
+    "receptor_gene": "OPRM1",
+    "partner_kind": "protein",
+    "partner": "GNAI1",
+    "sentence": "In addition to the effects of agonists and PAMs, our results also revealed that wsMOR forms a complex with G\u03b1 i1 ( Fig. 5 F )."
+  }
+]

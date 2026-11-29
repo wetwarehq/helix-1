@@ -1,0 +1,14 @@
+[
+  {
+    "receptor_gene": "SLC6A7",
+    "partner_kind": "chemical",
+    "partner": "L-proline",
+    "sentence": "To investigate the molecular basis of L-proline recognition, we determined the structure of hPROT in complex with L-proline at 2.79 \u00c5 (Supplementary Figs. 3 , 4c )."
+  },
+  {
+    "receptor_gene": "SLC6A7",
+    "partner_kind": "chemical",
+    "partner": "cholesterol",
+    "sentence": "Strikingly, our L-proline-free consensus structures capture an inward-open conformation with a cholesterol molecule bound directly within the substrate-binding site."
+  }
+]

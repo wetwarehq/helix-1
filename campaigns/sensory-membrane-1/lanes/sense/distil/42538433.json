@@ -1,0 +1,20 @@
+[
+  {
+    "receptor_gene": "ADRB2",
+    "partner_kind": "protein",
+    "partner": "ARRB2",
+    "sentence": "We show that \u03b2arr2 engages the phosphorylated \u03b2 2 AR carboxy-terminus (C-tail) within milliseconds, much faster than the active receptor core."
+  },
+  {
+    "receptor_gene": "ADRB2",
+    "partner_kind": "chemical",
+    "partner": "ICI-118551",
+    "sentence": "No binding of Nb6B9 was detected for \u03b2 2 ARs bound to the inverse agonist ICI-118551 (ICI)."
+  },
+  {
+    "receptor_gene": "ADRB2",
+    "partner_kind": "chemical",
+    "partner": "epinephrine",
+    "sentence": "We expressed and purified human \u03b2 2 AR from Spodoptera frugiperda cell line 9 ( Sf 9) insect cells and phosphorylated the epinephrine-bound \u03b2 2 AR in vitro with purified GRK5."
+  }
+]
