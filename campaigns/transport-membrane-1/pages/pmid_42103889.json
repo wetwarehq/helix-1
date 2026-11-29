@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cryo-EM structures of human ABCB7 reveal the molecular basis of mitochondrial matrix heme export."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42103889%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:19596c276f0edc5f86284aa16b47dac229962d46693742b4e9e9e66daa55d8bf"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42103889"
+    }
+  ],
+  "root": "5d95f906affb10b27ff483b273f1274d3c6bfe6fbfe40cde0b799ab50febbca8"
+}
