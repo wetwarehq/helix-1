@@ -1,0 +1,44 @@
+{
+  "page": "pmid:42807750",
+  "root": "1236a759d8ea8fb0ebde7f6c203fe0e8a529339f1a9e3c1198e7d1da80e69d23",
+  "receipt": {
+    "success": true,
+    "transaction": "1236a759d8ea8fb0ebde7f6c203fe0e8a529339f1a9e3c1198e7d1da80e69d23",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "463566c98272b993716dae30bd62546e631727aabab161aa8c72fb30badc0910",
+            "id": "pmid:42807750",
+            "root": "1236a759d8ea8fb0ebde7f6c203fe0e8a529339f1a9e3c1198e7d1da80e69d23",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:04:38.648Z"
+          },
+          "sig": "Rh4jGJqSs35WBu5iOeKAx-6a1cZ4VDL3g38C4Worx7fPy9r_ZXeK8Dt4QRrQapqe4p9zmS8Z7zGU23EdtQ_mCw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Extra-nasal odorant receptors: molecular mechanisms and therapeutic implications."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42807750%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:dff36bea420da4cafd6b3d8d39d1561d132b26f20286fddf94b1b6a9912feaa3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42807750"
+    }
+  ]
+}

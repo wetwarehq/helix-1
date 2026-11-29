@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Extra-nasal odorant receptors: molecular mechanisms and therapeutic implications."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42807750%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:dff36bea420da4cafd6b3d8d39d1561d132b26f20286fddf94b1b6a9912feaa3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42807750"
+    }
+  ],
+  "root": "1236a759d8ea8fb0ebde7f6c203fe0e8a529339f1a9e3c1198e7d1da80e69d23"
+}
