@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Therapeutic targeting of adhesion GPCRs: a status update and future potential."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42030458%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:7277f3652d8aaf6544072e8c8606b972226ce59ff1ffcebb7d9f9511c6b094a5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42030458"
+    }
+  ],
+  "root": "7e9b6c7df69343da10eef4cab47d86601c020e6e091505e77592c66b667b6945"
+}

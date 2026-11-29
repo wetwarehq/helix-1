@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:42030458",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Therapeutic targeting of adhesion GPCRs: a status update and future potential."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42030458%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:7277f3652d8aaf6544072e8c8606b972226ce59ff1ffcebb7d9f9511c6b094a5"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:42030458"
+      }
+    ],
+    "key": "ad224fdae8a347b1a84f6a9ed06347c7",
+    "nonce": "0bc7f16de71a99614ec4e56a2e20dbbfffc07c7547297db6fb9cdd80130d2214",
+    "expires": "2026-11-29T03:57:00.423Z"
+  },
+  "status": 200,
+  "root": "7e9b6c7df69343da10eef4cab47d86601c020e6e091505e77592c66b667b6945",
+  "receipt": {
+    "success": true,
+    "transaction": "7e9b6c7df69343da10eef4cab47d86601c020e6e091505e77592c66b667b6945",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9689ea0a82bfdb0216cfc5ae51a98004e6e1b1ee5b098ad9fa82dd22c74c2fac",
+            "id": "pmid:42030458",
+            "root": "7e9b6c7df69343da10eef4cab47d86601c020e6e091505e77592c66b667b6945",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:52:02.358Z"
+          },
+          "sig": "OLQ-mnFz-qrvYEzUA-zP_EEhUceWknlevOJIe7db7UricTixbCAk8SVxWYU66KDMwDrlJFs8ldV_QSd_RivDBA"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:42030458`\nname: `Therapeutic targeting of adhesion GPCRs: a status update and future potential.`\nroot: `7e9b6c7df69343da10eef4cab47d86601c020e6e091505e77592c66b667b6945`\n\n## Facts\n- `pmid:42030458` is named `Therapeutic targeting of adhesion GPCRs: a status update and future potential.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 7e9b6c7df69343da10eef4cab47d86601c020e6e091505e77592c66b667b6945\nlicence: MIT\n"
+}
