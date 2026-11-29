@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:Q8TF72",
+  "root": "fb506f47485cc8d177a2dff885123aca60b220f3fef605490d53bc60c3869c93",
+  "receipt": {
+    "success": true,
+    "transaction": "fb506f47485cc8d177a2dff885123aca60b220f3fef605490d53bc60c3869c93",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f17893618f956ae975c4aa385819547bba48a3ba1acecebbb1a1532aa78ef090",
+            "id": "uniprot:Q8TF72",
+            "root": "fb506f47485cc8d177a2dff885123aca60b220f3fef605490d53bc60c3869c93",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T06:26:06.969Z"
+          },
+          "sig": "fWqReG-hiCG0gp2khcDsIGaKFtlgXe19s7hdrOr4Yvwm2wO46QeGiaINST77sJ4TP4BpIMyDuuHyU2RrY9Q5CA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Protein Shroom3"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8TF72.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:f66acd2794d048570f7f1d5ee694f2e334f31e839ac72efc39f4a3ca8efe2885"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8TF72"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1996"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8TF72.json",
+        "field": "/sequence/length",
+        "digest": "sha256:3d1e557b540ac045b3b327994a351f08a443f9216f9b2b8d3a0f42b58671ac83"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8TF72"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P60709"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42189988%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:abdbc9b99ef869152a3252f5615db83a063a3bd0fa78bc1538f27d66c17234f8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8TF72",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "QO7nOaQfWlEpAZqqdXViVBlLg0odr44q0Tf9ZXBEMR043D7qoTyrmI6XhyZBzWrO15Lt_yD8hEXpB9RuRGcaCw"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P68032"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42189988%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:abdbc9b99ef869152a3252f5615db83a063a3bd0fa78bc1538f27d66c17234f8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8TF72",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "9ghNehmUve1OzGL-BH9ZgQjhee8nxbFmPWoChf5tDaCWfvh3MCTVeeOe0hkaY-qq1B_6AgDOK71uLtZE6PmYAA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:42189988"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42189988%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:abdbc9b99ef869152a3252f5615db83a063a3bd0fa78bc1538f27d66c17234f8"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8TF72",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "n1gr9HEkqZKtyqiM96DbV82IyzFZijPbcwUmfZ-asRbVIsLcsp-p_PfBBN9z9S3jPavTtXgtIsPkgUFUwnZrCQ"
+        }
+      ]
+    }
+  ]
+}
