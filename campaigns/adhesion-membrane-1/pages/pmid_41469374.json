@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structure of the G&lt;sub&gt;q&lt;/sub&gt;-coupled adhesion receptor ADGRL4."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41469374%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:cdf2eea1c10546ef41f06215222972cb3a3337ece0c9a7c609dcdbadff8b7e38"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41469374"
+    }
+  ],
+  "root": "5caa53fe3d72c06dac655d243022873101557d4cf78b4183fcda213d85b4ec70"
+}

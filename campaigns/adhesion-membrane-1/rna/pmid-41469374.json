@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:41469374",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Structure of the G&lt;sub&gt;q&lt;/sub&gt;-coupled adhesion receptor ADGRL4."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41469374%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:cdf2eea1c10546ef41f06215222972cb3a3337ece0c9a7c609dcdbadff8b7e38"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:41469374"
+      }
+    ],
+    "key": "0afd973eb94b467ca52e4c40d3438c6f",
+    "nonce": "0e3ddb44aa8027b6d270f57c6dda67774d200a8e5ba4d1aea541871dd3cdafec",
+    "expires": "2026-11-29T03:56:34.777Z"
+  },
+  "status": 200,
+  "root": "5caa53fe3d72c06dac655d243022873101557d4cf78b4183fcda213d85b4ec70",
+  "receipt": {
+    "success": true,
+    "transaction": "5caa53fe3d72c06dac655d243022873101557d4cf78b4183fcda213d85b4ec70",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "03e1228541ed868c7e01192eadea0f8aa0a109036618035afe3d832bcc2b0a92",
+            "id": "pmid:41469374",
+            "root": "5caa53fe3d72c06dac655d243022873101557d4cf78b4183fcda213d85b4ec70",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:51:37.038Z"
+          },
+          "sig": "MWbLYy64oMrgx7QvTAp4-oJv2B3iD5SoHHYRz3Wel-QZ3iXjoUbOx1si8mrZ5g-02Kv_faJ5zOxQHo5NUC9hDA"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:41469374`\nname: `Structure of the G&lt;sub&gt;q&lt;/sub&gt;-coupled adhesion receptor ADGRL4.`\nroot: `5caa53fe3d72c06dac655d243022873101557d4cf78b4183fcda213d85b4ec70`\n\n## Facts\n- `pmid:41469374` is named `Structure of the G&lt;sub&gt;q&lt;/sub&gt;-coupled adhesion receptor ADGRL4.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 5caa53fe3d72c06dac655d243022873101557d4cf78b4183fcda213d85b4ec70\nlicence: MIT\n"
+}
