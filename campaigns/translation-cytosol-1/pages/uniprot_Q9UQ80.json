@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Proliferation-associated protein 2G4"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9UQ80.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:b1c0311113fa19be6bc9e454c6445d5c56d3bf753abd627df85c21f280019840"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UQ80"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "394"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9UQ80.json",
+        "field": "/sequence/length",
+        "digest": "sha256:04d19fde0a08b17aca69491e714bea43565384d12a63626e08477662cc03780e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UQ80"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q9BXJ9"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41577663%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:d0d742c3f1c20d7f46e759a24eff09ca8b1d585b1d57f71ab47d02e9c423ab64"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UQ80",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "0-Nk6YvVjSDcB9uBrmnYJpVIKh34ECo5iHTNMgFPYsCsxvbspp9tylmJSTblsjJDusNeeecY5uaDyy9K4QgmDQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41577663"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41577663%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:d0d742c3f1c20d7f46e759a24eff09ca8b1d585b1d57f71ab47d02e9c423ab64"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9UQ80",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "EjTB_uoKSnfYN8Njtbg5c2DcFcHDZfphfCfg-3yUQMdzSQFq_HrvwEOGSBlK7Xsr9zlPSRvnAVnubo0C8O_7DQ"
+        }
+      ]
+    }
+  ],
+  "root": "dbc298d0fa420a292fc1a498dcf15fc17a69e0c505815b97d00c7129a17a18ea"
+}
