@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Mechanistic insight into the impact of a bivalent ligand on the structure and dynamics of a GPCR oligomer."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35242285%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:cee4bff487ba5db59b1ff69714510e93669cfe075d14519ba74bd025a21a82f3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:35242285"
+    }
+  ],
+  "root": "6ed208f675e484dd1a79f1776d1aeabdc66105d3bed5b2dc3ca4460604d18935"
+}
