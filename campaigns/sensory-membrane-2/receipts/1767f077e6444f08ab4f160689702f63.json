@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:P55085",
+  "root": "be39ea2884698e632c9a5279a669c825a0ab42ce0d52376da24866487f2510a4",
+  "receipt": {
+    "success": true,
+    "transaction": "be39ea2884698e632c9a5279a669c825a0ab42ce0d52376da24866487f2510a4",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7fff8ffc8da9d30319a8732ee17a31ae438fde86792311459e4f1de79fac4795",
+            "id": "uniprot:P55085",
+            "root": "be39ea2884698e632c9a5279a669c825a0ab42ce0d52376da24866487f2510a4",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T08:23:41.618Z"
+          },
+          "sig": "bR-tA-1h_PELczcm4AhnIBVoz-o5-h8MbUBRE2Gc7N2XuNkviwlsR2vkLND9iAubg7ic6F3jmMb9a_hi09H-Dg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Proteinase-activated receptor 2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P55085.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:83e7efb1806ffa71b21d443d70aefc09f8f548fad8ddbdc3eda8296dcf511aee"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P55085"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "397"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P55085.json",
+        "field": "/sequence/length",
+        "digest": "sha256:1d2028ddcd746a7ee87dd0739d7435602b77d4908f96e27ebdad57b09aa27b69"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P55085"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:189647"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36178787%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:2368239e5990cb82ae43f8ee421d251b9f67efbf030191768a61bd306eae2eca"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P55085",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "KJSUY28HVPmhRCJ5JOKMSIOQVw-oQgEJ-P58cehnVIk2AXcJSgtgx1CvS-YT9aYbMk6Ec6QUANywxRmqKv3SCw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:36178787"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36178787%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:2368239e5990cb82ae43f8ee421d251b9f67efbf030191768a61bd306eae2eca"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P55085",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "muNlHK7_FP07Brxii3t0_tp3-j7YrKmJtFliflx3qliPFfC8F_g4Kg0nLniSkyI2KDSje9OM5p3vg5WG_MpXDQ"
+        }
+      ]
+    }
+  ]
+}
