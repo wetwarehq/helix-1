@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The Role of Piezo-Type Mechanosensitive Ion Channel Component 1 in Inflammatory Bowel Disease."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40931497%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:414f1817906668012d7633a571f897dc39ada448c301ea180b7c3cb7c7aabe79"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40931497"
+    }
+  ],
+  "root": "d83d134b80b11b3e79a0d38add18dfee09c7817e30a9f08de9056b6a2a269aa6"
+}
