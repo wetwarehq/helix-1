@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:37644823",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "The tryptophan-kynurenine pathway in immunomodulation and cancer metastasis."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37644823%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:03fc5d8e977728b56d1cac190d67b785222c2528c28329a3d8fbe01f9a1422a9"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:37644823"
+      }
+    ],
+    "key": "27e11136cd7b48d9b28b1a8ef547e24e",
+    "nonce": "c8752dbc040dcba9027d9a99cf67456e4e55ae267f417bd4df0f6ea5f22361f3",
+    "expires": "2026-11-29T02:39:03.927Z"
+  },
+  "status": 200,
+  "root": "d713246b79892111ed556d85d74ea8ed43f771214a35b829090f8c1688418ce9",
+  "receipt": {
+    "success": true,
+    "transaction": "d713246b79892111ed556d85d74ea8ed43f771214a35b829090f8c1688418ce9",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2cd530d9fa838e457540bcfdb8fef4d55e390811fff08e075b3a1e8c5b50ad67",
+            "id": "pmid:37644823",
+            "root": "d713246b79892111ed556d85d74ea8ed43f771214a35b829090f8c1688418ce9",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T02:34:05.251Z"
+          },
+          "sig": "AvFH08SBuQf61-pVjnpVNbiduPLTCH_6DrEvMU0fLJnAax2TVjdQregqaLG90Lm3X9ONHcW1Zm_ZeQKD4r_JDA"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:37644823`\nname: `The tryptophan-kynurenine pathway in immunomodulation and cancer metastasis.`\nroot: `d713246b79892111ed556d85d74ea8ed43f771214a35b829090f8c1688418ce9`\n\n## Facts\n- `pmid:37644823` is named `The tryptophan-kynurenine pathway in immunomodulation and cancer metastasis.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: d713246b79892111ed556d85d74ea8ed43f771214a35b829090f8c1688418ce9\nlicence: MIT\n"
+}

@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The tryptophan-kynurenine pathway in immunomodulation and cancer metastasis."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37644823%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:03fc5d8e977728b56d1cac190d67b785222c2528c28329a3d8fbe01f9a1422a9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:37644823"
+    }
+  ],
+  "root": "d713246b79892111ed556d85d74ea8ed43f771214a35b829090f8c1688418ce9"
+}
