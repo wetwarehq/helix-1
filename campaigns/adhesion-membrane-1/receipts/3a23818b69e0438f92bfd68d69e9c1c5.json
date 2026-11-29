@@ -1,0 +1,44 @@
+{
+  "page": "pmid:25728924",
+  "root": "7a7d10c817b3b4c78479c6f9928423ca2dc5532fb2497687fd9cd6bf39af8948",
+  "receipt": {
+    "success": true,
+    "transaction": "7a7d10c817b3b4c78479c6f9928423ca2dc5532fb2497687fd9cd6bf39af8948",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "3e8389b45d862d911ba09f54dfa6349d645b3cc3b47d1e7bd6b685a639d604db",
+            "id": "pmid:25728924",
+            "root": "7a7d10c817b3b4c78479c6f9928423ca2dc5532fb2497687fd9cd6bf39af8948",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:50:46.303Z"
+          },
+          "sig": "UQgFzNYZytOBIXS9cgBuxLb258jp_HiPBaUi8Hi3gFJ0CDAdS-ZLJovWV-d1rkgEeqvW3fDmeIMuSj6FBg29Cg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural basis of latrophilin-FLRT interaction."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:25728924%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:677ce69da7b45d0c9bf6d86afcd8ec7536daca7c3309206033f18f38b3cdc651"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:25728924"
+    }
+  ]
+}

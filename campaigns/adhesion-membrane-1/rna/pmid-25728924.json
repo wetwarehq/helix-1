@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:25728924",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Structural basis of latrophilin-FLRT interaction."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:25728924%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:677ce69da7b45d0c9bf6d86afcd8ec7536daca7c3309206033f18f38b3cdc651"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:25728924"
+      }
+    ],
+    "key": "3a23818b69e0438f92bfd68d69e9c1c5",
+    "nonce": "445c81194b84110e3323e0ad9b60ed22d06b9b8ae6bf72689d9293b3f2231255",
+    "expires": "2026-11-29T03:55:41.801Z"
+  },
+  "status": 200,
+  "root": "7a7d10c817b3b4c78479c6f9928423ca2dc5532fb2497687fd9cd6bf39af8948",
+  "receipt": {
+    "success": true,
+    "transaction": "7a7d10c817b3b4c78479c6f9928423ca2dc5532fb2497687fd9cd6bf39af8948",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "3e8389b45d862d911ba09f54dfa6349d645b3cc3b47d1e7bd6b685a639d604db",
+            "id": "pmid:25728924",
+            "root": "7a7d10c817b3b4c78479c6f9928423ca2dc5532fb2497687fd9cd6bf39af8948",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:50:46.303Z"
+          },
+          "sig": "UQgFzNYZytOBIXS9cgBuxLb258jp_HiPBaUi8Hi3gFJ0CDAdS-ZLJovWV-d1rkgEeqvW3fDmeIMuSj6FBg29Cg"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:25728924`\nname: `Structural basis of latrophilin-FLRT interaction.`\nroot: `7a7d10c817b3b4c78479c6f9928423ca2dc5532fb2497687fd9cd6bf39af8948`\n\n## Facts\n- `pmid:25728924` is named `Structural basis of latrophilin-FLRT interaction.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 7a7d10c817b3b4c78479c6f9928423ca2dc5532fb2497687fd9cd6bf39af8948\nlicence: MIT\n"
+}

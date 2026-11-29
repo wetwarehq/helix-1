@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural basis of latrophilin-FLRT interaction."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:25728924%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:677ce69da7b45d0c9bf6d86afcd8ec7536daca7c3309206033f18f38b3cdc651"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:25728924"
+    }
+  ],
+  "root": "7a7d10c817b3b4c78479c6f9928423ca2dc5532fb2497687fd9cd6bf39af8948"
+}
