@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "NanoBRET-based detection of ligand-receptor interactions at the neuropeptide FF receptor 1."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42181706%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:aef5cd12764ad0e10bb662354f38b0319dea4b52668f89a3c8b1e84c666b0d45"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42181706"
+    }
+  ],
+  "root": "8db51d8206520c5fd19277bb93beecbfe0e1f4c383352a3759f880f370094767"
+}
