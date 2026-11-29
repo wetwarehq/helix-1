@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:Q8N370",
+  "root": "6a67b4e26a9b20e450c05ff57d3db9d0381888422e7cf31cef956fe5a06e8ce8",
+  "receipt": {
+    "success": true,
+    "transaction": "6a67b4e26a9b20e450c05ff57d3db9d0381888422e7cf31cef956fe5a06e8ce8",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "213cf9247eff2ff3685dc111714f604292428cebc910f7b83d2e0708d2b3a794",
+            "id": "uniprot:Q8N370",
+            "root": "6a67b4e26a9b20e450c05ff57d3db9d0381888422e7cf31cef956fe5a06e8ce8",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:20:27.450Z"
+          },
+          "sig": "zZ8PkOxKe51nj6ALo2aJ5Ytb1I4P-HrdjaqqTx3sm9Kdtbm9aHSOXWclwMGDPa7mBv44wtSWDrwWXXzcZxogAw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Large neutral amino acids transporter small subunit 4"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8N370.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:5f457ed642a7ecbe551c34921082f544875bb3b4167c02d75440c4b72b709cff"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8N370"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "569"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q8N370.json",
+        "field": "/sequence/length",
+        "digest": "sha256:c7ce483fd1cc5fd498e7e2a09851c65f89a33a6837f66d9fbb36e5e5f70b41a2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8N370"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:28044"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42082777%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:e8411977b30296e9b54efebd9b428160be694ee90118ba8f9eed1f18a4cb4832"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8N370",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "rwqZQHOuQJTYzvYOMuz69ewysjFyb_AjhiAaOjUxhQ6ffieAkV-Gs30Aw1MHqTuHB9w76pRoi8K5szN9GKTQCg"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:27729"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42082777%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:e8411977b30296e9b54efebd9b428160be694ee90118ba8f9eed1f18a4cb4832"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8N370",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "PMbQ7EC9LNj6N0qW7vDU7FtaWtixOlIbrTIw2jHQK2sXnWmry9FA70xQUEhJOHe5XhukPR8qrFWD3cDohdHqAw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:42082777"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42082777%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:e8411977b30296e9b54efebd9b428160be694ee90118ba8f9eed1f18a4cb4832"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q8N370",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "sEYMA2SzuxHL2L3s4cxGj8_nnyj9ALrs3398f4zlAJ4Jexw-Oljvmt35m4EcuOfSxH7J0E7UOfxX70NIQHI0Ag"
+        }
+      ]
+    }
+  ]
+}
