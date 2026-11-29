@@ -120,13 +120,22 @@ class Run:
             pmids += [x["id"] for x in d.get(a, {}).get(b, []) if x.get("source") == "MED"]
         pmids += extra
         papers, seen_doi, seen = [], set(), set()
+        order = list(dict.fromkeys(pmids))
+        core = {}
+        for i in range(0, len(order), 50):
+            chunk = order[i:i + 50]
+            q = urllib.parse.quote("(" + " OR ".join("EXT_ID:" + x for x in chunk) + ") AND SRC:MED")
+            d = get(f"{EPMC}/search?query={q}&format=json&resultType=core&pageSize=100") or {}
+            for r in d.get("resultList", {}).get("result", []):
+                core[r.get("pmid")] = r
+            if sum(1 for x in order[:i + 50] if (core.get(x) or {}).get("pmcid")) >= limit * 2:
+                break
         for p in pmids:
             if p in seen:
                 self.log("crawl", "refuse", code="duplicate_doi", pmid=p)
                 continue
             seen.add(p)
-            d = get(f"{EPMC}/search?query=EXT_ID:{p}%20AND%20SRC:MED&format=json&resultType=core")
-            r = ((d or {}).get("resultList", {}).get("result") or [None])[0]
+            r = core.get(p)
             if not r:
                 if p == ex:
                     raise SystemExit("off_frontier: exemplar does not resolve")

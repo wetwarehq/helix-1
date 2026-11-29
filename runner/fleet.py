@@ -196,7 +196,7 @@ def main():
             f.flush()
             subprocess.run(
                 ["python3", str(HERE / "campaign.py"), str(d / "campaign.json"),
-                 "--papers", str(a.papers), "--budget", str(min(left, 12.0)), "--post", "--query", topic[5]],
+                 "--papers", str(a.papers), "--budget", str(min(left, 12.0)), "--post", "--query", f"({topic[5]}) AND {RECENT}"],
                 stdout=f, stderr=subprocess.STDOUT, timeout=4 * 3600, check=False,
             )
         made = commit_turn(slug, before, a.commits - commits)
