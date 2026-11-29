@@ -1,0 +1,139 @@
+{
+  "claims": [
+    {
+      "subject": "uniprot:P00533",
+      "predicate": "label",
+      "object": {
+        "lit": "Epidermal growth factor receptor"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "UniProtKB 2026_04 entryVersion 302",
+        "url": "https://rest.uniprot.org/uniprotkb/P00533.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:d2146da0b0873fc90c2de74d2bf247039f5aa45c060b4edd0240b81bbf231139"
+      },
+      "read": "fulltext-claim-checked"
+    },
+    {
+      "subject": "uniprot:P00533",
+      "predicate": "length",
+      "object": {
+        "lit": "1210"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "UniProtKB 2026_04 entryVersion 302",
+        "url": "https://rest.uniprot.org/uniprotkb/P00533.json",
+        "field": "/sequence/length",
+        "digest": "sha256:45297c633d331e6ac35169ebaaf75bc7fafd206ebb59ba4efd80566936e46eb0"
+      },
+      "read": "fulltext-claim-checked"
+    },
+    {
+      "subject": "uniprot:P00533",
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P01133"
+      },
+      "strand": "scratch",
+      "pin": null,
+      "read": "unread"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P62993"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42018692%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:db6a7cc452c37bba879f07a8cae89be9455e21e152b039c3cbbd0bc88e10476d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P00533",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "RVElc1b_mxJGEAQKqBMpcB-5Q-MJa59h9HqyLJDpD9Y0CiYOuzOM2g-xuZVVS5hFHo2YuaYvW3O9OWPAceQeCw"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P27701"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42128630%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:505f8115639d3a29f739e8c53da556174152364903b47bdd7aa95f6efe98f06d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P00533",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "PgMjH9RZunrqaaHUuoOCy-0Rtk4U_hySI_oWT9UQLNdIH9-D6NMA4KYalWRxDXC0TltSh3zTFsJ3nm1rXYGnAQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:42018692"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42018692%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:db6a7cc452c37bba879f07a8cae89be9455e21e152b039c3cbbd0bc88e10476d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P00533",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "QukAgSxpPac2cNRE3uADZCIzVaIGspEEVKikuh5p502BEoIHbVqpsGM9lqrJPWrNQpqjqFaZxLElU2NMDs75Aw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:42128630"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42128630%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:505f8115639d3a29f739e8c53da556174152364903b47bdd7aa95f6efe98f06d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P00533",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "zfiGO56ZWeLPLTjBko1noX-WaXkqv31EhLSaXLNUkQi5YAVHkbEyPdLX0VJGAE75rO12D5bHUqoNzd3I3mh1DA"
+        }
+      ]
+    }
+  ],
+  "root": "21494bf3fdfda76e0a6d2b68b467ec9e789e15ecd9b3ba916187c054c2a23348"
+}
