@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Actin, alpha skeletal muscle"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P68133.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:fc8253e9b280530ecf18c3a4241d8270a29c311831fc7c85f6a21166ff759ec5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P68133"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "377"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P68133.json",
+        "field": "/sequence/length",
+        "digest": "sha256:2c4cf657337835125bc4258d0e2e546af4185bdb70f64e1b0aa46d1d78017404"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P68133"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q96P70"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41478570%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:31ca7f0a4cc65f5acfafe690a01b7c9117078ea15e705a7760f310f5664f6f80"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P68133",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "gLzop-GyP0R9Y15rE61ptR92VMbY1HyoDG1FVVV7QVWbVSeQ-_5KoMZr_HyYUlDzXRf_zwDeZyIY1H2AHwfRBg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41478570"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41478570%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:31ca7f0a4cc65f5acfafe690a01b7c9117078ea15e705a7760f310f5664f6f80"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P68133",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "AMd8Rt7t4rclgNR_Jr4YM3C-qwTUF6vPrV0SFG5agdfQNQrwWuORIXTatTyKpRMYgydf5N0xi0syeBOdtYeqCQ"
+        }
+      ]
+    }
+  ],
+  "root": "34fc7534518cb9c9c34eee68f1d7f83a0333ddaa0b8fc9a7c94ac6ae24dce54c"
+}
