@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:Q92558",
+  "root": "dae9cb08ba116b2a8ae7bd285c38febed05a2da9596f010e224645892a63a948",
+  "receipt": {
+    "success": true,
+    "transaction": "dae9cb08ba116b2a8ae7bd285c38febed05a2da9596f010e224645892a63a948",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "db0fb0020cbfce430eb23958e2205d5b169175b9aaa0a32d3bcea438f826818e",
+            "id": "uniprot:Q92558",
+            "root": "dae9cb08ba116b2a8ae7bd285c38febed05a2da9596f010e224645892a63a948",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T06:26:17.078Z"
+          },
+          "sig": "6eEt3U3mRXWE9_2ctu6gjEjB18pU19zhwMiKoJIrzrfhYpKpdL6jx6tn27H16xMWRf8iUU3J1QVaVTcvGqjPCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Actin-binding protein WASF1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q92558.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:2752c7669ac4599d4cc03c2e5c3144407e29230a688b216944b24690a7cae597"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q92558"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "559"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q92558.json",
+        "field": "/sequence/length",
+        "digest": "sha256:0d6f9709edaeba4bebf576d6b886b8c7083374f521f5256bf571add42fc7465c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q92558"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P60709"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41743193%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:3d6ea931520f7e7240387dad78b5b69562c2d8a95f401e5b4d744a68a3c44ec6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q92558",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "mnikhRDtiu-dpZZYRyhXr8YEmUrOW9gBXvrmpeQ1ZqD4ZHM3wou5SD5_He9u9iZltHKlGpchfKYR4zq8jMzeDA"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P61160"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41743193%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:3d6ea931520f7e7240387dad78b5b69562c2d8a95f401e5b4d744a68a3c44ec6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q92558",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "HD-dvM0_zzn1QRB89K0kFIRaDC8MBdL3Bus0Fv-vuDTqvvEPzSOS9xZWcGm-5jOAYsoJ40iOta_bIpGVYeS7Dw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41743193"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41743193%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:3d6ea931520f7e7240387dad78b5b69562c2d8a95f401e5b4d744a68a3c44ec6"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q92558",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "01VYCjLCbs25iIrEiaVD8uNP78CKqTaEzZPQG-2AItS5mfahD2sGfIKUZOlIL-hNaRq-HV6_iOwCsk9FVMu2Cw"
+        }
+      ]
+    }
+  ]
+}
