@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Transcriptional enhancer factor TEF-1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P28347.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:d14ac67cc2decca0eb88597f2ec6bf55a70a3611db5afb5c94ccf1c0f0b464fe"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P28347"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "426"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P28347.json",
+        "field": "/sequence/length",
+        "digest": "sha256:9be3da431e0a833d2b07781de97ebbd0b14c274d16c0597820d9982a5f547cb3"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P28347"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q12906"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:43051205%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:d02dd366925fae225101f1d813108f24536b5e62a2d011bb3ddff7f8aeff7e45"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P28347",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Oo3aC9fxGACpx6vVhANhyqovPf7OEtba2CpQaL5V3BDyoUt0jT5v_c7l5EWt-RLpd-9tf7bQ-j8IBmFE4KL3DQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:43051205"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:43051205%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:d02dd366925fae225101f1d813108f24536b5e62a2d011bb3ddff7f8aeff7e45"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P28347",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "axfhKQX0rGtSBGZCcoPbc5pBrrPT2Wz8tN9OrlVieag0wKGKBih3OG0k-ugmnfbriunoo5ialqBKW1l1QDvuCw"
+        }
+      ]
+    }
+  ],
+  "root": "d17cc89c66f1c4ca5e2b975252d50dfc9a141db24e3da5bb59c8926afd5fbbc5"
+}
