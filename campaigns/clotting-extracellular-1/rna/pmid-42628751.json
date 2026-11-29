@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:42628751",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Structural insights into the exosite-mediated activation of factor IX by factor XIa using cryogenic electron microscopy."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42628751%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:09b47702a3ff65378e9abdf27e30fc945e6076e650cc06b529686fe8fdb46e78"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:42628751"
+      }
+    ],
+    "key": "54c86dca53a34205b89a95460c967df0",
+    "nonce": "ff653f421f17358debaa555b58f9412e4cca3ccb650cf148570a8e0553db7b14",
+    "expires": "2026-11-29T07:25:29.305Z"
+  },
+  "status": 200,
+  "root": "94a1aa589e1080f52a1506f52242fab44b2dddc7ca173d000f8c6749165512e6",
+  "receipt": {
+    "success": true,
+    "transaction": "94a1aa589e1080f52a1506f52242fab44b2dddc7ca173d000f8c6749165512e6",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8e8c829ab5495d28ea654ef184a86b0fcce02aea13e3ed1563fcf83e8c82bac4",
+            "id": "pmid:42628751",
+            "root": "94a1aa589e1080f52a1506f52242fab44b2dddc7ca173d000f8c6749165512e6",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T07:20:30.773Z"
+          },
+          "sig": "vvinmGztXHPVKEfAoGN2xG3a4ZHuzUJSfkrpcqSSO4616-ZBrKI98K37A4ACtbNrnBWD-rHVfAfMmO0w_cYrDA"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:42628751`\nname: `Structural insights into the exosite-mediated activation of factor IX by factor XIa using cryogenic electron microscopy.`\nroot: `94a1aa589e1080f52a1506f52242fab44b2dddc7ca173d000f8c6749165512e6`\n\n## Facts\n- `pmid:42628751` is named `Structural insights into the exosite-mediated activation of factor IX by factor XIa using cryogenic electron microscopy.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 94a1aa589e1080f52a1506f52242fab44b2dddc7ca173d000f8c6749165512e6\nlicence: MIT\n"
+}

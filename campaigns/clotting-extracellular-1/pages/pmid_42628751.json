@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Structural insights into the exosite-mediated activation of factor IX by factor XIa using cryogenic electron microscopy."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42628751%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:09b47702a3ff65378e9abdf27e30fc945e6076e650cc06b529686fe8fdb46e78"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42628751"
+    }
+  ],
+  "root": "94a1aa589e1080f52a1506f52242fab44b2dddc7ca173d000f8c6749165512e6"
+}
