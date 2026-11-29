@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Targeting CRMP2 for Chronic Pain: From Molecular Mechanisms to Therapeutic Strategies."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42511986%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:2250c69dcebb06fa69b7ed8fb0a4242350865ec465938c4aa294b5f72223a97c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42511986"
+    }
+  ],
+  "root": "191df0446e9b7c8975c53aa15ff1991bfd3b0d5e507c613794b598fd580d2a7b"
+}

@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:42511986",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Targeting CRMP2 for Chronic Pain: From Molecular Mechanisms to Therapeutic Strategies."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42511986%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:2250c69dcebb06fa69b7ed8fb0a4242350865ec465938c4aa294b5f72223a97c"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:42511986"
+      }
+    ],
+    "key": "2bba76faef8d40ffa141a946bef9b7e5",
+    "nonce": "ade74b632da4fa548d138531ebd1967d4a8124a88e592e1bb978d17dd6794543",
+    "expires": "2026-11-29T03:45:48.656Z"
+  },
+  "status": 200,
+  "root": "191df0446e9b7c8975c53aa15ff1991bfd3b0d5e507c613794b598fd580d2a7b",
+  "receipt": {
+    "success": true,
+    "transaction": "191df0446e9b7c8975c53aa15ff1991bfd3b0d5e507c613794b598fd580d2a7b",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f12c9edbbae179088a15b4c91d2b0cca487e1db757222c4de8e3b22c70161440",
+            "id": "pmid:42511986",
+            "root": "191df0446e9b7c8975c53aa15ff1991bfd3b0d5e507c613794b598fd580d2a7b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:40:51.344Z"
+          },
+          "sig": "QlTCD1zn9cG22K84nZw90hyYpQP89CmfqK_k7Ov7zYXTocXqwyyDTIIdkYMvu4dsUXwm_eGQOmKXsZXxQjTBBg"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:42511986`\nname: `Targeting CRMP2 for Chronic Pain: From Molecular Mechanisms to Therapeutic Strategies.`\nroot: `191df0446e9b7c8975c53aa15ff1991bfd3b0d5e507c613794b598fd580d2a7b`\n\n## Facts\n- `pmid:42511986` is named `Targeting CRMP2 for Chronic Pain: From Molecular Mechanisms to Therapeutic Strategies.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 191df0446e9b7c8975c53aa15ff1991bfd3b0d5e507c613794b598fd580d2a7b\nlicence: MIT\n"
+}
