@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:P18887",
+  "root": "298be777301c413928b333131597630975e0e25784be423b0cc062a6fd96e39e",
+  "receipt": {
+    "success": true,
+    "transaction": "298be777301c413928b333131597630975e0e25784be423b0cc062a6fd96e39e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "338270f7b397849c20379a25f05eb5f135ddb174af3183b879e229ef79fd7aac",
+            "id": "uniprot:P18887",
+            "root": "298be777301c413928b333131597630975e0e25784be423b0cc062a6fd96e39e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:48:53.239Z"
+          },
+          "sig": "OcewHipfaP1vd_DbDa1SF8KRU_TT89Z8_TbTPAqCCjksa0vOaP2tX1A3N06eXYOknzjoAxU9Z6psvF0K_8bSDA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "DNA repair protein XRCC1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P18887.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:53acd9da59a7b454f0723f6582c231a0512d224c1aad0f00368d9b17cb17a337"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P18887"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "633"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P18887.json",
+        "field": "/sequence/length",
+        "digest": "sha256:b6b1b469ea43c90a602e7ae3bdea001b11f66c17337dec23df0b0249542357ee"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P18887"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P06746"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:43028061%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:3cfd44614734b575933a8f806e59fde3a5e78abd5e4de47a9b6c97892dce41e9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P18887",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "oDI8HWHwPxUUEsUj0uM8ZdnKCKGRiwDnoBcqucnMAUQXJtY1Wj1ufQo79qq6rLp5VWQTc-k5-EXhv7RLdFDCCA"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P49916"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:43028061%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:3cfd44614734b575933a8f806e59fde3a5e78abd5e4de47a9b6c97892dce41e9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P18887",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "T82cOh1xy0aLcRFKelWe2XeXNArkGEXc4oSpQnDA31D6b3PwCSEhXa1j13qoI_F2OB5We_s9EEDFIx9FBCdxAA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:43028061"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:43028061%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:3cfd44614734b575933a8f806e59fde3a5e78abd5e4de47a9b6c97892dce41e9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P18887",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "WbSQbDHB3JJdYChVQ9rV9kE5agoQ7GEZkBBlAtUyzXXR9cp2ftVL4UutojjO2V91DwSOBiKtkU2ne850WSOaBg"
+        }
+      ]
+    }
+  ]
+}
