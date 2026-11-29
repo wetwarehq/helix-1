@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:36178787",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Intermolecular Interactions in G Protein-Coupled Receptor Allosteric Sites at the Membrane Interface from Molecular Dynamics Simulations and Quantum Chemical Calculations."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36178787%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:70320199aa415f18e69549df20148917d64735b50e6354f06e1befd5384bc3b9"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:36178787"
+      }
+    ],
+    "key": "b92756c2626847a797719cb86c5982b7",
+    "nonce": "548d7b29b550104d450a39c13c38d15b532e84bc7de8096ba1501c3453cff8a5",
+    "expires": "2026-11-29T08:32:46.916Z"
+  },
+  "status": 200,
+  "root": "6d31179a486556333b11d1bbeb6df6d232142e0fa038fde23f91263dcd7a4441",
+  "receipt": {
+    "success": true,
+    "transaction": "6d31179a486556333b11d1bbeb6df6d232142e0fa038fde23f91263dcd7a4441",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f5434fde7c7fcae1b13a8bee4302fc4115fb299e3ad4f2862a93a5683a090444",
+            "id": "pmid:36178787",
+            "root": "6d31179a486556333b11d1bbeb6df6d232142e0fa038fde23f91263dcd7a4441",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T08:27:47.660Z"
+          },
+          "sig": "lcVQhDfdkGPqJt-bOIUgEI6u9J80GYrG-9Sl9HAlzwLADyWoNu8AkdLJfOZjwExU3x9ys-kM1VShbn3LcSXtCA"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:36178787`\nname: `Intermolecular Interactions in G Protein-Coupled Receptor Allosteric Sites at the Membrane Interface from Molecular Dynamics Simulations and Quantum Chemical Calculations.`\nroot: `6d31179a486556333b11d1bbeb6df6d232142e0fa038fde23f91263dcd7a4441`\n\n## Facts\n- `pmid:36178787` is named `Intermolecular Interactions in G Protein-Coupled Receptor Allosteric Sites at the Membrane Interface from Molecular Dynamics Simulations and Quantum Chemical Calculations.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 6d31179a486556333b11d1bbeb6df6d232142e0fa038fde23f91263dcd7a4441\nlicence: MIT\n"
+}
