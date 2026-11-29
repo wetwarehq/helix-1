@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Next-generation Bruton tyrosine kinase inhibitors and degraders in the treatment of B-cell malignancies: advances and challenges."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40719810%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:82988389c986ce5e57f20c8539a921112fa83a4ad347a873343a11b59948a358"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40719810"
+    }
+  ],
+  "root": "92085e8c13be547301b91406a8b3170acd1a1b1e90d479a91ef39b0b962727a9"
+}
