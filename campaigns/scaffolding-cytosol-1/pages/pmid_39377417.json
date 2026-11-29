@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "The scaffold protein IQGAP1 promotes reorientation of epithelial cell polarity at the two-cell stage for cystogenesis."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39377417%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:7b7930a58a16990a498bb370ece2924278af0a49ca4213b9ae546951742f449c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:39377417"
+    }
+  ],
+  "root": "64130db948d6fed2ad551184809eae9ea1658fa5442ca3eb38afc7a4e4d21f36"
+}
