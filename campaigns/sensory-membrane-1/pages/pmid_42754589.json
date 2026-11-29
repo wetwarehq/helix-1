@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Mechanistic Basis for 5-HT&lt;sub&gt;2A&lt;/sub&gt;R Over 5-HT&lt;sub&gt;2B&lt;/sub&gt;R Activation."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42754589%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:b3444f6118d93508186e5ba61487a39fffbe463969a30f57d984e9a16d730492"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:42754589"
+    }
+  ],
+  "root": "6324361b2e384afb3ccc7aa7b7598ffe8cef2c749325cf3dfac1cd7f782648a5"
+}
