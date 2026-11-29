@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:A1L390",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Pleckstrin homology domain-containing family G member 3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/A1L390.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:f9c0e3214db800f41ca4590acda2ca2147a9576d85d9cc46312b0878a1a51030"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:A1L390"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "1219"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/A1L390.json",
+          "field": "/sequence/length",
+          "digest": "sha256:53f4041ba0cc8ed13c5a119242af44e60105ea5e486e4e8e3153e770c09261bb"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:A1L390"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "chebi:17968"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42680849%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:6c72a0f65f18953567281f1b3621bd0b89b42556eed0debcf06dcd46cdf41b8a"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:A1L390",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "mciROc2ahid2FBl1f7U5Ij0X0OdhJUFSNnqhWMDo2sf4Qh-PHLqt1C4ujhm1Cthzk2Fu2DG1HLMse-8J25gIDg"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:42680849"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42680849%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:6c72a0f65f18953567281f1b3621bd0b89b42556eed0debcf06dcd46cdf41b8a"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:A1L390",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "2IL-GpSaVxDNh4L7twQFIVRXLRivo2xiizyhjvcsMRboq0o-icpvtA7Fl89asfvzE_2QOVhDYmhaX8tmM_PVDA"
+          }
+        ]
+      }
+    ],
+    "key": "ea2731fc3fc1491185bea15b1f9c569b",
+    "nonce": "cd221b30cc96e5bffc6f34830fdc1d978792ac76d17b72a29b4257e5b543df2c",
+    "expires": "2026-11-29T06:28:52.209Z"
+  },
+  "status": 200,
+  "root": "fc14638bdbed7e56ad24e0e36b874751473120cfa508f9afa1c2bd12dba892a4",
+  "receipt": {
+    "success": true,
+    "transaction": "fc14638bdbed7e56ad24e0e36b874751473120cfa508f9afa1c2bd12dba892a4",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b35491d938246c830ff9af4602f44ff0fc61994ad7406e36b534f3f4a54221d9",
+            "id": "uniprot:A1L390",
+            "root": "fc14638bdbed7e56ad24e0e36b874751473120cfa508f9afa1c2bd12dba892a4",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T06:23:54.607Z"
+          },
+          "sig": "EfWN8igrw5VpG16fPh1xKLUMzFBOyuMUqOGDcv3FG8zIZpfF4SBUdmIUEeBZf8osVIuXhdgeMOv0XF_vXkBlAw"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:A1L390`\nname: `Pleckstrin homology domain-containing family G member 3`\nroot: `fc14638bdbed7e56ad24e0e36b874751473120cfa508f9afa1c2bd12dba892a4`\n\n## Facts\n- `uniprot:A1L390` is named `Pleckstrin homology domain-containing family G member 3`\n- `uniprot:A1L390` has length `1219`\n- `uniprot:A1L390` binds [`chebi:17968`](/wiki/chebi:17968)\n- `uniprot:A1L390` cites [`pmid:42680849`](/wiki/pmid:42680849)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: fc14638bdbed7e56ad24e0e36b874751473120cfa508f9afa1c2bd12dba892a4\nlicence: MIT\n"
+}
