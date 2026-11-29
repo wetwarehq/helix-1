@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:40877482",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Cardiovascular Safety of Bruton Tyrosine Kinase Inhibitors: From Ibrutinib to Next-Generation Agents."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40877482%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:5646554edad5e494619597314b8af4a8465f54b8615d25878fcb367cfc60c2f4"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:40877482"
+      }
+    ],
+    "key": "b96c9fffd0714f71b089e16e84e51058",
+    "nonce": "866ed319f33220dc959c2022d24b0e0a67d53924baaa842a5efdf27ae72d32ac",
+    "expires": "2026-11-29T04:35:38.261Z"
+  },
+  "status": 200,
+  "root": "a55088821469ae5346a0c2986ff1e9d16c355c16fa65589b07b35a55ff61a577",
+  "receipt": {
+    "success": true,
+    "transaction": "a55088821469ae5346a0c2986ff1e9d16c355c16fa65589b07b35a55ff61a577",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8eea02270e102d288085d3ff49f37d5e3c8c898215c0b35126ca50460579e6ef",
+            "id": "pmid:40877482",
+            "root": "a55088821469ae5346a0c2986ff1e9d16c355c16fa65589b07b35a55ff61a577",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T04:30:45.179Z"
+          },
+          "sig": "ytI0BTlxGTHJVMZjpXApwWXF_SHg15C-JUjT6h395rqi0sy8LLAvNK7Zahp29ZgLfXLhPMXa6xei6mgtEelfBg"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:40877482`\nname: `Cardiovascular Safety of Bruton Tyrosine Kinase Inhibitors: From Ibrutinib to Next-Generation Agents.`\nroot: `a55088821469ae5346a0c2986ff1e9d16c355c16fa65589b07b35a55ff61a577`\n\n## Facts\n- `pmid:40877482` is named `Cardiovascular Safety of Bruton Tyrosine Kinase Inhibitors: From Ibrutinib to Next-Generation Agents.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: a55088821469ae5346a0c2986ff1e9d16c355c16fa65589b07b35a55ff61a577\nlicence: MIT\n"
+}

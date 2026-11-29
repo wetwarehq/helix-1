@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cardiovascular Safety of Bruton Tyrosine Kinase Inhibitors: From Ibrutinib to Next-Generation Agents."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40877482%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:5646554edad5e494619597314b8af4a8465f54b8615d25878fcb367cfc60c2f4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40877482"
+    }
+  ],
+  "root": "a55088821469ae5346a0c2986ff1e9d16c355c16fa65589b07b35a55ff61a577"
+}
