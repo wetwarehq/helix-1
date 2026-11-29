@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Myosin-9"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P35579.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:024ab2bc749c15a3cb86c9e4a78368ffee19ae4d0e22701fb4d611303a847d61"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P35579"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1960"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P35579.json",
+        "field": "/sequence/length",
+        "digest": "sha256:6606753e5a126d7068012a526d44c3eb2f7fcd09d5faeb30c77dbfd87ca7e758"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P35579"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P00558"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42271387%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:a496bfd927e2cd3ddaa6b75859aecf0be141959f198e6156fbabf221bb0f0130"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P35579",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "0xclR0N77iuY9mzpGtAT1g55Wy1LjQ86EUYQdVehadHhTnHJ4zgZ8tluAbb-3JMDr2Tnul4e3FrVBMmhb0fjAg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:42271387"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42271387%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:a496bfd927e2cd3ddaa6b75859aecf0be141959f198e6156fbabf221bb0f0130"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P35579",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "2puZIjZX-BDdkOx_4mZJYi5Qaai0eDEQ-iEGrMs6rMAfkOwbFNMcCwbs7QC76d8G-574P6wwJdTh8HT_ZfwBDA"
+        }
+      ]
+    }
+  ],
+  "root": "4f0f76c3714a24f32d3dad5e3d82c279588b7dec7ae0342b489792ea4466de3e"
+}

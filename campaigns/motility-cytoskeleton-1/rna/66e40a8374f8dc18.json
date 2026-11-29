@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:P35579",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Myosin-9"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P35579.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:024ab2bc749c15a3cb86c9e4a78368ffee19ae4d0e22701fb4d611303a847d61"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P35579"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "1960"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P35579.json",
+          "field": "/sequence/length",
+          "digest": "sha256:6606753e5a126d7068012a526d44c3eb2f7fcd09d5faeb30c77dbfd87ca7e758"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P35579"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:P00558"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42271387%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:a496bfd927e2cd3ddaa6b75859aecf0be141959f198e6156fbabf221bb0f0130"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P35579",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "0xclR0N77iuY9mzpGtAT1g55Wy1LjQ86EUYQdVehadHhTnHJ4zgZ8tluAbb-3JMDr2Tnul4e3FrVBMmhb0fjAg"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:42271387"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42271387%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:a496bfd927e2cd3ddaa6b75859aecf0be141959f198e6156fbabf221bb0f0130"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P35579",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "2puZIjZX-BDdkOx_4mZJYi5Qaai0eDEQ-iEGrMs6rMAfkOwbFNMcCwbs7QC76d8G-574P6wwJdTh8HT_ZfwBDA"
+          }
+        ]
+      }
+    ],
+    "key": "67547bc6c5974635ab3806698776b7e4",
+    "nonce": "de32f08cb88c2518d8aa285d523d12222a7396b01afd2620273591c61b882c47",
+    "expires": "2026-11-29T06:29:48.068Z"
+  },
+  "status": 200,
+  "root": "4f0f76c3714a24f32d3dad5e3d82c279588b7dec7ae0342b489792ea4466de3e",
+  "receipt": {
+    "success": true,
+    "transaction": "4f0f76c3714a24f32d3dad5e3d82c279588b7dec7ae0342b489792ea4466de3e",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f950e703d65ac7cba8dd7ce7bc4af0de9b20fd2acc9cf0a09444a6ed5469bd0b",
+            "id": "uniprot:P35579",
+            "root": "4f0f76c3714a24f32d3dad5e3d82c279588b7dec7ae0342b489792ea4466de3e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T06:24:52.378Z"
+          },
+          "sig": "M8REDeE0_qqhw7CAfced9JtrjU7zZ2kQ0DpbfcfDydJTzXpYdz0q2-BujCoEpdAGtvhjCSU7YlZWJ4JLgC_VBg"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:P35579`\nname: `Myosin-9`\nroot: `4f0f76c3714a24f32d3dad5e3d82c279588b7dec7ae0342b489792ea4466de3e`\n\n## Facts\n- `uniprot:P35579` is named `Myosin-9`\n- `uniprot:P35579` has length `1960`\n- `uniprot:P35579` binds [`uniprot:P00558`](/wiki/uniprot:P00558)\n- `uniprot:P35579` cites [`pmid:42271387`](/wiki/pmid:42271387)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 4f0f76c3714a24f32d3dad5e3d82c279588b7dec7ae0342b489792ea4466de3e\nlicence: MIT\n"
+}
