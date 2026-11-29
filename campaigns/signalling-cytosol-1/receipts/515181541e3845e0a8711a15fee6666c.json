@@ -1,0 +1,44 @@
+{
+  "page": "pmid:41055698",
+  "root": "ea886a0a17f2333db66a291fb4c9c54b66ef4bd876c3bfe5cb02a912757073ab",
+  "receipt": {
+    "success": true,
+    "transaction": "ea886a0a17f2333db66a291fb4c9c54b66ef4bd876c3bfe5cb02a912757073ab",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "885b68916f2bf585cc2413d31eca3628d36b907d15ea0da91a14c698a53664f8",
+            "id": "pmid:41055698",
+            "root": "ea886a0a17f2333db66a291fb4c9c54b66ef4bd876c3bfe5cb02a912757073ab",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T04:31:26.402Z"
+          },
+          "sig": "3qCVxcZxWr8qn2tKIawO3J3rhWbOqvZD4fmsCuduqydPNRDMxNzqe8NoVpsj84HduDHDzyrKoU1Eku_rmbgLBA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Genomic determinants of response and resistance to pirtobrutinib in relapsed/refractory chronic lymphocytic leukemia."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41055698%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:ea4dbf7cd7f6105fbbb98e0f5fccbeb03ff59e166dc99211ddf0653d5be145c0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41055698"
+    }
+  ]
+}

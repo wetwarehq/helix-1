@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:41055698",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Genomic determinants of response and resistance to pirtobrutinib in relapsed/refractory chronic lymphocytic leukemia."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41055698%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:ea4dbf7cd7f6105fbbb98e0f5fccbeb03ff59e166dc99211ddf0653d5be145c0"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:41055698"
+      }
+    ],
+    "key": "515181541e3845e0a8711a15fee6666c",
+    "nonce": "19ecd5d06a16bf48b3e062bb945b29c64eb01249bb569e945a72f1e426a078b9",
+    "expires": "2026-11-29T04:36:15.730Z"
+  },
+  "status": 200,
+  "root": "ea886a0a17f2333db66a291fb4c9c54b66ef4bd876c3bfe5cb02a912757073ab",
+  "receipt": {
+    "success": true,
+    "transaction": "ea886a0a17f2333db66a291fb4c9c54b66ef4bd876c3bfe5cb02a912757073ab",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "885b68916f2bf585cc2413d31eca3628d36b907d15ea0da91a14c698a53664f8",
+            "id": "pmid:41055698",
+            "root": "ea886a0a17f2333db66a291fb4c9c54b66ef4bd876c3bfe5cb02a912757073ab",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T04:31:26.402Z"
+          },
+          "sig": "3qCVxcZxWr8qn2tKIawO3J3rhWbOqvZD4fmsCuduqydPNRDMxNzqe8NoVpsj84HduDHDzyrKoU1Eku_rmbgLBA"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:41055698`\nname: `Genomic determinants of response and resistance to pirtobrutinib in relapsed/refractory chronic lymphocytic leukemia.`\nroot: `ea886a0a17f2333db66a291fb4c9c54b66ef4bd876c3bfe5cb02a912757073ab`\n\n## Facts\n- `pmid:41055698` is named `Genomic determinants of response and resistance to pirtobrutinib in relapsed/refractory chronic lymphocytic leukemia.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: ea886a0a17f2333db66a291fb4c9c54b66ef4bd876c3bfe5cb02a912757073ab\nlicence: MIT\n"
+}

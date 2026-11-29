@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Genomic determinants of response and resistance to pirtobrutinib in relapsed/refractory chronic lymphocytic leukemia."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41055698%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:ea4dbf7cd7f6105fbbb98e0f5fccbeb03ff59e166dc99211ddf0653d5be145c0"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41055698"
+    }
+  ],
+  "root": "ea886a0a17f2333db66a291fb4c9c54b66ef4bd876c3bfe5cb02a912757073ab"
+}
