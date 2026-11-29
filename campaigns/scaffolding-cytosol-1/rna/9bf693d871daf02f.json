@@ -1,0 +1,115 @@
+{
+  "rna": {
+    "id": "uniprot:Q9HB71",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Calcyclin-binding protein"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9HB71.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:85a0ef3d3538a475443dbf20484ef7c41679ca907a8709fe870c08977597c9c7"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9HB71"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "228"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9HB71.json",
+          "field": "/sequence/length",
+          "digest": "sha256:9d693eeee1d1899cbc50b6d45df953d3835acf28ee869879b45565fccc814765"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9HB71"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:P06493"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40167359%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:607b4aeee3638afcab2e7f49b10aaa3e142e090cd8948d4027ea64f12dc9ff19"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9HB71",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "Vt7RuUjo0h4ugOiLJDIkBUUzjUUc-prjeTOT3riTeIVKSDKRXMxUx8EEXuBnqkx8oX0WOAd9X5khS6l7KZFxBg"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:40167359"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40167359%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:607b4aeee3638afcab2e7f49b10aaa3e142e090cd8948d4027ea64f12dc9ff19"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9HB71",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "Aqm5yQqTVhBvaWZPquBcd3wdz4XFXnjn14K50wnwuJqbQaAMz5P2n26acMF1uQOFJ6OngB19u9Ji_7kFWVeHCw"
+          }
+        ]
+      }
+    ],
+    "key": "30b296954e6643fea551345f5e6eedd2",
+    "nonce": "67d3c62a16bbec3a1b7443c14bb285560035b651aa765f1e10959386e4e814a7",
+    "expires": "2026-11-29T05:12:47.034Z"
+  },
+  "status": 200,
+  "root": "e759d369c0cd84437d21281a82d4d3e865bed153272156a07816e0ebe6eb1de3",
+  "receipt": {
+    "success": true,
+    "transaction": "e759d369c0cd84437d21281a82d4d3e865bed153272156a07816e0ebe6eb1de3",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ec9601202e75a334c7dbe8968d6c34f44424aa5bd78f865eb6c18cb33a61e5d9",
+            "id": "uniprot:Q9HB71",
+            "root": "e759d369c0cd84437d21281a82d4d3e865bed153272156a07816e0ebe6eb1de3",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:07:48.303Z"
+          },
+          "sig": "yvNzsxLKpGUFO3yR2CPo0OYT0FlO7YQW9xahk8Zb5WXE4GU47Y9oEyFLZEng74KKQ6EYWeyMi6iBNHoUw3GaAg"
+        }
+      }
+    }
+  },
+  "body": "# `uniprot:Q9HB71`\nname: `Calcyclin-binding protein`\nroot: `e759d369c0cd84437d21281a82d4d3e865bed153272156a07816e0ebe6eb1de3`\n\n## Facts\n- `uniprot:Q9HB71` is named `Calcyclin-binding protein`\n- `uniprot:Q9HB71` has length `228`\n- `uniprot:Q9HB71` binds [`uniprot:P06493`](/wiki/uniprot:P06493)\n- `uniprot:Q9HB71` cites [`pmid:40167359`](/wiki/pmid:40167359)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: e759d369c0cd84437d21281a82d4d3e865bed153272156a07816e0ebe6eb1de3\nlicence: MIT\n"
+}
