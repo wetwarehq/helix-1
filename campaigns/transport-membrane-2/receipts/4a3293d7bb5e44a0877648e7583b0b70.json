@@ -1,0 +1,175 @@
+{
+  "page": "uniprot:Q01650",
+  "root": "aac9187bc25bf2fedd3495d50ad0521dd1d4105881ac51cc2669bb95ced1551b",
+  "receipt": {
+    "success": true,
+    "transaction": "aac9187bc25bf2fedd3495d50ad0521dd1d4105881ac51cc2669bb95ced1551b",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "063bc2ef1cd5687db07fb6c6c8fdd4f38a2dbc5c158f7da936e47ed160c7b066",
+            "id": "uniprot:Q01650",
+            "root": "aac9187bc25bf2fedd3495d50ad0521dd1d4105881ac51cc2669bb95ced1551b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T08:42:49.720Z"
+          },
+          "sig": "7_JiYF4l9lo9GTKA2hihzOHFzAcfurGaLObIqRYFsH521F5Rj-2v74wBAGcIT8hM8aODbmtoNXUgi0h6RiHCDg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Large neutral amino acids transporter small subunit 1"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q01650.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:78658b9543abe015f9bfa7960fc5ef32745086abe5f256dd3fd0dbc9bac09d45"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q01650"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "507"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q01650.json",
+        "field": "/sequence/length",
+        "digest": "sha256:a435270b90e9b7091c77f478df0b8f78dddd32079b75698b8de902061f74efaf"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q01650"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:16113"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34770970%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:f8740ae60932a16717a7d7b1e2d130d54bba9b1ab06178639f0957e068ffdbde"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q01650",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "jSO6nxQcAf7dNYfCXp83lu17JUtJckjV20uCprHrosfv_ajVWvkbN5kxkaxWdVKHMX9VWOLKAUKzBXSciSGsAw"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P08195"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34770970%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:f8740ae60932a16717a7d7b1e2d130d54bba9b1ab06178639f0957e068ffdbde"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q01650",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "I7nwXpiwoKp_h7YTHvLWnUZwcMS_H6eEEACypyst58Lu-NKoP3vjMRkgDbVbMJoim2QngdKF4_DLsBO61pnSCA"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:2596"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35401172%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:20b8b3ee82a0c825de1b6a9b8843361dd8c301915fd2e0fe8a6245f1152b00db"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q01650",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "TdAqfabQqSgXcTp9s2EYuGpfZdlVsuo8nwWsCsnIS4-RIOoFhXOmi7nW97nRgDS8HzXJ-kZB4tQEveYI0i8wCQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:34770970"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34770970%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:f8740ae60932a16717a7d7b1e2d130d54bba9b1ab06178639f0957e068ffdbde"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q01650",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "X0ERxkm8v3Cvt6UBoMl8qgPErcnv8ZxGEjEYbbdeWdFj5P8QZSDMD9jrFcoF5W6nNKf_C-dY6JBumx6isXqwCA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:35401172"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35401172%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:20b8b3ee82a0c825de1b6a9b8843361dd8c301915fd2e0fe8a6245f1152b00db"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q01650",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "xrJupdOfEg6LR5pdI_V6k8PVah0xJhp4m9BuYNK8fdh52YPH3Vo2SzqmuZF3gcdpjXE4GS24vF4JkbBm-WpUBg"
+        }
+      ]
+    }
+  ]
+}
