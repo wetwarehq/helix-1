@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:41111917",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Unveiling Sec31: The regulator of COPII vesicle-dependent secretion and beyond."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41111917%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:3c329b0a952fb2494032b603437632f4070eb6ec46f43fff94f406fc7fe9e2eb"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:41111917"
+      }
+    ],
+    "key": "0c6467db61954780acdc16f465e191ef",
+    "nonce": "b43478e0ee6f21a78d84c34b4ac321718ae8368823ba88ed6759c649ff1d8e13",
+    "expires": "2026-11-29T06:43:10.564Z"
+  },
+  "status": 200,
+  "root": "11757c73ba3006dd6362c353ca9e63ef4eac66852a00d1106cc4eabe40927939",
+  "receipt": {
+    "success": true,
+    "transaction": "11757c73ba3006dd6362c353ca9e63ef4eac66852a00d1106cc4eabe40927939",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "059c4b3648f0a6961958a2143b01e9e7daedfc183b62dcc76c03a9d9dc74547c",
+            "id": "pmid:41111917",
+            "root": "11757c73ba3006dd6362c353ca9e63ef4eac66852a00d1106cc4eabe40927939",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T06:38:20.571Z"
+          },
+          "sig": "gGtSgYdENa8xIoBtMygnlrISUp_fLfadcU3hqEBQzJvX2XbQqRLYZ8fdms6_J2a4ZXFbHidKHS_fEQN0FQC9Bw"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:41111917`\nname: `Unveiling Sec31: The regulator of COPII vesicle-dependent secretion and beyond.`\nroot: `11757c73ba3006dd6362c353ca9e63ef4eac66852a00d1106cc4eabe40927939`\n\n## Facts\n- `pmid:41111917` is named `Unveiling Sec31: The regulator of COPII vesicle-dependent secretion and beyond.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 11757c73ba3006dd6362c353ca9e63ef4eac66852a00d1106cc4eabe40927939\nlicence: MIT\n"
+}

@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Unveiling Sec31: The regulator of COPII vesicle-dependent secretion and beyond."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41111917%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:3c329b0a952fb2494032b603437632f4070eb6ec46f43fff94f406fc7fe9e2eb"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:41111917"
+    }
+  ],
+  "root": "11757c73ba3006dd6362c353ca9e63ef4eac66852a00d1106cc4eabe40927939"
+}
