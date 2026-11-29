@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:32221310",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Synthetic antibodies against BRIL as universal fiducial marks for single-particle cryoEM structure determination of membrane proteins."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32221310%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:19332a0d8056fd74f55cb12f2edc998e1431913debf078fa9f08e2641348be48"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:32221310"
+      }
+    ],
+    "key": "d1769a7d95144d248dada77a94e27882",
+    "nonce": "0c3ed761c3d29ef23bb9a60f30ca97d1da0eb469786c1ed41b7f882a5fd0f213",
+    "expires": "2026-11-29T08:50:12.267Z"
+  },
+  "status": 200,
+  "root": "953a595d0b68346dde68dcbdf0431b5757772f5166b5e33200469ee743ee77e4",
+  "receipt": {
+    "success": true,
+    "transaction": "953a595d0b68346dde68dcbdf0431b5757772f5166b5e33200469ee743ee77e4",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5cb7193cecd4327868fa1aa5e18dd7ebd70dc4f66b339bdec24a6fb1d8bfa53c",
+            "id": "pmid:32221310",
+            "root": "953a595d0b68346dde68dcbdf0431b5757772f5166b5e33200469ee743ee77e4",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T08:45:13.844Z"
+          },
+          "sig": "t_5F2PDV6Nw9G6LLgYy5NW-lmfOn5gvUhErEvtUT2j75fOnCtzFu7Klj5d4WQiYXu_C6b-E-P5fmJnerKrt1Dw"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:32221310`\nname: `Synthetic antibodies against BRIL as universal fiducial marks for single-particle cryoEM structure determination of membrane proteins.`\nroot: `953a595d0b68346dde68dcbdf0431b5757772f5166b5e33200469ee743ee77e4`\n\n## Facts\n- `pmid:32221310` is named `Synthetic antibodies against BRIL as universal fiducial marks for single-particle cryoEM structure determination of membrane proteins.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 953a595d0b68346dde68dcbdf0431b5757772f5166b5e33200469ee743ee77e4\nlicence: MIT\n"
+}

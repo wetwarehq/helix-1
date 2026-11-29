@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Synthetic antibodies against BRIL as universal fiducial marks for single-particle cryoEM structure determination of membrane proteins."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:32221310%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:19332a0d8056fd74f55cb12f2edc998e1431913debf078fa9f08e2641348be48"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:32221310"
+    }
+  ],
+  "root": "953a595d0b68346dde68dcbdf0431b5757772f5166b5e33200469ee743ee77e4"
+}
