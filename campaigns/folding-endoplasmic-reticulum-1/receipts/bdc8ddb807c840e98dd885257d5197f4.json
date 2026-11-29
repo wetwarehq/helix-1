@@ -1,0 +1,221 @@
+{
+  "page": "uniprot:Q9BS26",
+  "root": "d904fd6752dce68c08cd9dbf7c0a41be2e3f246e85c5842ee3a5ee05984dee40",
+  "receipt": {
+    "success": true,
+    "transaction": "d904fd6752dce68c08cd9dbf7c0a41be2e3f246e85c5842ee3a5ee05984dee40",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5db11cffb6392e8dce23cb6e43984fb684c898d584841ad5a9bd964ed63bfe6a",
+            "id": "uniprot:Q9BS26",
+            "root": "d904fd6752dce68c08cd9dbf7c0a41be2e3f246e85c5842ee3a5ee05984dee40",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T06:52:41.091Z"
+          },
+          "sig": "Gvpp_-ovnEc0cApHuK5yLijuAGVC6USuwDY0c3F-76TbNsqA5xXqs-cwDkCOea3eugq9DVFyTDZ_FF-X7_9tAw"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Endoplasmic reticulum resident protein 44"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9BS26.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:f47a4c9ec14dcf7c31cdea43827e8beb346d22a32c0e12010ce048fbb6fe0719"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9BS26"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "406"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9BS26.json",
+        "field": "/sequence/length",
+        "digest": "sha256:f64f410744d9470ffe2d6b9ee6f042cdffcc42a745d2568146e8782ea828ff48"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9BS26"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q96HE7"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:23685074%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:e0d37e366f403c1ea746a60843f30e13a86b9bdba62f4284cfac7355cb370ed7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9BS26",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "xxpHn8z_ig04pkGrdfHEzEdOgwKI3U3r_ePl-XDZ98Eb9rU0zO80m9mG-6e6QAgPaxmrOgWC_9pGXP9YCVuWAA"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q14643"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:25332179%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:12bdfbdd5ea1d2822106567f4544af79d0f4f4503d45db4a58df6a4e66e0637e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9BS26",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "tyUTKqlCXK25aYxKD51dbgsn8PUWMw3bVKIZ7eE9cPLh9qAUEYguBZwrUTn6BsplTEf7KRUUmI4hHAGTkDjVDA"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q92736"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:25332179%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:12bdfbdd5ea1d2822106567f4544af79d0f4f4503d45db4a58df6a4e66e0637e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9BS26",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "n7LKr00N3XaGpGCJLp_o3Lfn4bqLedsE4NL_GxX2jY5aYPvgfFObvfC90XYSR4PJjyMLjTo3Tx2gWW3tQcLACQ"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q14643"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41384921%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:f2f530f63631b3c17043f3c07b3c6581fc6c705bc4b79acbd814fc7e4f4b71f5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9BS26",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "fsXd5Vsu-Dc032hp6xO3dOjljrBczB9rCNSqrOyRQ5y6SKhCk67AKPSaNaUUphmaXmeom0jHIagKeQDT7fa0Dg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:23685074"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:23685074%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:e0d37e366f403c1ea746a60843f30e13a86b9bdba62f4284cfac7355cb370ed7"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9BS26",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "_PO0ujMDjyPi5hf02WD3Y61woXb3yXL6rHtbiOpayrVtkj8MtBjNzSeJn1-JNeYbUhGLfSdr_RBnn9HyWOtrBA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:25332179"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:25332179%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:12bdfbdd5ea1d2822106567f4544af79d0f4f4503d45db4a58df6a4e66e0637e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9BS26",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "KBfOmWXEpNydHteJrmRRdvu7MKklb-5uBbfSYXYmA1t8Uad-1TzG9hZsv-CA9IP6dMWUP7ItTZrzF8WzXLYqAA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41384921"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41384921%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:f2f530f63631b3c17043f3c07b3c6581fc6c705bc4b79acbd814fc7e4f4b71f5"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9BS26",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "J7lfCen3ihdihBrHfC68ZvRX24cznE8xs_KAQRaLsi030GvNnk-IoJQDPqAruJr7dghA4MCiaos5xMe5p2pNDg"
+        }
+      ]
+    }
+  ]
+}
