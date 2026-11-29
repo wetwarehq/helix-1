@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Combined thermodynamic and time-resolved structural analysis of interactions between AP2 and biomimetic plasma membranes provides insights into clathrin-mediated endocytosis."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40797034%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:8077ac7bad17d898df9044a58a4f8d295a8a5a4ef15a84e5b4bba772d6639e77"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:40797034"
+    }
+  ],
+  "root": "d679b3ad98245fa62be16af3fa08cf2794b973d8f97ca0d50325fb6fd36b8a7d"
+}

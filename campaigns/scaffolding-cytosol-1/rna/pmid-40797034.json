@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:40797034",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Combined thermodynamic and time-resolved structural analysis of interactions between AP2 and biomimetic plasma membranes provides insights into clathrin-mediated endocytosis."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40797034%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:8077ac7bad17d898df9044a58a4f8d295a8a5a4ef15a84e5b4bba772d6639e77"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:40797034"
+      }
+    ],
+    "key": "1dabbc05daf74d478b9b1eaf23a1c288",
+    "nonce": "332d47189c86cd7c018cd37e14e9a82db9119447d6ec6a753a8096987e1c18f2",
+    "expires": "2026-11-29T05:18:22.937Z"
+  },
+  "status": 200,
+  "root": "d679b3ad98245fa62be16af3fa08cf2794b973d8f97ca0d50325fb6fd36b8a7d",
+  "receipt": {
+    "success": true,
+    "transaction": "d679b3ad98245fa62be16af3fa08cf2794b973d8f97ca0d50325fb6fd36b8a7d",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d24e7647c229fc0463c4e75cc67c01168872319839d4214f824b751ec58fbc32",
+            "id": "pmid:40797034",
+            "root": "d679b3ad98245fa62be16af3fa08cf2794b973d8f97ca0d50325fb6fd36b8a7d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:13:23.899Z"
+          },
+          "sig": "OTZOrwr8x3Fadd2mjfT_SflrzPXqnT8Ke1KLGOIwWCuEVi-DKXgX6hX9mQ8Synr3dg4ratkcMCeuR9gB_EINDA"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:40797034`\nname: `Combined thermodynamic and time-resolved structural analysis of interactions between AP2 and biomimetic plasma membranes provides insights into clathrin-mediated endocytosis.`\nroot: `d679b3ad98245fa62be16af3fa08cf2794b973d8f97ca0d50325fb6fd36b8a7d`\n\n## Facts\n- `pmid:40797034` is named `Combined thermodynamic and time-resolved structural analysis of interactions between AP2 and biomimetic plasma membranes provides insights into clathrin-mediated endocytosis.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: d679b3ad98245fa62be16af3fa08cf2794b973d8f97ca0d50325fb6fd36b8a7d\nlicence: MIT\n"
+}
