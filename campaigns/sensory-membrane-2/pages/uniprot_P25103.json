@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Substance-P receptor"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P25103.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:5c0d92a2ca7b8f75ace1312bef23d97be12101d44c428ab9f5d844a74b439fb4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P25103"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "407"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P25103.json",
+        "field": "/sequence/length",
+        "digest": "sha256:a5abb1500bdeaef41e2edd598c015edfaa46793051b82d7da60a70efbf786da4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P25103"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:499361"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35377814%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:9530aac343e20b4bcd5845c4d2701249bad95399add9a7533c9296023f296b00"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P25103",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "0gPsZz7uQR_qfVZ6S1gqg0alFjjhXBcrTpLPCjO9LLi8W9LqmJDaXYIYlwYAcLdO1Afur_vEEtKmBqwV6b40CA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:35377814"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35377814%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:9530aac343e20b4bcd5845c4d2701249bad95399add9a7533c9296023f296b00"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P25103",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "_Y1dnPV78xsIKTCny5j1gNCPlUrWqnKN56TtxihX65d7QgCSbTOevCAH0dQwUBQnp5m86DopKO8SCr_CVjJnDA"
+        }
+      ]
+    }
+  ],
+  "root": "bcd11547ebc6994373c3fe84c100a7fc20af65d3444c0d25fb4664e2e0369bc3"
+}
