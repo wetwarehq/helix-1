@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:42196224",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Astragaloside IV Reduces Sorafenib-Induced Cardiotoxicity by Inhibiting Apoptosis Through the STAT3/HIF-1α/Bcl-2 Signaling Pathway."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42196224%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:f5131d1e961c1193a50b1f782064fbfcea3c93cf7eee1d2b38cde320c280518d"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:42196224"
+      }
+    ],
+    "key": "4d8391b718384c418309409889033fc1",
+    "nonce": "9eabd8e2b2533e082ea37f284f34b3de8c9cb67bf4f766742e7fc3d2e86ae63f",
+    "expires": "2026-11-29T05:33:56.012Z"
+  },
+  "status": 200,
+  "root": "1d8c88ecf0b85fccd94f9387a9f320bc2bcaa346fd7ae692c303756ce09b984b",
+  "receipt": {
+    "success": true,
+    "transaction": "1d8c88ecf0b85fccd94f9387a9f320bc2bcaa346fd7ae692c303756ce09b984b",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "152bd915a044d51b9f984feee1a739dc2e7fda5c69da995344d88701bbc256e5",
+            "id": "pmid:42196224",
+            "root": "1d8c88ecf0b85fccd94f9387a9f320bc2bcaa346fd7ae692c303756ce09b984b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T05:28:56.877Z"
+          },
+          "sig": "fw4J3vaA2joZmWDfZRrBdMDboaopLmKD4NSNc7w78YObcj1PGfaGcbGChuSq1itHeIqO9_qeCrjG0I34s10kCg"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:42196224`\nname: `Astragaloside IV Reduces Sorafenib-Induced Cardiotoxicity by Inhibiting Apoptosis Through the STAT3/HIF-1α/Bcl-2 Signaling Pathway.`\nroot: `1d8c88ecf0b85fccd94f9387a9f320bc2bcaa346fd7ae692c303756ce09b984b`\n\n## Facts\n- `pmid:42196224` is named `Astragaloside IV Reduces Sorafenib-Induced Cardiotoxicity by Inhibiting Apoptosis Through the STAT3/HIF-1α/Bcl-2 Signaling Pathway.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 1d8c88ecf0b85fccd94f9387a9f320bc2bcaa346fd7ae692c303756ce09b984b\nlicence: MIT\n"
+}
