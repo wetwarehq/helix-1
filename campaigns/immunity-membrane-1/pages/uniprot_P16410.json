@@ -1,0 +1,106 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Cytotoxic T-lymphocyte protein 4"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P16410.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:ba78379f77f3229ea9b7d19703a6068b9fbd5a5996aef1535fb10d0b4f629567"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P16410"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "223"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P16410.json",
+        "field": "/sequence/length",
+        "digest": "sha256:56f4da26ed956730309fa1488611ee0f13b0ac95ebb1bc9b5d210e31ff70e79c"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P16410"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P33681"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40181535%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:a160530c189437f4ff462b74dd2e090ee8087695cd9b51f96d522396a53aa867"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P16410",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "ez_pxzeVGy2tAMHu0LN0w9KAAWDpJvkQz9jxmkHRGVdpAnDwcMkkDuYMTMBfPca0SbnCmIqBkYpNaAZMeIWgAQ"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P42081"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40181535%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:a160530c189437f4ff462b74dd2e090ee8087695cd9b51f96d522396a53aa867"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P16410",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "_iCLOQpUcBpoO1cpLAlJNqvj9-C2el_m4pVsaYpaEXTAIyEa3tJRIhlzzkGQmdKY1vfwjkm8gwH8uhUwoe_NBA"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:40181535"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40181535%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:a160530c189437f4ff462b74dd2e090ee8087695cd9b51f96d522396a53aa867"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P16410",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "iQ-A-vi-BdYExnJba9Jr7MjMdhueaaZRqJMoW0r2l98moueNeaQ5EmJdSFlhnzFf3tjbR3HbWcO3AXHEnNyKBw"
+        }
+      ]
+    }
+  ],
+  "root": "76aa2ff5d04bf55b5a15b70bd58ea65a9afd17de4c8ada1d46dce0768a73932c"
+}
