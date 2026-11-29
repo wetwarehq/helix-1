@@ -1,0 +1,129 @@
+{
+  "page": "uniprot:Q12809",
+  "root": "e638ac188e286c53f91352e8907e2db03900781f489e138a53493889b086b570",
+  "receipt": {
+    "success": true,
+    "transaction": "e638ac188e286c53f91352e8907e2db03900781f489e138a53493889b086b570",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "33f56abc0ccc2f41ece82e2f3d90b02cd8ffde2f4bed41198fa2336caea95c93",
+            "id": "uniprot:Q12809",
+            "root": "e638ac188e286c53f91352e8907e2db03900781f489e138a53493889b086b570",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T03:37:04.454Z"
+          },
+          "sig": "EQwISO7oovhWMeScyPUWUf9lvRlagMHSYbNFpSLmqJYE_0mA0qarSH1ZDs6VF1e3kYek_UuUdk9VGPWhSvz8BA"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Voltage-gated inwardly rectifying potassium channel KCNH2"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q12809.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:7b595fd8e7ecbe9a2f5a841ec8315b2f7d59a153861b70dd5ddb43b0ff768aac"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q12809"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "1159"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q12809.json",
+        "field": "/sequence/length",
+        "digest": "sha256:118a91dd9d8f92a02d5ddc7881e260ba24ee44736859fb44262d942da0e0cb03"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q12809"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:2896"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42313871%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:94bbd858e1caa1f7281b86561857a5d41c92ae22b476061552e705ff360b2dd1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q12809",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "diXlXLcCCGAKLQu2o0fy6ZQTctax8T8juC9QxLz6NgDFv8c_XU6QImu_NT-w2Dxr9CtUJY2YtxGQKxTfjw18BA"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "chebi:8212"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42313871%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:94bbd858e1caa1f7281b86561857a5d41c92ae22b476061552e705ff360b2dd1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q12809",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "Qk7z_z_1T5C58DEcvzZwLQHr9l8ka5HtCoyODgWXMXbhJhlnUXzzwXTffITWxuwp4jG3Li7qMHoXdx5vv4GmAg"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:42313871"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42313871%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:94bbd858e1caa1f7281b86561857a5d41c92ae22b476061552e705ff360b2dd1"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q12809",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "jR_uORgcskP3mu3Vynl-7Eg7_se77KFW-Mpn0jrW-Pk14Mhm4dYit5ok-lViWfnool8_O6IK8W-AK5qPKJieCA"
+        }
+      ]
+    }
+  ]
+}
