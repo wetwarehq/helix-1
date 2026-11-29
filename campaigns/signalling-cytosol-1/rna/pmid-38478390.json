@@ -1,0 +1,53 @@
+{
+  "rna": {
+    "id": "pmid:38478390",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "BTK inhibitors in CLL: second-generation drugs and beyond."
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38478390%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/title",
+          "digest": "sha256:90edfa26487682fa842c4f833a3c3fd5bfdc31e56aef9f5ffed309fc56ab5ee2"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "pmid:38478390"
+      }
+    ],
+    "key": "56cb756af10c448d949f4c52211fc441",
+    "nonce": "738939028e01f92ce19f0c9547caefe85c770721754d6fe99fa377a89df0c957",
+    "expires": "2026-11-29T04:33:48.392Z"
+  },
+  "status": 200,
+  "root": "4dbf25539d5872386042a950d9909ade46114082d6f2fae63c9bdfeab23cb9d7",
+  "receipt": {
+    "success": true,
+    "transaction": "4dbf25539d5872386042a950d9909ade46114082d6f2fae63c9bdfeab23cb9d7",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "479f2d3119b396f18510afb52de85b8c0a719c75a7a300c8159e3ca2e2439858",
+            "id": "pmid:38478390",
+            "root": "4dbf25539d5872386042a950d9909ade46114082d6f2fae63c9bdfeab23cb9d7",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T04:28:57.677Z"
+          },
+          "sig": "R-IL0syLyLxGe5LtBegp2TrPlJLGL3lf94XLC240Ujhj9u89LbN4iuwmNb971fshSE8mG8xYBV8xchow0XZxCg"
+        }
+      }
+    }
+  },
+  "body": "# `pmid:38478390`\nname: `BTK inhibitors in CLL: second-generation drugs and beyond.`\nroot: `4dbf25539d5872386042a950d9909ade46114082d6f2fae63c9bdfeab23cb9d7`\n\n## Facts\n- `pmid:38478390` is named `BTK inhibitors in CLL: second-generation drugs and beyond.`\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 4dbf25539d5872386042a950d9909ade46114082d6f2fae63c9bdfeab23cb9d7\nlicence: MIT\n"
+}

@@ -1,0 +1,44 @@
+{
+  "page": "pmid:38478390",
+  "root": "4dbf25539d5872386042a950d9909ade46114082d6f2fae63c9bdfeab23cb9d7",
+  "receipt": {
+    "success": true,
+    "transaction": "4dbf25539d5872386042a950d9909ade46114082d6f2fae63c9bdfeab23cb9d7",
+    "network": "helix:1",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "479f2d3119b396f18510afb52de85b8c0a719c75a7a300c8159e3ca2e2439858",
+            "id": "pmid:38478390",
+            "root": "4dbf25539d5872386042a950d9909ade46114082d6f2fae63c9bdfeab23cb9d7",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-11-29T04:28:57.677Z"
+          },
+          "sig": "R-IL0syLyLxGe5LtBegp2TrPlJLGL3lf94XLC240Ujhj9u89LbN4iuwmNb971fshSE8mG8xYBV8xchow0XZxCg"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "BTK inhibitors in CLL: second-generation drugs and beyond."
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38478390%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/title",
+        "digest": "sha256:90edfa26487682fa842c4f833a3c3fd5bfdc31e56aef9f5ffed309fc56ab5ee2"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "pmid:38478390"
+    }
+  ]
+}
