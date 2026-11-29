@@ -1,0 +1,129 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Coagulation factor XI"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P03951.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:f51712b274e69673a3579cf6bb41298e3a0d245694ea9d94d9fc47002dad82ee"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P03951"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "625"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/P03951.json",
+        "field": "/sequence/length",
+        "digest": "sha256:ad723f42c7aba316d944f19f340ce47d8e0c6fb354d212736ec4782314a6824a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P03951"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P01584"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41984107%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:dfff6ecd2aa24f2cb3bd6142f51f6112c2ce0395ee3c418eddc713c7f0b84be9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P03951",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "JFhvoXl_Mb9JRjo09ri2G-Y2VC6yauIY90FlxJzNX0GCRlsIcYEOnWp_UTAlr0jZ_KvRUGXj0LjWM-vabQS_Dg"
+        }
+      ]
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P00740"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42628751%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:3a44c28685a1f3725754ee2c12509d4e16985eb2cca14f2f8170d3ac792218dd"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P03951",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "v1W6Qjv00lj5k1m6PALEbNLMDQS2uoc2nRia9WT0uWIuw6GLuqi8m12HXHjTt6yvRLiKok3wRtX0cUlQ_sH_DQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:41984107"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41984107%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:dfff6ecd2aa24f2cb3bd6142f51f6112c2ce0395ee3c418eddc713c7f0b84be9"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P03951",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "OwmnqHkHg4uD--nZUC31m3LD8OIX8BOhr6U1BZUGnMoR1Ki4Fdo4XU5T2s-Zopv7HKrRT5PIBTlobGdKhXcLBQ"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:42628751"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42628751%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:3a44c28685a1f3725754ee2c12509d4e16985eb2cca14f2f8170d3ac792218dd"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:P03951",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "gv9cYyv76P47RAcdqLVi4_MlXsXkG29wJV9ZuDhmTl4fwka15ymQ2WdBMZ1e51YIN8Ll2nKYbZaGnOUXbdYUAg"
+        }
+      ]
+    }
+  ],
+  "root": "026b0ab61b63b1dab351ff09083edd0f01900b52f4218e9b5bb2f5ef7dd7f969"
+}
