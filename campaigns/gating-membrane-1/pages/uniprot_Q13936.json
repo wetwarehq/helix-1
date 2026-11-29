@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "Voltage-dependent L-type calcium channel subunit alpha-1C"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q13936.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:7ff1eae9f8460efec2ffd388ba38fb95a799969ada88bf781c6058a131589a8a"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q13936"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "2221"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q13936.json",
+        "field": "/sequence/length",
+        "digest": "sha256:0337d6fcd298bc6696a8cade92eb2bc0568f213653c0df0349aafaf285f524a4"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q13936"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:Q8N766"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39912874%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:f69cfed170500d6d9e1c74d8d10fe7fe4a2b23ddceb786711b6fc85b9b33b367"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q13936",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "HP9o5O32ef0Fch03qZvL1kQlKGgCECyhnA9KECk-xyet-QQSkrfxShOwewH9SyFx1K-MK_ThkB-sO1cObMSyBw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:39912874"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39912874%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:f69cfed170500d6d9e1c74d8d10fe7fe4a2b23ddceb786711b6fc85b9b33b367"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q13936",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "CLIALUf_65iRhIVgDq2FZpCOiFRXlxhAPhYcnwwST42xLc2FRnQcxcljInTwJ_XUvboldHJt7VYdGqlWQ-AkBQ"
+        }
+      ]
+    }
+  ],
+  "root": "ac28bbb00f98eed227c404c6dd566a4037ab865db8c1d7d3976889bb88a72c54"
+}
